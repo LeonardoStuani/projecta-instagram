@@ -225,7 +225,7 @@
       "titulo": "Sábado leve: e minhas planilhas?",
       "pasta": "dia-4-sabado",
       "horario": "10h00 ou 12h00",
-      "postado": false,
+      "postado": true,
       "depois": "Guarde as respostas da caixinha: segunda você responde as melhores (sem nome).",
       "quadros": [
         {
