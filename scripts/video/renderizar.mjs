@@ -1,6 +1,7 @@
 // Renderiza um vídeo HTML do kit (window.render(t)) em MP4 1080x1920, 30 fps, para Reels e Stories.
 // Uso:
-//   node scripts/video/renderizar.mjs <arquivo.html> <saida.mp4> [--q "id=3"] [--preview 0,2.5,8] [--audio trilha.wav] [--mudo]
+//   node scripts/video/renderizar.mjs <arquivo.html> <saida.mp4> [--q "id=3"] [--preview 0,2.5,8] [--audio trilha.wav] [--mudo] [--tamanho 1920x1080]
+// --tamanho: outro formato (ex.: vídeo horizontal 1920x1080 para apresentação de sistema).
 // --preview salva só PNGs desses segundos ao lado da saída (para conferir antes de renderizar tudo).
 // Áudio: usa --audio, ou sozinho o audio/mix.wav ao lado do HTML (saída do trilha.py).
 // Sem áudio, PARA com erro: vídeo com texto na tela precisa de narração. --mudo só para Stories sem som.
@@ -31,7 +32,8 @@ if (!opt("--preview") && !AUDIO && !process.argv.includes("--mudo")) {
 if (AUDIO) console.log(`áudio: ${AUDIO}`);
 
 const browser = await chromium.launch({ channel: "msedge", headless: true, args: ["--allow-file-access-from-files"] });
-const page = await browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
+const [LARG, ALT] = (opt("--tamanho") || "1080x1920").split("x").map(Number);
+const page = await browser.newPage({ viewport: { width: LARG, height: ALT }, deviceScaleFactor: 1 });
 const erros = [];
 page.on("pageerror", (e) => erros.push(e.message));
 await page.goto(url, { waitUntil: "load" });
