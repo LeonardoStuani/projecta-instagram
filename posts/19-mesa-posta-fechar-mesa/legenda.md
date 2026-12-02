@@ -1,7 +1,7 @@
 # Carrossel: 4 jeitos de fechar mesa sem fila (Mesa Posta)
 
 ```
-A fila do seu caixa é de cliente querendo pagar?
+Restaurante em Lages: a fila do seu caixa é de cliente querendo pagar?
 
 Quase sempre a fila não é de gente demais. É de conta que precisa ser refeita na hora: item que não foi lançado, mesa que juntou com outra, cliente que não reconhece o pedido.
 

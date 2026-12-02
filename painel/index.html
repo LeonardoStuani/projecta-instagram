@@ -536,7 +536,23 @@ function alertas() {
   // semana de Stories acabando: hora de pedir a próxima ao Claude
   const ult = storyDias().map(x => x.d.data).sort().pop(), limite = new Date(now); limite.setDate(limite.getDate() + 2);
   if (!ult || ult <= iso(limite)) out.push({c:"warn", t:`<b>${ult ? `Os Stories prontos acabam em ${fmt(ult)}.` : "Nenhum Story pronto."}</b> Peça ao Claude: "${CLI ? `/agencia ${esc(S.cliente.slug)} stories da semana` : "/ig-story da semana"}" para criar a próxima.`, go:"stories"});
+  ritmo(out);
   if (!out.length) out.push({c:"ok", t:"<b>Tudo em ordem.</b> Nenhuma pendência para os próximos 7 dias."});
+  return out;
+}
+/* Ritmo de crescimento (método: instagram-agent-skill + plano de 12 semanas). Vale para a Projecta e para cada cliente. */
+function ritmo(out) {
+  if (CLI && S.cliente?.teste) return out; // página de teste (ex.: Zara): sem cobrança de ritmo
+  const now = agoraDate(), em7 = new Date(now); em7.setDate(em7.getDate() + 7);
+  const cmd = CLI ? `/agencia ${S.cliente.slug} ` : "/";
+  const prox = S.posts.filter(p => p.data && p.tipo !== "story" && !["erro", "publicado"].includes(p.status) && quando(p) >= now && quando(p) <= em7);
+  const reels = prox.filter(p => p.tipo === "reel").length;
+  if (prox.length < 4) out.push({c:"warn", t:`<b>Só ${pl(prox.length, "post", "posts")} nos próximos 7 dias.</b> O método pede 4 a 5 por semana. Peça ao Claude: "${esc(cmd)}ig-plan da semana".`, go:"calendario"});
+  if (reels < 3) out.push({c:"warn", t:`<b>${reels ? `Só ${pl(reels, "reel", "reels")}` : "Nenhum reel"} nos próximos 7 dias.</b> Meta: 3 por semana (reel é o que alcança quem não segue). Peça: "${esc(cmd)}reel narrado sobre [assunto]".`, go:"calendario"});
+  const rd = S.radar || {};
+  if (CLI && !rd.rodando && (rd.dias == null || rd.dias > 7)) out.push({c:"warn", t:`<b>Radar do ramo ${rd.dias == null ? "nunca rodou" : `com ${rd.dias} dias`}.</b> Atualize na aba Radar.`, go:"radar"});
+  if (CLI && !(rd.contas_conf || []).length) out.push({c:"warn", t:"<b>Radar sem contas de referência.</b> Cadastre de 3 a 5 contas profissionais do ramo na aba Radar (busque no app por #georreferenciamento, #topografia…).", go:"radar"});
+  if (now.getDay() === 1) out.push({c:"warn", t:`<b>Segunda: rotina da semana.</b> Peça ao Claude: "${esc(cmd)}rotina da semana" (desempenho, /ig-audit e /ig-plan).${now.getDate() <= 7 ? ` Primeira segunda do mês: também "${esc(cmd)}ig-viral" e "${esc(cmd)}ig-profile".` : ""}`});
   return out;
 }
 function semanas() {
@@ -1021,6 +1037,11 @@ function vHojeCli() {
   S.pedidos.filter(x => x.status === "novo").forEach(x => al.push({c:"warn", t:`<b>Pedido novo · ${esc(TIPOS[x.tipo] || x.tipo)}:</b> ${esc((x.texto || "com anexos").slice(0, 120))}`, go:"pedidos"}));
   P.filter(p => p.status === "aguardando_cliente" && p.data && quando(p) < new Date(now.getTime() + 2*864e5)).forEach(p =>
     al.push({c:"warn", t:`<b>${esc(nomePost(p.id))}</b> sai ${fmt(p.data)} e o cliente ainda não aprovou. Vale lembrar no WhatsApp.`, id:p.id}));
+  if (!c.teste) P.filter(p => p.status === "aprovado_cliente" && p.data && quando(p) < now).forEach(p =>
+    al.push({c:"err", t:`<b>${esc(nomePost(p.id))}</b> foi aprovado pelo cliente para ${fmt(p.data)} ${p.hora}, mas não foi agendado e não saiu. Mude a data e agende.`, id:p.id}));
+  const ultSt = storyDias().map(x => x.d.data).sort().pop(), limSt = new Date(now); limSt.setDate(limSt.getDate() + 2);
+  if (!ultSt || ultSt <= iso(limSt)) al.push({c:"warn", t:`<b>${ultSt ? `Os Stories prontos acabam em ${fmt(ultSt)}.` : "Nenhum Story pronto."}</b> Peça: "/agencia ${esc(c.slug)} stories da semana".`, go:"stories"});
+  ritmo(al);
   if (!al.length) al.push({c:"ok", t:"<b>Tudo em ordem.</b> Nada pendente com este cliente."});
   const etapas = [["pendente","Rascunhos","seus, ainda não enviados"],["aguardando_cliente","Com o cliente","esperando aprovação"],["ajuste","Ajustes","o cliente pediu mudança"],["aprovado_cliente","Para agendar","aprovados pelo cliente"],["aprovado","Agendados","saem sozinhos no horário"]];
   $("#view").innerHTML = `

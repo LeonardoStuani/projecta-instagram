@@ -25,6 +25,13 @@ Painel: dois cliques em `PLANO\Abrir painel do Instagram.bat`. Nada é publicado
 
 O painel avisa em **Hoje** quando o radar passa de 7 dias. A pesquisa antiga do YouTube (`scripts/viral.py`) continua disponível, mas fica escondida no Radar porque trazia muita coisa fora do ramo.
 
+## Ritmo de crescimento (o painel cobra na aba Hoje, para a Projecta e para cada cliente)
+- **4 a 5 posts por semana, pelo menos 3 reels.** Nunca dois posts do mesmo tipo seguidos.
+- **Palavra de busca nos primeiros 125 caracteres** da legenda (é o que aparece antes do "mais" e o que a busca lê primeiro). A checagem avisa.
+- Toda 1ª segunda do mês: "/ig-viral" no nicho e "/ig-profile" (nota do perfil). Última nota: `PLANO/documentos/perfis-instagram-2026-12-01.md`.
+- A publicação automática já manda o texto alternativo das imagens (texto dos slides). Localização: `IG_LOCATION_ID` no .env (ID de uma Página do Facebook com endereço); sem ele, ponha no app.
+- Clientes: "/agencia <cliente> rotina da semana" (skill agencia, seção Rotina de crescimento). Zara é página de teste e fica de fora.
+
 ## Regras que valem sempre
 - Sem preços. No máximo 5 hashtags (#Lages #LagesSC #SerraCatarinense + 2). CTA: "Peça sua análise gratuita: link na bio."
 - Cliente citado só com autorização (Eixo Sul: autorizada em 17/11/2026). Telas de sistema sempre com dados fictícios e marcadas como ilustrativas.

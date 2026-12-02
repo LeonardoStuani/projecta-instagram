@@ -25,7 +25,7 @@ Variáveis de ambiente (arquivo .env na raiz ou secrets do GitHub):
 
 Só usa a biblioteca padrão do Python, exceto `preparar`, que usa Pillow (pip install pillow).
 """
-import contextlib, json, os, sys, time, uuid, urllib.request, urllib.parse, urllib.error
+import contextlib, json, os, re, sys, time, uuid, urllib.request, urllib.parse, urllib.error
 from datetime import datetime, timezone, timedelta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -163,10 +163,63 @@ def media_url(rel):
     return f"{base}/{urllib.parse.quote(rel)}"
 
 
+def _limpo(s):
+    return re.sub(r"\s+", " ", re.sub(r"[*_#]", "", str(s or ""))).strip()
+
+
+def alt_de(e, i, n):
+    """Texto alternativo da imagem i (acessibilidade e busca do Instagram, que lê o alt_text).
+    Ordem: e["alt"][i] no calendário → texto do slide i em posts/<id>/slides.json → 1ª linha da legenda."""
+    alts = e.get("alt")
+    if isinstance(alts, list) and i < len(alts) and alts[i]:
+        return _limpo(alts[i])[:900]
+    sj = os.path.join(_root(), "posts", e["id"], "slides.json")
+    if os.path.exists(sj):
+        try:
+            sl = json.load(open(sj, encoding="utf-8")).get("slides", [])
+        except (OSError, ValueError):
+            sl = []
+        if i < len(sl):
+            s = sl[i]
+            itens = [x if isinstance(x, str) else " ".join(str(v) for v in x.values()) for x in (s.get("lista") or s.get("itens") or [])]
+            nums = [f"{x.get('n', '')} {x.get('r', '')}" for x in (s.get("numeros") or []) if isinstance(x, dict)]
+            partes = [s.get(k) for k in ("kick", "palavra", "titulo", "gancho", "texto")] + itens + nums + [s.get("nota")]
+            txt = ". ".join(_limpo(p).rstrip(".:") for p in partes if _limpo(p))
+            if txt:
+                return (f"Slide {i + 1} de {n}: " if n > 1 else "") + txt[:850]
+    try:
+        return _limpo(legenda(e).split("\n")[0])[:300]
+    except OSError:
+        return ""
+
+
+def location_id():
+    """ID de uma Página do Facebook com endereço (location_id da API). Cliente: "location_id" no cliente.json;
+    @projectatech: IG_LOCATION_ID no .env. Sem isso, a localização continua sendo posta pelo app."""
+    cj = os.path.join(_root(), "cliente.json")
+    if CTX.get("slug") and os.path.exists(cj):
+        return str(json.load(open(cj, encoding="utf-8")).get("location_id") or "")
+    return env("IG_LOCATION_ID", required=False) or ""
+
+
+def criar(uid, par):
+    """Cria o container. Se a Meta recusar alt_text ou location_id, tenta de novo sem eles: nunca trava a publicação."""
+    try:
+        return api("POST", f"{uid}/media", par)["id"]
+    except SystemExit as err:
+        extra = [k for k in ("alt_text", "location_id") if k in par]
+        if not extra:
+            raise
+        print(f"Aviso: a Meta recusou {', '.join(extra)}; publicando sem. ({str(err)[:200]})")
+        return api("POST", f"{uid}/media", {k: v for k, v in par.items() if k not in extra})["id"]
+
+
 def publish_entry(e):
     uid = user_id()
     cap = legenda(e)
     files = e["arquivos"]
+    loc = location_id()
+    local = {"location_id": loc} if loc else {}
     if e["tipo"] == "story":  # um Story por quadro, na ordem; o link fica o do último
         mid = None
         for f in files[:10]:
@@ -177,11 +230,10 @@ def publish_entry(e):
                  publicado_em=datetime.now(TZ).strftime("%Y-%m-%d %H:%M"))
         return ""
     if e["tipo"] == "reel":
-        par = {"media_type": "REELS", "upload_type": "resumable", "caption": cap, "share_to_feed": "true"}
+        par = {"media_type": "REELS", "upload_type": "resumable", "caption": cap, "share_to_feed": "true", **local}
         if e.get("capa_s"):  # segundo do vídeo usado como capa (quando o quadro 0 é escuro ou vazio)
             par["thumb_offset"] = str(int(float(e["capa_s"]) * 1000))
-        c = api("POST", f"{uid}/media", par)
-        cid = c["id"]
+        cid = criar(uid, par)
         path = os.path.join(_media(), files[0])
         blob = open(path, "rb").read()
         req = urllib.request.Request(
@@ -201,16 +253,19 @@ def publish_entry(e):
                 raise SystemExit(f"Falha no upload do vídeo: {erro_upload} | e pela URL: {e2}")
         wait_ready(cid)
     elif len(files) == 1:
-        cid = api("POST", f"{uid}/media", {"image_url": media_url(files[0]), "caption": cap})["id"]
+        cid = criar(uid, {"image_url": media_url(files[0]), "caption": cap, "alt_text": alt_de(e, 0, 1), **local})
         wait_ready(cid)
     else:
         kids = []
-        for f in files[:10]:
-            k = api("POST", f"{uid}/media", {"image_url": media_url(f), "is_carousel_item": "true"})["id"]
+        imgs = files[:10]
+        for i, f in enumerate(imgs):
+            par = {"image_url": media_url(f), "is_carousel_item": "true"}
+            if not f.lower().endswith((".mp4", ".mov")):
+                par["alt_text"] = alt_de(e, i, len(imgs))
+            k = criar(uid, par)
             wait_ready(k)
             kids.append(k)
-        cid = api("POST", f"{uid}/media", {"media_type": "CAROUSEL", "children": ",".join(kids),
-                                           "caption": cap})["id"]
+        cid = criar(uid, {"media_type": "CAROUSEL", "children": ",".join(kids), "caption": cap, **local})
         wait_ready(cid)
     mid = api("POST", f"{uid}/media_publish", {"creation_id": cid})["id"]
     link = api("GET", mid, {"fields": "permalink"}).get("permalink", "")

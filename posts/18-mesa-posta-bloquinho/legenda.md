@@ -1,7 +1,7 @@
 # Carrossel: Bloquinho (Mesa Posta)
 
 ```
-Na sua casa, a comanda ainda é de papel?
+Restaurante em Lages: na sua casa, a comanda ainda é de papel?
 
 O bloquinho parece que funciona. Até a sexta à noite, casa cheia, quando a folha some, a letra não se entende e a soma da mesa é feita de cabeça.
 

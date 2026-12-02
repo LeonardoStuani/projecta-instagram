@@ -38,15 +38,15 @@ Lido por todas as skills /ig-*. Instale com:
 ## Fora dos limites
 
 - **Preços:** NUNCA publicar valores. O valor é alinhado na conversa pelo WhatsApp.
-- **Clientes:** nome, prints e depoimentos só com autorização por escrito (a Eixo Sul já autorizou o uso como case em 17/11/2026).
+- **Clientes:** nome, prints e depoimentos só com autorização por escrito (a EixoSul já autorizou o uso como case em 17/11/2026).
 - **Dados:** telas de sistema sempre com dados fictícios e marcadas como ilustrativas.
 - **Promessas:** não prometer posição no Google, faturamento ou número de clientes.
 - **Ações:** não comentar em perfis de terceiros, não mandar DM, não seguir ninguém em nome da Projecta sem o Leo pedir.
 
 ## Provas que posso usar
 
-- Eixo Sul Engenharia (Lages): topografia, agrimensura e georreferenciamento, 500+ projetos, 10+ anos. Antes: sem site, clientes em Excel. Depois: site eixosul.com + sistema interno com clientes, projetos, orçamentos e financeiro. Autorizada a citar nome e imagens como case (17/11/2026).
-- Projecta Gestão em operação na Eixo Sul.
+- EixoSul Engenharia (Lages): topografia, agrimensura e georreferenciamento, 500+ projetos, 10+ anos. Antes: sem site, clientes em Excel. Depois: site eixosul.com + sistema interno com clientes, projetos, orçamentos e financeiro. Autorizada a citar nome e imagens como case (17/11/2026).
+- Projecta Gestão em operação na EixoSul.
 - Prazos do site: proposta em 24h, landing page em até 7 dias, website em 2 a 4 semanas.
 - Performance 90+, mobile first, SEO local, LGPD, suporte direto com quem desenvolveu.
 
@@ -59,7 +59,7 @@ Para carrossel de autoridade (problema invisível, prova real, diagnóstico). Re
 3. **Custo em 3 frentes**: três linhas com →, por exemplo tempo, dinheiro e cliente.
 4. **Verificação simples**: um teste que o leitor faz hoje, em 1 minuto, sem ajuda.
 5. **Solução**: como se resolve, sem jargão e sem preço.
-6. **Prova**: só dado real (Eixo Sul, prazos, o próprio site). O que faltar vai em [colchetes] e não é publicado.
+6. **Prova**: só dado real (EixoSul, prazos, o próprio site). O que faltar vai em [colchetes] e não é publicado.
 7. **Pergunta final**: puxa comentário ("quantos dos 3 o seu tem?"). Depois, o CTA padrão e as hashtags.
 
 Entre 800 e 1.800 caracteres. Parágrafos curtos, um emoji no máximo.

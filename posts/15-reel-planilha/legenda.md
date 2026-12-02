@@ -1,7 +1,7 @@
 # Reel: a planilha que só uma pessoa entende
 
 ```
-Sua empresa depende de uma planilha que só uma pessoa sabe mexer?
+Sua empresa depende de uma planilha que só uma pessoa sabe mexer, em vez de um sistema?
 
 Funciona, até o dia em que essa pessoa tira férias, fica doente ou sai da empresa. Aí ninguém acha o pedido, ninguém sabe qual aba é a certa e o "FINAL_v3" vira dor de cabeça.
 

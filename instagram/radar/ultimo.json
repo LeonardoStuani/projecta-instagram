@@ -1,10 +1,10 @@
 {
-  "data": "2026-11-22",
-  "gerado_em": "2026-11-22 09:45",
+  "data": "2026-12-01",
+  "gerado_em": "2026-12-01 22:40",
   "conta": {
     "username": "projectatech",
-    "seguidores": 29,
-    "posts": 19
+    "seguidores": 50,
+    "posts": 24
   },
   "permissoes": {
     "insights": true,
@@ -28,13 +28,13 @@
       ],
       "pilar": null,
       "post": null,
-      "alcance": 16,
+      "alcance": 21,
       "salvos": 1,
       "compart": 0,
-      "views": 123,
+      "views": 130,
       "interacoes_api": 3,
       "interacoes": 3,
-      "taxa": 10.34,
+      "taxa": 6.0,
       "mult": 1.0,
       "dia_semana": "dom"
     },
@@ -54,13 +54,13 @@
       ],
       "pilar": null,
       "post": null,
-      "alcance": 17,
+      "alcance": 22,
       "salvos": 1,
       "compart": 0,
-      "views": 112,
+      "views": 118,
       "interacoes_api": 3,
       "interacoes": 3,
-      "taxa": 10.34,
+      "taxa": 6.0,
       "mult": 1.0,
       "dia_semana": "ter"
     },
@@ -80,13 +80,13 @@
       ],
       "pilar": null,
       "post": null,
-      "alcance": 13,
+      "alcance": 16,
       "salvos": 1,
       "compart": 0,
-      "views": 122,
+      "views": 125,
       "interacoes_api": 4,
       "interacoes": 4,
-      "taxa": 13.79,
+      "taxa": 8.0,
       "mult": 1.33,
       "dia_semana": "sex"
     },
@@ -107,13 +107,13 @@
       ],
       "pilar": null,
       "post": null,
-      "alcance": 17,
+      "alcance": 22,
       "salvos": 1,
       "compart": 0,
-      "views": 123,
+      "views": 128,
       "interacoes_api": 3,
       "interacoes": 3,
-      "taxa": 10.34,
+      "taxa": 6.0,
       "mult": 1.0,
       "dia_semana": "sex"
     },
@@ -134,13 +134,13 @@
       ],
       "pilar": null,
       "post": null,
-      "alcance": 131,
+      "alcance": 136,
       "salvos": 1,
       "compart": 0,
-      "views": 189,
+      "views": 194,
       "interacoes_api": 5,
       "interacoes": 5,
-      "taxa": 17.24,
+      "taxa": 10.0,
       "mult": 1.67,
       "dia_semana": "sáb"
     },
@@ -161,13 +161,13 @@
       ],
       "pilar": null,
       "post": null,
-      "alcance": 15,
+      "alcance": 17,
       "salvos": 1,
       "compart": 0,
-      "views": 93,
+      "views": 95,
       "interacoes_api": 3,
       "interacoes": 3,
-      "taxa": 10.34,
+      "taxa": 6.0,
       "mult": 1.0,
       "dia_semana": "dom"
     },
@@ -187,13 +187,13 @@
       ],
       "pilar": null,
       "post": null,
-      "alcance": 17,
+      "alcance": 18,
       "salvos": 1,
       "compart": 0,
-      "views": 93,
+      "views": 94,
       "interacoes_api": 3,
       "interacoes": 3,
-      "taxa": 10.34,
+      "taxa": 6.0,
       "mult": 1.0,
       "dia_semana": "dom"
     },
@@ -215,13 +215,13 @@
       ],
       "pilar": null,
       "post": null,
-      "alcance": 15,
+      "alcance": 18,
       "salvos": 1,
       "compart": 0,
-      "views": 81,
+      "views": 84,
       "interacoes_api": 3,
       "interacoes": 3,
-      "taxa": 10.34,
+      "taxa": 6.0,
       "mult": 1.0,
       "dia_semana": "qua"
     },
@@ -240,13 +240,13 @@
       ],
       "pilar": null,
       "post": null,
-      "alcance": 8,
+      "alcance": 11,
       "salvos": 1,
       "compart": 0,
-      "views": 30,
+      "views": 34,
       "interacoes_api": 3,
       "interacoes": 3,
-      "taxa": 10.34,
+      "taxa": 6.0,
       "mult": 1.0,
       "dia_semana": "qua"
     },
@@ -266,13 +266,13 @@
       ],
       "pilar": null,
       "post": null,
-      "alcance": 12,
+      "alcance": 16,
       "salvos": 1,
       "compart": 0,
-      "views": 28,
+      "views": 33,
       "interacoes_api": 3,
       "interacoes": 3,
-      "taxa": 10.34,
+      "taxa": 6.0,
       "mult": 1.0,
       "dia_semana": "ter"
     },
@@ -293,13 +293,13 @@
       ],
       "pilar": null,
       "post": null,
-      "alcance": 6,
+      "alcance": 9,
       "salvos": 1,
       "compart": 0,
-      "views": 20,
+      "views": 26,
       "interacoes_api": 3,
       "interacoes": 3,
-      "taxa": 10.34,
+      "taxa": 6.0,
       "mult": 1.0,
       "dia_semana": "qui"
     },
@@ -319,13 +319,13 @@
       ],
       "pilar": null,
       "post": null,
-      "alcance": 24,
+      "alcance": 28,
       "salvos": 1,
       "compart": 0,
-      "views": 38,
+      "views": 43,
       "interacoes_api": 3,
       "interacoes": 3,
-      "taxa": 10.34,
+      "taxa": 6.0,
       "mult": 1.0,
       "dia_semana": "dom"
     },
@@ -344,13 +344,13 @@
       ],
       "pilar": null,
       "post": null,
-      "alcance": 8,
+      "alcance": 15,
       "salvos": 1,
       "compart": 0,
-      "views": 17,
+      "views": 25,
       "interacoes_api": 2,
       "interacoes": 2,
-      "taxa": 6.9,
+      "taxa": 4.0,
       "mult": 0.67,
       "dia_semana": "sáb"
     },
@@ -369,13 +369,13 @@
       ],
       "pilar": null,
       "post": null,
-      "alcance": 6,
+      "alcance": 15,
       "salvos": 1,
       "compart": 0,
-      "views": 20,
+      "views": 41,
       "interacoes_api": 2,
       "interacoes": 2,
-      "taxa": 6.9,
+      "taxa": 4.0,
       "mult": 0.67,
       "dia_semana": "sex"
     },
@@ -397,13 +397,13 @@
       ],
       "pilar": null,
       "post": null,
-      "alcance": 29,
+      "alcance": 44,
       "salvos": 1,
       "compart": 1,
-      "views": 52,
+      "views": 68,
       "interacoes_api": 4,
       "interacoes": 4,
-      "taxa": 13.79,
+      "taxa": 8.0,
       "mult": 1.33,
       "dia_semana": "ter"
     },
@@ -426,13 +426,13 @@
       ],
       "pilar": null,
       "post": null,
-      "alcance": 9,
+      "alcance": 23,
       "salvos": 1,
       "compart": 0,
-      "views": 31,
+      "views": 62,
       "interacoes_api": 3,
       "interacoes": 3,
-      "taxa": 10.34,
+      "taxa": 6.0,
       "mult": 1.0,
       "dia_semana": "ter"
     },
@@ -454,14 +454,14 @@
       ],
       "pilar": "oferta",
       "post": "02-oferta-lages",
-      "alcance": 9,
-      "salvos": 2,
+      "alcance": 22,
+      "salvos": 4,
       "compart": 0,
-      "views": 25,
-      "interacoes_api": 5,
-      "interacoes": 5,
-      "taxa": 17.24,
-      "mult": 1.67,
+      "views": 53,
+      "interacoes_api": 8,
+      "interacoes": 7,
+      "taxa": 14.0,
+      "mult": 2.33,
       "dia_semana": "qua"
     },
     {
@@ -471,7 +471,7 @@
       "tipo": "Reel",
       "gancho": "Seu escritório ainda controla obra em planilha?",
       "legenda": "Seu escritório ainda controla obra em planilha?\n\nCliente numa aba, orçamento em outra, o prazo na cabeça de alguém. Funciona até o dia em que alguém pergunta \"em que pé está aquele projeto?\" e ninguém sabe responder rápido.\n\nNo Projecta Gestão fica tudo numa tela só:\n📊 Dashboard com clientes, orçamentos e projetos ativos\n📝 Orçamento aprovado vira projeto\n✅ Cada etapa com responsável, status e prazo\n💸 Financeiro com o que entra, o que sai e o mês fechado\n🛡️ Auditoria: cada ação fica registrada, com quem fez e quando\n\nFeito para escritório técnico: topografia, engenharia e agrimensura, aqui de L",
-      "likes": 3,
+      "likes": 5,
       "comentarios": 0,
       "link": "https://www.instagram.com/reel/Df7XlzGjaXn/",
       "temas": [
@@ -482,14 +482,14 @@
       ],
       "pilar": "oferta",
       "post": "16-reel-gestao",
-      "alcance": 19,
-      "salvos": 1,
-      "compart": 0,
-      "views": 30,
-      "interacoes_api": 4,
-      "interacoes": 4,
-      "taxa": 13.79,
-      "mult": 1.33,
+      "alcance": 41,
+      "salvos": 2,
+      "compart": 3,
+      "views": 56,
+      "interacoes_api": 11,
+      "interacoes": 10,
+      "taxa": 20.0,
+      "mult": 3.33,
       "dia_semana": "qui"
     },
     {
@@ -510,36 +510,173 @@
       ],
       "pilar": "bastidores",
       "post": "04-quem-somos",
-      "alcance": 8,
-      "salvos": 1,
+      "alcance": 27,
+      "salvos": 2,
       "compart": 0,
-      "views": 20,
-      "interacoes_api": 3,
-      "interacoes": 3,
-      "taxa": 10.34,
-      "mult": 1.0,
+      "views": 60,
+      "interacoes_api": 4,
+      "interacoes": 4,
+      "taxa": 8.0,
+      "mult": 1.33,
       "dia_semana": "sex"
+    },
+    {
+      "id": "18101332139401937",
+      "data": "2026-11-23",
+      "hora": "19:42",
+      "tipo": "Carrossel",
+      "gancho": "Um sistema pronto, ajustado ao seu ramo. ⚙️",
+      "legenda": "Um sistema pronto, ajustado ao seu ramo. ⚙️\n\nO Projecta Gestão é a nossa base de gestão: dashboard, clientes, orçamentos, projetos, financeiro e usuários, já integrados e rodando na nuvem.\n\nEm vez de começar um sistema do zero, sua empresa adquire a base e a gente ajusta para o seu ramo: campos, etapas, modelos de orçamento e relatórios com o vocabulário do seu negócio. Mais rápido de implantar e com custo menor que um projeto sob medida.\n\n✅ Pronto para escritórios técnicos: topografia, engenharia, agrimensura e georreferenciamento. Em operação na Eixo Sul Engenharia.\n🔧 Ajustado na implantação",
+      "likes": 1,
+      "comentarios": 0,
+      "link": "https://www.instagram.com/p/DgGKC-olhy_/",
+      "temas": [
+        "Sistema e gestão",
+        "Oferta e proposta"
+      ],
+      "pilar": "bastidores",
+      "post": "05-projecta-gestao",
+      "alcance": 21,
+      "salvos": 3,
+      "compart": 1,
+      "views": 42,
+      "interacoes_api": 5,
+      "interacoes": 5,
+      "taxa": 10.0,
+      "mult": 1.67,
+      "dia_semana": "seg"
+    },
+    {
+      "id": "18087426824336251",
+      "data": "2026-11-25",
+      "hora": "14:17",
+      "tipo": "Carrossel",
+      "gancho": "Antes ou depois? 👀",
+      "legenda": "Antes ou depois? 👀\n\n❌ Planilhas espalhadas, cada uma numa versão\n❌ Orçamentos perdidos no meio do WhatsApp\n❌ Ninguém sabe o custo real de cada serviço\n\n✅ Clientes, orçamentos e financeiro num lugar só\n✅ Fim do retrabalho\n✅ Decisões com base em números\n\nFoi essa a virada da Eixo Sul Engenharia, aqui de Lages: site para ser encontrada e sistema para se organizar.\n\nSua empresa ainda vive no Excel? Peça sua análise gratuita: link na bio.\n\n#Lages #LagesSC #SerraCatarinense #SistemaDeGestao #SistemasSobMedida",
+      "likes": 3,
+      "comentarios": 0,
+      "link": "https://www.instagram.com/p/DgKueHUHOLX/",
+      "temas": [
+        "Site e landing page",
+        "Sistema e gestão",
+        "Planilha e organização",
+        "Google e ser encontrado",
+        "WhatsApp e atendimento",
+        "Oferta e proposta"
+      ],
+      "pilar": "prova",
+      "post": "06-antes-depois",
+      "alcance": 24,
+      "salvos": 1,
+      "compart": 1,
+      "views": 51,
+      "interacoes_api": 5,
+      "interacoes": 5,
+      "taxa": 10.0,
+      "mult": 1.67,
+      "dia_semana": "qua"
+    },
+    {
+      "id": "17917176621480522",
+      "data": "2026-11-26",
+      "hora": "15:57",
+      "tipo": "Reel",
+      "gancho": "Sexta à noite, casa cheia, e o pedido do bloquinho sumiu?",
+      "legenda": "Sexta à noite, casa cheia, e o pedido do bloquinho sumiu?\n\nChegou o Mesa Posta, o sistema de comandas da Projecta para pastelaria, lanchonete, bar e restaurante.\n\n🍽️ O garçom abre a mesa no celular, escolhe o item e lança: já está na conta\n📱 Sem aplicativo pra instalar, abre no navegador\n💳 No caixa, junta as mesas e fecha no Pix, cartão ou dinheiro\n📋 Cardápio com foto e um preço só, pra todo mundo\n📊 O dono vê o faturamento do dia de onde estiver\n🔐 Garçom, caixa e dono, cada um com o seu acesso\n\nFeito aqui em Lages. As telas do vídeo são do sistema de verdade, com dados de demonstração.\n\nNa sua",
+      "likes": 4,
+      "comentarios": 0,
+      "link": "https://www.instagram.com/reel/DgNekEwsgV_/",
+      "temas": [
+        "Sistema e gestão",
+        "WhatsApp e atendimento"
+      ],
+      "pilar": "",
+      "post": "17-reel-mesa-posta",
+      "alcance": 36,
+      "salvos": 1,
+      "compart": 1,
+      "views": 61,
+      "interacoes_api": 8,
+      "interacoes": 6,
+      "taxa": 12.0,
+      "mult": 2.0,
+      "dia_semana": "qui"
+    },
+    {
+      "id": "18110561897206969",
+      "data": "2026-11-27",
+      "hora": "18:43",
+      "tipo": "Carrossel",
+      "gancho": "5 riscos de gerenciar sua empresa por planilha 📉",
+      "legenda": "5 riscos de gerenciar sua empresa por planilha 📉\n\n1. Perder tudo: arquivo corrompido ou apagado e não tem volta.\n2. Erro de digitação: fórmula quebrada que ninguém percebe.\n3. Cada um com uma versão: “clientes_FINAL_v3 (2).xlsx”.\n4. Zero visão do todo: para saber do mês, alguém monta relatório.\n5. Tempo jogado fora: horas corrigindo planilha toda semana.\n\nPlanilha é ótima para começar. Para crescer, sua empresa precisa de um sistema: backup automático, dados validados, todo mundo na mesma versão e dashboard pronto.\n\nSalva esse post e manda para quem ainda vive no Excel. 😉\n\nPeça sua análise gra",
+      "likes": 1,
+      "comentarios": 0,
+      "link": "https://www.instagram.com/p/DgQWaMtlq4X/",
+      "temas": [
+        "Sistema e gestão",
+        "Planilha e organização",
+        "IA e automação",
+        "Oferta e proposta"
+      ],
+      "pilar": "dica",
+      "post": "08-dica-planilha",
+      "alcance": 13,
+      "salvos": 0,
+      "compart": 0,
+      "views": 29,
+      "interacoes_api": 1,
+      "interacoes": 1,
+      "taxa": 2.0,
+      "mult": 0.33,
+      "dia_semana": "sex"
+    },
+    {
+      "id": "18134472820691641",
+      "data": "2026-11-30",
+      "hora": "21:02",
+      "tipo": "Carrossel",
+      "gancho": "Por que ter um sistema de gestão? 📊",
+      "legenda": "Por que ter um sistema de gestão? 📊\n\nPorque seu tempo vale muito. Com um sistema:\n→ cada informação é digitada uma vez só\n→ clientes, projetos e financeiro ficam num lugar só\n→ as decisões passam a ter número, não achismo\n\nE ele funciona do jeito que sua empresa trabalha: a gente mapeia sua rotina e constrói em cima dela. Acesso pelo celular, permissões por função, importação das suas planilhas, treinamento e suporte.\n\nDois caminhos: o Projecta Gestão (base pronta, ajustada ao seu ramo) ou um sistema sob medida. Não sabe qual é o seu? A gente indica.\n\nPeça sua análise gratuita: link na bio.\n\n#",
+      "likes": 0,
+      "comentarios": 0,
+      "link": "https://www.instagram.com/p/DgYUw8oFr7Q/",
+      "temas": [
+        "Sistema e gestão",
+        "Planilha e organização",
+        "Oferta e proposta"
+      ],
+      "pilar": "dica",
+      "post": "07-por-que-sistema",
+      "alcance": 7,
+      "salvos": 0,
+      "compart": 0,
+      "views": 16,
+      "interacoes_api": 0,
+      "interacoes": 0,
+      "taxa": 0.0,
+      "mult": 0.0,
+      "dia_semana": "seg"
     }
   ],
   "melhores": [
+    "18202376929391620",
     "17883050442543272",
-    "18000727778846687",
-    "18202376929391620"
+    "17917176621480522"
   ],
   "piores": [
-    "18174711166391970",
-    "18064925792386225",
-    "17939094771097507"
+    "18134472820691641",
+    "18110561897206969",
+    "18174711166391970"
   ],
   "por_formato": [
     {
-      "nome": "Carrossel",
-      "n": 4,
-      "media": 3.5
+      "nome": "Reel",
+      "n": 7,
+      "media": 4.71
     },
     {
-      "nome": "Reel",
-      "n": 6,
+      "nome": "Carrossel",
+      "n": 8,
       "media": 3.5
     },
     {
@@ -552,29 +689,39 @@
     {
       "nome": "oferta",
       "n": 2,
+      "media": 8.5
+    },
+    {
+      "nome": "prova",
+      "n": 1,
+      "media": 5.0
+    },
+    {
+      "nome": "bastidores",
+      "n": 2,
       "media": 4.5
     },
     {
       "nome": "sem",
-      "n": 16,
-      "media": 3.12
+      "n": 17,
+      "media": 3.29
     },
     {
-      "nome": "bastidores",
-      "n": 1,
-      "media": 3.0
+      "nome": "dica",
+      "n": 2,
+      "media": 0.5
     }
   ],
   "por_dia": [
     {
-      "nome": "qua",
+      "nome": "qui",
       "n": 3,
-      "media": 3.67
+      "media": 6.33
     },
     {
-      "nome": "qui",
-      "n": 2,
-      "media": 3.5
+      "nome": "qua",
+      "n": 4,
+      "media": 4.5
     },
     {
       "nome": "sáb",
@@ -587,46 +734,51 @@
       "media": 3.25
     },
     {
-      "nome": "sex",
+      "nome": "dom",
       "n": 4,
       "media": 3.0
     },
     {
-      "nome": "dom",
-      "n": 4,
-      "media": 3.0
+      "nome": "sex",
+      "n": 5,
+      "media": 2.8
+    },
+    {
+      "nome": "seg",
+      "n": 2,
+      "media": 2.5
     }
   ],
   "temas_meus": [
     {
       "nome": "WhatsApp e atendimento",
-      "n": 3,
-      "media": 4.0
-    },
-    {
-      "nome": "Oferta e proposta",
-      "n": 8,
-      "media": 3.75
+      "n": 5,
+      "media": 6.4
     },
     {
       "nome": "Google e ser encontrado",
-      "n": 4,
-      "media": 3.75
+      "n": 5,
+      "media": 4.4
+    },
+    {
+      "nome": "Oferta e proposta",
+      "n": 12,
+      "media": 4.17
     },
     {
       "nome": "Site e landing page",
-      "n": 5,
-      "media": 3.4
+      "n": 6,
+      "media": 4.17
     },
     {
       "nome": "Sistema e gestão",
-      "n": 15,
-      "media": 3.33
+      "n": 20,
+      "media": 3.7
     },
     {
       "nome": "Planilha e organização",
-      "n": 13,
-      "media": 3.31
+      "n": 16,
+      "media": 3.44
     },
     {
       "nome": "Prova, case e bastidor",
@@ -637,23 +789,28 @@
       "nome": "Outros",
       "n": 2,
       "media": 2.5
+    },
+    {
+      "nome": "IA e automação",
+      "n": 1,
+      "media": 1.0
     }
   ],
   "referencias": [
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-05-10",
       "tipo": "Imagem",
       "gancho": "Modernizar sem parar a operação: a disciplina mais rara em projeto técnico de longo prazo.",
       "legenda": "Modernizar sem parar a operação: a disciplina mais rara em projeto técnico de longo prazo.\n\nSistema antigo em uso há cinco, dez ou quinze anos não é apenas software desatualizado. É um repositório de decisões de negócio acumuladas ao longo de gestões inteiras, em que cada regra resolve um caso real que apareceu em algum momento da operação e nunca foi formalmente documentada. \n\nTrocar esse sistema por outro mais moderno é tecnicamente possível. Trocar sem parar a operação que depende dele é o que separa fornecedor preparado de fornecedor que aprende com o cliente.\n\nNão existe migração instantâ",
-      "likes": 318,
+      "likes": 316,
       "comentarios": 6,
       "views": null,
-      "interacoes": 324,
+      "interacoes": 322,
       "mediana": 57.5,
-      "mult": 5.63,
+      "mult": 5.6,
       "link": "https://www.instagram.com/p/DYKjxWpkbt4/",
       "temas": [
         "Sistema e gestão"
@@ -663,17 +820,17 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-05-10",
       "tipo": "Imagem",
       "gancho": "Garantia de Qualidade: a camada final antes da entrega ao cliente.",
       "legenda": "Garantia de Qualidade: a camada final antes da entrega ao cliente.\n\nA Leven mantém uma área dedicada à Garantia de Qualidade, separada da equipe que constrói o software, com responsabilidade exclusiva sobre a validação de cada entrega antes da liberação. A função é institucional e adversarial: antecipar tudo aquilo que pode dar errado, antes que o cliente seja exposto. A engenharia projeta para o caminho esperado. A Garantia de Qualidade valida os caminhos que ninguém imaginou.\n\nA disciplina cobre uma sequência sistemática de validações: simulação de uso intenso, indução controlada de falha, v",
-      "likes": 295,
+      "likes": 293,
       "comentarios": 1,
       "views": null,
-      "interacoes": 296,
+      "interacoes": 294,
       "mediana": 57.5,
-      "mult": 5.15,
+      "mult": 5.11,
       "link": "https://www.instagram.com/p/DYKhuzzEZkv/",
       "temas": [
         "Sistema e gestão",
@@ -684,17 +841,17 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-05-10",
       "tipo": "Imagem",
       "gancho": "Por trás de bancos e corretoras: doze anos atendendo operações que não podem parar.",
       "legenda": "Por trás de bancos e corretoras: doze anos atendendo operações que não podem parar.\n\nHá mais de uma década, a Leven opera como o lado técnico invisível de instituições financeiras brasileiras. Bancos, corretoras, plataformas de investimento, gestoras. Operações em que cada minuto de interrupção tem custo direto: financeiro, regulatório e reputacional. Trabalhar nesse ambiente impõe uma disciplina diferente. O cliente final raramente sabe que a Leven está envolvida. É a marca do banco que aparece. \n\nMas a engenharia que sustenta o funcionamento, em muitos casos, é a nossa.\n\nOperar dentro de ins",
-      "likes": 213,
+      "likes": 212,
       "comentarios": 1,
       "views": null,
-      "interacoes": 214,
+      "interacoes": 213,
       "mediana": 57.5,
-      "mult": 3.72,
+      "mult": 3.7,
       "link": "https://www.instagram.com/p/DYKjpQzkb6a/",
       "temas": [
         "Sistema e gestão",
@@ -706,17 +863,17 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-05-10",
       "tipo": "Imagem",
       "gancho": "Em 2026, a IA está em quase todo lugar. A experiência continua escassa.",
       "legenda": "Em 2026, a IA está em quase todo lugar. A experiência continua escassa.\n\nToda software house promete IA hoje. Em muitos casos, isso significa integrar uma API de\nLLM ao sistema do cliente em uma tarde. Construir um sistema de IA que sustenta operação\nreal é outra disciplina. Agentes em produção têm drift de modelo, custos que sobem com\nescala, alucinações que aparecem em casos que ninguém previu nos testes, latência\nvariável conforme a complexidade do prompt. Quando algo disso acontece em horário\ncomercial, alguém precisa decidir, em minutos, se aciona fallback humano, se abre um\nincidente ou ",
-      "likes": 206,
+      "likes": 205,
       "comentarios": 1,
       "views": null,
-      "interacoes": 207,
+      "interacoes": 206,
       "mediana": 57.5,
-      "mult": 3.6,
+      "mult": 3.58,
       "link": "https://www.instagram.com/p/DYIzAZ9CW0M/",
       "temas": [
         "Site e landing page",
@@ -728,17 +885,17 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-05-10",
       "tipo": "Imagem",
       "gancho": "Quatrocentos não é número de portfólio. É volume de operação. Ecossistema, no vocabulário",
       "legenda": "Quatrocentos não é número de portfólio. É volume de operação. Ecossistema, no vocabulário\nda Leven, não é página institucional ou aplicativo isolado. É o conjunto coordenado de\ncomponentes que sustenta uma operação inteira: aplicativo móvel, backend transacional,\npainel administrativo, integração com sistemas terceiros, automação de processos,\nobservabilidade e infraestrutura. Cada um desses ecossistemas atende um cliente real, em\nprodução, há meses ou anos.\n\nA experiência acumulada nesses oite anos não fica em currículo. Vira ativo técnico\ninstitucional: bibliotecas internas de uso comprovado",
-      "likes": 192,
+      "likes": 191,
       "comentarios": 12,
       "views": null,
-      "interacoes": 204,
+      "interacoes": 203,
       "mediana": 57.5,
-      "mult": 3.55,
+      "mult": 3.53,
       "link": "https://www.instagram.com/p/DYIzPYCiSIf/",
       "temas": [
         "Site e landing page",
@@ -751,17 +908,17 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2025-12-25",
       "tipo": "Carrossel",
       "gancho": "O Brasil está entre os países que mais sofrem com ciberataques e vazamentos de dados.",
       "legenda": "O Brasil está entre os países que mais sofrem com ciberataques e vazamentos de dados.\n\nAqui, um sistema desprotegido não é só risco técnico: é risco jurídico, financeiro e de imagem, principalmente com a LGPD em vigor.\n\nUma invasão pode expor dados, parar sua operação e gerar multas e processos que custam caro para a empresa e para a marca.\n\nNa Leven, unimos engenharia de software e cibersegurança, desenvolvendo e protegendo sistemas com foco em segurança, estabilidade e conformidade com a LGPD.\n\nSe o Brasil é alvo, a sua empresa não pode ser o elo fraco.\n\n#LevenTecnologia #SoftwareHouse #Cibe",
-      "likes": 194,
+      "likes": 192,
       "comentarios": 4,
       "views": null,
-      "interacoes": 198,
+      "interacoes": 196,
       "mediana": 57.5,
-      "mult": 3.44,
+      "mult": 3.41,
       "link": "https://www.instagram.com/p/DSquNq1gIHx/",
       "temas": [
         "Sistema e gestão"
@@ -771,17 +928,17 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-05-11",
       "tipo": "Imagem",
       "gancho": "A Leven não contrata pra preencher vaga. Contrata pra manter um padrão que levou anos pra construir.",
       "legenda": "A Leven não contrata pra preencher vaga. Contrata pra manter um padrão que levou anos pra construir.\n\nCultura, história e rigor. Foram essas três coisas que moldaram o time que opera aqui dentro. Cada engenheiro carrega o mesmo compromisso com qualidade, independente se o projeto tem 3 telas ou 300 integrações.\n\nO mercado forma profissionais. A Leven constrói times que o mercado não replica. Porque não é só técnica. É mentalidade. É processo. É o peso de saber que cada linha de código sustenta a operação de alguém.\n\nEsse é o time por trás dos +400 ecossistemas entregues.\nLeven. Engenharia de s",
-      "likes": 166,
+      "likes": 165,
       "comentarios": 5,
       "views": null,
-      "interacoes": 171,
+      "interacoes": 170,
       "mediana": 57.5,
-      "mult": 2.97,
+      "mult": 2.96,
       "link": "https://www.instagram.com/p/DYNHFdXgKwc/",
       "temas": [
         "Sistema e gestão"
@@ -791,17 +948,17 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-05-09",
       "tipo": "Imagem",
       "gancho": "Antes da proposta, a análise.",
       "legenda": "Antes da proposta, a análise.\n\nA maioria de quem chega à Leven já contratou outras software houses. A história costuma\nser parecida: prazo que escapa, código que envelhece em poucos meses, equipe que se\ndispersa depois do go-live. A operação fica refém de algo que precisaria ser refeito.\n\nPor isso a primeira conversa não é comercial. É diagnóstico técnico. Cada informação que\nvocê compartilha é estudada minuciosamente e devolvida em até quarenta e oito horas\ncomo escopo, arquitetura sugerida, prazo e investimento, estruturados para refletir a sua\nidealização e a sua operação real. O projeto in",
-      "likes": 167,
+      "likes": 166,
       "comentarios": 4,
       "views": null,
-      "interacoes": 171,
+      "interacoes": 170,
       "mediana": 57.5,
-      "mult": 2.97,
+      "mult": 2.96,
       "link": "https://www.instagram.com/p/DYGd5cHAIpp/",
       "temas": [
         "Sistema e gestão",
@@ -813,17 +970,17 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2025-12-24",
       "tipo": "Carrossel",
       "gancho": "Nem sempre a empresa precisa “começar do zero”. Muitas vezes, o que falta é atualizar a base tecnológica para que o negócio volte a crescer com força, ou saia d",
       "legenda": "Nem sempre a empresa precisa “começar do zero”. Muitas vezes, o que falta é atualizar a base tecnológica para que o negócio volte a crescer com força, ou saia da estagnação e atinja outro nível de resultado.\n\nCom as soluções certas, tecnologia deixa de ser só suporte e passa a ser motor de eficiência, posicionamento e performance real.\n\nAqui estão 4 soluções tech para reviver ou elevar a sua empresa:\n\n1- Software para otimizar processos internos\nAutomatize tarefas, reduza erros manuais e ganhe visão clara da operação com sistemas que organizam e aceleram o dia a dia da sua empresa.\n\n2- Rebrand",
-      "likes": 141,
+      "likes": 139,
       "comentarios": 2,
       "views": null,
-      "interacoes": 143,
+      "interacoes": 141,
       "mediana": 57.5,
-      "mult": 2.49,
+      "mult": 2.45,
       "link": "https://www.instagram.com/p/DSoqoS4gPCW/",
       "temas": [
         "Site e landing page",
@@ -837,17 +994,17 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-05-10",
       "tipo": "Imagem",
       "gancho": "Sistemas caem onde a arquitetura não previu.",
       "legenda": "Sistemas caem onde a arquitetura não previu.\n\nA primeira coisa que se olha quando um sistema cai em produção é o servidor. Memória,\nCPU, taxa de erro, latência. É raro que a causa esteja ali. O servidor é o sintoma. A\ncausa geralmente é uma decisão arquitetural tomada meses atrás, quando o time decidiu que\naquela tabela não precisaria de índice composto, que aquele endpoint poderia ser\nsíncrono, que aquele job poderia rodar em fila única, que aquele cache poderia invalidar\npor TTL e não por evento. Decisões pequenas no momento. Caras quando o tráfego dobra.\n\nEngenharia que dura é engenharia qu",
-      "likes": 130,
+      "likes": 129,
       "comentarios": 2,
       "views": null,
-      "interacoes": 132,
+      "interacoes": 131,
       "mediana": 57.5,
-      "mult": 2.3,
+      "mult": 2.28,
       "link": "https://www.instagram.com/p/DYI0OOuiXdP/",
       "temas": [
         "Sistema e gestão"
@@ -857,7 +1014,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-05-09",
       "tipo": "Imagem",
       "gancho": "Estruturação técnica e cultura de alta performance.",
@@ -876,8 +1033,69 @@
     },
     {
       "fonte": "instagram",
+      "conta": "korvena.tech",
+      "seguidores": 46,
+      "data": "2026-11-05",
+      "tipo": "Carrossel",
+      "gancho": "\"Meu time só apaga incêndio.\"",
+      "legenda": "\"Meu time só apaga incêndio.\"\n\nA semana começa com um bug em produção, segue com uma urgência do comercial e termina com o sistema instável na sexta. A feature planejada fica para a próxima sprint, de novo.\n\nA sustentação e evolução técnica da Korvena mantém o sistema funcionando e evoluindo: manutenção corretiva, evolução contínua, suporte, performance, observabilidade e monitoramento de incidentes.\n\nTambém atende sistemas criados por outro time ou fornecedor, depois de uma avaliação inicial.\n\nArraste para ver como funciona.\n\nConte como está a operação do seu sistema. Fale com a gente pelo Wh",
+      "likes": 9,
+      "comentarios": 0,
+      "views": null,
+      "interacoes": 9,
+      "mediana": 5,
+      "mult": 1.8,
+      "link": "https://www.instagram.com/p/DfXFs3fD7Qs/",
+      "temas": [
+        "Sistema e gestão",
+        "WhatsApp e atendimento"
+      ],
+      "relevancia": 3
+    },
+    {
+      "fonte": "instagram",
+      "conta": "korvena.tech",
+      "seguidores": 46,
+      "data": "2026-11-03",
+      "tipo": "Carrossel",
+      "gancho": "Você precisa de uma entrega com prazo, e ninguém no time pode assumir.",
+      "legenda": "Você precisa de uma entrega com prazo, e ninguém no time pode assumir.\n\nA integração com o ERP precisa estar pronta antes do fechamento do semestre. O time está comprometido com a operação, e contratar para uma demanda pontual não fecha a conta.\n\nNo projeto com escopo definido, objetivo, entregáveis, prazo, responsáveis e critério de aceite ficam definidos antes de começar. Tudo começa pelo Discovery, etapa em que o sistema é desenhado e validado com você.\n\nArraste para entender como funciona.\n\nDescreva a entrega que precisa fazer. Avalie seu projeto pelo link na bio.\n\n#desenvolvimentodesoftwa",
+      "likes": 9,
+      "comentarios": 0,
+      "views": null,
+      "interacoes": 9,
+      "mediana": 5,
+      "mult": 1.8,
+      "link": "https://www.instagram.com/p/DfR8INiCKn5/",
+      "temas": [
+        "Sistema e gestão"
+      ],
+      "relevancia": 4
+    },
+    {
+      "fonte": "instagram",
+      "conta": "korvena.tech",
+      "seguidores": 46,
+      "data": "2026-10-23",
+      "tipo": "Carrossel",
+      "gancho": "Nem toda vulnerabilidade nasce de código mal escrito. Parte delas nasce de decisões que ninguém tomou: quais dados guardar, quem pode acessá-los, o que fazer qu",
+      "legenda": "Nem toda vulnerabilidade nasce de código mal escrito. Parte delas nasce de decisões que ninguém tomou: quais dados guardar, quem pode acessá-los, o que fazer quando algo falha e quais riscos a empresa aceita correr.\n\nO desenvolvedor pode seguir o que foi pedido e ainda assim entregar um software vulnerável. Quando a segurança entra só no teste final, o que aparece não são bugs, são decisões que já ficaram caras de mudar.\n\nNa Korvena, essas decisões acontecem no começo do projeto e ficam registradas, com responsável. Avalie sua demanda pelo link na bio.",
+      "likes": 9,
+      "comentarios": 0,
+      "views": null,
+      "interacoes": 9,
+      "mediana": 5,
+      "mult": 1.8,
+      "link": "https://www.instagram.com/p/De1ggtaDApe/",
+      "temas": [
+        "Sistema e gestão"
+      ],
+      "relevancia": 2
+    },
+    {
+      "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-05-11",
       "tipo": "Imagem",
       "gancho": "A maioria das empresas de tecnologia escolhe projetos confortáveis. A Leven escolheu ajudar todos.",
@@ -899,59 +1117,82 @@
     {
       "fonte": "instagram",
       "conta": "korvena.tech",
-      "seguidores": 40,
-      "data": "2026-11-05",
+      "seguidores": 46,
+      "data": "2026-11-15",
       "tipo": "Carrossel",
-      "gancho": "\"Meu time só apaga incêndio.\"",
-      "legenda": "\"Meu time só apaga incêndio.\"\n\nA semana começa com um bug em produção, segue com uma urgência do comercial e termina com o sistema instável na sexta. A feature planejada fica para a próxima sprint, de novo.\n\nA sustentação e evolução técnica da Korvena mantém o sistema funcionando e evoluindo: manutenção corretiva, evolução contínua, suporte, performance, observabilidade e monitoramento de incidentes.\n\nTambém atende sistemas criados por outro time ou fornecedor, depois de uma avaliação inicial.\n\nArraste para ver como funciona.\n\nConte como está a operação do seu sistema. Fale com a gente pelo Wh",
-      "likes": 9,
+      "gancho": "Se eu contratar profissionais de fora, quem responde por eles?",
+      "legenda": "Se eu contratar profissionais de fora, quem responde por eles?\n\nNa alocação, o profissional entra nos ritos e nas ferramentas do seu time, e o backlog continua com você. O que a Korvena faz é acompanhar esse profissional do pedido em diante: entende a demanda, define o perfil, cuida da integração e mantém ritos de acompanhamento.\n\nSe o perfil não encaixar, a composição é ajustada. Se alguém sair, a reposição segue o que foi combinado em contrato.\n\nVocê ganha capacidade no time sem somar a gestão de mais pessoas à sua rotina. O contrato é mensal e não tem fidelidade.\n\nFalta capacidade ou uma es",
+      "likes": 7,
       "comentarios": 0,
       "views": null,
-      "interacoes": 9,
-      "mediana": 6,
-      "mult": 1.5,
-      "link": "https://www.instagram.com/p/DfXFs3fD7Qs/",
+      "interacoes": 7,
+      "mediana": 5,
+      "mult": 1.4,
+      "link": "https://www.instagram.com/p/DfxzcUhja-D/",
       "temas": [
         "Sistema e gestão",
-        "WhatsApp e atendimento"
+        "IA e automação"
       ],
-      "relevancia": 3
+      "relevancia": 2
     },
     {
       "fonte": "instagram",
       "conta": "korvena.tech",
-      "seguidores": 40,
-      "data": "2026-11-03",
+      "seguidores": 46,
+      "data": "2026-11-10",
       "tipo": "Carrossel",
-      "gancho": "Você precisa de uma entrega com prazo, e ninguém no time pode assumir.",
-      "legenda": "Você precisa de uma entrega com prazo, e ninguém no time pode assumir.\n\nA integração com o ERP precisa estar pronta antes do fechamento do semestre. O time está comprometido com a operação, e contratar para uma demanda pontual não fecha a conta.\n\nNo projeto com escopo definido, objetivo, entregáveis, prazo, responsáveis e critério de aceite ficam definidos antes de começar. Tudo começa pelo Discovery, etapa em que o sistema é desenhado e validado com você.\n\nArraste para entender como funciona.\n\nDescreva a entrega que precisa fazer. Avalie seu projeto pelo link na bio.\n\n#desenvolvimentodesoftwa",
-      "likes": 9,
+      "gancho": "A empresa pede IA. Ninguém combinou o que conta como ganho.",
+      "legenda": "A empresa pede IA. Ninguém combinou o que conta como ganho.\n\nÉ assim que muito projeto começa: a ferramenta vem antes do problema, e o resultado vira opinião. Uns acham que melhorou, outros não.\n\nAntes de escolher o modelo, vale fazer a conta do processo como ele é hoje: quanto tempo cada tarefa leva, quanto passa por conferência, quanto erra, quanto custa. Essa é a linha de base. Sem ela, não dá para saber se o projeto se pagou.\n\nNa Korvena, o critério de sucesso e a conferência humana entram no escopo antes de começar. E, se a IA não for o caminho para aquele processo, a gente diz.\n\nTem um p",
+      "likes": 7,
       "comentarios": 0,
       "views": null,
-      "interacoes": 9,
-      "mediana": 6,
-      "mult": 1.5,
-      "link": "https://www.instagram.com/p/DfR8INiCKn5/",
+      "interacoes": 7,
+      "mediana": 5,
+      "mult": 1.4,
+      "link": "https://www.instagram.com/p/DfkzcdhifuK/",
       "temas": [
-        "Sistema e gestão"
+        "Sistema e gestão",
+        "IA e automação",
+        "Prova, case e bastidor"
       ],
-      "relevancia": 4
+      "relevancia": 2
     },
     {
       "fonte": "instagram",
       "conta": "korvena.tech",
-      "seguidores": 40,
-      "data": "2026-10-23",
+      "seguidores": 46,
+      "data": "2026-11-01",
       "tipo": "Carrossel",
-      "gancho": "Nem toda vulnerabilidade nasce de código mal escrito. Parte delas nasce de decisões que ninguém tomou: quais dados guardar, quem pode acessá-los, o que fazer qu",
-      "legenda": "Nem toda vulnerabilidade nasce de código mal escrito. Parte delas nasce de decisões que ninguém tomou: quais dados guardar, quem pode acessá-los, o que fazer quando algo falha e quais riscos a empresa aceita correr.\n\nO desenvolvedor pode seguir o que foi pedido e ainda assim entregar um software vulnerável. Quando a segurança entra só no teste final, o que aparece não são bugs, são decisões que já ficaram caras de mudar.\n\nNa Korvena, essas decisões acontecem no começo do projeto e ficam registradas, com responsável. Avalie sua demanda pelo link na bio.",
-      "likes": 9,
+      "gancho": "Seu time tem gestão e backlog. Falta gente para entregar.",
+      "legenda": "Seu time tem gestão e backlog. Falta gente para entregar.\n\nO tech lead sabe o que precisa ser feito. O backlog está priorizado. Mas o time passa a semana resolvendo o presente, e a migração para cloud prevista para o trimestre não sai do lugar.\n\nO reforço para times internos coloca capacidade ou especialidade dentro do seu time: backend, frontend e mobile, QA e automação, DevOps, cloud e segurança.\nA liderança técnica continua sua. A Korvena cuida da governança sobre os profissionais.\n\nArraste para ver quando esse é o formato certo.\n\nConte qual especialidade falta no seu time. Fale com a gente",
+      "likes": 7,
       "comentarios": 0,
       "views": null,
-      "interacoes": 9,
-      "mediana": 6,
-      "mult": 1.5,
-      "link": "https://www.instagram.com/p/De1ggtaDApe/",
+      "interacoes": 7,
+      "mediana": 5,
+      "mult": 1.4,
+      "link": "https://www.instagram.com/p/DfMykviAQG0/",
+      "temas": [
+        "Sistema e gestão",
+        "IA e automação"
+      ],
+      "relevancia": 2
+    },
+    {
+      "fonte": "instagram",
+      "conta": "korvena.tech",
+      "seguidores": 46,
+      "data": "2026-10-27",
+      "tipo": "Carrossel",
+      "gancho": "Projetos sob medida começam pelo Discovery: o sistema é desenhado e validado com você antes do desenvolvimento, com escopo fechado, preço e prazo definidos.",
+      "legenda": "Projetos sob medida começam pelo Discovery: o sistema é desenhado e validado com você antes do desenvolvimento, com escopo fechado, preço e prazo definidos.\n\nEnvie o que precisa desenvolver pelo link: korvena.com.br",
+      "likes": 7,
+      "comentarios": 0,
+      "views": null,
+      "interacoes": 7,
+      "mediana": 5,
+      "mult": 1.4,
+      "link": "https://www.instagram.com/p/De_6jXqDaUj/",
       "temas": [
         "Sistema e gestão"
       ],
@@ -959,8 +1200,28 @@
     },
     {
       "fonte": "instagram",
+      "conta": "korvena.tech",
+      "seguidores": 46,
+      "data": "2026-10-20",
+      "tipo": "Carrossel",
+      "gancho": "Um desenvolvedor corrige permissão, atualiza dependência e fecha vulnerabilidade.",
+      "legenda": "Um desenvolvedor corrige permissão, atualiza dependência e fecha vulnerabilidade. \n\nO que ele não decide sozinho é quais riscos o negócio aceita, quais dados precisam mesmo ser guardados e se o prazo permite os testes necessários.\n\nQuando essas decisões não têm dono, a mesma vulnerabilidade volta em outra forma, algumas sprints depois. O código corrige. O processo impede que volte.\n\nNa Korvena, risco aceito e critério de aceite ficam registrados, com responsável. Avalie sua demanda pelo link na bio.",
+      "likes": 7,
+      "comentarios": 0,
+      "views": null,
+      "interacoes": 7,
+      "mediana": 5,
+      "mult": 1.4,
+      "link": "https://www.instagram.com/p/DeuHCoejgW4/",
+      "temas": [
+        "Outros"
+      ],
+      "relevancia": 1
+    },
+    {
+      "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-03-28",
       "tipo": "Imagem",
       "gancho": "Alta performance não é slogan na Leven. É como cada projeto começa, se desenvolve e chega na mão do cliente.",
@@ -982,7 +1243,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-05-11",
       "tipo": "Imagem",
       "gancho": "Alta performance não é slogan na Leven. É como cada projeto começa, se desenvolve e chega na mão do cliente.",
@@ -1004,7 +1265,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2025-12-29",
       "tipo": "Imagem",
       "gancho": "1. Segurança de dados",
@@ -1026,17 +1287,17 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2025-12-24",
       "tipo": "Imagem",
       "gancho": "Sabia que o principal fator de alavanca de muitas empresas hoje é o pilar tecnológico que sustenta operação, vendas e marketing?",
       "legenda": "Sabia que o principal fator de alavanca de muitas empresas hoje é o pilar tecnológico que sustenta operação, vendas e marketing?\n\nQuando a base de tecnologia é fraca, o crescimento trava mesmo com esforço, tráfego e time dedicado.\n\nCom sistemas bem estruturados, páginas rápidas e processos digitais organizados, sua empresa vende mais, atende melhor e escala com muito mais segurança.\n\nNa Leven, usamos tecnologia para impulsionar resultados reais e ajudar sua empresa a crescer agora, com estrutura para continuar crescendo amanhã.\n\n#LevenTecnologia #SoftwareHouse #TransformacaoDigital #Tecnologia",
-      "likes": 74,
+      "likes": 73,
       "comentarios": 0,
       "views": null,
-      "interacoes": 74,
+      "interacoes": 73,
       "mediana": 57.5,
-      "mult": 1.29,
+      "mult": 1.27,
       "link": "https://www.instagram.com/p/DSoqefiAOoU/",
       "temas": [
         "Site e landing page",
@@ -1050,17 +1311,17 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2025-12-24",
       "tipo": "Imagem",
       "gancho": "Muitas empresas têm ideias poderosas para crescer, inovar e se diferenciar no mercado, mas esbarram na mesma barreira: falta de estrutura tecnológica para tirar",
       "legenda": "Muitas empresas têm ideias poderosas para crescer, inovar e se diferenciar no mercado, mas esbarram na mesma barreira: falta de estrutura tecnológica para tirar tudo isso do papel com segurança e escala.\n\nSó que, em muitos casos, são justamente essas ideias que podem salvar a empresa, destravar resultados e reposicionar o negócio no seu segmento.\n\nQuando você conecta visão de negócio com tecnologia bem executada, suas ideias deixam de ser só planos e viram sistemas, aplicações e soluções reais, prontas para sustentar crescimento, proteger dados e gerar novas oportunidades.\n\nNa Leven, ajudamos ",
-      "likes": 74,
+      "likes": 73,
       "comentarios": 0,
       "views": null,
-      "interacoes": 74,
+      "interacoes": 73,
       "mediana": 57.5,
-      "mult": 1.29,
+      "mult": 1.27,
       "link": "https://www.instagram.com/p/DSoiwx4AKnN/",
       "temas": [
         "Sistema e gestão",
@@ -1071,7 +1332,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-03-17",
       "tipo": "Imagem",
       "gancho": "Uma software house com cultura de alta performance abre novos horizontes pra qualquer operação.",
@@ -1091,17 +1352,17 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2025-12-24",
       "tipo": "Imagem",
       "gancho": "Sabia que, hoje, a forma como sua empresa aparece no digital impacta diretamente na forma como ela é percebida pelo mercado?",
       "legenda": "Sabia que, hoje, a forma como sua empresa aparece no digital impacta diretamente na forma como ela é percebida pelo mercado?\n\nUma presença online desatualizada, lenta ou amadora faz um bom negócio parecer pequeno, inseguro ou pouco profissional, mesmo com um ótimo produto por trás.\n\nQuando sua empresa tem sites, sistemas e páginas bem construídos, rápidos e alinhados com a sua marca, a percepção muda. Você transmite confiança, autoridade e preparo para atender em outro nível, desde o primeiro contato até o pós-venda.\n\nNa Leven, transformamos a presença online da sua empresa com tecnologia, per",
-      "likes": 72,
+      "likes": 71,
       "comentarios": 0,
       "views": null,
-      "interacoes": 72,
+      "interacoes": 71,
       "mediana": 57.5,
-      "mult": 1.25,
+      "mult": 1.23,
       "link": "https://www.instagram.com/p/DSomx6dgE9c/",
       "temas": [
         "Site e landing page",
@@ -1113,90 +1374,48 @@
     {
       "fonte": "instagram",
       "conta": "korvena.tech",
-      "seguidores": 40,
-      "data": "2026-11-10",
+      "seguidores": 46,
+      "data": "2026-11-17",
       "tipo": "Carrossel",
-      "gancho": "A empresa pede IA. Ninguém combinou o que conta como ganho.",
-      "legenda": "A empresa pede IA. Ninguém combinou o que conta como ganho.\n\nÉ assim que muito projeto começa: a ferramenta vem antes do problema, e o resultado vira opinião. Uns acham que melhorou, outros não.\n\nAntes de escolher o modelo, vale fazer a conta do processo como ele é hoje: quanto tempo cada tarefa leva, quanto passa por conferência, quanto erra, quanto custa. Essa é a linha de base. Sem ela, não dá para saber se o projeto se pagou.\n\nNa Korvena, o critério de sucesso e a conferência humana entram no escopo antes de começar. E, se a IA não for o caminho para aquele processo, a gente diz.\n\nTem um p",
-      "likes": 7,
+      "gancho": "Contratar desenvolvedor ou terceirizar? Depende do que está faltando.",
+      "legenda": "Contratar desenvolvedor ou terceirizar? Depende do que está faltando.\n\nSe a função é permanente e central para o produto, faz sentido ter a pessoa no quadro. Se a necessidade é de capacidade agora, ou de uma especialidade que o time não tem, um processo seletivo pode levar mais tempo do que a prioridade permite.\n\nÉ para isso que existe a alocação: um profissional da Korvena trabalhando dentro da sua operação, nos seus ritos e nas suas ferramentas, pelo período e com a dedicação combinados. O perfil é escolhido pela frente, e a Korvena acompanha o profissional, ajusta a composição quando o perf",
+      "likes": 6,
       "comentarios": 0,
       "views": null,
-      "interacoes": 7,
-      "mediana": 6,
-      "mult": 1.17,
-      "link": "https://www.instagram.com/p/DfkzcdhifuK/",
-      "temas": [
-        "Sistema e gestão",
-        "IA e automação",
-        "Prova, case e bastidor"
-      ],
-      "relevancia": 2
-    },
-    {
-      "fonte": "instagram",
-      "conta": "korvena.tech",
-      "seguidores": 40,
-      "data": "2026-11-01",
-      "tipo": "Carrossel",
-      "gancho": "Seu time tem gestão e backlog. Falta gente para entregar.",
-      "legenda": "Seu time tem gestão e backlog. Falta gente para entregar.\n\nO tech lead sabe o que precisa ser feito. O backlog está priorizado. Mas o time passa a semana resolvendo o presente, e a migração para cloud prevista para o trimestre não sai do lugar.\n\nO reforço para times internos coloca capacidade ou especialidade dentro do seu time: backend, frontend e mobile, QA e automação, DevOps, cloud e segurança.\nA liderança técnica continua sua. A Korvena cuida da governança sobre os profissionais.\n\nArraste para ver quando esse é o formato certo.\n\nConte qual especialidade falta no seu time. Fale com a gente",
-      "likes": 7,
-      "comentarios": 0,
-      "views": null,
-      "interacoes": 7,
-      "mediana": 6,
-      "mult": 1.17,
-      "link": "https://www.instagram.com/p/DfMykviAQG0/",
+      "interacoes": 6,
+      "mediana": 5,
+      "mult": 1.2,
+      "link": "https://www.instagram.com/p/Df1_PTPFPGT/",
       "temas": [
         "Sistema e gestão",
         "IA e automação"
       ],
-      "relevancia": 2
+      "relevancia": 3
     },
     {
       "fonte": "instagram",
       "conta": "korvena.tech",
-      "seguidores": 40,
-      "data": "2026-10-27",
+      "seguidores": 46,
+      "data": "2026-10-29",
       "tipo": "Carrossel",
-      "gancho": "Projetos sob medida começam pelo Discovery: o sistema é desenhado e validado com você antes do desenvolvimento, com escopo fechado, preço e prazo definidos.",
-      "legenda": "Projetos sob medida começam pelo Discovery: o sistema é desenhado e validado com você antes do desenvolvimento, com escopo fechado, preço e prazo definidos.\n\nEnvie o que precisa desenvolver pelo link: korvena.com.br",
-      "likes": 7,
+      "gancho": "Contratar leva meses. Errar a contratação custa mais caro ainda.",
+      "legenda": "Contratar leva meses. Errar a contratação custa mais caro ainda.\n\nEnquanto a vaga de dev sênior segue aberta, a feature prioritária fica parada e o time se divide entre entregar e entrevistar. Quando a pessoa chega e não encaixa, o ciclo recomeça.\n\nA Korvena coloca profissionais de tecnologia dentro da sua operação: devs, QAs, DevOps, dados, produto, UX, tech leads e arquitetos, de júnior a especialista. Eles trabalham nos seus ritos e nas suas ferramentas, com dedicação parcial ou integral.\n\nA diferença está no acompanhamento. Se o perfil não encaixar, a Korvena ajusta a composição e repõe co",
+      "likes": 6,
       "comentarios": 0,
       "views": null,
-      "interacoes": 7,
-      "mediana": 6,
-      "mult": 1.17,
-      "link": "https://www.instagram.com/p/De_6jXqDaUj/",
+      "interacoes": 6,
+      "mediana": 5,
+      "mult": 1.2,
+      "link": "https://www.instagram.com/p/DfFEJI6Cbd1/",
       "temas": [
         "Sistema e gestão"
-      ],
-      "relevancia": 2
-    },
-    {
-      "fonte": "instagram",
-      "conta": "korvena.tech",
-      "seguidores": 40,
-      "data": "2026-10-20",
-      "tipo": "Carrossel",
-      "gancho": "Um desenvolvedor corrige permissão, atualiza dependência e fecha vulnerabilidade.",
-      "legenda": "Um desenvolvedor corrige permissão, atualiza dependência e fecha vulnerabilidade. \n\nO que ele não decide sozinho é quais riscos o negócio aceita, quais dados precisam mesmo ser guardados e se o prazo permite os testes necessários.\n\nQuando essas decisões não têm dono, a mesma vulnerabilidade volta em outra forma, algumas sprints depois. O código corrige. O processo impede que volte.\n\nNa Korvena, risco aceito e critério de aceite ficam registrados, com responsável. Avalie sua demanda pelo link na bio.",
-      "likes": 7,
-      "comentarios": 0,
-      "views": null,
-      "interacoes": 7,
-      "mediana": 6,
-      "mult": 1.17,
-      "link": "https://www.instagram.com/p/DeuHCoejgW4/",
-      "temas": [
-        "Outros"
       ],
       "relevancia": 1
     },
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2025-12-29",
       "tipo": "Imagem",
       "gancho": "Você deseja um braço tecnológico para cuidar do pilar de tecnologia da sua empresa? Vai ser um prazer te atender.",
@@ -1218,18 +1437,61 @@
     {
       "fonte": "instagram",
       "conta": "korvena.tech",
-      "seguidores": 40,
-      "data": "2026-11-17",
+      "seguidores": 46,
+      "data": "2026-11-24",
       "tipo": "Carrossel",
-      "gancho": "Contratar desenvolvedor ou terceirizar? Depende do que está faltando.",
-      "legenda": "Contratar desenvolvedor ou terceirizar? Depende do que está faltando.\n\nSe a função é permanente e central para o produto, faz sentido ter a pessoa no quadro. Se a necessidade é de capacidade agora, ou de uma especialidade que o time não tem, um processo seletivo pode levar mais tempo do que a prioridade permite.\n\nÉ para isso que existe a alocação: um profissional da Korvena trabalhando dentro da sua operação, nos seus ritos e nas suas ferramentas, pelo período e com a dedicação combinados. O perfil é escolhido pela frente, e a Korvena acompanha o profissional, ajusta a composição quando o perf",
-      "likes": 6,
+      "gancho": "Dá para ver o sistema antes de ele ser desenvolvido? Dá. É para isso que serve o protótipo.",
+      "legenda": "Dá para ver o sistema antes de ele ser desenvolvido? Dá. É para isso que serve o protótipo.\n\nProtótipo é a representação visual das telas e dos fluxos do sistema, criada antes do código. Você vê por onde o usuário entra, o que ele preenche e aonde cada botão leva.\n\nNa Korvena, o protótipo é criado no Discovery, a etapa que define o que será construído antes de o desenvolvimento começar. Ele parte das funcionalidades priorizadas com você.\n\nPor que isso importa: mudar uma tela no protótipo é rápido. Mudar a mesma tela depois que ela foi programada envolve código, teste e entrega de novo. Com o p",
+      "likes": 5,
       "comentarios": 0,
       "views": null,
-      "interacoes": 6,
-      "mediana": 6,
+      "interacoes": 5,
+      "mediana": 5,
       "mult": 1.0,
-      "link": "https://www.instagram.com/p/Df1_PTPFPGT/",
+      "link": "https://www.instagram.com/p/DgIAyftSw7W/",
+      "temas": [
+        "Sistema e gestão",
+        "IA e automação"
+      ],
+      "relevancia": 4
+    },
+    {
+      "fonte": "instagram",
+      "conta": "korvena.tech",
+      "seguidores": 46,
+      "data": "2026-11-23",
+      "tipo": "Carrossel",
+      "gancho": "O que é sustentação de sistemas? É o trabalho de manter um sistema em produção funcionando, estável e evoluindo.",
+      "legenda": "O que é sustentação de sistemas? É o trabalho de manter um sistema em produção funcionando, estável e evoluindo.\n\nNa prática, o sistema não para de pedir coisas depois que vai ao ar: uma falha para corrigir, uma regra de negócio que mudou, uma tela que ficou lenta, um alerta de madrugada.\n\nNa Korvena, a sustentação cobre seis tipos de trabalho:\n→ Manutenção corretiva\n→ Evolução contínua\n→ Suporte\n→ Performance\n→ Observabilidade\n→ Monitoramento de incidentes\n\nQuando o seu time interno passa o dia apagando incêndio, ele não tem tempo para construir o que é novo. Com a sustentação, a operação seg",
+      "likes": 5,
+      "comentarios": 0,
+      "views": null,
+      "interacoes": 5,
+      "mediana": 5,
+      "mult": 1.0,
+      "link": "https://www.instagram.com/p/DgFpvKFv3N3/",
+      "temas": [
+        "Sistema e gestão",
+        "WhatsApp e atendimento",
+        "IA e automação"
+      ],
+      "relevancia": 4
+    },
+    {
+      "fonte": "instagram",
+      "conta": "korvena.tech",
+      "seguidores": 46,
+      "data": "2026-11-13",
+      "tipo": "Carrossel",
+      "gancho": "Escopo fechado e escopo definido parecem a mesma coisa, mas não são.",
+      "legenda": "Escopo fechado e escopo definido parecem a mesma coisa, mas não são.\n\nEscopo definido é a forma de contratar: uma entrega com objetivo, prazo e critério de aceite. Escopo fechado é o que o Discovery produz dentro desse formato, ou seja, o que exatamente será construído.\n\nNa Korvena, isso é fechado antes da primeira linha de código. O Discovery mede fluxos, telas, integrações e plataformas. Só depois o preço e o prazo entram no contrato. Antes disso existe estimativa, e estimativa não é prazo.\n\nE se algo mudar no meio do caminho? A mudança entra por aditivo formal, com o impacto em prazo e em v",
+      "likes": 5,
+      "comentarios": 0,
+      "views": null,
+      "interacoes": 5,
+      "mediana": 5,
+      "mult": 1.0,
+      "link": "https://www.instagram.com/p/Dfry61bmWyP/",
       "temas": [
         "Sistema e gestão",
         "IA e automação"
@@ -1239,48 +1501,28 @@
     {
       "fonte": "instagram",
       "conta": "korvena.tech",
-      "seguidores": 40,
-      "data": "2026-11-15",
+      "seguidores": 46,
+      "data": "2026-10-26",
       "tipo": "Carrossel",
-      "gancho": "Se eu contratar profissionais de fora, quem responde por eles?",
-      "legenda": "Se eu contratar profissionais de fora, quem responde por eles?\n\nNa alocação, o profissional entra nos ritos e nas ferramentas do seu time, e o backlog continua com você. O que a Korvena faz é acompanhar esse profissional do pedido em diante: entende a demanda, define o perfil, cuida da integração e mantém ritos de acompanhamento.\n\nSe o perfil não encaixar, a composição é ajustada. Se alguém sair, a reposição segue o que foi combinado em contrato.\n\nVocê ganha capacidade no time sem somar a gestão de mais pessoas à sua rotina. O contrato é mensal e não tem fidelidade.\n\nFalta capacidade ou uma es",
-      "likes": 6,
+      "gancho": "Mais demanda no roadmap, mesmo número de pessoas no time.",
+      "legenda": "Mais demanda no roadmap, mesmo número de pessoas no time.\n\nArraste para ver as cinco formas de a Korvena entrar na sua operação, de profissionais integrados ao seu time até projetos de IA com escopo fechado.\n\nO formato depende do seu cenário. Conte o que precisa entregar pelo WhatsApp, link na bio.",
+      "likes": 5,
       "comentarios": 0,
       "views": null,
-      "interacoes": 6,
-      "mediana": 6,
+      "interacoes": 5,
+      "mediana": 5,
       "mult": 1.0,
-      "link": "https://www.instagram.com/p/DfxzcUhja-D/",
+      "link": "https://www.instagram.com/p/De9VwmQgcXQ/",
       "temas": [
-        "Sistema e gestão",
+        "WhatsApp e atendimento",
         "IA e automação"
-      ],
-      "relevancia": 2
-    },
-    {
-      "fonte": "instagram",
-      "conta": "korvena.tech",
-      "seguidores": 40,
-      "data": "2026-10-29",
-      "tipo": "Carrossel",
-      "gancho": "Contratar leva meses. Errar a contratação custa mais caro ainda.",
-      "legenda": "Contratar leva meses. Errar a contratação custa mais caro ainda.\n\nEnquanto a vaga de dev sênior segue aberta, a feature prioritária fica parada e o time se divide entre entregar e entrevistar. Quando a pessoa chega e não encaixa, o ciclo recomeça.\n\nA Korvena coloca profissionais de tecnologia dentro da sua operação: devs, QAs, DevOps, dados, produto, UX, tech leads e arquitetos, de júnior a especialista. Eles trabalham nos seus ritos e nas suas ferramentas, com dedicação parcial ou integral.\n\nA diferença está no acompanhamento. Se o perfil não encaixar, a Korvena ajusta a composição e repõe co",
-      "likes": 6,
-      "comentarios": 0,
-      "views": null,
-      "interacoes": 6,
-      "mediana": 6,
-      "mult": 1.0,
-      "link": "https://www.instagram.com/p/DfFEJI6Cbd1/",
-      "temas": [
-        "Sistema e gestão"
       ],
       "relevancia": 1
     },
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-09-22",
       "tipo": "Reel",
       "gancho": "Toda empresa que decide construir um sistema chega à mesma pergunta: qual é a melhor tecnologia para desenvolvê-lo.",
@@ -1301,7 +1543,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-03-17",
       "tipo": "Imagem",
       "gancho": "Performance de verdade começa no código.",
@@ -1321,17 +1563,17 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-09-29",
       "tipo": "Carrossel",
       "gancho": "Quem vive a operação sabe onde o processo emperra.",
       "legenda": "Quem vive a operação sabe onde o processo emperra.\nNa Leven, o projeto parte desse saber. Analisamos a necessidade com o cliente e fechamos escopo, valor e prazo antes do código.\n\nFale conosco para conhecer nossas soluções.",
-      "likes": 53,
+      "likes": 52,
       "comentarios": 0,
       "views": null,
-      "interacoes": 53,
+      "interacoes": 52,
       "mediana": 57.5,
-      "mult": 0.92,
+      "mult": 0.9,
       "link": "https://www.instagram.com/p/Dd2vhRjAND6/",
       "temas": [
         "Outros"
@@ -1341,17 +1583,17 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-05-09",
       "tipo": "Imagem",
       "gancho": "Nove em cada dez clientes continuam.",
       "legenda": "Nove em cada dez clientes continuam.\n\nA retenção na Leven não vem de cláusula contratual. Vem de arquitetura.\n\nSoftware bem desenhado não envelhece em dezoito meses. O código permanece legível,\nrefatorável, extensível. A operação do cliente cresce e o sistema cresce junto, sem\nprecisar ser refeito do zero a cada novo ciclo do negócio.\n\nPor isso o time que constrói é o mesmo que mantém. Sem rotatividade artificial, sem N1,\nsem fila de triage. Quando algo precisa evoluir, quem responde já conhece cada decisão\ntécnica do primeiro commit. A velocidade é consequência da continuidade.\n\nNão há progra",
-      "likes": 51,
+      "likes": 50,
       "comentarios": 0,
       "views": null,
-      "interacoes": 51,
+      "interacoes": 50,
       "mediana": 57.5,
-      "mult": 0.89,
+      "mult": 0.87,
       "link": "https://www.instagram.com/p/DYGgN1-AKRR/",
       "temas": [
         "Sistema e gestão"
@@ -1360,29 +1602,8 @@
     },
     {
       "fonte": "instagram",
-      "conta": "korvena.tech",
-      "seguidores": 40,
-      "data": "2026-10-26",
-      "tipo": "Carrossel",
-      "gancho": "Mais demanda no roadmap, mesmo número de pessoas no time.",
-      "legenda": "Mais demanda no roadmap, mesmo número de pessoas no time.\n\nArraste para ver as cinco formas de a Korvena entrar na sua operação, de profissionais integrados ao seu time até projetos de IA com escopo fechado.\n\nO formato depende do seu cenário. Conte o que precisa entregar pelo WhatsApp, link na bio.",
-      "likes": 5,
-      "comentarios": 0,
-      "views": null,
-      "interacoes": 5,
-      "mediana": 6,
-      "mult": 0.83,
-      "link": "https://www.instagram.com/p/De9VwmQgcXQ/",
-      "temas": [
-        "WhatsApp e atendimento",
-        "IA e automação"
-      ],
-      "relevancia": 1
-    },
-    {
-      "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-03-29",
       "tipo": "Imagem",
       "gancho": "Sistemas, apps e infraestrutura. Três frentes que a Leven domina com o mesmo nível de engenharia.",
@@ -1401,8 +1622,91 @@
     },
     {
       "fonte": "instagram",
+      "conta": "korvena.tech",
+      "seguidores": 46,
+      "data": "2026-11-11",
+      "tipo": "Carrossel",
+      "gancho": "Por que pagar por uma etapa que ainda não entrega o produto?",
+      "legenda": "Por que pagar por uma etapa que ainda não entrega o produto?\n\nPorque é nela que o projeto deixa de ser ideia e vira escopo. No Discovery, a gente entende o negócio, os usuários e o problema, define e prioriza as funcionalidades com você e monta o protótipo.\n\nVocê sai com o protótipo validado e o escopo fechado. O que não cabe nessa versão fica registrado para a próxima, em vez de virar surpresa no meio do desenvolvimento.\n\nO valor do Discovery é abatido do desenvolvimento contratado com a Korvena. E os documentos ficam com você, mesmo que o projeto não siga.\n\nTem um produto digital para tirar ",
+      "likes": 4,
+      "comentarios": 0,
+      "views": null,
+      "interacoes": 4,
+      "mediana": 5,
+      "mult": 0.8,
+      "link": "https://www.instagram.com/p/DfmidqvlNzW/",
+      "temas": [
+        "Sistema e gestão",
+        "IA e automação"
+      ],
+      "relevancia": 2
+    },
+    {
+      "fonte": "instagram",
+      "conta": "korvena.tech",
+      "seguidores": 46,
+      "data": "2026-10-15",
+      "tipo": "Carrossel",
+      "gancho": "\"Ágil não documenta\" é uma interpretação comum do Manifesto, mas não é o que ele diz.",
+      "legenda": "\"Ágil não documenta\" é uma interpretação comum do Manifesto, mas não é o que ele diz. \n\nO ponto é priorizar software funcionando sem tratar documentação como algo sem valor.\n\nNa prática, a pergunta é: o que precisa ser registrado para o produto não depender de uma única pessoa?\n\nNa Korvena, a documentação faz parte da entrega. \n\nAvalie sua demanda pelo link da bio.",
+      "likes": 4,
+      "comentarios": 0,
+      "views": null,
+      "interacoes": 4,
+      "mediana": 5,
+      "mult": 0.8,
+      "link": "https://www.instagram.com/p/DehFyymjudv/",
+      "temas": [
+        "Sistema e gestão"
+      ],
+      "relevancia": 1
+    },
+    {
+      "fonte": "instagram",
+      "conta": "korvena.tech",
+      "seguidores": 46,
+      "data": "2026-10-05",
+      "tipo": "Reel",
+      "gancho": "Atraso não significa automaticamente falta de desenvolvedores.",
+      "legenda": "Atraso não significa automaticamente falta de desenvolvedores.\n\nO gargalo pode estar na prioridade, na tomada de decisão, na qualidade ou na capacidade disponível.\n\nCada problema exige uma resposta diferente.\n\nSe o seu gargalo é capacidade, a Korvena estrutura e opera squads de tecnologia com gestão e responsabilidade pela entrega.\n\nConheça nosso modelo no link da bio.",
+      "likes": 4,
+      "comentarios": 0,
+      "views": 26,
+      "interacoes": 4,
+      "mediana": 5,
+      "mult": 0.8,
+      "link": "https://www.instagram.com/reel/DeHRJlyjbZN/",
+      "temas": [
+        "Sistema e gestão",
+        "IA e automação"
+      ],
+      "relevancia": 1
+    },
+    {
+      "fonte": "instagram",
+      "conta": "korvena.tech",
+      "seguidores": 46,
+      "data": "2026-09-30",
+      "tipo": "Carrossel",
+      "gancho": "Seu time não para, mas o produto não anda?",
+      "legenda": "Seu time não para, mas o produto não anda? \n\nMuito esforço não garante previsibilidade. Quando faltam prioridades claras e gestão de dependências, o resultado é um ciclo sem fim de atrasos e justificativas plausíveis.\n\nAntes de contratar mais pessoas, ajuste o seu modelo de entrega. \n\n🔗 Acesse o link na bio e descubra como a Korvena assume a responsabilidade pelas suas entregas do início ao fim com profissionais seniores e governança real.",
+      "likes": 4,
+      "comentarios": 0,
+      "views": null,
+      "interacoes": 4,
+      "mediana": 5,
+      "mult": 0.8,
+      "link": "https://www.instagram.com/p/Dd6SSBzgYtU/",
+      "temas": [
+        "Sistema e gestão",
+        "Prova, case e bastidor"
+      ],
+      "relevancia": 1
+    },
+    {
+      "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-03-29",
       "tipo": "Imagem",
       "gancho": "Seu próximo sistema começa aqui.",
@@ -1425,7 +1729,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-03-20",
       "tipo": "Imagem",
       "gancho": "Tudo o que a sua operação precisa em um só lugar.",
@@ -1446,17 +1750,17 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-07-24",
       "tipo": "Imagem",
       "gancho": "A diferença está na engenharia.",
       "legenda": "A diferença está na engenharia.\n\nO mundo não está investindo pouco em tecnologia. Só em 2026, o investimento em transformação digital deve passar de US$ 3,4 trilhões no planeta. No Brasil, a TI já consome 10% da receita líquida das empresas.\n\nE mesmo assim, a conta não fecha:\n\n▪ Só 16% das transformações digitais melhoram o desempenho da empresa e sustentam o ganho no tempo.\n▪ Apenas 30% atingem as metas que definiram.\n▪ Grandes projetos de TI estouram, em média, 45% do orçamento e entregam 56% menos valor do que prometeram.\n\nSe dinheiro e intenção não faltam, o que falta?\n\nFalta a travessia. ",
-      "likes": 39,
+      "likes": 38,
       "comentarios": 0,
       "views": null,
-      "interacoes": 39,
+      "interacoes": 38,
       "mediana": 57.5,
-      "mult": 0.68,
+      "mult": 0.66,
       "link": "https://www.instagram.com/p/DbLgHzNg-K-/",
       "temas": [
         "Sistema e gestão",
@@ -1466,112 +1770,8 @@
     },
     {
       "fonte": "instagram",
-      "conta": "korvena.tech",
-      "seguidores": 40,
-      "data": "2026-11-13",
-      "tipo": "Carrossel",
-      "gancho": "Escopo fechado e escopo definido parecem a mesma coisa, mas não são.",
-      "legenda": "Escopo fechado e escopo definido parecem a mesma coisa, mas não são.\n\nEscopo definido é a forma de contratar: uma entrega com objetivo, prazo e critério de aceite. Escopo fechado é o que o Discovery produz dentro desse formato, ou seja, o que exatamente será construído.\n\nNa Korvena, isso é fechado antes da primeira linha de código. O Discovery mede fluxos, telas, integrações e plataformas. Só depois o preço e o prazo entram no contrato. Antes disso existe estimativa, e estimativa não é prazo.\n\nE se algo mudar no meio do caminho? A mudança entra por aditivo formal, com o impacto em prazo e em v",
-      "likes": 4,
-      "comentarios": 0,
-      "views": null,
-      "interacoes": 4,
-      "mediana": 6,
-      "mult": 0.67,
-      "link": "https://www.instagram.com/p/Dfry61bmWyP/",
-      "temas": [
-        "Sistema e gestão",
-        "IA e automação"
-      ],
-      "relevancia": 3
-    },
-    {
-      "fonte": "instagram",
-      "conta": "korvena.tech",
-      "seguidores": 40,
-      "data": "2026-11-11",
-      "tipo": "Carrossel",
-      "gancho": "Por que pagar por uma etapa que ainda não entrega o produto?",
-      "legenda": "Por que pagar por uma etapa que ainda não entrega o produto?\n\nPorque é nela que o projeto deixa de ser ideia e vira escopo. No Discovery, a gente entende o negócio, os usuários e o problema, define e prioriza as funcionalidades com você e monta o protótipo.\n\nVocê sai com o protótipo validado e o escopo fechado. O que não cabe nessa versão fica registrado para a próxima, em vez de virar surpresa no meio do desenvolvimento.\n\nO valor do Discovery é abatido do desenvolvimento contratado com a Korvena. E os documentos ficam com você, mesmo que o projeto não siga.\n\nTem um produto digital para tirar ",
-      "likes": 4,
-      "comentarios": 0,
-      "views": null,
-      "interacoes": 4,
-      "mediana": 6,
-      "mult": 0.67,
-      "link": "https://www.instagram.com/p/DfmidqvlNzW/",
-      "temas": [
-        "Sistema e gestão",
-        "IA e automação"
-      ],
-      "relevancia": 2
-    },
-    {
-      "fonte": "instagram",
-      "conta": "korvena.tech",
-      "seguidores": 40,
-      "data": "2026-10-15",
-      "tipo": "Carrossel",
-      "gancho": "\"Ágil não documenta\" é uma interpretação comum do Manifesto, mas não é o que ele diz.",
-      "legenda": "\"Ágil não documenta\" é uma interpretação comum do Manifesto, mas não é o que ele diz. \n\nO ponto é priorizar software funcionando sem tratar documentação como algo sem valor.\n\nNa prática, a pergunta é: o que precisa ser registrado para o produto não depender de uma única pessoa?\n\nNa Korvena, a documentação faz parte da entrega. \n\nAvalie sua demanda pelo link da bio.",
-      "likes": 4,
-      "comentarios": 0,
-      "views": null,
-      "interacoes": 4,
-      "mediana": 6,
-      "mult": 0.67,
-      "link": "https://www.instagram.com/p/DehFyymjudv/",
-      "temas": [
-        "Sistema e gestão"
-      ],
-      "relevancia": 1
-    },
-    {
-      "fonte": "instagram",
-      "conta": "korvena.tech",
-      "seguidores": 40,
-      "data": "2026-10-05",
-      "tipo": "Reel",
-      "gancho": "Atraso não significa automaticamente falta de desenvolvedores.",
-      "legenda": "Atraso não significa automaticamente falta de desenvolvedores.\n\nO gargalo pode estar na prioridade, na tomada de decisão, na qualidade ou na capacidade disponível.\n\nCada problema exige uma resposta diferente.\n\nSe o seu gargalo é capacidade, a Korvena estrutura e opera squads de tecnologia com gestão e responsabilidade pela entrega.\n\nConheça nosso modelo no link da bio.",
-      "likes": 4,
-      "comentarios": 0,
-      "views": 24,
-      "interacoes": 4,
-      "mediana": 6,
-      "mult": 0.67,
-      "link": "https://www.instagram.com/reel/DeHRJlyjbZN/",
-      "temas": [
-        "Sistema e gestão",
-        "IA e automação"
-      ],
-      "relevancia": 1
-    },
-    {
-      "fonte": "instagram",
-      "conta": "korvena.tech",
-      "seguidores": 40,
-      "data": "2026-09-30",
-      "tipo": "Carrossel",
-      "gancho": "Seu time não para, mas o produto não anda?",
-      "legenda": "Seu time não para, mas o produto não anda? \n\nMuito esforço não garante previsibilidade. Quando faltam prioridades claras e gestão de dependências, o resultado é um ciclo sem fim de atrasos e justificativas plausíveis.\n\nAntes de contratar mais pessoas, ajuste o seu modelo de entrega. \n\n🔗 Acesse o link na bio e descubra como a Korvena assume a responsabilidade pelas suas entregas do início ao fim com profissionais seniores e governança real.",
-      "likes": 4,
-      "comentarios": 0,
-      "views": null,
-      "interacoes": 4,
-      "mediana": 6,
-      "mult": 0.67,
-      "link": "https://www.instagram.com/p/Dd6SSBzgYtU/",
-      "temas": [
-        "Sistema e gestão",
-        "Prova, case e bastidor"
-      ],
-      "relevancia": 1
-    },
-    {
-      "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-03-28",
       "tipo": "Imagem",
       "gancho": "A maioria das empresas de tecnologia escolhe projetos confortáveis. A Leven escolheu ajudar todos.",
@@ -1593,17 +1793,37 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
-      "data": "2026-03-22",
-      "tipo": "Imagem",
-      "gancho": "Sair de 2,5 para 4,9 estrelas nas lojas de aplicativos não é sobre “deixar o app mais bonito”. É sobre resolver débito técnico e otimizar a arquitetura de inter",
-      "legenda": "Sair de 2,5 para 4,9 estrelas nas lojas de aplicativos não é sobre “deixar o app mais bonito”. É sobre resolver débito técnico e otimizar a arquitetura de interação.\n\nQuando assumimos o resgate de um aplicativo com baixa retenção, o diagnóstico é quase sempre o mesmo: APIs com alto tempo de resposta, memory leaks no front-end e uma jornada do usuário cheia de atrito.\n\nNa Leven, revertemos esse cenário atacando a raiz do problema com processos sólidos:\n\n⚙️ Engenharia de Software & Performance:\n• Implementamos observabilidade (APM e Crashlytics) para mapear gargalos invisíveis.\n• Refatoramos rot",
+      "seguidores": 10414,
+      "data": "2026-05-08",
+      "tipo": "Reel",
+      "gancho": "“Construímos tecnologia para durar.”",
+      "legenda": "“Construímos tecnologia para durar.”\n\nA frase é simples. A engenharia, não.\n\nO mercado de software se acostumou com o descartável, SaaS de prateleira, integrações frágeis, MVPs transformados em produção sem\nrefatoração. Em dois ou três anos, o cliente reconstrói a operação desde a fundação. Paga duas vezes pelo mesmo sistema.\n\nA Leven foi fundada para construir o oposto. Há mais de doze anos, sustentamos sistemas críticos em fintechs reguladas, em operações de\nvarejo que não admitem indisponibilidade, em indústrias que operam sem interrupção.\n\nEngenharia desenhada para a longevidade. Sob medid",
       "likes": 37,
       "comentarios": 0,
       "views": null,
       "interacoes": 37,
       "mediana": 57.5,
       "mult": 0.64,
+      "link": "https://www.instagram.com/reel/DYFrYPoJ8h8/",
+      "temas": [
+        "Sistema e gestão"
+      ],
+      "relevancia": 4
+    },
+    {
+      "fonte": "instagram",
+      "conta": "leventech",
+      "seguidores": 10414,
+      "data": "2026-03-22",
+      "tipo": "Imagem",
+      "gancho": "Sair de 2,5 para 4,9 estrelas nas lojas de aplicativos não é sobre “deixar o app mais bonito”. É sobre resolver débito técnico e otimizar a arquitetura de inter",
+      "legenda": "Sair de 2,5 para 4,9 estrelas nas lojas de aplicativos não é sobre “deixar o app mais bonito”. É sobre resolver débito técnico e otimizar a arquitetura de interação.\n\nQuando assumimos o resgate de um aplicativo com baixa retenção, o diagnóstico é quase sempre o mesmo: APIs com alto tempo de resposta, memory leaks no front-end e uma jornada do usuário cheia de atrito.\n\nNa Leven, revertemos esse cenário atacando a raiz do problema com processos sólidos:\n\n⚙️ Engenharia de Software & Performance:\n• Implementamos observabilidade (APM e Crashlytics) para mapear gargalos invisíveis.\n• Refatoramos rot",
+      "likes": 36,
+      "comentarios": 0,
+      "views": null,
+      "interacoes": 36,
+      "mediana": 57.5,
+      "mult": 0.63,
       "link": "https://www.instagram.com/p/DWLAKzdgLdf/",
       "temas": [
         "Sistema e gestão",
@@ -1615,27 +1835,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
-      "data": "2026-05-08",
-      "tipo": "Reel",
-      "gancho": "“Construímos tecnologia para durar.”",
-      "legenda": "“Construímos tecnologia para durar.”\n\nA frase é simples. A engenharia, não.\n\nO mercado de software se acostumou com o descartável, SaaS de prateleira, integrações frágeis, MVPs transformados em produção sem\nrefatoração. Em dois ou três anos, o cliente reconstrói a operação desde a fundação. Paga duas vezes pelo mesmo sistema.\n\nA Leven foi fundada para construir o oposto. Há mais de doze anos, sustentamos sistemas críticos em fintechs reguladas, em operações de\nvarejo que não admitem indisponibilidade, em indústrias que operam sem interrupção.\n\nEngenharia desenhada para a longevidade. Sob medid",
-      "likes": 36,
-      "comentarios": 0,
-      "views": null,
-      "interacoes": 36,
-      "mediana": 57.5,
-      "mult": 0.63,
-      "link": "https://www.instagram.com/reel/DYFrYPoJ8h8/",
-      "temas": [
-        "Sistema e gestão"
-      ],
-      "relevancia": 4
-    },
-    {
-      "fonte": "instagram",
-      "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-03-29",
       "tipo": "Imagem",
       "gancho": "Desse endereço saem, todos os dias, os projetos que movem a operação de cada cliente que confia na Leven.",
@@ -1655,7 +1855,29 @@
     {
       "fonte": "instagram",
       "conta": "korvena.tech",
-      "seguidores": 40,
+      "seguidores": 46,
+      "data": "2026-11-22",
+      "tipo": "Carrossel",
+      "gancho": "Preciso de um júnior ou de um especialista? No outsourcing de TI, a resposta começa pela frente, não pelo cargo.",
+      "legenda": "Preciso de um júnior ou de um especialista? No outsourcing de TI, a resposta começa pela frente, não pelo cargo.\n\nFrente é uma área de trabalho com objetivo próprio dentro da sua operação: a integração com o ERP, a sustentação do app, o novo módulo de pagamentos.\n\nTrês perguntas definem a senioridade:\n→ Quão complexo é o trabalho?\n→ Quanta autonomia a pessoa vai precisar ter?\n→ Quanto o seu time consegue acompanhar quem chega?\n\nUma frente bem especificada e acompanhada de perto pode ficar com um júnior ou um pleno. Uma frente ambígua, com decisões técnicas, pede um sênior. IA, cloud, segurança",
+      "likes": 3,
+      "comentarios": 0,
+      "views": null,
+      "interacoes": 3,
+      "mediana": 5,
+      "mult": 0.6,
+      "link": "https://www.instagram.com/p/DgBd7xWTwKm/",
+      "temas": [
+        "Sistema e gestão",
+        "WhatsApp e atendimento",
+        "IA e automação"
+      ],
+      "relevancia": 3
+    },
+    {
+      "fonte": "instagram",
+      "conta": "korvena.tech",
+      "seguidores": 46,
       "data": "2026-10-02",
       "tipo": "Carrossel",
       "gancho": "A tarefa que incomoda mais nem sempre é a que custa mais. Antes de escolher o que automatizar, some três coisas: as horas gastas, o retrabalho e a receita que f",
@@ -1664,8 +1886,8 @@
       "comentarios": 0,
       "views": null,
       "interacoes": 3,
-      "mediana": 6,
-      "mult": 0.5,
+      "mediana": 5,
+      "mult": 0.6,
       "link": "https://www.instagram.com/p/Dd_bzOyFnx5/",
       "temas": [
         "Planilha e organização",
@@ -1676,7 +1898,7 @@
     {
       "fonte": "instagram",
       "conta": "korvena.tech",
-      "seguidores": 40,
+      "seguidores": 46,
       "data": "2026-08-04",
       "tipo": "Carrossel",
       "gancho": "Você já viveu alguma situação dessas?",
@@ -1685,8 +1907,8 @@
       "comentarios": 0,
       "views": null,
       "interacoes": 3,
-      "mediana": 6,
-      "mult": 0.5,
+      "mediana": 5,
+      "mult": 0.6,
       "link": "https://www.instagram.com/p/DbnqpclFmHI/",
       "temas": [
         "Sistema e gestão"
@@ -1696,40 +1918,17 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
-      "data": "2026-08-10",
-      "tipo": "Carrossel",
-      "gancho": "Por que o sistema quebra justo no melhor dia?",
-      "legenda": "Por que o sistema quebra justo no melhor dia?\nUm sistema raramente cai em dia comum. Ele cai no lançamento, na promoção, no fechamento do mês, no dia em que a operação enfim atrai todo mundo ao mesmo tempo.\n\nEm novembro de 2022, a pré-venda de uma turnê da Taylor Swift levou 3,5 bilhões de requisições ao Ticketmaster, quatro vezes o maior pico que aquele sistema já tinha registrado. Catorze milhões de pessoas, robôs incluídos, chegaram a um site preparado para um milhão e meio de fãs verificados. Quinze por cento das interações deram erro,\nmuita gente esperou horas na sala virtual e a venda ge",
-      "likes": 26,
-      "comentarios": 2,
-      "views": null,
-      "interacoes": 28,
-      "mediana": 57.5,
-      "mult": 0.49,
-      "link": "https://www.instagram.com/p/Db3z18yCY5i/",
-      "temas": [
-        "Site e landing page",
-        "Sistema e gestão",
-        "IA e automação",
-        "Oferta e proposta"
-      ],
-      "relevancia": 2
-    },
-    {
-      "fonte": "instagram",
-      "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-08-12",
       "tipo": "Carrossel",
       "gancho": "O que a equipe faz quando o sistema não cobre a exceção?",
       "legenda": "O que a equipe faz quando o sistema não cobre a exceção?\n\nExiste um sinal comum às empresas cujo sistema não acompanha a rotina, e ele não aparece em relatório nenhum: a formação de uma segunda operação.\n\nEla se manifesta na planilha mantida por uma pessoa, no grupo de mensagens em que a exceção é resolvida, no controle paralelo do supervisor e no campo de observação preenchido com um código que apenas a equipe\ncompreende. Não se trata de indisciplina. É a equipe evitando que o trabalho pare enquanto o sistema não prevê aquela situação.\n\nO custo aparece em três frentes. A primeira é o retrabal",
-      "likes": 27,
+      "likes": 25,
       "comentarios": 0,
       "views": null,
-      "interacoes": 27,
+      "interacoes": 25,
       "mediana": 57.5,
-      "mult": 0.47,
+      "mult": 0.43,
       "link": "https://www.instagram.com/p/Db6-CXugBZb/",
       "temas": [
         "Sistema e gestão",
@@ -1741,29 +1940,30 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
-      "data": "2025-12-23",
-      "tipo": "Imagem",
-      "gancho": "Sua empresa não precisa estar sozinha na parte de tecnologia. Muitas operações crescem em vendas e demanda, mas continuam rodando em sistemas limitados, process",
-      "legenda": "Sua empresa não precisa estar sozinha na parte de tecnologia. Muitas operações crescem em vendas e demanda, mas continuam rodando em sistemas limitados, processos manuais e soluções remendadas, o que trava a escala e aumenta o risco de erro.\n\nTer um braço tecnológico ao seu lado significa contar com uma equipe especializada para pensar, construir e manter a base digital do seu negócio: sistemas, páginas, integrações e infraestrutura preparados para acompanhar o crescimento sem perder estabilidade.\n\nNa Leven, atuamos como o braço tecnológico da sua empresa, cuidando da engenharia, da segurança ",
-      "likes": 25,
-      "comentarios": 0,
+      "seguidores": 10414,
+      "data": "2026-08-10",
+      "tipo": "Carrossel",
+      "gancho": "Por que o sistema quebra justo no melhor dia?",
+      "legenda": "Por que o sistema quebra justo no melhor dia?\nUm sistema raramente cai em dia comum. Ele cai no lançamento, na promoção, no fechamento do mês, no dia em que a operação enfim atrai todo mundo ao mesmo tempo.\n\nEm novembro de 2022, a pré-venda de uma turnê da Taylor Swift levou 3,5 bilhões de requisições ao Ticketmaster, quatro vezes o maior pico que aquele sistema já tinha registrado. Catorze milhões de pessoas, robôs incluídos, chegaram a um site preparado para um milhão e meio de fãs verificados. Quinze por cento das interações deram erro,\nmuita gente esperou horas na sala virtual e a venda ge",
+      "likes": 23,
+      "comentarios": 2,
       "views": null,
       "interacoes": 25,
       "mediana": 57.5,
       "mult": 0.43,
-      "link": "https://www.instagram.com/p/DSmFnlcACHl/",
+      "link": "https://www.instagram.com/p/Db3z18yCY5i/",
       "temas": [
         "Site e landing page",
         "Sistema e gestão",
-        "Prova, case e bastidor"
+        "IA e automação",
+        "Oferta e proposta"
       ],
-      "relevancia": 5
+      "relevancia": 2
     },
     {
       "fonte": "instagram",
       "conta": "korvena.tech",
-      "seguidores": 40,
+      "seguidores": 46,
       "data": "2026-08-20",
       "tipo": "Carrossel",
       "gancho": "Contratar a senioridade errada custa caro dos dois lados.",
@@ -1772,8 +1972,8 @@
       "comentarios": 0,
       "views": null,
       "interacoes": 2,
-      "mediana": 6,
-      "mult": 0.33,
+      "mediana": 5,
+      "mult": 0.4,
       "link": "https://www.instagram.com/p/DcRRHZ7lnK7/",
       "temas": [
         "Sistema e gestão",
@@ -1783,30 +1983,8 @@
     },
     {
       "fonte": "instagram",
-      "conta": "korvena.tech",
-      "seguidores": 40,
-      "data": "2026-11-22",
-      "tipo": "Carrossel",
-      "gancho": "Preciso de um júnior ou de um especialista? No outsourcing de TI, a resposta começa pela frente, não pelo cargo.",
-      "legenda": "Preciso de um júnior ou de um especialista? No outsourcing de TI, a resposta começa pela frente, não pelo cargo.\n\nFrente é uma área de trabalho com objetivo próprio dentro da sua operação: a integração com o ERP, a sustentação do app, o novo módulo de pagamentos.\n\nTrês perguntas definem a senioridade:\n→ Quão complexo é o trabalho?\n→ Quanta autonomia a pessoa vai precisar ter?\n→ Quanto o seu time consegue acompanhar quem chega?\n\nUma frente bem especificada e acompanhada de perto pode ficar com um júnior ou um pleno. Uma frente ambígua, com decisões técnicas, pede um sênior. IA, cloud, segurança",
-      "likes": 1,
-      "comentarios": 0,
-      "views": null,
-      "interacoes": 1,
-      "mediana": 6,
-      "mult": 0.17,
-      "link": "https://www.instagram.com/p/DgBd7xWTwKm/",
-      "temas": [
-        "Sistema e gestão",
-        "WhatsApp e atendimento",
-        "IA e automação"
-      ],
-      "relevancia": 3
-    },
-    {
-      "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-10-09",
       "tipo": "Reel",
       "gancho": "Onde ficam os dados da sua empresa? Pouca gente sabe responder de cabeça, e é normal: enquanto tudo funciona, o servidor é invisível.",
@@ -1828,7 +2006,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "data": "2026-10-01",
       "tipo": "Carrossel",
       "gancho": "Nenhuma empresa escolhe o dia em que o sistema para.",
@@ -1845,134 +2023,155 @@
         "Sistema e gestão"
       ],
       "relevancia": 4
+    },
+    {
+      "fonte": "instagram",
+      "conta": "leventech",
+      "seguidores": 10414,
+      "data": "2026-12-01",
+      "tipo": "Carrossel",
+      "gancho": "O sistema deveria seguir o jeito que a sua empresa trabalha. Não o contrário.",
+      "legenda": "O sistema deveria seguir o jeito que a sua empresa trabalha. Não o contrário.\n\nSistema genérico obriga a operação a seguir regras pensadas para outra empresa: etapas cortadas para caber na tela, controles paralelos em planilha, processos iguais aos de todo mundo. A Leven Tecnologia é uma empresa de tecnologia que desenvolve software sob medida para empresas de todos os portes e setores, do zero, a partir do processo que só a sua empresa tem. Há mais de 8 anos, o nosso trabalho é fazer o sistema carregar a vantagem do cliente, em vez de apagá-la. E quando a base é um sistema legado, a moderniza",
+      "likes": 0,
+      "comentarios": 0,
+      "views": null,
+      "interacoes": 0,
+      "mediana": 57.5,
+      "mult": 0.0,
+      "link": "https://www.instagram.com/p/DgbA7NWo-hS/",
+      "temas": [
+        "Sistema e gestão",
+        "Planilha e organização"
+      ],
+      "relevancia": 4
     }
   ],
   "temas_nicho": [
     {
-      "nome": "Prova, case e bastidor",
-      "n": 22,
-      "media": 1.59
+      "nome": "Site e landing page",
+      "n": 8,
+      "media": 1.7
     },
     {
-      "nome": "Site e landing page",
-      "n": 9,
-      "media": 1.58
+      "nome": "Prova, case e bastidor",
+      "n": 21,
+      "media": 1.65
     },
     {
       "nome": "Sistema e gestão",
-      "n": 53,
-      "media": 1.42
+      "n": 55,
+      "media": 1.46
     },
     {
       "nome": "IA e automação",
-      "n": 18,
-      "media": 1.25
+      "n": 20,
+      "media": 1.34
     },
     {
       "nome": "Oferta e proposta",
       "n": 4,
-      "media": 1.23
-    },
-    {
-      "nome": "Planilha e organização",
-      "n": 11,
-      "media": 1.22
+      "media": 1.21
     },
     {
       "nome": "Outros",
       "n": 2,
-      "media": 1.04
+      "media": 1.15
+    },
+    {
+      "nome": "Planilha e organização",
+      "n": 12,
+      "media": 1.12
     },
     {
       "nome": "WhatsApp e atendimento",
-      "n": 4,
-      "media": 0.66
+      "n": 5,
+      "media": 0.91
     }
   ],
   "formatos_nicho": [
     {
       "nome": "Imagem",
-      "n": 28,
-      "media": 1.83
+      "n": 27,
+      "media": 1.87
     },
     {
       "nome": "Carrossel",
-      "n": 25,
-      "media": 1.0
+      "n": 28,
+      "media": 1.11
     },
     {
       "nome": "Reel",
       "n": 4,
-      "media": 0.59
+      "media": 0.63
     }
   ],
   "ganchos": [
     {
       "texto": "Modernizar sem parar a operação: a disciplina mais rara em projeto técnico de longo prazo.",
-      "mult": 5.63,
+      "mult": 5.6,
       "conta": "leventech",
       "fonte": "instagram",
       "link": "https://www.instagram.com/p/DYKjxWpkbt4/"
     },
     {
       "texto": "Garantia de Qualidade: a camada final antes da entrega ao cliente.",
-      "mult": 5.15,
+      "mult": 5.11,
       "conta": "leventech",
       "fonte": "instagram",
       "link": "https://www.instagram.com/p/DYKhuzzEZkv/"
     },
     {
       "texto": "Por trás de bancos e corretoras: doze anos atendendo operações que não podem parar.",
-      "mult": 3.72,
+      "mult": 3.7,
       "conta": "leventech",
       "fonte": "instagram",
       "link": "https://www.instagram.com/p/DYKjpQzkb6a/"
     },
     {
       "texto": "Em 2026, a IA está em quase todo lugar. A experiência continua escassa.",
-      "mult": 3.6,
+      "mult": 3.58,
       "conta": "leventech",
       "fonte": "instagram",
       "link": "https://www.instagram.com/p/DYIzAZ9CW0M/"
     },
     {
       "texto": "Quatrocentos não é número de portfólio. É volume de operação. Ecossistema, no vocabulário",
-      "mult": 3.55,
+      "mult": 3.53,
       "conta": "leventech",
       "fonte": "instagram",
       "link": "https://www.instagram.com/p/DYIzPYCiSIf/"
     },
     {
       "texto": "O Brasil está entre os países que mais sofrem com ciberataques e vazamentos de dados.",
-      "mult": 3.44,
+      "mult": 3.41,
       "conta": "leventech",
       "fonte": "instagram",
       "link": "https://www.instagram.com/p/DSquNq1gIHx/"
     },
     {
       "texto": "A Leven não contrata pra preencher vaga. Contrata pra manter um padrão que levou anos pra construir.",
-      "mult": 2.97,
+      "mult": 2.96,
       "conta": "leventech",
       "fonte": "instagram",
       "link": "https://www.instagram.com/p/DYNHFdXgKwc/"
     },
     {
       "texto": "Antes da proposta, a análise.",
-      "mult": 2.97,
+      "mult": 2.96,
       "conta": "leventech",
       "fonte": "instagram",
       "link": "https://www.instagram.com/p/DYGd5cHAIpp/"
     },
     {
       "texto": "Nem sempre a empresa precisa “começar do zero”. Muitas vezes, o que falta é atualizar a base tecnológica para que o negócio volte a crescer com força, ou saia d",
-      "mult": 2.49,
+      "mult": 2.45,
       "conta": "leventech",
       "fonte": "instagram",
       "link": "https://www.instagram.com/p/DSoqoS4gPCW/"
     },
     {
       "texto": "Sistemas caem onde a arquitetura não previu.",
-      "mult": 2.3,
+      "mult": 2.28,
       "conta": "leventech",
       "fonte": "instagram",
       "link": "https://www.instagram.com/p/DYI0OOuiXdP/"
@@ -1985,6 +2184,27 @@
       "link": "https://www.instagram.com/p/DYGhoWtgL8D/"
     },
     {
+      "texto": "\"Meu time só apaga incêndio.\"",
+      "mult": 1.8,
+      "conta": "korvena.tech",
+      "fonte": "instagram",
+      "link": "https://www.instagram.com/p/DfXFs3fD7Qs/"
+    },
+    {
+      "texto": "Você precisa de uma entrega com prazo, e ninguém no time pode assumir.",
+      "mult": 1.8,
+      "conta": "korvena.tech",
+      "fonte": "instagram",
+      "link": "https://www.instagram.com/p/DfR8INiCKn5/"
+    },
+    {
+      "texto": "Nem toda vulnerabilidade nasce de código mal escrito. Parte delas nasce de decisões que ninguém tomou: quais dados guardar, quem pode acessá-los, o que fazer qu",
+      "mult": 1.8,
+      "conta": "korvena.tech",
+      "fonte": "instagram",
+      "link": "https://www.instagram.com/p/De1ggtaDApe/"
+    },
+    {
       "texto": "A maioria das empresas de tecnologia escolhe projetos confortáveis. A Leven escolheu ajudar todos.",
       "mult": 1.76,
       "conta": "leventech",
@@ -1992,76 +2212,55 @@
       "link": "https://www.instagram.com/p/DYNG8SgAGy3/"
     },
     {
-      "texto": "\"Meu time só apaga incêndio.\"",
-      "mult": 1.5,
-      "conta": "korvena.tech",
-      "fonte": "instagram",
-      "link": "https://www.instagram.com/p/DfXFs3fD7Qs/"
-    },
-    {
-      "texto": "Você precisa de uma entrega com prazo, e ninguém no time pode assumir.",
-      "mult": 1.5,
-      "conta": "korvena.tech",
-      "fonte": "instagram",
-      "link": "https://www.instagram.com/p/DfR8INiCKn5/"
-    },
-    {
-      "texto": "Nem toda vulnerabilidade nasce de código mal escrito. Parte delas nasce de decisões que ninguém tomou: quais dados guardar, quem pode acessá-los, o que fazer qu",
-      "mult": 1.5,
-      "conta": "korvena.tech",
-      "fonte": "instagram",
-      "link": "https://www.instagram.com/p/De1ggtaDApe/"
-    },
-    {
-      "texto": "Tem empresa em Lages e ainda não tem site? 👀",
-      "mult": 1.67,
-      "conta": "projectatech",
-      "fonte": "seu",
-      "link": "https://www.instagram.com/p/Df4YAURlSTk/"
-    },
-    {
-      "texto": "Tudo o que sua empresa precisa em um único sistema.",
-      "mult": 1.67,
-      "conta": "projectatech",
-      "fonte": "seu",
-      "link": "https://www.instagram.com/reel/DSNoorbDsTa/"
-    },
-    {
       "texto": "Seu escritório ainda controla obra em planilha?",
-      "mult": 1.33,
+      "mult": 3.33,
       "conta": "projectatech",
       "fonte": "seu",
       "link": "https://www.instagram.com/reel/Df7XlzGjaXn/"
     },
     {
-      "texto": "Seu cliente procura você no Google. O que ele encontra? 👀",
-      "mult": 1.33,
+      "texto": "Tem empresa em Lages e ainda não tem site? 👀",
+      "mult": 2.33,
       "conta": "projectatech",
       "fonte": "seu",
-      "link": "https://www.instagram.com/reel/Df2vHm-tlOi/"
+      "link": "https://www.instagram.com/p/Df4YAURlSTk/"
     },
     {
-      "texto": "Produtividade começa com organização.",
-      "mult": 1.33,
+      "texto": "Sexta à noite, casa cheia, e o pedido do bloquinho sumiu?",
+      "mult": 2.0,
       "conta": "projectatech",
       "fonte": "seu",
-      "link": "https://www.instagram.com/p/DSKus0HDolV/"
+      "link": "https://www.instagram.com/reel/DgNekEwsgV_/"
+    },
+    {
+      "texto": "Antes ou depois? 👀",
+      "mult": 1.67,
+      "conta": "projectatech",
+      "fonte": "seu",
+      "link": "https://www.instagram.com/p/DgKueHUHOLX/"
+    },
+    {
+      "texto": "Um sistema pronto, ajustado ao seu ramo. ⚙️",
+      "mult": 1.67,
+      "conta": "projectatech",
+      "fonte": "seu",
+      "link": "https://www.instagram.com/p/DgGKC-olhy_/"
     }
   ],
   "contas": [
     {
       "conta": "leventech",
-      "seguidores": 10471,
+      "seguidores": 10414,
       "posts": 40,
       "relevantes": 37,
       "mediana": 57.5
     },
     {
       "conta": "korvena.tech",
-      "seguidores": 40,
-      "posts": 25,
-      "relevantes": 20,
-      "mediana": 6
+      "seguidores": 46,
+      "posts": 27,
+      "relevantes": 22,
+      "mediana": 5
     }
   ]
 }

@@ -3,7 +3,7 @@
 ```
 Quando alguém pesquisa "criação de site em Lages", é isso que a gente quer que ela encontre.
 
-Esse é o site novo da Projecta. Fizemos do mesmo jeito que fazemos para os clientes: abre rápido no celular, mostra serviços e prazos logo na primeira tela, tem um case real (a Eixo Sul, aqui de Lages) e um botão que leva direto para o WhatsApp.
+Esse é o site novo da Projecta. Fizemos do mesmo jeito que fazemos para os clientes: abre rápido no celular, mostra serviços e prazos logo na primeira tela, tem um case real (a EixoSul, aqui de Lages) e um botão que leva direto para o WhatsApp.
 
 Tem empresa na Serra Catarinense e ainda não tem site? Ou tem um que ninguém acha no Google? A gente olha com você o que está faltando, sem compromisso.
 
@@ -20,8 +20,8 @@ Peça sua análise gratuita: link na bio.
 | 0:02 | Esse é o site que ele abre. | site real abrindo (home) |
 | 0:04 | Abre em menos de 2 segundos. | barra de carregamento, topo da home |
 | 0:06 | Serviços e prazos já na primeira tela. | rola até os serviços |
-| 0:09 | Case real: Eixo Sul, aqui de Lages. | seção do case (tela do sistema ilustrativa) |
-| 0:12 | Sistema pronto, rodando na Eixo Sul. | seção Projecta Gestão |
+| 0:09 | Case real: EixoSul, aqui de Lages. | seção do case (tela do sistema ilustrativa) |
+| 0:12 | Sistema pronto, rodando na EixoSul. | seção Projecta Gestão |
 | 0:14 | Orçamento? 1 toque e cai no WhatsApp. | toque no botão, conversa abre |
 | 0:17 | Proposta em 24h, feita pro seu negócio. | CTA laranja do site |
 | 0:20 | Análise gratuita no link da bio. | cartela final escura, @projectatech |

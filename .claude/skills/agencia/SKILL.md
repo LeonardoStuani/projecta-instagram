@@ -79,6 +79,24 @@ Modelo pronto, feito para o @projectatech em 20/11/2026: `PLANO/documentos/plano
 4. **Plano de 12 semanas** (base → séries e testes → escala) com metas estimadas, marcadas como estimativa, e a lista
    do que parar de fazer. Impulsionar só o melhor reel orgânico, se o cliente quiser.
 
+## Rotina de crescimento (todo cliente ativo; `"teste": true` no cliente.json = página de teste, fica de fora)
+Método do Instagram Agent Skill (as 13 skills ig-* desta pasta, adaptadas ao pt-BR) + plano de 12 semanas.
+O painel cobra isto na aba Hoje de cada conta (função `ritmo`). "/agencia <slug> rotina da semana" = fazer, nesta ordem:
+1. `python scripts/ig.py --cliente <slug> desempenho` → alcance × mediana, envios por alcance (meta ≥ 1%), retenção.
+2. `RADAR_CLIENTE=<slug> python scripts/radar.py` → ganchos do ramo (contas em `clientes/<slug>/radar/contas.json`).
+3. **/ig-audit** da semana anterior (o que superou a mediana e por quê) → 3 linhas para o Leo.
+4. **/ig-plan** da semana seguinte, com a voz do cliente: **4 a 5 posts, pelo menos 3 reels**, nunca dois do mesmo
+   tipo seguidos (Prova, Ensino, Opinião, Bastidor; Oferta a cada 15 dias), cada um com gancho de fórmula numerada
+   (/ig-reel dá nota ao gancho: corte os fracos). Produza, rode o preparar como pendente e avise o Leo para enviar.
+5. **Stories de 3 a 5 quadros nos dias úteis**: "/agencia <slug> stories da semana" quando o painel avisar que acabam.
+Todo mês (1ª segunda): **/ig-viral** no ramo e **/ig-profile** (nota de 0 a 100, nome com palavra de busca, bio, fixados).
+Regras de busca em toda legenda (a checagem do painel avisa): palavra de `palavras_busca` **nos primeiros 125 caracteres**,
+até 5 hashtags com as fixas, um CTA, pergunta para comentar, capa do reel definida (`capa_s`).
+Publicação automática: o publicador manda `alt_text` (texto dos slides) nas imagens e `location_id` se houver
+`"location_id"` no cliente.json (ID de uma Página do Facebook com endereço; sem isso, a localização é posta pelo app).
+Engajamento (20 min, antes de postar, sempre pelo app e pelo Leo/cliente): /ig-comment em 5 contas do ramo e /ig-reply
+nos comentários da 1ª hora. Nada de comentário, DM ou follow automático.
+
 ## Pedidos do portal
 `clientes/<slug>/pedidos.json`: cada pedido tem tipo, texto, data_desejada, arquivos e conversa.
 "Produzir os pedidos novos" = para cada pedido com status `novo`: ler o texto, olhar as fotos em

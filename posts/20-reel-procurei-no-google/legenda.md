@@ -17,7 +17,7 @@ Você aparece quando alguém pesquisa o seu serviço em Lages?
 
 ## Como foi feito
 - **Busca, resultados, perfil e site do concorrente:** são ilustrações genéricas. Não têm a marca de nenhum buscador e não aparece nome de empresa real (ficam desfocados). O rodapé do vídeo avisa: "Cena ilustrativa · nomes ocultos · sites do final são reais".
-- **Sites do final:** capturas reais do projecta.tech e da Eixo Sul (cliente).
+- **Sites do final:** capturas reais do projecta.tech e da EixoSul (cliente).
 - **Voz:** Antonio (pt-BR-AntonioNeural, via edge-tts), a voz padrão.
 - **Música e efeitos:** batida original sintetizada (trilha.py), sem direitos de terceiros.
 

@@ -135,9 +135,16 @@ def checar(texto, entrada=None):
     for p in R.get("promessas") or []:
         if tem(p):
             avisos.append(f'Parece promessa de resultado: "{p}".')
+    # "desatualizados": {"texto antigo": "o que vale hoje"} (ex.: números que mudaram no site do cliente)
+    for antigo, atual in (R.get("desatualizados") or {}).items():
+        if antigo.lower() in low:
+            avisos.append(f'Informação desatualizada: "{antigo}". Hoje vale: {atual}.')
     busca = R.get("palavras_busca") or []
     if busca and not any(b.lower() in low for b in busca):
         avisos.append(f"Sem palavra-chave de busca ({R.get('dica_busca') or ', '.join(busca[:3]) + '…'}).")
+    elif busca and t.strip() and not any(b.lower() in low[:125] for b in busca):
+        # A busca do Instagram pesa o começo da legenda, e é só ele que aparece antes do "mais" (/ig-caption).
+        avisos.append("Palavra-chave de busca fora dos primeiros 125 caracteres (o que aparece antes do \"mais\"). Traga para a 1ª linha.")
     if t.strip() and "?" not in (low.split(cta)[0] if cta else low):
         avisos.append("Sem pergunta para o leitor. Feche com uma pergunta que puxe comentário (checklist do benchmark).")
     if low.count("link na bio") > 1:

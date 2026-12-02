@@ -179,10 +179,19 @@
     ],
     "legenda": "media/10-reel-site-novo/legenda.txt",
     "data": "2026-12-02",
-    "hora": "18:00",
+    "hora": "12:00",
     "status": "aprovado",
     "pilar": "bastidores",
-    "observacao": "Confirme que projectatech.com.br está no ar antes de aprovar (o vídeo mostra o domínio). Vídeo sem áudio: para mais alcance, publique pelo app com um áudio em alta."
+    "observacao": "Confirme que projectatech.com.br está no ar antes de aprovar (o vídeo mostra o domínio). Vídeo sem áudio: para mais alcance, publique pelo app com um áudio em alta.",
+    "historico": [
+      {
+        "quando": "2026-12-01 22:22",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Post alterado depois de enviado: voltou para pendente."
+      }
+    ],
+    "capa_s": 1.5
   },
   {
     "id": "21-reel-link-da-bio",
@@ -192,10 +201,11 @@
     ],
     "legenda": "media/21-reel-link-da-bio/legenda.txt",
     "data": "2026-12-03",
-    "hora": "18:00",
-    "status": "pendente",
-    "pilar": "novidade",
-    "voz": "pt-BR-AntonioNeural"
+    "hora": "17:00",
+    "status": "aprovado",
+    "pilar": "",
+    "voz": "pt-BR-AntonioNeural",
+    "capa_s": 3
   },
   {
     "id": "14-reel-3-sinais",
@@ -208,7 +218,8 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "dica",
-    "observacao": "Reel animado (sem gravar). Vídeo sem áudio: se puder, publique pelo app com um áudio em alta. Mesmo tema do carrossel 13, uma semana antes."
+    "observacao": "Reel animado (sem gravar). Vídeo sem áudio: se puder, publique pelo app com um áudio em alta. Mesmo tema do carrossel 13, uma semana antes.",
+    "capa_s": 2
   },
   {
     "id": "18-mesa-posta-bloquinho",
@@ -239,7 +250,8 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "oferta",
-    "voz": "pt-BR-AntonioNeural"
+    "voz": "pt-BR-AntonioNeural",
+    "capa_s": 1.5
   },
   {
     "id": "12-case-organizacao",
@@ -278,22 +290,18 @@
     "pilar": "Mesa Posta"
   },
   {
-    "id": "11-planilha-de-uma-pessoa",
-    "tipo": "carrossel",
+    "id": "15-reel-planilha",
+    "tipo": "reel",
     "arquivos": [
-      "11-planilha-de-uma-pessoa/slide-01.jpg",
-      "11-planilha-de-uma-pessoa/slide-02.jpg",
-      "11-planilha-de-uma-pessoa/slide-03.jpg",
-      "11-planilha-de-uma-pessoa/slide-04.jpg",
-      "11-planilha-de-uma-pessoa/slide-05.jpg",
-      "11-planilha-de-uma-pessoa/slide-06.jpg",
-      "11-planilha-de-uma-pessoa/slide-07.jpg"
+      "15-reel-planilha/reel-planilha.mp4"
     ],
-    "legenda": "media/11-planilha-de-uma-pessoa/legenda.txt",
+    "legenda": "media/15-reel-planilha/legenda.txt",
     "data": "2026-12-11",
     "hora": "18:00",
     "status": "pendente",
-    "pilar": "dica"
+    "pilar": "dica",
+    "observacao": "Reel animado (sem gravar). Vídeo sem áudio: se puder, publique pelo app com um áudio em alta. Mesmo tema do carrossel 11, uma semana depois.",
+    "capa_s": 1.5
   },
   {
     "id": "13-sinais-do-site",
@@ -314,17 +322,22 @@
     "pilar": "dica"
   },
   {
-    "id": "15-reel-planilha",
-    "tipo": "reel",
+    "id": "11-planilha-de-uma-pessoa",
+    "tipo": "carrossel",
     "arquivos": [
-      "15-reel-planilha/reel-planilha.mp4"
+      "11-planilha-de-uma-pessoa/slide-01.jpg",
+      "11-planilha-de-uma-pessoa/slide-02.jpg",
+      "11-planilha-de-uma-pessoa/slide-03.jpg",
+      "11-planilha-de-uma-pessoa/slide-04.jpg",
+      "11-planilha-de-uma-pessoa/slide-05.jpg",
+      "11-planilha-de-uma-pessoa/slide-06.jpg",
+      "11-planilha-de-uma-pessoa/slide-07.jpg"
     ],
-    "legenda": "media/15-reel-planilha/legenda.txt",
+    "legenda": "media/11-planilha-de-uma-pessoa/legenda.txt",
     "data": "2026-12-16",
     "hora": "18:00",
     "status": "pendente",
-    "pilar": "dica",
-    "observacao": "Reel animado (sem gravar). Vídeo sem áudio: se puder, publique pelo app com um áudio em alta. Mesmo tema do carrossel 11, uma semana depois."
+    "pilar": "dica"
   },
   {
     "id": "03-case-eixo-sul",
@@ -343,6 +356,6 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "prova",
-    "autorizacao": "Eixo Sul autorizou o uso como case (17/11/2026)"
+    "autorizacao": "EixoSul autorizou o uso como case (17/11/2026)"
   }
 ]
