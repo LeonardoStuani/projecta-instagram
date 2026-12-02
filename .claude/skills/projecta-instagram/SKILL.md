@@ -39,6 +39,10 @@ legendas, plano, humanizador) criam o conteúdo; este fluxo publica.
    Telas fictícias marcadas "Ilustrativo".
    **Padrão desde 19/11/2026: Reel narrado** (modelo: `posts/16-reel-gestao`). Voz padrão: **Antonio**
    (`pt-BR-AntonioNeural`, Microsoft, via edge-tts), aprovada pelo Leo. Não use Kokoro/`hyperframes tts`: o sotaque não é brasileiro.
+   **Desde 02/12/2026 o `voz.py` gera o Antonio 2.0** (frase por frase com ritmo/tom variando, pausas naturais e tratamento
+   de áudio), aprovado pelo Leo. `"voz_estilo": "classico"` no roteiro volta ao Antonio antigo. Escreva as falas como se fala
+   ("pra", "tá", frases curtas, vírgula onde se respira). Se o Python da máquina não rodar, use
+   `uv run --no-project -p 3.12 --with edge-tts --with soundfile --with numpy --with imageio-ffmpeg python scripts/video/voz.py posts/<pasta>`.
    a) Escreva `fonte/roteiro.json` (`voz`, `bpm`, `drop`, `fim`, `corte_batida`, `falas` com `t` e `texto`, `sfx`);
    b) `python scripts/video/voz.py posts/<pasta>` gera `fonte/voz/lN.wav` e acelera a fala que não couber (se avisar "NÃO CABE", afaste os `t`);
    c) `python scripts/video/trilha.py posts/<pasta>` mixa voz + batida original + efeitos e gera `fonte/legendas.js` (palavra a palavra);
