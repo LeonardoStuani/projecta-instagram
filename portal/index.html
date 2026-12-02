@@ -55,6 +55,7 @@ main{padding-top:18px}
 .ph-media{position:relative;background:var(--stone);aspect-ratio:4/5}
 .ph-media img,.ph-media video{width:100%;height:100%;object-fit:cover;display:block}
 .ph-media.reel{aspect-ratio:9/16;max-height:70vh}
+.ph-media.livre{aspect-ratio:auto}.ph-media.livre img{height:auto}
 .ph-n{position:absolute;top:10px;right:10px;background:#000a;color:#fff;font-size:12px;border-radius:99px;padding:2px 9px}
 .ph-nav{all:unset;position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;background:#fffe;display:grid;place-items:center;font-size:22px;cursor:pointer;box-shadow:0 2px 8px #0002}
 .ph-nav.l{left:8px}.ph-nav.r{right:8px}
@@ -76,6 +77,18 @@ label{display:block;font-size:14px;font-weight:600;margin:14px 0 6px}
 .tab .ic{font-size:20px;line-height:1}
 .tab[aria-current=page]{color:var(--ink);background:var(--paper)}
 .tab .n{position:absolute;top:2px;right:calc(50% - 22px);background:var(--accent);color:var(--ink);font-size:11px;border-radius:99px;padding:0 6px;min-width:18px}
+@media (max-width:759px){
+  /* celular: cabeçalho enxuto para o conteúdo aparecer logo na primeira tela */
+  header{padding:14px 0 16px;border-radius:0 0 20px 20px}
+  .marca{font-size:13px}
+  header h1{font-size:25px;margin-top:8px;line-height:1.1}
+  header p{font-size:14px;line-height:1.4}
+  .resumo{margin-top:10px;gap:6px}
+  .resumo span{font-size:12px;padding:4px 10px}
+  main{padding-top:14px}
+  .card{padding:16px 14px}
+  .acoes .btn{padding:12px 10px}
+}
 @media (min-width:760px){
   body{padding-bottom:40px}
   .tabs{position:static;max-width:640px;margin:-22px auto 0;border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:0 6px 20px #0001}
@@ -161,7 +174,7 @@ async function load() {
   document.title = `${c.nome} · Portal do Instagram`;
   const h = new Date().getHours();
   $("#ola").innerHTML = `${h < 12 ? "Bom dia" : h < 18 ? "Boa tarde" : "Boa noite"}, <em>${esc(c.nome)}</em>`;
-  $("#sub").textContent = `@${c.arroba || "?"} · aqui você aprova os posts antes de irem ao ar e manda fotos e ideias para a agência.`;
+  $("#sub").textContent = `@${c.arroba || "?"} · aprove os posts e mande fotos e ideias para a agência.`;
   const ag = S.posts.filter(p => ["aprovado", "aprovado_cliente"].includes(p.status)).length;
   $("#resumo").innerHTML = `<span><b>${ap}</b> para aprovar</span><span><b>${ag}</b> agendado${ag === 1 ? "" : "s"}</span><span>${S.conexao.conectado ? "Instagram conectado ✓" : "Instagram não conectado"}</span>`;
   const na = $("#n-ap"); na.hidden = !ap; na.textContent = ap;
@@ -185,7 +198,7 @@ function conectarCard() {
 function phone(p, i, aberta) {
   const m = p.midia, cur = m[i] || "", v = /\.mp4$/i.test(cur);
   return `<div class="ph"><div class="ph-top"><span class="av">${esc((S.cliente.nome || "?").charAt(0).toUpperCase())}</span>${esc(S.cliente.arroba || "")}<span class="muted" style="font-weight:400;margin-left:auto;font-size:13px">${esc(S.cliente.cidade || "")}</span></div>
-    <div class="ph-media ${v || p.tipo === "story" ? "reel" : ""}">${v ? `<video src="${arq(cur)}" controls playsinline preload="metadata"></video>` : `<img src="${arq(cur)}" alt="Imagem ${i+1} de ${m.length}">`}
+    <div class="ph-media ${v || p.tipo === "story" ? "reel" : p.tipo === "imagem" ? "livre" : ""}">${v ? `<video src="${arq(cur)}" controls playsinline preload="metadata"></video>` : `<img src="${arq(cur)}" alt="Imagem ${i+1} de ${m.length}">`}
     ${m.length > 1 ? `<span class="ph-n">${i+1}/${m.length}</span>${i > 0 ? `<button class="ph-nav l" data-go="${i-1}" aria-label="Imagem anterior">‹</button>` : ""}${i < m.length-1 ? `<button class="ph-nav r" data-go="${i+1}" aria-label="Próxima imagem">›</button>` : ""}` : ""}</div>
     ${m.length > 1 ? `<div class="dots">${m.map((_, k) => `<i class="${k === i ? "on" : ""}"></i>`).join("")}</div>` : `<div style="height:8px"></div>`}
     ${p.tipo === "story" ? `<p class="muted" style="margin:0 12px 12px;font-size:13px">Story: some depois de 24 horas, sem legenda.</p>` : `<div class="ph-cap ${aberta ? "" : "fechada"}"><b>${esc(S.cliente.arroba || "")}</b> ${esc(p.texto)}</div>${aberta ? "" : `<button class="mais">ver legenda inteira</button>`}`}</div>`;

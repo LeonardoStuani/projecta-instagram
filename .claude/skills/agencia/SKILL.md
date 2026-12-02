@@ -93,6 +93,9 @@ Modelo pronto, feito para o @projectatech em 20/11/2026: `PLANO/documentos/plano
 - `reel` → 1 Reel de montagem com os vídeos/fotos dele + legenda.md. Narração só se o texto pedir.
 - `sugestao` / `outro` → não produza nada ainda: resuma o pedido e proponha 1 formato ao Leo, esperando o OK.
 "Usar a foto como está" (ou similar no texto) = foto original sem arte por cima, só a legenda (no story, a foto pura).
+Foto do cliente direto no feed: escreva só `posts/<nn>-<nome>/legenda.md` e rode o preparar com
+`--foto clientes/<slug>/pedidos/<id>/<arquivo>` (várias separadas por vírgula = carrossel; `--story-foto` para Story).
+O preparar cria a pasta, gira pela orientação da câmera, ajusta para 4:5–1,91:1 e reduz para 1440 px. Não converta com python -c.
 Data do calendário = `data_desejada` do pedido.
 
 **Story de pedido entra no calendário (e no portal):** pasta `posts/<nn>-story-<nome>/` com `story-01.png`

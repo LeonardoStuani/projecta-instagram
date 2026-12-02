@@ -287,26 +287,69 @@ def story_1080(im):
     return fundo
 
 
+FOTO_EXT = (".png", ".jpg", ".jpeg", ".webp")
+
+
+def _foto_rgb(caminho):
+    """Abre a foto já girada pela orientação da câmera (EXIF), em RGB."""
+    from PIL import Image, ImageOps
+    return ImageOps.exif_transpose(Image.open(caminho)).convert("RGB")
+
+
+def feed_foto(im, larg_max=1440):
+    """Foto no feed: corta só o necessário para caber entre 4:5 (retrato) e 1,91:1 (paisagem), o que a API
+    do Instagram aceita, e reduz para no máx. 1440 px de largura (foto de drone chega com 5000+ px)."""
+    from PIL import Image
+    w, h = im.size
+    r = w / h
+    if r < 0.8:      # alta demais: corta em cima e embaixo
+        nh = round(w / 0.8); t = (h - nh) // 2; im = im.crop((0, t, w, t + nh))
+    elif r > 1.91:   # larga demais: corta dos lados
+        nw = round(h * 1.91); l = (w - nw) // 2; im = im.crop((l, 0, l + nw, h))
+    if im.width > larg_max:
+        im = im.resize((larg_max, round(im.height * larg_max / im.width)), Image.LANCZOS)
+    return im
+
+
 def cmd_preparar(a):
     from PIL import Image  # pip install pillow
     pasta = a[0].rstrip("/")
     opts = dict(zip(a[1::2], a[2::2]))
     src = os.path.join(_root(), pasta) if not os.path.isabs(pasta) else pasta
-    if not os.path.isdir(src) and os.path.isdir(os.path.join(ROOT, pasta)):  # aceita clientes/<slug>/posts/<pasta>
+    if not os.path.isabs(pasta) and pasta.replace("\\", "/").startswith("clientes/") or \
+            not os.path.isdir(src) and os.path.isdir(os.path.join(ROOT, pasta)):  # aceita clientes/<slug>/posts/<pasta>
         src = os.path.join(ROOT, pasta)
     pid = os.path.basename(src)
+    # --foto / --story-foto: fotos do cliente (ex.: clientes/<slug>/pedidos/<id>/DJI_0003.JPG, várias separadas
+    # por vírgula) copiadas para a pasta do post como foto-01.jpg... / story-01.jpg... (a pasta é criada aqui,
+    # para a produção automática não precisar de mkdir/cp).
+    for chave, prefixo in (("--foto", "foto"), ("--story-foto", "story")):
+        if opts.get(chave):
+            os.makedirs(src, exist_ok=True)
+            for n, f in enumerate(x.strip() for x in opts[chave].split(",") if x.strip()):
+                orig = f if os.path.isabs(f) else os.path.join(ROOT, f)
+                if not os.path.exists(orig):
+                    sys.exit(f"Foto não encontrada: {f}")
+                _foto_rgb(orig).save(os.path.join(src, f"{prefixo}-{n + 1:02d}.jpg"), quality=95)
     out = os.path.join(_media(), pid)
     os.makedirs(out, exist_ok=True)
     pngs = sorted(f for f in os.listdir(src) if f.startswith("slide-") and f.endswith(".png"))
+    fotos = sorted(f for f in os.listdir(src) if f.startswith("foto-") and f.lower().endswith(FOTO_EXT))
     mp4 = sorted(f for f in os.listdir(src) if f.endswith(".mp4"))
-    stories = sorted(f for f in os.listdir(src) if f.startswith("story-") and f.lower().endswith((".png", ".jpg", ".jpeg", ".webp")))
+    stories = sorted(f for f in os.listdir(src) if f.startswith("story-") and f.lower().endswith(FOTO_EXT))
     arquivos = []
     if stories:  # Story: cada quadro vira 1080x1920 (foto inteira sobre fundo desfocado), sem legenda
         for f in stories:
             jpg = os.path.splitext(f)[0] + ".jpg"
-            story_1080(Image.open(os.path.join(src, f))).save(os.path.join(out, jpg), quality=95)
+            story_1080(_foto_rgb(os.path.join(src, f))).save(os.path.join(out, jpg), quality=95)
             arquivos.append(f"{pid}/{jpg}")
         tipo = "story"
+    elif fotos and not pngs:  # foto do cliente no feed, sem arte por cima
+        for f in fotos:
+            jpg = os.path.splitext(f)[0] + ".jpg"
+            feed_foto(_foto_rgb(os.path.join(src, f))).save(os.path.join(out, jpg), quality=92)
+            arquivos.append(f"{pid}/{jpg}")
+        tipo = "carrossel" if len(arquivos) > 1 else "imagem"
     elif mp4:
         import shutil
         shutil.copy(os.path.join(src, mp4[0]), os.path.join(out, mp4[0]))

@@ -816,9 +816,15 @@ não pergunte nada, decida pelas regras da skill agencia (.claude/skills/agencia
   identidade em {pasta}/marca/story.html (renderizador de Stories) ou, se o pedido for usar a foto como está, a
   própria foto do cliente copiada como story-01.<ext>. O preparar ajusta para 1080x1920. Story não tem legenda.
   Hora padrão do Story: 12:00. Post/Reel: legenda.md (passando pela ig-human), hora 18:00.
+- Post com a FOTO DO CLIENTE (sem arte por cima): escreva só {pasta}/posts/<nn>-<nome>/legenda.md (o Write cria
+  a pasta) e rode o preparar com --foto apontando para a foto do pedido; ele copia, gira, ajusta a proporção do
+  feed e reduz o tamanho sozinho. Várias fotos = carrossel: separe por vírgula, sem espaço.
+  Ex.: {py} scripts/ig.py --cliente {slug} preparar {pasta}/posts/<nn>-<nome> --foto {pasta}/pedidos/{p['id']}/<arquivo> --data AAAA-MM-DD --hora 18:00
+  Story com a foto como está: o mesmo, com --story-foto no lugar de --foto. Não converta imagem com python -c.
 - Comandos: sempre a partir da raiz do repositório, um por vez, sem cd, sem && e sem pipes. Python é
   {py} (ex.: {py} scripts/ig.py --cliente {slug} preparar {pasta}/posts/<pasta> --data AAAA-MM-DD --hora HH:MM).
-  Node: node scripts/... . Copiar arquivo do cliente: cp {pasta}/pedidos/... {pasta}/posts/... .
+  Node: node scripts/... . Pasta nova: o Write cria sozinho (ou mkdir -p {pasta}/posts/<pasta>).
+  Copiar arquivo do cliente: cp {pasta}/pedidos/... {pasta}/posts/... .
 - Termine rodando o preparar (a peça entra no calendário como pendente). NÃO escreva em pedidos.json, não mude o
   status no calendario.json, não envie ao cliente, não agende, não publique: o painel faz isso quando você acabar.
 - Por último, escreva {pasta}/pedidos/{p['id']}/resultado.json assim:
@@ -963,6 +969,7 @@ def pedido_produzir(b):
         "Read", "Glob", "Grep", "Skill", "TodoWrite",
         f"Write({pasta}/**)", f"Edit({pasta}/**)",
         f"Bash({py} scripts/*)", "Bash(node scripts/*)", f"Bash(cp {pasta}/*)", "Bash(ls *)",
+        f"Bash(mkdir -p {pasta}/*)", f"Bash(mkdir {pasta}/*)", f"PowerShell(New-Item -ItemType Directory {pasta}/*)",
         f"PowerShell({py} scripts/*)", "PowerShell(node scripts/*)", f"PowerShell(Copy-Item {pasta}/*)",
     ]
     negar = ["Read(segredos/**)", "Read(.env)", "WebFetch", "WebSearch", "Agent"]
