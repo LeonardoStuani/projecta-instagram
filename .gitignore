@@ -13,3 +13,6 @@ posts/*/*/fonte/prev/
 # Agência: dados e credenciais de clientes NUNCA vão para o GitHub público
 clientes/
 segredos/
+
+# posts tirados do calendário pelo botão Remover (painel)
+removidos/

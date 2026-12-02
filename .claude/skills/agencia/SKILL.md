@@ -112,6 +112,10 @@ e manda notificação do Windows ao Leo. Se a checagem falhar, fica "revisar" e 
 Rodando assim, sozinho: não pergunte nada, não escreva em pedidos.json, não mude status, termine no `preparar`.
 Log em `pedidos/<id>/producao.log`. Agendar e publicar continuam sendo clique do Leo.
 
+**Remover do calendário** (botão no post, qualquer status menos publicado): tira a entrada do calendario.json e move
+`posts/<id>` e `media/<id>` para `removidos/<id>-<data>/` (com `entrada-calendario.json`). Nada é apagado; some do
+portal no próximo sincronizar. Para voltar, mova as pastas de volta e rode o preparar.
+
 ## Radar do ramo
 No painel (conta do cliente → Radar), o Leo cadastra contas de referência e palavras do ramo.
 O radar consulta as contas com a conexão da agência. Ganchos: adapte a estrutura, nunca copie.

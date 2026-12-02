@@ -390,6 +390,26 @@ def voltar_pendente(b):
     return {"ok": True}
 
 
+def remover_post(b):
+    """Tira o post do calendário (e do portal, no próximo sincronizar). Nada é apagado:
+    posts/<id> e media/<id> vão para removidos/<id>-<data>/, e dá para voltar com o Preparar."""
+    import shutil
+    cal = ig.cal_load()
+    e = ig.find(cal, b["id"])
+    if e.get("status") == "publicado":
+        raise SystemExit("Post já publicado: apague pelo Instagram, não pelo calendário.")
+    destino = os.path.join(ig._root(), "removidos", f"{e['id']}-{datetime.now(ig.TZ).strftime('%Y%m%d-%H%M%S')}")
+    os.makedirs(destino, exist_ok=True)
+    for sub in ("posts", "media"):
+        src = os.path.join(ig._root(), sub, e["id"])
+        if os.path.isdir(src):
+            shutil.move(src, os.path.join(destino, sub))
+    historico(e, "agência", "removeu", (b.get("motivo") or "").strip() or "Removido do calendário.")
+    json.dump(e, open(os.path.join(destino, "entrada-calendario.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    ig.cal_save([x for x in cal if x is not e])
+    return {"ok": True, "pasta": os.path.relpath(destino, ig._root())}
+
+
 def publicar(b):
     if b.get("confirmacao") != "PUBLICAR":
         raise SystemExit('Digite PUBLICAR para confirmar.')
@@ -1259,7 +1279,7 @@ PORTAL_UI = os.path.join(ROOT, "portal", "index.html")
 
 
 POST_ROUTES = {
-    "/api/post/salvar": salvar_post, "/api/post/aprovar": aprovar, "/api/post/pendente": voltar_pendente,
+    "/api/post/salvar": salvar_post, "/api/post/aprovar": aprovar, "/api/post/pendente": voltar_pendente, "/api/post/remover": remover_post,
     "/api/post/publicar": publicar, "/api/post/preparar": preparar, "/api/checar": checar_texto,
     "/api/conexao/token": salvar_token, "/api/conexao/testar": testar, "/api/conexao/renovar": renovar,
     "/api/github/conectar": conectar_github, "/api/github/enviar": enviar_github,

@@ -821,6 +821,8 @@ function openPost(id) {
       <span class="muted" style="font-size:13px">Aprovar só marca o post. Ele sai no horário depois de enviado ao GitHub.</span></div>
     <div class="danger"><div style="flex:1;min-width:200px"><b>Publicar agora</b><p class="muted" style="margin:2px 0 0;font-size:13px">Vai direto para o @projectatech. As imagens precisam já estar no GitHub.</p></div>
       <label class="sr" for="f-cf">Digite PUBLICAR</label><input type="text" id="f-cf" placeholder="digite PUBLICAR" autocomplete="off"><button class="btn sm" id="f-pub" disabled>Publicar</button></div>`}
+    ${pub ? "" : `<div class="actions" style="border-top:1px solid var(--line,#ddd);padding-top:12px"><button class="btn ghost sm" id="f-rm">Remover do calendário</button>
+      <span class="muted" style="font-size:13px">Post de teste ou que não vai usar. Sai do calendário${CLI ? " e do portal do cliente" : ""}; os arquivos vão para a pasta removidos/.</span></div>`}
   </div></div>`;
   const drawPhone = () => { $("#ph").innerHTML = phone(p, texto, idx); $("#ph").querySelectorAll("[data-go]").forEach(b => b.onclick = () => { idx = +b.dataset.go; drawPhone(); }); };
   drawPhone();
@@ -837,6 +839,8 @@ function openPost(id) {
     "Enviado. Avise o cliente no WhatsApp que tem post para aprovar.").then(r => r && openPost(p.id)));
   $("#f-apc")?.addEventListener("click", e => confirm("Registrar que o cliente aprovou fora do portal (WhatsApp, ligação)?") && run(e.currentTarget, () => api("/api/portal/aprovar?c=" + encodeURIComponent(CLI), {id: p.id, texto: "Aprovado fora do portal."}), "Aprovação registrada.").then(r => r && openPost(p.id)));
   $("#f-u")?.addEventListener("click", e => run(e.currentTarget, () => api("/api/post/pendente", {id: p.id}), "Voltou para pendente.").then(() => openPost(p.id)));
+  $("#f-rm")?.addEventListener("click", e => confirm(`Remover "${nomePost(p.id)}" do calendário?${CLI ? "\nEle some do portal do cliente na próxima sincronização." : ""}\nOs arquivos ficam guardados em removidos/.`)
+    && run(e.currentTarget, () => api("/api/post/remover", {id: p.id}), r => `Removido. Arquivos em ${r.pasta}.`).then(r => r && dlg.close()));
   $("#f-cf")?.addEventListener("input", e => $("#f-pub").disabled = e.target.value !== "PUBLICAR");
   $("#f-pub")?.addEventListener("click", e => run(e.currentTarget, async () => { if (dirty()) await salvar(); return api("/api/post/publicar", {id: p.id, confirmacao: $("#f-cf").value}); },
     r => "Publicado: " + (r.link || "ok")).then(r => r && openPost(p.id)));
