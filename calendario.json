@@ -180,7 +180,7 @@
     "legenda": "media/10-reel-site-novo/legenda.txt",
     "data": "2026-12-02",
     "hora": "12:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "bastidores",
     "observacao": "Confirme que projectatech.com.br está no ar antes de aprovar (o vídeo mostra o domínio). Vídeo sem áudio: para mais alcance, publique pelo app com um áudio em alta.",
     "historico": [
@@ -191,7 +191,10 @@
         "texto": "Post alterado depois de enviado: voltou para pendente."
       }
     ],
-    "capa_s": 1.5
+    "capa_s": 1.5,
+    "media_id": "18114468191339036",
+    "link": "https://www.instagram.com/reel/Dgc1ClbAmcT/",
+    "publicado_em": "2026-12-02 12:01"
   },
   {
     "id": "21-reel-link-da-bio",
