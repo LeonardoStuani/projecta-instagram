@@ -1140,7 +1140,7 @@ def oauth_retorno(code, state):
     app_id, secret = _app()
     curto = _http_json("https://api.instagram.com/oauth/access_token",
                        {"client_id": app_id, "client_secret": secret, "grant_type": "authorization_code",
-                        "redirect_uri": url_publica() + "/conectar/retorno", "code": code})
+                        "redirect_uri": url_publica() + "/conectar/retorno", "code": code.removesuffix("#_")})
     longo = _http_json("https://graph.instagram.com/access_token?" + urllib.parse.urlencode(
         {"grant_type": "ig_exchange_token", "client_secret": secret, "access_token": curto["access_token"]}))
     tok = longo["access_token"]
