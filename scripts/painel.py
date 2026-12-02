@@ -384,6 +384,9 @@ def aprovar(b):
     e["status"] = "aprovado"
     e.pop("erro", None)
     ig.cal_save(cal)
+    if ig.CTX.get("slug"):
+        # a Meta baixa a imagem do painel online (/midia), que só entrega post aprovado: manda já, sem esperar a hora cheia
+        _sincronizar_nuvem()
     return {"ok": True}
 
 
