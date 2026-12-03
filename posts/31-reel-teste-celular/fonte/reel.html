@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Reel · teste-celular</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../scripts/video/base.css">
+<link rel="stylesheet" href="../../../scripts/video/cenas.css">
+</head>
+<body>
+<div class="palco"></div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="legendas.js"></script>
+<script>window.CENAS = {
+ "cenas": [
+  {
+   "tipo": "frase",
+   "em": 1,
+   "texto": "Abre seu site *no celular.*"
+  },
+  {
+   "tipo": "numero",
+   "em": 2,
+   "valor": "1, 2, 3…",
+   "sub": "Conta os segundos."
+  },
+  {
+   "tipo": "frase",
+   "em": 3,
+   "fundo": "laranja",
+   "tam": "m",
+   "texto": "Mais de 3 s? *Fechou a aba.*"
+  },
+  {
+   "tipo": "lista",
+   "em": 4,
+   "titulo": "Sem zoom, *você acha:*",
+   "itens": [
+    "O WhatsApp",
+    "O endereço",
+    "O horário"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "em": 5,
+   "tam": "m",
+   "texto": "Não achou? *Espanta cliente.*"
+  },
+  {
+   "tipo": "fim",
+   "em": 6,
+   "titulo": "Quantos *segundos?*",
+   "sub": "Comenta aqui. Se quiser, a gente analisa o seu de graça.",
+   "wpp": false,
+   "arroba": "@projectatech · análise gratuita no link da bio"
+  }
+ ],
+ "serie": "Teste de 1 minuto · 2",
+ "fim": 28
+};</script>
+<script src="../../../scripts/video/cenas.js"></script>
+<script src="../../../scripts/video/kit.js"></script>
+</body>
+</html>
