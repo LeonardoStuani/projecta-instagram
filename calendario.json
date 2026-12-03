@@ -202,7 +202,7 @@
     "legenda": "media/14-reel-3-sinais/legenda.txt",
     "data": "2026-12-04",
     "hora": "18:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "dica",
     "observacao": "Reel animado (sem gravar). Vídeo sem áudio: se puder, publique pelo app com um áudio em alta. Mesmo tema do carrossel 13, uma semana antes.",
     "capa_s": 2
@@ -216,7 +216,7 @@
     "legenda": "media/20-reel-procurei-no-google/legenda.txt",
     "data": "2026-12-07",
     "hora": "18:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "oferta",
     "voz": "pt-BR-AntonioNeural",
     "capa_s": 1.5,
@@ -243,8 +243,8 @@
     ],
     "legenda": "media/13-sinais-do-site/legenda.txt",
     "data": "2026-12-08",
-    "hora": "18:00",
-    "status": "pendente",
+    "hora": "14:00",
+    "status": "aprovado",
     "pilar": "dica",
     "historico": [
       {
@@ -270,8 +270,8 @@
     "legenda": "media/18-mesa-posta-bloquinho/legenda.txt",
     "data": "2026-12-10",
     "hora": "18:00",
-    "status": "pendente",
-    "pilar": "Mesa Posta",
+    "status": "publicado",
+    "pilar": "",
     "historico": [
       {
         "quando": "2026-12-03 12:43",
@@ -279,7 +279,10 @@
         "acao": "editou",
         "texto": "Calendário de 5 semanas refeito em 03/12/2026."
       }
-    ]
+    ],
+    "media_id": "18214324810318017",
+    "link": "https://www.instagram.com/p/Dgfkym3Fnef/",
+    "publicado_em": "2026-12-03 13:37"
   },
   {
     "id": "15-reel-planilha",
