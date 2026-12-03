@@ -79,6 +79,13 @@ Modelo pronto, feito para o @projectatech em 20/11/2026: `PLANO/documentos/plano
 4. **Plano de 12 semanas** (base → séries e testes → escala) com metas estimadas, marcadas como estimativa, e a lista
    do que parar de fazer. Impulsionar só o melhor reel orgânico, se o cliente quiser.
 
+## Cliente com aprovação automática (`"auto_aprovar": true` no cliente.json)
+Hoje só a **@spitzzaroca** (página do próprio Leo, autorizado em 03/12/2026): post novo entra direto como `aprovado`
+(sem etapa do cliente), com a data num dia livre. Mesmo assim: checagem da legenda sem erro, Reel com som e
+mostrar ao Leo o que entrou. Reels dela: montagem com vídeo real do acervo + **emoções animadas**
+(`"emocoes"` no montagem.json: balao, fala, coracoes, patinhas, brilhos, zzz, susto, risada, confete, emoji, drama,
+chuva; ver `scripts/video/emocoes.html`). Modelo: `clientes/spitzzaroca/posts/26-reel-pensamentos`.
+
 ## Rotina de crescimento (todo cliente ativo; `"teste": true` no cliente.json = página de teste, fica de fora)
 Método do Instagram Agent Skill (as 13 skills ig-* desta pasta, adaptadas ao pt-BR) + plano de 12 semanas.
 O painel cobra isto na aba Hoje de cada conta (função `ritmo`). "/agencia <slug> rotina da semana" = fazer, nesta ordem:

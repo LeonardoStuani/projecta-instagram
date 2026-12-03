@@ -26,7 +26,9 @@
 /* Ajuda: quebra um texto em palavras <span class="w"> para animar uma a uma.
    *trecho* vira itálico laranja (mesmo padrão dos carrosséis). */
 window.palavras = (el) => {
-  const txt = el.textContent;
+  // Se o texto já chegou com <em> (fmtTxt do cenas.js), volta a marcar com *...* antes de quebrar:
+  // sem isso o destaque laranja sumia em todas as cenas de frase (corrigido 03/12/2026).
+  const txt = [...el.childNodes].map((n) => (n.nodeName === "EM" ? `*${n.textContent}*` : n.textContent)).join("");
   el.innerHTML = txt
     .split(/(\*[^*]+\*)/)
     .map((p) =>

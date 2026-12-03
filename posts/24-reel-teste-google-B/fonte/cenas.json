@@ -1,0 +1,56 @@
+{
+ "cenas": [
+  {
+   "tipo": "frase",
+   "em": 1,
+   "texto": "Procurei. *Não achei você.*"
+  },
+  {
+   "tipo": "frase",
+   "em": 2,
+   "tam": "m",
+   "texto": "Pesquisa o que você faz *+ a cidade.*"
+  },
+  {
+   "tipo": "busca",
+   "em": 3,
+   "consulta": "oficina em lages",
+   "voce": "Não vale o nome!"
+  },
+  {
+   "tipo": "lista",
+   "em": 4,
+   "titulo": "Apareceu *com:*",
+   "itens": [
+    [
+     "Site",
+     "site"
+    ],
+    [
+     "Horário",
+     "horário"
+    ],
+    [
+     "WhatsApp",
+     "whatsapp"
+    ]
+   ]
+  },
+  {
+   "tipo": "frase",
+   "em": 5,
+   "fundo": "laranja",
+   "texto": "Só deu *o concorrente?*"
+  },
+  {
+   "tipo": "fim",
+   "em": 6,
+   "titulo": "Apareceu *ou não?*",
+   "sub": "Comenta aqui embaixo. Quem não apareceu, a gente olha de graça.",
+   "wpp": false,
+   "arroba": "@projectatech · análise gratuita no link da bio"
+  }
+ ],
+ "serie": "Teste de 1 minuto · 1",
+ "ilustrativo": "Busca ilustrativa"
+}

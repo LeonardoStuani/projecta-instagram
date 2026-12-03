@@ -1,0 +1,70 @@
+{
+ "voz": "pt-BR-AntonioNeural",
+ "bpm": 110,
+ "drop": 6.7,
+ "fim": 33.9,
+ "corte_batida": 28.6,
+ "falas": [
+  {
+   "t": 0.3,
+   "texto": "Procurei oficina em Lages no Google. Achei três. Nenhuma era a sua."
+  },
+  {
+   "t": 6.7,
+   "texto": "É uma missão de um minuto: pega o celular e pesquisa o seu serviço, mais a cidade."
+  },
+  {
+   "t": 13.9,
+   "texto": "Tipo: oficina em Lages. Não vale pesquisar o nome da sua empresa."
+  },
+  {
+   "t": 19.2,
+   "texto": "Você apareceu na primeira tela? Com site, horário e WhatsApp?"
+  },
+  {
+   "t": 23.9,
+   "texto": "Se só apareceu o concorrente, o cliente também só viu ele."
+  },
+  {
+   "t": 28.8,
+   "texto": "Comenta aqui: apareceu ou não apareceu?"
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.25,
+   "tipo": "clique",
+   "g": 0.5
+  },
+  {
+   "t": 6.5,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 13.7,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 19.0,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 23.7,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 28.6,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 28.6,
+   "tipo": "impacto",
+   "g": 0.5
+  },
+  {
+   "t": 32.3,
+   "tipo": "ding",
+   "g": 0.45
+  }
+ ]
+}

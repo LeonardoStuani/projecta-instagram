@@ -43,6 +43,11 @@ node = shutil.which("node") or "node"
 r = subprocess.run([node, os.path.join(AQUI, "rotulos.mjs"), pasta], capture_output=True, text=True, errors="ignore")
 if r.returncode:
     sys.exit("rotulos.mjs falhou: " + r.stderr[-800:])
+# 1b) emoções animadas (corações, patinhas, balão...) dos clipes que pedirem "emocoes": quadros transparentes 30 fps
+if any(c.get("emocoes") or c.get("emocao") for c in M["clipes"]):
+    r = subprocess.run([node, os.path.join(AQUI, "emocoes.mjs"), pasta], capture_output=True, text=True, errors="ignore")
+    if r.returncode:
+        sys.exit("emocoes.mjs falhou: " + r.stderr[-800:])
 
 COVER = "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1"
 segs, auds, cortes, t = [], [], [], 0.0
@@ -66,9 +71,17 @@ for k, c in itens:
     else:
         entrada = ["-ss", f"{c.get('ini', 0)}", "-t", f"{dur}", "-i", src]
         vf = f"[0:v]{COVER},fps=30,format=yuv420p[b]"
+    emo = os.path.join(fonte, "emocoes", f"c{k:02d}") if k else None
+    if emo and os.path.isdir(emo) and os.listdir(emo):
+        # emoções entre o vídeo e o texto: [b] + quadros animados -> [b2]
+        entrada += ["-framerate", "30", "-i", os.path.join(emo, "%04d.png")]
+        vf += ";[1:v]format=rgba[e];[b][e]overlay=0:0:format=auto:eof_action=pass[b2]"
+        ib, base_ = 2, "b2"
+    else:
+        ib, base_ = 1, "b"
     if k:
         entrada += ["-loop", "1", "-framerate", "30", "-t", f"{dur}", "-i", rot]
-        vf += ";[1:v]format=rgba,fade=in:st=0.12:d=0.22:alpha=1[r];[b][r]overlay=0:0:format=auto,format=yuv420p[v]"
+        vf += f";[{ib}:v]format=rgba,fade=in:st=0.12:d=0.22:alpha=1[r];[{base_}][r]overlay=0:0:format=auto,format=yuv420p[v]"
     else:
         vf += ";[b]null[v]"
     run([*entrada, "-filter_complex", vf, "-map", "[v]", "-frames:v", str(nfr), "-an",
