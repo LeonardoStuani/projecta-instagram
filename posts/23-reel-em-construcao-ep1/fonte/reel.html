@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Reel · em-construcao-ep1</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../scripts/video/base.css">
+<link rel="stylesheet" href="../../../scripts/video/cenas.css">
+</head>
+<body>
+<div class="palco"></div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="legendas.js"></script>
+<script>window.CENAS = {
+ "serie": "Em construção · ep. 1",
+ "ilustrativo": "Telas ilustrativas",
+ "cenas": [
+  {
+   "tipo": "frase",
+   "em": 1,
+   "texto": "Em *construção.*",
+   "sub": "Uma barbearia de Lages vai mudar de cara."
+  },
+  {
+   "tipo": "tela",
+   "em": 2,
+   "moldura": "cel",
+   "img": "assets/site-borrado.jpg",
+   "titulo": "Site novo, *do zero.*",
+   "rolar": [
+    0,
+    0.35
+   ],
+   "selo": "Em construção"
+  },
+  {
+   "tipo": "tela",
+   "em": 3,
+   "moldura": "pc",
+   "img": "assets/dono-01-agenda.jpg",
+   "titulo": "Um sistema *só dela.*",
+   "zoom": 1.35,
+   "foco": "30% 35%",
+   "selo": "Ilustrativo",
+   "selo_ilus": true
+  },
+  {
+   "tipo": "chat",
+   "em": 4,
+   "nome": "Barbearia (ilustrativo)",
+   "sub": "responde na hora",
+   "msgs": [
+    [
+     "Oi! Quero marcar um corte pra sexta.",
+     1
+    ],
+    [
+     "Sexta, 18h com o Diego. Confirma?",
+     0
+    ],
+    [
+     "Confirmo!",
+     1
+    ],
+    [
+     "Agendado ✅ Te lembro um dia antes.",
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "frase",
+   "em": 5,
+   "fundo": "laranja",
+   "texto": "O nome? *Segredo.*"
+  },
+  {
+   "tipo": "fim",
+   "em": 6,
+   "titulo": "Acompanha *a obra.*",
+   "sub": "Site e sistema sob medida, feitos aqui em Lages.",
+   "wpp": false,
+   "arroba": "@projectatech · ep. 2 na semana que vem",
+   "arroba_em": "semana"
+  }
+ ],
+ "fim": 27.5
+};</script>
+<script src="../../../scripts/video/cenas.js"></script>
+<script src="../../../scripts/video/kit.js"></script>
+</body>
+</html>

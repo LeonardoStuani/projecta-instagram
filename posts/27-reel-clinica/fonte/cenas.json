@@ -1,0 +1,68 @@
+{
+ "cenas": [
+  {
+   "tipo": "frase",
+   "em": 1,
+   "texto": "Sua *clínica* em Lages.",
+   "sub": "A paciente pesquisa. E não acha você."
+  },
+  {
+   "tipo": "busca",
+   "em": 2,
+   "consulta": "limpeza de pele lages",
+   "voce": "E a sua clínica?"
+  },
+  {
+   "tipo": "frase",
+   "em": 3,
+   "fundo": "laranja",
+   "tam": "m",
+   "texto": "Só um perfil *e um telefone.*"
+  },
+  {
+   "tipo": "lista",
+   "em": 4,
+   "titulo": "No site da *clínica:*",
+   "itens": [
+    [
+     "Procedimentos",
+     "procedimentos"
+    ],
+    [
+     "Fotos reais",
+     "fotos"
+    ],
+    [
+     "Endereço",
+     "endereço"
+    ],
+    [
+     "WhatsApp",
+     "whatsapp"
+    ]
+   ]
+  },
+  {
+   "tipo": "chat",
+   "em": 5,
+   "nome": "Sua clínica",
+   "sub": "mensagem que chega pelo site",
+   "msgs": [
+    [
+     "Oi! Vim pelo site. Quero agendar uma limpeza de pele. Tem horário no sábado?",
+     1,
+     "primeira"
+    ]
+   ]
+  },
+  {
+   "tipo": "fim",
+   "em": 6,
+   "titulo": "Site pra *clínica.*",
+   "sub": "Feito em Lages, com o WhatsApp da sua recepção.",
+   "wpp_em": "análise"
+  }
+ ],
+ "serie": "Sites por ramo · clínica",
+ "ilustrativo": "Ilustrativo"
+}

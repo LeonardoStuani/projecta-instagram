@@ -1,0 +1,400 @@
+{
+ "titulo": "Semana 4 · Teste, série nova e comanda",
+ "resumo": "Conversa com o feed de 04 a 10/12: 3 sinais do site, teste do Google, o começo da série Em construção (barbearia, sem nome) e o Mesa Posta. Sem portal do cliente nem gestão de Instagram.",
+ "dias": [
+  {
+   "n": 1,
+   "data": "2026-12-04",
+   "titulo": "3 sinais do site",
+   "pasta": "dia-1-sinais",
+   "horario": "12h00 ou 18h30",
+   "postado": false,
+   "depois": "Quem marcar \"Não sei\" na enquete: \"Oi, [nome]! Me manda o link do seu site que eu te digo em 2 minutos quais dos 3 sinais ele tem.\"",
+   "quadros": [
+    {
+     "n": 1,
+     "tipo": "gravar",
+     "texto": "Celular na mão abrindo um site devagar (pode ser o seu próprio, fora do Wi-Fi). Texto: \"Seu site passa nesse teste?\"",
+     "adesivo": "Localização: Lages, SC",
+     "animado": {
+      "m": "lupa",
+      "t": "Seu site passa *nesse teste?*",
+      "tema": "escuro"
+     }
+    },
+    {
+     "n": 2,
+     "img": "02.png",
+     "sobre": "Os 3 sinais do reel de hoje, em lista, para quem não viu o post.",
+     "tela": {
+      "kick": "Reel de hoje",
+      "titulo": "3 sinais de que o site *perde cliente:*",
+      "tam": "m",
+      "lista": [
+       "Demora pra abrir no celular",
+       "WhatsApp escondido",
+       "Primeira tela não diz o que você faz"
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "img": "03.png",
+     "sobre": "O teste mais rápido dos três, que a pessoa faz agora.",
+     "tela": {
+      "fundo": "dark",
+      "titulo": "Abre seu site *fora do Wi-Fi.*",
+      "sub": "Conta os segundos até aparecer."
+     }
+    },
+    {
+     "n": 4,
+     "img": "04.png",
+     "adesivo": "Enquete: Passou nos 3 / Falhou em algum / Não sei",
+     "sobre": "Enquete. Quem responde \"Não sei\" ou \"Falhou\" é a conversa do direct de hoje.",
+     "tela": {
+      "kick": "Responde aí",
+      "titulo": "Seu site passou *nos 3 sinais?*",
+      "tam": "m"
+     }
+    },
+    {
+     "n": 5,
+     "img": "05.png",
+     "adesivo": "Link: Ver o reel",
+     "sobre": "Leva de volta ao reel do feed (adesivo de link para o post) e lembra da análise gratuita.",
+     "tela": {
+      "titulo": "O reel completo tá *no feed.*",
+      "sub": "Ficou na dúvida? A análise é gratuita: link na bio.",
+      "nota": "Use o adesivo de link com o endereço do reel."
+     }
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "data": "2026-12-05",
+   "titulo": "Sábado leve: caixinha",
+   "pasta": "dia-2-caixinha",
+   "horario": "10h00",
+   "postado": false,
+   "depois": "Guarde as perguntas: as melhores viram as respostas de terça (dia 4) e ganchos de reel.",
+   "quadros": [
+    {
+     "n": 1,
+     "tipo": "gravar",
+     "texto": "Café na mesa do escritório, sábado de manhã. Texto: \"Sábado é dia de tirar dúvida.\"",
+     "adesivo": "Localização: Lages, SC",
+     "animado": {
+      "m": "caixinha",
+      "t": "Sábado é dia de *tirar dúvida.*",
+      "tema": "claro"
+     }
+    },
+    {
+     "n": 2,
+     "img": "02.png",
+     "sobre": "Explica o que pode perguntar, para destravar quem tem vergonha.",
+     "tela": {
+      "kick": "Pode perguntar",
+      "titulo": "Site, sistema, Google, WhatsApp: *qualquer dúvida vale.*",
+      "tam": "m"
+     }
+    },
+    {
+     "n": 3,
+     "img": "03.png",
+     "adesivo": "Caixinha de perguntas: \"Qual sua dúvida sobre site ou sistema?\"",
+     "sobre": "Caixinha de perguntas (o pedido do dia). As respostas saem na terça.",
+     "tela": {
+      "fundo": "dark",
+      "titulo": "Manda *sua pergunta.*",
+      "sub": "Respondo na terça, aqui nos Stories."
+     }
+    },
+    {
+     "n": 4,
+     "img": "04.png",
+     "sobre": "Fecha a semana sem pedir nada: bom fim de semana e o convite para a série nova.",
+     "tela": {
+      "titulo": "Na quarta começa *uma série nova.*",
+      "sub": "Em construção: um projeto real, do zero."
+     }
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "data": "2026-12-07",
+   "titulo": "Teste: pesquisa você",
+   "pasta": "dia-3-pesquisa",
+   "horario": "12h00 ou 18h30",
+   "postado": false,
+   "depois": "Para quem votou \"Não apareci\": \"Oi, [nome]! Pesquisei aqui também. Quer que eu te mostre o que falta pra você aparecer? É de graça.\"",
+   "quadros": [
+    {
+     "n": 1,
+     "tipo": "gravar",
+     "texto": "Tela do celular com a busca do Google aberta (pode ser a sua). Texto: \"Pesquisa o que você faz + Lages.\"",
+     "adesivo": "Localização: Lages, SC",
+     "animado": {
+      "m": "lupa",
+      "t": "Pesquisa o que você faz *+ Lages.*",
+      "tema": "escuro"
+     }
+    },
+    {
+     "n": 2,
+     "img": "02.png",
+     "sobre": "A regra do teste: não vale pesquisar o nome da empresa.",
+     "tela": {
+      "kick": "Regra",
+      "titulo": "Não vale *o nome da empresa.*",
+      "sub": "Quem ainda não te conhece não sabe o seu nome."
+     }
+    },
+    {
+     "n": 3,
+     "img": "03.png",
+     "sobre": "O que olhar no resultado.",
+     "tela": {
+      "titulo": "Você aparece *com:*",
+      "tam": "m",
+      "lista": [
+       "Site",
+       "Horário",
+       "WhatsApp",
+       "Avaliações"
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "img": "04.png",
+     "adesivo": "Enquete: Apareci / Não apareci",
+     "sobre": "Enquete. Quem não apareceu é a conversa do direct.",
+     "tela": {
+      "fundo": "dark",
+      "titulo": "E aí, *apareceu?*",
+      "tam": "m"
+     }
+    },
+    {
+     "n": 5,
+     "img": "05.png",
+     "adesivo": "Link: Falar no WhatsApp",
+     "link": "https://wa.me/5549999592640",
+     "sobre": "Chamada para a análise gratuita, em laranja.",
+     "tela": {
+      "fundo": "laranja",
+      "titulo": "Não apareceu? *A gente olha com você.*",
+      "sub": "A análise é gratuita."
+     }
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "data": "2026-12-08",
+   "titulo": "Respostas da caixinha",
+   "pasta": "dia-4-respostas",
+   "horario": "12h00 ou 18h30",
+   "postado": false,
+   "depois": "Responda no direct cada pessoa que mandou pergunta, com o link do story da resposta.",
+   "quadros": [
+    {
+     "n": 1,
+     "tipo": "gravar",
+     "texto": "Você lendo as perguntas no celular. Texto: \"Vocês perguntaram. Respondi.\"",
+     "adesivo": "Localização: Lages, SC",
+     "animado": {
+      "m": "caixinha",
+      "t": "Vocês perguntaram. *Respondi.*",
+      "tema": "claro"
+     }
+    },
+    {
+     "n": 2,
+     "img": "02.png",
+     "sobre": "Fundo para colar a 1ª pergunta da caixinha (adesivo de resposta) e responder por cima.",
+     "tela": {
+      "modelo": true,
+      "kick": "Pergunta 1",
+      "titulo": "*[cole a pergunta aqui]*",
+      "sub": "[sua resposta em 1 ou 2 frases]"
+     }
+    },
+    {
+     "n": 3,
+     "img": "03.png",
+     "sobre": "Fundo para a 2ª pergunta.",
+     "tela": {
+      "modelo": true,
+      "fundo": "dark",
+      "kick": "Pergunta 2",
+      "titulo": "*[cole a pergunta aqui]*",
+      "sub": "[sua resposta em 1 ou 2 frases]"
+     }
+    },
+    {
+     "n": 4,
+     "img": "04.png",
+     "adesivo": "Caixinha: \"Ficou mais alguma dúvida?\"",
+     "sobre": "Mantém a conversa aberta com uma nova caixinha.",
+     "tela": {
+      "titulo": "Ficou mais *alguma dúvida?*",
+      "tam": "m"
+     }
+    },
+    {
+     "n": 5,
+     "img": "05.png",
+     "adesivo": "Link: Ver o carrossel",
+     "sobre": "Aponta para o carrossel de hoje (3 sinais do site).",
+     "tela": {
+      "fundo": "laranja",
+      "titulo": "Hoje no feed: *os 3 sinais, com teste.*",
+      "sub": "Salva pra conferir com calma."
+     }
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "data": "2026-12-09",
+   "titulo": "Em construção: começou",
+   "pasta": "dia-5-construcao",
+   "horario": "18h30",
+   "postado": false,
+   "depois": "Quem votar \"A agenda\": \"Oi, [nome]! Você tem barbearia ou salão? Me conta como marca horário hoje.\"",
+   "quadros": [
+    {
+     "n": 1,
+     "tipo": "gravar",
+     "texto": "Sua tela do computador com código ou o projeto aberto (sem mostrar nome do cliente). Texto: \"Projeto novo saindo do forno.\"",
+     "adesivo": "Localização: Lages, SC",
+     "animado": {
+      "m": "sistema",
+      "t": "Projeto novo *saindo do forno.*",
+      "tema": "escuro"
+     }
+    },
+    {
+     "n": 2,
+     "img": "02.png",
+     "sobre": "Apresenta a série sem dizer o nome do cliente.",
+     "tela": {
+      "kick": "Série nova",
+      "titulo": "Em construção: *uma barbearia de Lages.*",
+      "sub": "Site e sistema, do zero. O nome é surpresa."
+     }
+    },
+    {
+     "n": 3,
+     "img": "03.png",
+     "sobre": "O que vem nos episódios, para criar expectativa.",
+     "tela": {
+      "fundo": "dark",
+      "titulo": "Nos próximos *episódios:*",
+      "tam": "m",
+      "lista": [
+       "A agenda pelo WhatsApp",
+       "O site",
+       "O painel do dono"
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "img": "04.png",
+     "adesivo": "Enquete: O site / A agenda",
+     "sobre": "Enquete do que mostrar primeiro. Quem vota \"A agenda\" pode ter barbearia ou salão.",
+     "tela": {
+      "titulo": "O que você quer *ver primeiro?*",
+      "tam": "m"
+     }
+    },
+    {
+     "n": 5,
+     "img": "05.png",
+     "adesivo": "Link: Ver o ep. 1",
+     "sobre": "Leva para o reel do ep. 1 no feed.",
+     "tela": {
+      "fundo": "laranja",
+      "titulo": "O ep. 1 *tá no feed.*",
+      "sub": "Segue pra não perder o ep. 2."
+     }
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "data": "2026-12-10",
+   "titulo": "Restaurante: comanda de papel",
+   "pasta": "dia-6-comanda",
+   "horario": "15h00 (entre o almoço e a janta)",
+   "postado": false,
+   "depois": "Quem votar \"Papel\": \"Oi, [nome]! Quer ver o Mesa Posta funcionando com o seu cardápio? Te mando um vídeo curto.\"",
+   "quadros": [
+    {
+     "n": 1,
+     "tipo": "gravar",
+     "texto": "Bloquinho de comanda em cima do balcão (pode ser foto de banco de imagem marcada, ou o seu). Texto: \"Na sua casa, a comanda ainda é de papel?\"",
+     "adesivo": "Localização: Lages, SC",
+     "animado": {
+      "m": "copiar",
+      "t": "A comanda ainda *é de papel?*",
+      "tema": "claro"
+     }
+    },
+    {
+     "n": 2,
+     "img": "02.png",
+     "sobre": "Os 3 problemas do carrossel de hoje, resumidos.",
+     "tela": {
+      "kick": "Carrossel de hoje",
+      "titulo": "Onde a conta *se perde:*",
+      "tam": "m",
+      "lista": [
+       "O pedido some",
+       "A conta não fecha",
+       "O dono não sabe o dia"
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "img": "03.png",
+     "sobre": "A virada: o Mesa Posta, sem instalar aplicativo.",
+     "tela": {
+      "fundo": "dark",
+      "titulo": "Mesa Posta: *comanda no celular.*",
+      "sub": "Abre no navegador. Sem instalar nada."
+     }
+    },
+    {
+     "n": 4,
+     "img": "04.png",
+     "adesivo": "Enquete: Papel / Sistema / Os dois",
+     "sobre": "Enquete. Quem responde \"Papel\" é a conversa do dia.",
+     "tela": {
+      "titulo": "Na sua casa, *a comanda é:*",
+      "tam": "m"
+     }
+    },
+    {
+     "n": 5,
+     "img": "05.png",
+     "adesivo": "Link: projectatech.com.br/mesa-posta",
+     "link": "https://projectatech.com.br/mesa-posta",
+     "sobre": "Link para a página do Mesa Posta.",
+     "tela": {
+      "fundo": "laranja",
+      "titulo": "Quer ver *funcionando?*",
+      "sub": "Manda MESA no WhatsApp."
+     }
+    }
+   ]
+  }
+ ]
+}

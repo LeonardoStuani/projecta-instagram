@@ -1,0 +1,60 @@
+{
+ "pilar": "Mesa Posta",
+ "slides": [
+  {
+   "fundo": "dark",
+   "kick": "Mesa Posta",
+   "palavra": "Comanda.",
+   "gancho": "Do pedido ao caixa, em 4 passos."
+  },
+  {
+   "num": "1",
+   "titulo": "O garçom *lança.*",
+   "tam": "m",
+   "texto": "Abre a comanda da mesa, escolhe o item. Pronto, está na conta.",
+   "foto": "lancar.png",
+   "foto_pos": "50% 18%"
+  },
+  {
+   "num": "2",
+   "titulo": "O caixa *confere.*",
+   "tam": "m",
+   "texto": "Junta as comandas, dá desconto e marca Pix, cartão ou dinheiro.",
+   "foto": "caixa.png",
+   "foto_pos": "50% 18%"
+  },
+  {
+   "num": "3",
+   "titulo": "Sai o *comprovante.*",
+   "tam": "m",
+   "texto": "Cada item, o total e a forma de pagamento, na impressora do caixa.",
+   "foto": "comprovante.png",
+   "foto_pos": "50% 12%"
+  },
+  {
+   "num": "4",
+   "titulo": "Você *acompanha.*",
+   "tam": "m",
+   "texto": "Comandas abertas e o faturamento de hoje, de onde estiver.",
+   "foto": "painel.png",
+   "foto_pos": "50% 15%"
+  },
+  {
+   "fundo": "dark",
+   "kick": "Sem instalar nada",
+   "titulo": "Abre no navegador *de qualquer celular.*",
+   "tam": "m",
+   "lista": [
+    "Cada um entra com o próprio CPF",
+    "Garçom, caixa e dono veem o que precisam",
+    "Pastelaria, lanchonete, food truck, bar e restaurante"
+   ]
+  },
+  {
+   "fundo": "laranja",
+   "kick": "Agora você",
+   "titulo": "Qual dos 4 passos *mais trava aí?*",
+   "texto": "Comenta o número. Quer ver com o seu cardápio? Manda MESA no WhatsApp."
+  }
+ ]
+}

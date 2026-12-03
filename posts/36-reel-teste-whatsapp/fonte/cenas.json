@@ -1,0 +1,57 @@
+{
+ "cenas": [
+  {
+   "tipo": "frase",
+   "em": 1,
+   "texto": "Quantos *toques?*",
+   "sub": "Do seu site até o seu WhatsApp."
+  },
+  {
+   "tipo": "tela",
+   "em": 2,
+   "moldura": "cel",
+   "alto": true,
+   "img": "assets/links-pagina.jpg",
+   "titulo": "No nosso: *1 toque.*",
+   "rolar": [
+    0,
+    0.3
+   ]
+  },
+  {
+   "tipo": "frase",
+   "em": 3,
+   "fundo": "laranja",
+   "tam": "m",
+   "texto": "3 toques? *Cansou.*"
+  },
+  {
+   "tipo": "chat",
+   "em": 4,
+   "nome": "Sua empresa",
+   "sub": "mensagem pronta",
+   "msgs": [
+    [
+     "Oi! Vim pelo site e quero um orçamento.",
+     1,
+     "pronta"
+    ]
+   ]
+  },
+  {
+   "tipo": "frase",
+   "em": 5,
+   "tam": "m",
+   "texto": "Menos gente *desistindo.*"
+  },
+  {
+   "tipo": "fim",
+   "em": 6,
+   "titulo": "Quantos *toques?*",
+   "sub": "Comenta aqui. A análise do seu é gratuita.",
+   "wpp": false,
+   "arroba": "@projectatech · análise gratuita no link da bio"
+  }
+ ],
+ "serie": "Teste de 1 minuto · 3"
+}

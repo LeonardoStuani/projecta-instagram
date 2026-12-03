@@ -5,6 +5,8 @@
 (async () => {
   const q = new URLSearchParams(location.search);
   if (document.fonts) await document.fonts.ready;
+  // espera as imagens: as cenas medem a altura delas para rolar e borrar
+  await Promise.all([...document.images].map((im) => (im.complete ? 0 : new Promise((r) => { im.onload = im.onerror = r; }))));
   const tl = gsap.timeline({ paused: true, defaults: { ease: "power3.out" } });
   window.montar(tl, q);
   window.DUR = Math.round(tl.duration() * 100) / 100;

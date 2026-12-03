@@ -88,3 +88,19 @@ Notas do `hookscore.py` (versão com suporte a PT-BR). Acima de 70 = STRONG.
 **Série por nicho (achado nº 1):** um Reel por ramo, com o ramo no primeiro segundo: clínica de estética → oficina → escritório de topografia → comércio. Mesma estrutura, troca só o exemplo. Para fortalecer, comece pelo "você" ("Sua clínica…", "Sua oficina…"), que hoje é o ponto mais fraco desses ganchos (ADDRESS).
 
 **Depoimento da Eixo Sul (achado nº 2):** 30 a 45 s, alguém da Eixo Sul falando para a câmera: nome, cargo, como era antes e o que mudou. Tudo com as palavras dela, sem roteiro inventado. Os números entram só se ela disser.
+
+---
+
+## Atualização de 03/12/2026 (165 Shorts, 7 canais · `instagram/viral/2026-12-03-ranking.md`)
+
+**Confiança: baixa a média** (mesma ressalva acima; o Sebrae tem base pequena de views, por isso o multiplicador explode).
+
+1. **"Missão pro dono"**: o vídeo dá uma tarefa que o empresário faz na hora.
+   - 1407× "Quer descobrir onde sua empresa está perdendo dinheiro? Esse kit gratuito…" (@SebraeTalks)
+   - 333× "Empresário, você acaba de receber uma missão: investigar para onde…" (@SebraeTalks)
+   - Virou a série **Teste de 1 minuto** (Google, site no celular, toques até o WhatsApp).
+2. **Lista da rotina do dono** ("Responder clientes, organizar estoques, pagar, dar baixa, postar…", 353×): reconhecimento imediato. Usado no Reel da meta 2027 (planilha).
+3. **Callout por ramo** continua forte (12 a 19×): virou a série **Sites por ramo** (clínica, oficina).
+4. **Confissão / bastidor** ("Momento vulnerabilidade…", 37,5×, @FelipeWinston): base da série **Em construção** (projeto real em andamento, nome em segredo).
+
+Radar de referência ainda fraco: só 2 contas (leventech, korvena.tech). Vale adicionar 3 a 5 contas brasileiras do mesmo porte.

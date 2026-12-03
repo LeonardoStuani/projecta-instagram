@@ -1,7 +1,7 @@
 # Rotina de postagem · Mesa Posta
 
 Mesa Posta é o sistema de comandas da Projecta (página: projectatech.com.br/mesa-posta).
-Ele ganha **um horário fixo próprio: toda quinta, 18:00**. Os posts de seg/qua/sex continuam sendo de sites e Gestão.
+Desde 03/12/2026 **não tem mais horário fixo toda quinta**: entra no calendário de 5 semanas quando couber (ex.: carrossel 35, 05/01). Os posts seguem a mistura de séries do calendário.
 
 ## Regras deste pilar
 - Pilar no calendário: `Mesa Posta`. Público: pastelaria, lanchonete, food truck, bar e restaurante de Lages e da Serra.

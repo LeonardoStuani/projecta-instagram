@@ -1,0 +1,81 @@
+{
+ "pilar": "dica",
+ "slides": [
+  {
+   "fundo": "dark",
+   "kick": "Checklist",
+   "palavra": "2027.",
+   "gancho": "7 coisas pra sua empresa ter no ar."
+  },
+  {
+   "titulo": "Salva esse post *e confere um por um.*",
+   "texto": "Cada item tem um teste de 1 minuto. Sem ajuda de ninguém."
+  },
+  {
+   "num": "1",
+   "titulo": "Aparecer no Google *pelo serviço.*",
+   "tam": "m",
+   "caixa": {
+    "rotulo": "Teste",
+    "texto": "Pesquise o que você faz + Lages. Sem o nome da empresa."
+   }
+  },
+  {
+   "num": "2",
+   "titulo": "Site que abre *rápido no celular.*",
+   "tam": "m",
+   "caixa": {
+    "rotulo": "Teste",
+    "texto": "Abra fora do Wi-Fi. Conte os segundos."
+   }
+  },
+  {
+   "num": "3",
+   "titulo": "WhatsApp em *1 toque.*",
+   "tam": "m",
+   "caixa": {
+    "rotulo": "Teste",
+    "texto": "Do site até a conversa: quantos toques?"
+   }
+  },
+  {
+   "num": "4 e 5",
+   "titulo": "Endereço, horário *e um link da bio que leva a uma ação.*",
+   "tam": "m",
+   "caixa": {
+    "rotulo": "Teste",
+    "texto": "Peça pra alguém achar seu horário em 10 segundos."
+   }
+  },
+  {
+   "num": "6 e 7",
+   "titulo": "Orçamentos num sistema *e o caixa do dia na mão.*",
+   "tam": "m",
+   "caixa": {
+    "rotulo": "Teste",
+    "texto": "Quantos orçamentos estão em aberto hoje? Respondeu sem abrir o caderno?"
+   }
+  },
+  {
+   "fundo": "dark",
+   "kick": "A lista inteira",
+   "titulo": "Pra empresa *em 2027:*",
+   "tam": "m",
+   "lista": [
+    "Aparece no Google pelo serviço",
+    "Site rápido no celular",
+    "WhatsApp em 1 toque",
+    "Endereço e horário fáceis",
+    "Link da bio com uma ação",
+    "Orçamentos num sistema",
+    "Caixa do dia na mão"
+   ]
+  },
+  {
+   "fundo": "laranja",
+   "kick": "Agora você",
+   "titulo": "Quantos dos 7 *você já tem?*",
+   "texto": "Comenta o número. Se ficou abaixo de 5, a gente olha com você, de graça."
+  }
+ ]
+}

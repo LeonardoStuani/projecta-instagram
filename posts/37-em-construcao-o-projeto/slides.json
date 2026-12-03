@@ -1,0 +1,66 @@
+{
+ "pilar": "bastidores",
+ "slides": [
+  {
+   "fundo": "dark",
+   "kick": "Em construção · resumo",
+   "palavra": "Barbearia.",
+   "gancho": "Tudo que entra no projeto, num post só."
+  },
+  {
+   "kick": "1 · O site",
+   "titulo": "Abre com vídeo, *reservar no topo.*",
+   "tam": "m",
+   "texto": "Serviços, cortes recentes e o barbeiro. Rápido no celular.",
+   "foto": "site.png",
+   "foto_pos": "50% 0%",
+   "nota": "Prévia borrada: o nome é surpresa."
+  },
+  {
+   "kick": "2 · A agenda",
+   "titulo": "O cliente marca *pelo WhatsApp.*",
+   "tam": "m",
+   "texto": "Escolhe serviço, dia e horário, sem esperar ninguém responder.",
+   "foto": "zap-horarios.png",
+   "foto_pos": "50% 25%",
+   "nota": "Tela ilustrativa, dados fictícios."
+  },
+  {
+   "kick": "3 · O lembrete",
+   "titulo": "Um dia antes, *chega o aviso.*",
+   "tam": "m",
+   "texto": "Menos cadeira vazia por esquecimento.",
+   "foto": "zap-lembrete.png",
+   "foto_pos": "50% 30%",
+   "nota": "Tela ilustrativa, dados fictícios."
+  },
+  {
+   "kick": "4 · O painel do dono",
+   "titulo": "Quanto entrou, *quem sumiu.*",
+   "tam": "m",
+   "texto": "Por barbeiro e forma de pagamento. E a fidelidade sem papelzinho.",
+   "foto": "painel.png",
+   "foto_pos": "0% 0%",
+   "nota": "Tela ilustrativa, dados fictícios."
+  },
+  {
+   "fundo": "dark",
+   "kick": "Resumindo",
+   "titulo": "Um projeto *do jeito dela.*",
+   "tam": "m",
+   "lista": [
+    "Site próprio com reserva",
+    "Agenda pelo WhatsApp",
+    "Lembrete um dia antes",
+    "Clientes sumidos e fidelidade",
+    "Caixa do dia no celular"
+   ]
+  },
+  {
+   "fundo": "laranja",
+   "kick": "Agora você",
+   "titulo": "Tem barbearia ou salão? *Qual desses faz falta?*",
+   "texto": "Comenta o número. A estreia da barbearia vem aí."
+  }
+ ]
+}

@@ -49,6 +49,10 @@ h1.m{font-size:66px;line-height:1.06}
 .numeros strong{font-family:"Bricolage Grotesque";font-weight:800;font-size:120px;line-height:1;letter-spacing:-.05em;color:var(--accent)}
 .numeros span{font-size:30px;margin-top:8px}
 .nota{font-size:24px;color:var(--muted);margin-top:34px}
+.foto{margin-top:36px;height:430px;border-radius:18px;overflow:hidden;box-shadow:0 0 0 2px rgba(17,17,16,.12),0 24px 40px -24px rgba(17,17,16,.5);background:#fff}
+.foto img{width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 0%);display:block}
+.foto.alta{height:560px}
+.dark .foto{box-shadow:0 0 0 2px #ffffff22,0 24px 40px -24px #000}
 .dark .nota{color:#A9A59B}.laranja .nota{color:var(--ink)}
 </style>
 </head>
@@ -58,6 +62,7 @@ h1.m{font-size:66px;line-height:1.06}
 // Um slide = um objeto. Campos (todos opcionais):
 //   fundo "" | "dark" | "laranja"   kick   palavra (palavra-conceito gigante da capa)   gancho (itálico, até 9 palavras)
 //   num   titulo (*x* = itálico laranja)   tam "m"   texto   lista []   caixa {rotulo, texto}   numeros [{n, r}]   nota   pill
+//   foto (arquivo na pasta do post; tela real com dados fictícios)   foto_pos ("50% 0%")   foto_alta (true)
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fmt = s => esc(s).replace(/\*\*([^*]+)\*\*/g, '<b class="t">$1</b>').replace(/\*([^*]+)\*/g, "<em>$1</em>");
 window.RODAPE = "projectatech.com.br · WhatsApp (49) 99959-2640 · Lages-SC";
@@ -75,6 +80,7 @@ window.montar = (t, i, total) => {
     ${t.texto ? `<div class="texto">${fmt(t.texto)}</div>` : ""}
     ${t.lista ? `<div class="lista">${t.lista.map((x, k) => `<div><b>${k + 1}</b><span>${fmt(x)}</span></div>`).join("")}</div>` : ""}
     ${t.numeros ? `<div class="numeros">${t.numeros.map(x => `<div><strong>${esc(x.n)}</strong><span>${fmt(x.r)}</span></div>`).join("")}</div>` : ""}
+    ${t.foto ? `<div class="foto ${t.foto_alta ? "alta" : ""}" style="--pos:${esc(t.foto_pos || "50% 0%")}"><img src="${esc(t.foto)}" alt=""></div>` : ""}
     ${t.caixa ? `<div class="caixa"><small>${fmt(t.caixa.rotulo)}</small><p>${fmt(t.caixa.texto)}</p></div>` : ""}
     ${t.nota ? `<div class="nota">${fmt(t.nota)}</div>` : ""}
   </div>
@@ -82,6 +88,7 @@ window.montar = (t, i, total) => {
   // palavra-conceito: diminui até caber numa linha
   const p = s.querySelector(".palavra");
   if (p) { let f = 178; p.style.whiteSpace = "nowrap"; while (p.scrollWidth > p.clientWidth && f > 90) { f -= 4; p.style.fontSize = f + "px"; } }
+  return Promise.all([...s.querySelectorAll("img")].map(im => im.complete ? 0 : new Promise(r => { im.onload = im.onerror = r; })));
 };
 document.fonts.ready.then(() => { window.READY = true; });
 </script>

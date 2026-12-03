@@ -1,0 +1,48 @@
+{
+ "pilar": "oferta",
+ "slides": [
+  {
+   "fundo": "dark",
+   "kick": "Pra quem tem site com a gente",
+   "palavra": "Bio.",
+   "gancho": "O link da bio no endereço do seu site."
+  },
+  {
+   "titulo": "Lista de botões iguais *não vende.*",
+   "texto": "O cliente abre, não sabe onde tocar e volta pro feed. E você nem fica sabendo."
+  },
+  {
+   "num": "1",
+   "titulo": "Uma ação clara *no topo.*",
+   "texto": "Agendar, pedir orçamento, ver o cardápio: o que mais importa vem primeiro."
+  },
+  {
+   "num": "2",
+   "titulo": "Serviços *por ícone.*",
+   "texto": "Em um olhar, o cliente vê se você faz o que ele procura."
+  },
+  {
+   "num": "3",
+   "titulo": "Um projeto *real.*",
+   "texto": "Prova do seu trabalho, com foto de verdade."
+  },
+  {
+   "num": "4",
+   "titulo": "WhatsApp com *mensagem pronta.*",
+   "texto": "Um toque e a conversa já começa dizendo de onde o cliente veio."
+  },
+  {
+   "fundo": "dark",
+   "kick": "No endereço da sua empresa",
+   "titulo": "seusite.com.br/links, *não um link emprestado.*",
+   "tam": "m",
+   "nota": "O da nossa bio já é assim: projectatech.com.br/links"
+  },
+  {
+   "fundo": "laranja",
+   "kick": "Já tem site com a Projecta?",
+   "titulo": "Seu link da bio *pode ser assim.*",
+   "texto": "Comenta BIO que a gente te chama. Ainda não tem site? A análise gratuita é o primeiro passo."
+  }
+ ]
+}

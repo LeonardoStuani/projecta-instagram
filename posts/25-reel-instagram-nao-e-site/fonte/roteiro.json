@@ -1,0 +1,70 @@
+{
+ "voz": "pt-BR-AntonioNeural",
+ "bpm": 110,
+ "drop": 5.2,
+ "fim": 38.1,
+ "corte_batida": 29.1,
+ "falas": [
+  {
+   "t": 0.3,
+   "texto": "Tem Instagram e acha que não precisa de site? Eu discordo."
+  },
+  {
+   "t": 5.2,
+   "texto": "Quem pesquisa no Google quase nunca cai no seu perfil."
+  },
+  {
+   "t": 9.6,
+   "texto": "E o post de hoje some do feed em poucos dias. O site fica lá, vinte e quatro horas."
+  },
+  {
+   "t": 17.6,
+   "texto": "Endereço, horário, serviços e o botão do WhatsApp, tudo num lugar só."
+  },
+  {
+   "t": 22.9,
+   "texto": "O Instagram segura quem já te segue. O site traz quem ainda não te conhece."
+  },
+  {
+   "t": 29.3,
+   "texto": "Projecta. Site com código próprio, feito em Lages. Pede a análise gratuita no link da bio."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.25,
+   "tipo": "clique",
+   "g": 0.5
+  },
+  {
+   "t": 5.0,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 9.4,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 17.4,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 22.7,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 29.1,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 29.1,
+   "tipo": "impacto",
+   "g": 0.5
+  },
+  {
+   "t": 36.5,
+   "tipo": "ding",
+   "g": 0.45
+  }
+ ]
+}

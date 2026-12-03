@@ -80,23 +80,6 @@
     "publicado_em": "2026-11-25 11:18"
   },
   {
-    "id": "22-novidades",
-    "tipo": "carrossel",
-    "arquivos": [
-      "22-novidades/slide-01.jpg",
-      "22-novidades/slide-02.jpg",
-      "22-novidades/slide-03.jpg",
-      "22-novidades/slide-04.jpg",
-      "22-novidades/slide-05.jpg",
-      "22-novidades/slide-06.jpg"
-    ],
-    "legenda": "media/22-novidades/legenda.txt",
-    "data": "2026-11-26",
-    "hora": "18:00",
-    "status": "pendente",
-    "pilar": "novidade"
-  },
-  {
     "id": "08-dica-planilha",
     "tipo": "carrossel",
     "arquivos": [
@@ -225,86 +208,26 @@
     "capa_s": 2
   },
   {
-    "id": "18-mesa-posta-bloquinho",
-    "tipo": "carrossel",
-    "arquivos": [
-      "18-mesa-posta-bloquinho/slide-01.jpg",
-      "18-mesa-posta-bloquinho/slide-02.jpg",
-      "18-mesa-posta-bloquinho/slide-03.jpg",
-      "18-mesa-posta-bloquinho/slide-04.jpg",
-      "18-mesa-posta-bloquinho/slide-05.jpg",
-      "18-mesa-posta-bloquinho/slide-06.jpg",
-      "18-mesa-posta-bloquinho/slide-07.jpg"
-    ],
-    "legenda": "media/18-mesa-posta-bloquinho/legenda.txt",
-    "data": "2026-12-07",
-    "hora": "18:00",
-    "status": "pendente",
-    "pilar": "Mesa Posta"
-  },
-  {
     "id": "20-reel-procurei-no-google",
     "tipo": "reel",
     "arquivos": [
       "20-reel-procurei-no-google/reel-procurei-no-google.mp4"
     ],
     "legenda": "media/20-reel-procurei-no-google/legenda.txt",
-    "data": "2026-12-08",
+    "data": "2026-12-07",
     "hora": "18:00",
     "status": "pendente",
     "pilar": "oferta",
     "voz": "pt-BR-AntonioNeural",
-    "capa_s": 1.5
-  },
-  {
-    "id": "12-case-organizacao",
-    "tipo": "carrossel",
-    "arquivos": [
-      "12-case-organizacao/slide-01.jpg",
-      "12-case-organizacao/slide-02.jpg",
-      "12-case-organizacao/slide-03.jpg",
-      "12-case-organizacao/slide-04.jpg",
-      "12-case-organizacao/slide-05.jpg",
-      "12-case-organizacao/slide-06.jpg",
-      "12-case-organizacao/slide-07.jpg"
-    ],
-    "legenda": "media/12-case-organizacao/legenda.txt",
-    "data": "2026-12-09",
-    "hora": "18:00",
-    "status": "pendente",
-    "pilar": "prova"
-  },
-  {
-    "id": "19-mesa-posta-fechar-mesa",
-    "tipo": "carrossel",
-    "arquivos": [
-      "19-mesa-posta-fechar-mesa/slide-01.jpg",
-      "19-mesa-posta-fechar-mesa/slide-02.jpg",
-      "19-mesa-posta-fechar-mesa/slide-03.jpg",
-      "19-mesa-posta-fechar-mesa/slide-04.jpg",
-      "19-mesa-posta-fechar-mesa/slide-05.jpg",
-      "19-mesa-posta-fechar-mesa/slide-06.jpg",
-      "19-mesa-posta-fechar-mesa/slide-07.jpg"
-    ],
-    "legenda": "media/19-mesa-posta-fechar-mesa/legenda.txt",
-    "data": "2026-12-10",
-    "hora": "18:00",
-    "status": "pendente",
-    "pilar": "Mesa Posta"
-  },
-  {
-    "id": "15-reel-planilha",
-    "tipo": "reel",
-    "arquivos": [
-      "15-reel-planilha/reel-planilha.mp4"
-    ],
-    "legenda": "media/15-reel-planilha/legenda.txt",
-    "data": "2026-12-11",
-    "hora": "18:00",
-    "status": "pendente",
-    "pilar": "dica",
-    "observacao": "Reel animado (sem gravar). Vídeo sem áudio: se puder, publique pelo app com um áudio em alta. Mesmo tema do carrossel 11, uma semana depois.",
-    "capa_s": 1.5
+    "capa_s": 1.5,
+    "historico": [
+      {
+        "quando": "2026-12-03 12:43",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Calendário de 5 semanas refeito em 03/12/2026."
+      }
+    ]
   },
   {
     "id": "13-sinais-do-site",
@@ -319,10 +242,66 @@
       "13-sinais-do-site/slide-07.jpg"
     ],
     "legenda": "media/13-sinais-do-site/legenda.txt",
-    "data": "2026-12-14",
+    "data": "2026-12-08",
     "hora": "18:00",
     "status": "pendente",
-    "pilar": "dica"
+    "pilar": "dica",
+    "historico": [
+      {
+        "quando": "2026-12-03 12:43",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Calendário de 5 semanas refeito em 03/12/2026."
+      }
+    ]
+  },
+  {
+    "id": "18-mesa-posta-bloquinho",
+    "tipo": "carrossel",
+    "arquivos": [
+      "18-mesa-posta-bloquinho/slide-01.jpg",
+      "18-mesa-posta-bloquinho/slide-02.jpg",
+      "18-mesa-posta-bloquinho/slide-03.jpg",
+      "18-mesa-posta-bloquinho/slide-04.jpg",
+      "18-mesa-posta-bloquinho/slide-05.jpg",
+      "18-mesa-posta-bloquinho/slide-06.jpg",
+      "18-mesa-posta-bloquinho/slide-07.jpg"
+    ],
+    "legenda": "media/18-mesa-posta-bloquinho/legenda.txt",
+    "data": "2026-12-10",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "Mesa Posta",
+    "historico": [
+      {
+        "quando": "2026-12-03 12:43",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Calendário de 5 semanas refeito em 03/12/2026."
+      }
+    ]
+  },
+  {
+    "id": "15-reel-planilha",
+    "tipo": "reel",
+    "arquivos": [
+      "15-reel-planilha/reel-planilha.mp4"
+    ],
+    "legenda": "media/15-reel-planilha/legenda.txt",
+    "data": "2026-12-11",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "dica",
+    "observacao": "Reel animado (sem gravar). Vídeo sem áudio: se puder, publique pelo app com um áudio em alta. Mesmo tema do carrossel 11, uma semana depois.",
+    "capa_s": 1.5,
+    "historico": [
+      {
+        "quando": "2026-12-03 12:43",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Calendário de 5 semanas refeito em 03/12/2026."
+      }
+    ]
   },
   {
     "id": "11-planilha-de-uma-pessoa",
@@ -337,10 +316,163 @@
       "11-planilha-de-uma-pessoa/slide-07.jpg"
     ],
     "legenda": "media/11-planilha-de-uma-pessoa/legenda.txt",
-    "data": "2026-12-16",
+    "data": "2026-12-15",
     "hora": "18:00",
     "status": "pendente",
+    "pilar": "dica",
+    "historico": [
+      {
+        "quando": "2026-12-03 12:43",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Calendário de 5 semanas refeito em 03/12/2026."
+      }
+    ]
+  },
+  {
+    "id": "12-case-organizacao",
+    "tipo": "carrossel",
+    "arquivos": [
+      "12-case-organizacao/slide-01.jpg",
+      "12-case-organizacao/slide-02.jpg",
+      "12-case-organizacao/slide-03.jpg",
+      "12-case-organizacao/slide-04.jpg",
+      "12-case-organizacao/slide-05.jpg",
+      "12-case-organizacao/slide-06.jpg",
+      "12-case-organizacao/slide-07.jpg"
+    ],
+    "legenda": "media/12-case-organizacao/legenda.txt",
+    "data": "2026-12-17",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "prova",
+    "historico": [
+      {
+        "quando": "2026-12-03 12:43",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Calendário de 5 semanas refeito em 03/12/2026."
+      }
+    ]
+  },
+  {
+    "id": "28-link-da-bio-do-seu-site",
+    "tipo": "carrossel",
+    "arquivos": [
+      "28-link-da-bio-do-seu-site/slide-01.jpg",
+      "28-link-da-bio-do-seu-site/slide-02.jpg",
+      "28-link-da-bio-do-seu-site/slide-03.jpg",
+      "28-link-da-bio-do-seu-site/slide-04.jpg",
+      "28-link-da-bio-do-seu-site/slide-05.jpg",
+      "28-link-da-bio-do-seu-site/slide-06.jpg",
+      "28-link-da-bio-do-seu-site/slide-07.jpg",
+      "28-link-da-bio-do-seu-site/slide-08.jpg"
+    ],
+    "legenda": "media/28-link-da-bio-do-seu-site/legenda.txt",
+    "data": "2026-12-22",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "oferta"
+  },
+  {
+    "id": "30-checklist-2027",
+    "tipo": "carrossel",
+    "arquivos": [
+      "30-checklist-2027/slide-01.jpg",
+      "30-checklist-2027/slide-02.jpg",
+      "30-checklist-2027/slide-03.jpg",
+      "30-checklist-2027/slide-04.jpg",
+      "30-checklist-2027/slide-05.jpg",
+      "30-checklist-2027/slide-06.jpg",
+      "30-checklist-2027/slide-07.jpg",
+      "30-checklist-2027/slide-08.jpg",
+      "30-checklist-2027/slide-09.jpg"
+    ],
+    "legenda": "media/30-checklist-2027/legenda.txt",
+    "data": "2026-12-26",
+    "hora": "10:00",
+    "status": "pendente",
     "pilar": "dica"
+  },
+  {
+    "id": "19-mesa-posta-fechar-mesa",
+    "tipo": "carrossel",
+    "arquivos": [
+      "19-mesa-posta-fechar-mesa/slide-01.jpg",
+      "19-mesa-posta-fechar-mesa/slide-02.jpg",
+      "19-mesa-posta-fechar-mesa/slide-03.jpg",
+      "19-mesa-posta-fechar-mesa/slide-04.jpg",
+      "19-mesa-posta-fechar-mesa/slide-05.jpg",
+      "19-mesa-posta-fechar-mesa/slide-06.jpg",
+      "19-mesa-posta-fechar-mesa/slide-07.jpg"
+    ],
+    "legenda": "media/19-mesa-posta-fechar-mesa/legenda.txt",
+    "data": "2026-12-29",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "Mesa Posta",
+    "historico": [
+      {
+        "quando": "2026-12-03 12:43",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Calendário de 5 semanas refeito em 03/12/2026."
+      }
+    ]
+  },
+  {
+    "id": "33-pronto-ou-sob-medida",
+    "tipo": "carrossel",
+    "arquivos": [
+      "33-pronto-ou-sob-medida/slide-01.jpg",
+      "33-pronto-ou-sob-medida/slide-02.jpg",
+      "33-pronto-ou-sob-medida/slide-03.jpg",
+      "33-pronto-ou-sob-medida/slide-04.jpg",
+      "33-pronto-ou-sob-medida/slide-05.jpg",
+      "33-pronto-ou-sob-medida/slide-06.jpg",
+      "33-pronto-ou-sob-medida/slide-07.jpg"
+    ],
+    "legenda": "media/33-pronto-ou-sob-medida/legenda.txt",
+    "data": "2027-01-02",
+    "hora": "10:00",
+    "status": "pendente",
+    "pilar": "oferta"
+  },
+  {
+    "id": "35-mesa-posta-4-passos",
+    "tipo": "carrossel",
+    "arquivos": [
+      "35-mesa-posta-4-passos/slide-01.jpg",
+      "35-mesa-posta-4-passos/slide-02.jpg",
+      "35-mesa-posta-4-passos/slide-03.jpg",
+      "35-mesa-posta-4-passos/slide-04.jpg",
+      "35-mesa-posta-4-passos/slide-05.jpg",
+      "35-mesa-posta-4-passos/slide-06.jpg",
+      "35-mesa-posta-4-passos/slide-07.jpg"
+    ],
+    "legenda": "media/35-mesa-posta-4-passos/legenda.txt",
+    "data": "2027-01-05",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "Mesa Posta"
+  },
+  {
+    "id": "37-em-construcao-o-projeto",
+    "tipo": "carrossel",
+    "arquivos": [
+      "37-em-construcao-o-projeto/slide-01.jpg",
+      "37-em-construcao-o-projeto/slide-02.jpg",
+      "37-em-construcao-o-projeto/slide-03.jpg",
+      "37-em-construcao-o-projeto/slide-04.jpg",
+      "37-em-construcao-o-projeto/slide-05.jpg",
+      "37-em-construcao-o-projeto/slide-06.jpg",
+      "37-em-construcao-o-projeto/slide-07.jpg"
+    ],
+    "legenda": "media/37-em-construcao-o-projeto/legenda.txt",
+    "data": "2027-01-07",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "bastidores"
   },
   {
     "id": "03-case-eixo-sul",

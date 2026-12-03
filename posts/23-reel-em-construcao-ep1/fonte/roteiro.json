@@ -1,0 +1,66 @@
+{
+ "voz": "pt-BR-AntonioNeural",
+ "bpm": 108,
+ "drop": 5.0,
+ "fim": 28.4,
+ "corte_batida": 21.8,
+ "falas": [
+  {
+   "t": 0.3,
+   "texto": "Essa barbearia de Lages vai parar de perder horário. E o nome ainda é segredo."
+  },
+  {
+   "t": 5.0,
+   "texto": "Ela tá ganhando um site novo, feito do zero, pra quem procura no Google."
+  },
+  {
+   "t": 10.0,
+   "texto": "E um sistema só dela, pra cuidar da agenda, dos clientes e do caixa."
+  },
+  {
+   "t": 15.2,
+   "texto": "O cliente vai marcar pelo WhatsApp, sem esperar ninguém responder."
+  },
+  {
+   "t": 19.4,
+   "texto": "Qual barbearia? Só na estreia."
+  },
+  {
+   "t": 21.9,
+   "texto": "Segue a Projecta pra acompanhar a obra. Semana que vem tem mais."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.25,
+   "tipo": "clique",
+   "g": 0.5
+  },
+  {
+   "t": 4.8,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 9.8,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 15.0,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 19.2,
+   "tipo": "impacto",
+   "g": 0.7
+  },
+  {
+   "t": 21.7,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 26.6,
+   "tipo": "ding",
+   "g": 0.45
+  }
+ ]
+}

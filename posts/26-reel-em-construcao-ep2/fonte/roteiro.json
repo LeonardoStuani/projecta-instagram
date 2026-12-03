@@ -1,0 +1,70 @@
+{
+ "voz": "pt-BR-AntonioNeural",
+ "bpm": 110,
+ "drop": 5.2,
+ "fim": 30.7,
+ "corte_batida": 24.4,
+ "falas": [
+  {
+   "t": 0.3,
+   "texto": "Cadeira vazia custa caro. Olha como essa barbearia vai evitar isso."
+  },
+  {
+   "t": 5.2,
+   "texto": "Episódio dois: o cliente marca pelo WhatsApp, a qualquer hora."
+  },
+  {
+   "t": 9.6,
+   "texto": "Ele escolhe o serviço, o dia e o horário, sem esperar ninguém responder."
+  },
+  {
+   "t": 15.3,
+   "texto": "Um dia antes, chega o lembrete. Menos cadeira vazia por esquecimento."
+  },
+  {
+   "t": 20.1,
+   "texto": "E quem sumiu faz tempo recebe um convite pra voltar."
+  },
+  {
+   "t": 24.6,
+   "texto": "Ainda tem mais. Segue a Projecta pro episódio três."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.25,
+   "tipo": "clique",
+   "g": 0.5
+  },
+  {
+   "t": 5.0,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 9.4,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 15.1,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 19.9,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 24.4,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 24.4,
+   "tipo": "impacto",
+   "g": 0.5
+  },
+  {
+   "t": 29.1,
+   "tipo": "ding",
+   "g": 0.45
+  }
+ ]
+}

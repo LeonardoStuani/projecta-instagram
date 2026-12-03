@@ -1,0 +1,70 @@
+{
+ "voz": "pt-BR-AntonioNeural",
+ "bpm": 110,
+ "drop": 4.4,
+ "fim": 29.9,
+ "corte_batida": 24.4,
+ "falas": [
+  {
+   "t": 0.3,
+   "texto": "Barbearia perde cliente sem perceber. Esse painel avisa antes."
+  },
+  {
+   "t": 4.4,
+   "texto": "Episódio quatro: o painel do dono, na barbearia que a gente tá construindo."
+  },
+  {
+   "t": 10.0,
+   "texto": "Ele vê quem não volta faz tempo, pra chamar de novo."
+  },
+  {
+   "t": 14.9,
+   "texto": "Vê quanto entrou no dia, por barbeiro e por forma de pagamento."
+  },
+  {
+   "t": 20.1,
+   "texto": "E o cartão fidelidade fica no sistema, sem papelzinho perdido."
+  },
+  {
+   "t": 24.6,
+   "texto": "Falta pouco pra estreia. Segue a Projecta."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.25,
+   "tipo": "clique",
+   "g": 0.5
+  },
+  {
+   "t": 4.2,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 9.8,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 14.7,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 19.9,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 24.4,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 24.4,
+   "tipo": "impacto",
+   "g": 0.5
+  },
+  {
+   "t": 28.3,
+   "tipo": "ding",
+   "g": 0.45
+  }
+ ]
+}

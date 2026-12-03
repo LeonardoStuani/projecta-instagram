@@ -1,0 +1,66 @@
+{
+ "cenas": [
+  {
+   "tipo": "frase",
+   "em": 1,
+   "texto": "Abre *com vídeo.*",
+   "sub": "Ep. 3: o site. Ainda borrado, o nome é surpresa."
+  },
+  {
+   "tipo": "tela",
+   "em": 2,
+   "moldura": "cel",
+   "alto": true,
+   "img": "assets/site-topo.jpg",
+   "titulo": "Reservar *no topo.*",
+   "selo": "Em construção"
+  },
+  {
+   "tipo": "lista",
+   "em": 3,
+   "titulo": "O ritual, *passo a passo:*",
+   "itens": [
+    "A chegada",
+    "Tesoura e pente",
+    "Navalha no contorno",
+    "O espelho"
+   ]
+  },
+  {
+   "tipo": "tela",
+   "em": 4,
+   "moldura": "cel",
+   "alto": true,
+   "img": "assets/site-meio.jpg",
+   "titulo": "Cortes *e o barbeiro.*",
+   "rolar": [
+    0,
+    0.6
+   ],
+   "selo": "Em construção"
+  },
+  {
+   "tipo": "chat",
+   "em": 5,
+   "nome": "WhatsApp da barbearia",
+   "sub": "mensagem que sai do site",
+   "msgs": [
+    [
+     "Olá! Vim pelo site e quero reservar: corte e barba, sábado de manhã.",
+     1,
+     "mensagem"
+    ]
+   ]
+  },
+  {
+   "tipo": "fim",
+   "em": 6,
+   "titulo": "Falta *pouco.*",
+   "sub": "Site e sistema sob medida, feitos aqui em Lages.",
+   "wpp": false,
+   "arroba": "@projectatech · segue pra ver a estreia"
+  }
+ ],
+ "serie": "Em construção · ep. 3",
+ "ilustrativo": "Prévia borrada"
+}

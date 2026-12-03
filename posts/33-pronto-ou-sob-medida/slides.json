@@ -1,0 +1,62 @@
+{
+ "pilar": "oferta",
+ "slides": [
+  {
+   "fundo": "dark",
+   "kick": "Sistema de gestão",
+   "palavra": "Pronto?",
+   "gancho": "Ou feito do zero pra sua empresa?"
+  },
+  {
+   "titulo": "Duas formas de *largar a planilha.*",
+   "texto": "Uma base pronta, ajustada ao seu ramo. Ou um sistema sob medida, do zero."
+  },
+  {
+   "kick": "Base pronta: Projecta Gestão",
+   "titulo": "Clientes, orçamentos, projetos *e financeiro.*",
+   "tam": "m",
+   "texto": "No navegador, no escritório ou em campo.",
+   "foto": "tela-dashboard.png",
+   "nota": "Tela ilustrativa, dados fictícios."
+  },
+  {
+   "kick": "Pronto pra usar em",
+   "titulo": "Escritórios *técnicos.*",
+   "tam": "m",
+   "lista": [
+    "Topografia, engenharia e agrimensura",
+    "Georreferenciamento e projetos técnicos",
+    "Consultorias"
+   ],
+   "nota": "Ajustado na implantação para clínicas, oficinas, prestadores de serviço e comércio."
+  },
+  {
+   "kick": "Comparando",
+   "titulo": "Base pronta *x sob medida*",
+   "tam": "m",
+   "lista": [
+    "**Partida:** base já em uso x do zero",
+    "**Tempo até usar:** mais curto x depende do escopo",
+    "**Investimento inicial:** menor x maior",
+    "**Personalização:** ajustes ao ramo x total"
+   ]
+  },
+  {
+   "fundo": "dark",
+   "kick": "Como começa",
+   "titulo": "Três passos, *sem susto.*",
+   "tam": "m",
+   "lista": [
+    "Apresentação com exemplos do seu ramo",
+    "Teste com a sua equipe, se quiser",
+    "Sua base montada, planilhas importadas e equipe treinada"
+   ]
+  },
+  {
+   "fundo": "laranja",
+   "kick": "Agora você",
+   "titulo": "Pronto ou sob medida: *qual é o seu caso?*",
+   "texto": "Comenta PRONTO ou SOB MEDIDA. A gente responde com sinceridade, inclusive se não encaixar."
+  }
+ ]
+}

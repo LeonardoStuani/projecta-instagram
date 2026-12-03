@@ -1,0 +1,83 @@
+/* Reel por cenas (cenas.js). Zonas seguras do Reel 1080x1920:
+   selo da série y≈236 · cena 330–1160 · legenda 1190–1420 · nada importante abaixo de 1440. */
+.mundo{will-change:transform}
+.cn{position:absolute;left:0;width:1080px;height:1920px;overflow:hidden}
+.cn.escuro{background:radial-gradient(900px 700px at 85% 8%,#F04E1233,transparent 60%),radial-gradient(800px 800px at 5% 95%,#1D4ED82a,transparent 60%),#0B0B0D;color:#fff}
+.cn.papel{background:var(--paper);color:var(--ink)}
+.cn.laranja{background:var(--accent);color:#fff}
+.cn.laranja em{color:var(--ink)}
+.cn .grade{position:absolute;inset:0;opacity:.2;background-image:linear-gradient(#ffffff12 2px,transparent 2px),linear-gradient(90deg,#ffffff12 2px,transparent 2px);background-size:90px 90px}
+.cn.papel .grade{background-image:linear-gradient(#11111012 2px,transparent 2px),linear-gradient(90deg,#11111012 2px,transparent 2px)}
+
+/* topo fixo: selo da série e aviso de ilustrativo */
+.selo-serie{position:absolute;left:64px;top:236px;z-index:20;display:flex;align-items:center;gap:12px;padding:12px 22px;border-radius:999px;background:#111110e6;color:#fff;font-weight:700;font-size:26px;letter-spacing:.04em;text-transform:uppercase;opacity:0}
+.selo-serie i{width:14px;height:14px;border-radius:50%;background:var(--accent);display:block}
+.aviso-ilus{position:absolute;right:250px;top:250px;z-index:20;font-size:22px;letter-spacing:.04em;color:#9a958a;opacity:0}
+
+/* título curto da cena (no máx. 6 palavras) */
+.ct{position:absolute;left:72px;right:72px;top:330px;font-family:var(--display);font-weight:800;font-size:78px;line-height:1;letter-spacing:-.045em}
+.cn.papel .ct{color:var(--ink)}
+
+/* frase grande */
+.fr{position:absolute;left:72px;right:72px;top:520px;font-family:var(--display);font-weight:800;font-size:132px;line-height:.95;letter-spacing:-.055em}
+.fr.m{font-size:104px}
+.fr-sub{position:absolute;left:72px;right:90px;top:1000px;font-size:44px;line-height:1.25;opacity:.85}
+
+/* número grande */
+.nb{position:absolute;left:0;right:0;top:470px;text-align:center;font-family:var(--display);font-weight:800;font-size:330px;line-height:.9;letter-spacing:-.07em}
+.nb-sub{position:absolute;left:90px;right:90px;top:850px;text-align:center;font-size:52px;line-height:1.2;font-weight:600}
+
+/* telas */
+.mold{position:absolute;overflow:hidden;background:#fff}
+.mold.cel{left:300px;top:450px;width:480px;height:690px;border-radius:56px 56px 0 0;box-shadow:0 0 0 14px #1a1a1d,0 0 0 16px #ffffff22,0 80px 120px -40px #000}
+.mold.cel.alto{top:430px;height:720px}
+.mold.pc{left:60px;top:470px;width:960px;height:600px;border-radius:22px;box-shadow:0 0 0 12px #1a1a1d,0 0 0 14px #ffffff22,0 80px 120px -40px #000}
+.cn.papel .mold.cel,.cn.papel .mold.pc{box-shadow:0 0 0 14px #1a1a1d,0 50px 90px -40px #0008}
+.mold img{position:absolute;left:0;top:0;width:100%;display:block;transform-origin:50% 0}
+.mold .borra{position:absolute;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);background:#ffffff40}
+.mold.desfoca img{filter:blur(5px) saturate(.9)}
+.selo{position:absolute;z-index:5;padding:12px 22px;border-radius:999px;font-weight:700;font-size:26px;letter-spacing:.03em;background:var(--accent);color:#fff;box-shadow:0 14px 30px -10px #0008}
+.selo.ilus{background:#111110;color:#fff}
+
+/* busca no Google (ilustração genérica, sem marca) */
+.bx{position:absolute;left:80px;right:80px;top:470px;height:120px;border-radius:999px;background:#fff;color:#1b1b1f;display:flex;align-items:center;gap:26px;padding:0 44px;font-size:44px;box-shadow:0 30px 60px -20px #0009}
+.bx svg{flex:none}
+.bx .cur{display:inline-block;width:4px;height:50px;background:#1b1b1f;margin-left:4px;vertical-align:middle}
+.res{position:absolute;left:80px;right:80px;height:118px;border-radius:24px;background:#ffffff14;border:2px solid #ffffff1f;padding:24px 30px}
+.cn.papel .res{background:#fff;border-color:#e2ded3}
+.res b{display:block;height:22px;width:55%;border-radius:8px;background:#8ab4f8}
+.res i{display:block;height:16px;width:82%;border-radius:8px;background:#ffffff33;margin-top:18px}
+.cn.papel .res i{background:#d9d5ca}
+.res.voce{border:4px dashed var(--accent);background:transparent;display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:54px;color:var(--accent)}
+
+/* lista */
+.ls{position:absolute;left:72px;right:72px;top:500px;display:flex;flex-direction:column;gap:26px}
+.ls div{display:flex;gap:26px;align-items:center;font-size:50px;line-height:1.12;font-weight:600}
+.ls b{flex:none;width:76px;height:76px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff;font-family:var(--display);font-size:40px}
+.ls.x b{background:#3a3a40}
+.ls s{text-decoration-thickness:6px;text-decoration-color:var(--accent);opacity:.55}
+
+/* chat de WhatsApp (ilustrativo) */
+.chat{position:absolute;left:150px;right:150px;top:420px;height:740px;border-radius:44px;overflow:hidden;background:#ece5dc;box-shadow:0 0 0 12px #1a1a1d,0 80px 120px -40px #000}
+.chat .hd{height:130px;background:#1F7A4D;color:#fff;display:flex;align-items:center;gap:20px;padding:0 34px;font-weight:700;font-size:34px}
+.chat .hd i{width:66px;height:66px;border-radius:50%;background:#ffffff55;display:block}
+.chat .hd small{display:block;font-size:22px;font-weight:500;opacity:.85}
+.chat .corpo{position:absolute;left:0;right:0;top:150px;bottom:20px;padding:0 26px;display:flex;flex-direction:column;gap:16px;justify-content:flex-end}
+.chat .m{max-width:82%;padding:20px 26px;border-radius:26px;font-size:32px;line-height:1.28;color:#1b1b1f;background:#fff;align-self:flex-start;border-bottom-left-radius:8px;box-shadow:0 2px 0 #0001}
+.chat .m.eu{align-self:flex-end;background:#d8f7c6;border-bottom-left-radius:26px;border-bottom-right-radius:8px}
+
+/* fechamento */
+.fim .logo{position:absolute;left:72px;top:340px;display:flex;align-items:center;gap:22px;font-family:var(--display);font-weight:700;font-size:60px;letter-spacing:-.05em;color:var(--ink)}
+.fim .logo i{color:var(--accent);font-style:normal}
+.fim h2{position:absolute;left:72px;right:60px;top:480px;font-family:var(--display);font-weight:800;font-size:132px;line-height:.92;letter-spacing:-.06em;color:var(--ink)}
+.fim .sub{position:absolute;left:72px;right:80px;top:850px;font-size:42px;line-height:1.25;color:#55524b}
+.fim .wpp{position:absolute;left:72px;top:990px;display:flex;align-items:center;gap:22px;padding:28px 42px;border-radius:999px;background:#1F7A4D;color:#fff;font-weight:700;font-size:48px;box-shadow:0 24px 40px -16px #1F7A4Daa}
+.fim .arroba{position:absolute;left:72px;top:1140px;font-size:34px;font-weight:600;color:#55524b}
+
+/* legenda palavra a palavra */
+.leg{position:absolute;left:40px;right:40px;top:1190px;height:230px;z-index:15;display:flex;align-items:center;justify-content:center}
+.chunk{position:absolute;left:0;right:0;text-align:center;font-family:var(--display);font-weight:800;font-size:84px;line-height:1.05;letter-spacing:-.045em;color:#fff;opacity:0;text-shadow:0 6px 24px #000c}
+.chunk b{display:inline-block;font-weight:800;padding:0 .12em;border-radius:.18em;margin:0 .02em}
+.chunk b.on{background:var(--hl,#F04E12);color:#fff;text-shadow:none}
+.leg.escuro .chunk{color:var(--ink);text-shadow:none}
+.leg.escuro .chunk b.on{color:#fff}

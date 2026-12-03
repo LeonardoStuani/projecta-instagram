@@ -1,6 +1,6 @@
 # Rotina do @projectatech
 
-Painel: dois cliques em `PLANO\Abrir painel do Instagram.bat`. Nada é publicado nem respondido sem o seu OK.
+Painel: dois cliques em `PLANO\Abrir Painel Projecta.bat` (ou o atalho na Área de Trabalho), aba Instagram. Nada é publicado nem respondido sem o seu OK.
 
 ## Todo dia · 15 minutos
 1. **Painel → Hoje.** Resolva o que estiver em vermelho: post pendente para os próximos 7 dias, erro de publicação ou conexão.

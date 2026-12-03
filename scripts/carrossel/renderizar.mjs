@@ -26,7 +26,10 @@ await page.goto(pathToFileURL(MODELO).href);
 await page.waitForFunction(() => window.READY === true, null, { timeout: 60000 });
 const thumbs = [];
 for (let i = 0; i < slides.length; i++) {
-  await page.evaluate(([t, n, tot]) => window.montar(t, n, tot), [slides[i], i + 1, slides.length]);
+  // foto: arquivo da pasta do post (ex.: "tela.png") vira endereço completo; senão segue como está (ex.: arquivo em marca/)
+  const t = { ...slides[i] };
+  if (t.foto && existsSync(join(BASE, t.foto))) t.foto = pathToFileURL(join(BASE, t.foto)).href;
+  await page.evaluate(([t, n, tot]) => window.montar(t, n, tot), [t, i + 1, slides.length]);
   await page.waitForTimeout(80);
   // texto não pode invadir o rodapé
   const estouro = await page.evaluate(() => { const b = document.querySelector(".box"); return b.scrollHeight > b.clientHeight + 2; });

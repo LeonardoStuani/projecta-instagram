@@ -45,7 +45,7 @@ Lido por todas as skills /ig-*. Instale com:
 
 ## Provas que posso usar
 
-- EixoSul Engenharia (Lages): topografia, agrimensura e georreferenciamento, 500+ projetos, 10+ anos. Antes: sem site, clientes em Excel. Depois: site eixosul.com + sistema interno com clientes, projetos, orçamentos e financeiro. Autorizada a citar nome e imagens como case (17/11/2026).
+- EixoSul Engenharia (Lages): topografia, agrimensura e georreferenciamento, 1000+ projetos entregues, 30+ anos de experiência (site eixosul.com, conferido em 01/12/2026). Antes: sem site, clientes em Excel. Depois: site eixosul.com + sistema interno com clientes, projetos, orçamentos e financeiro. Autorizada a citar nome e imagens como case (17/11/2026).
 - Projecta Gestão em operação na EixoSul.
 - Prazos do site: proposta em 24h, landing page em até 7 dias, website em 2 a 4 semanas.
 - Performance 90+, mobile first, SEO local, LGPD, suporte direto com quem desenvolveu.

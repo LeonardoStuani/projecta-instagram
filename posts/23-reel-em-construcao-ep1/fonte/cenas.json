@@ -1,0 +1,74 @@
+{
+ "serie": "Em construção · ep. 1",
+ "ilustrativo": "Telas ilustrativas",
+ "cenas": [
+  {
+   "tipo": "frase",
+   "em": 1,
+   "texto": "Em *construção.*",
+   "sub": "Uma barbearia de Lages vai parar de perder horário."
+  },
+  {
+   "tipo": "tela",
+   "em": 2,
+   "moldura": "cel",
+   "img": "assets/site-borrado.jpg",
+   "titulo": "Site novo, *do zero.*",
+   "rolar": [
+    0,
+    0.35
+   ],
+   "selo": "Em construção"
+  },
+  {
+   "tipo": "tela",
+   "em": 3,
+   "moldura": "pc",
+   "img": "assets/dono-01-agenda.jpg",
+   "titulo": "Um sistema *só dela.*",
+   "zoom": 1.35,
+   "foco": "30% 35%",
+   "selo": "Ilustrativo",
+   "selo_ilus": true
+  },
+  {
+   "tipo": "chat",
+   "em": 4,
+   "nome": "Barbearia (ilustrativo)",
+   "sub": "responde na hora",
+   "msgs": [
+    [
+     "Oi! Quero marcar um corte pra sexta.",
+     1
+    ],
+    [
+     "Sexta, 18h com o Diego. Confirma?",
+     0
+    ],
+    [
+     "Confirmo!",
+     1
+    ],
+    [
+     "Agendado ✅ Te lembro um dia antes.",
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "frase",
+   "em": 5,
+   "fundo": "laranja",
+   "texto": "Qual? *Só na estreia.*"
+  },
+  {
+   "tipo": "fim",
+   "em": 6,
+   "titulo": "Acompanha *a obra.*",
+   "sub": "Site e sistema sob medida, feitos aqui em Lages.",
+   "wpp": false,
+   "arroba": "@projectatech · ep. 2 na semana que vem",
+   "arroba_em": "semana"
+  }
+ ]
+}

@@ -1,30 +1,24 @@
 {
-  "data": "2026-11-18",
-  "videos": 249,
+  "data": "2026-12-03",
+  "videos": 166,
   "canais": [
     {
-      "canal": "CAZAR - Vídeo e Marketing",
-      "seguidores": 43,
-      "mediana": 57,
-      "shorts": 23
+      "canal": "Portal Litoral Sul",
+      "seguidores": 7730,
+      "mediana": 672,
+      "shorts": 30
+    },
+    {
+      "canal": "Felipe Winston",
+      "seguidores": 8320,
+      "mediana": 32,
+      "shorts": 30
     },
     {
       "canal": "Bezaleel Lucas",
       "seguidores": 94,
       "mediana": 36,
       "shorts": 29
-    },
-    {
-      "canal": "Cleiton Oliveira - Marketing e Performance ",
-      "seguidores": 377,
-      "mediana": 33,
-      "shorts": 29
-    },
-    {
-      "canal": "Destrava Aí",
-      "seguidores": 553,
-      "mediana": 189,
-      "shorts": 25
     },
     {
       "canal": "Bemestar_shop",
@@ -35,46 +29,23 @@
     {
       "canal": "Sebrae Talks",
       "seguidores": 286000,
-      "mediana": 248,
+      "mediana": 255,
       "shorts": 30
     },
     {
       "canal": "Impulsefy",
-      "seguidores": 22,
-      "mediana": 34,
+      "seguidores": 23,
+      "mediana": 35,
       "shorts": 10
     },
     {
-      "canal": "CodeToCash",
-      "seguidores": 357,
-      "mediana": 290,
-      "shorts": 30
-    },
-    {
-      "canal": "Creative Crew with Brad Hussey",
-      "seguidores": 26900,
-      "mediana": 861,
-      "shorts": 30
-    },
-    {
-      "canal": "premiadas harmonização facial ",
-      "seguidores": 6,
-      "mediana": 8,
-      "shorts": 29
+      "canal": "CAZAR - Vídeo e Marketing",
+      "seguidores": 43,
+      "mediana": 57,
+      "shorts": 23
     }
   ],
   "outliers": [
-    {
-      "canal": "CodeToCash",
-      "account": "@CodeToCash-w3y",
-      "views": 50000,
-      "median": 290,
-      "mult": 172.41379310344828,
-      "hook": "Shera Bhai ने Auction में मचा दिया तहलका😂 10 BILLION DOLLAR!",
-      "id": "M-RWdK-tMZ0",
-      "anuncio": false,
-      "url": "https://www.youtube.com/shorts/M-RWdK-tMZ0"
-    },
     {
       "canal": "Bezaleel Lucas",
       "account": "@bezaleel_lucas",
@@ -85,6 +56,17 @@
       "id": "WFbERPK0qFU",
       "anuncio": false,
       "url": "https://www.youtube.com/shorts/WFbERPK0qFU"
+    },
+    {
+      "canal": "Felipe Winston",
+      "account": "@FelipeWinston",
+      "views": 1200,
+      "median": 32,
+      "mult": 37.5,
+      "hook": "Momento vulnerabilidade, tá? Quando eupeguei a",
+      "id": "f_vo71chc3M",
+      "anuncio": false,
+      "url": "https://www.youtube.com/shorts/f_vo71chc3M"
     },
     {
       "canal": "Bezaleel Lucas",
@@ -98,15 +80,26 @@
       "url": "https://www.youtube.com/shorts/f4VqC-js4SU"
     },
     {
-      "canal": "Cleiton Oliveira - Marketing e Performance ",
-      "account": "@cleitonmarketingperformance",
-      "views": 1100,
-      "median": 33,
-      "mult": 33.333333333333336,
-      "hook": "Vamos colocar aqui, ó, chat:\"Desenvolva",
-      "id": "cbxTH0hAqKM",
+      "canal": "Felipe Winston",
+      "account": "@FelipeWinston",
+      "views": 1000,
+      "median": 32,
+      "mult": 31.25,
+      "hook": "No Brasil quero empreender, também tenhoa oportunidade de ir aos EstadosUnidos,",
+      "id": "7xH_-_yT_qo",
       "anuncio": false,
-      "url": "https://www.youtube.com/shorts/cbxTH0hAqKM"
+      "url": "https://www.youtube.com/shorts/7xH_-_yT_qo"
+    },
+    {
+      "canal": "Felipe Winston",
+      "account": "@FelipeWinston",
+      "views": 1000,
+      "median": 32,
+      "mult": 31.25,
+      "hook": "Muitos querem sair do Brasil, masdeveriam levar suas empresas",
+      "id": "EkoqmR_MrKY",
+      "anuncio": false,
+      "url": "https://www.youtube.com/shorts/EkoqmR_MrKY"
     },
     {
       "canal": "CAZAR - Vídeo e Marketing",
@@ -131,48 +124,37 @@
       "url": "https://www.youtube.com/shorts/7393pWgXqeM"
     },
     {
-      "canal": "premiadas harmonização facial ",
-      "account": "@premiadasharmonizacaofacial",
-      "views": 119,
-      "median": 8,
-      "mult": 14.875,
-      "hook": "curiosidades pintando por aqui vocêsabia",
-      "id": "b5xPDTM60bY",
+      "canal": "Portal Litoral Sul",
+      "account": "@PortalLitoralSul",
+      "views": 11000,
+      "median": 672,
+      "mult": 16.356877323420075,
+      "hook": "Chuva em SC: Aulas suspensas e desalojados no extremo Sul; - PORTAL LITORAL SUL",
+      "id": "3h1DqRE1sjw",
       "anuncio": false,
-      "url": "https://www.youtube.com/shorts/b5xPDTM60bY"
+      "url": "https://www.youtube.com/shorts/3h1DqRE1sjw"
     },
     {
-      "canal": "CodeToCash",
-      "account": "@CodeToCash-w3y",
-      "views": 4000,
-      "median": 290,
-      "mult": 13.793103448275861,
-      "hook": "JCB कैसे काम करती है? 🚜 अंदर की पूरी मशीन देखिए! | How Excavator Works",
-      "id": "X3QgES_X1dE",
+      "canal": "Portal Litoral Sul",
+      "account": "@PortalLitoralSul",
+      "views": 10000,
+      "median": 672,
+      "mult": 14.869888475836431,
+      "hook": "Mulher morre e carro fica destruído em grave acidente na BR-101",
+      "id": "IjN5rOGwDwM",
       "anuncio": false,
-      "url": "https://www.youtube.com/shorts/X3QgES_X1dE"
+      "url": "https://www.youtube.com/shorts/IjN5rOGwDwM"
     },
     {
       "canal": "CAZAR - Vídeo e Marketing",
       "account": "@cazarvideo",
-      "views": 715,
+      "views": 727,
       "median": 57,
-      "mult": 12.543859649122806,
+      "mult": 12.75438596491228,
       "hook": "Vídeo para empresa de limpeza",
       "id": "iKh34cJqWmc",
       "anuncio": false,
       "url": "https://www.youtube.com/shorts/iKh34cJqWmc"
-    },
-    {
-      "canal": "premiadas harmonização facial ",
-      "account": "@premiadasharmonizacaofacial",
-      "views": 96,
-      "median": 8,
-      "mult": 12.0,
-      "hook": "e as mulheres quando entram na menopausaou até as que",
-      "id": "Sbe57MdspFQ",
-      "anuncio": false,
-      "url": "https://www.youtube.com/shorts/Sbe57MdspFQ"
     },
     {
       "canal": "CAZAR - Vídeo e Marketing",
@@ -186,22 +168,22 @@
       "url": "https://www.youtube.com/shorts/5Vy_FzM70W4"
     },
     {
-      "canal": "Cleiton Oliveira - Marketing e Performance ",
-      "account": "@cleitonmarketingperformance",
-      "views": 323,
-      "median": 33,
-      "mult": 9.787878787878787,
-      "hook": "Então se a gente começar aqui porexemplopelo explorar",
-      "id": "9BNrwCT2_pU",
+      "canal": "Felipe Winston",
+      "account": "@FelipeWinston",
+      "views": 375,
+      "median": 32,
+      "mult": 11.71875,
+      "hook": "Essa pergunta, ela depende muito mais doque você faz.",
+      "id": "tBF0sZ3IkcQ",
       "anuncio": false,
-      "url": "https://www.youtube.com/shorts/9BNrwCT2_pU"
+      "url": "https://www.youtube.com/shorts/tBF0sZ3IkcQ"
     },
     {
       "canal": "Sebrae Talks",
       "account": "@SebraeTalks",
-      "views": 246000,
-      "median": 248,
-      "mult": 991.9354838709677,
+      "views": 359000,
+      "median": 255,
+      "mult": 1405.0880626223093,
       "hook": "Quer descobrir onde sua empresa estáperdendo dinheiro? Esse kit gratuito",
       "id": "lwZuRcqqu8c",
       "anuncio": true,
@@ -210,9 +192,9 @@
     {
       "canal": "Sebrae Talks",
       "account": "@SebraeTalks",
-      "views": 74000,
-      "median": 248,
-      "mult": 298.38709677419354,
+      "views": 90000,
+      "median": 255,
+      "mult": 352.2504892367906,
       "hook": "Responder clientes, organizar estoques, [música] fazer planejamento, pagar, dar baixa,postar nas redes",
       "id": "7jC6-oc4nzs",
       "anuncio": true,
@@ -221,9 +203,9 @@
     {
       "canal": "Sebrae Talks",
       "account": "@SebraeTalks",
-      "views": 67000,
-      "median": 248,
-      "mult": 270.16129032258067,
+      "views": 85000,
+      "median": 255,
+      "mult": 332.68101761252444,
       "hook": "Empresário, você acaba de receber umamissão: investigar para onde",
       "id": "rPRNv3Kd2LQ",
       "anuncio": true,

@@ -1,0 +1,364 @@
+[
+  {
+    "id": "02-oferta-lages",
+    "tipo": "carrossel",
+    "arquivos": [
+      "02-oferta-lages/slide-01.jpg",
+      "02-oferta-lages/slide-02.jpg",
+      "02-oferta-lages/slide-03.jpg",
+      "02-oferta-lages/slide-04.jpg",
+      "02-oferta-lages/slide-05.jpg"
+    ],
+    "legenda": "media/02-oferta-lages/legenda.txt",
+    "data": "2026-11-18",
+    "hora": "18:00",
+    "status": "publicado",
+    "pilar": "oferta",
+    "media_id": "17883050442543272",
+    "link": "https://www.instagram.com/p/Df4YAURlSTk/",
+    "publicado_em": "2026-11-18 08:15"
+  },
+  {
+    "id": "04-quem-somos",
+    "tipo": "carrossel",
+    "arquivos": [
+      "04-quem-somos/slide-01.jpg",
+      "04-quem-somos/slide-02.jpg",
+      "04-quem-somos/slide-03.jpg",
+      "04-quem-somos/slide-04.jpg",
+      "04-quem-somos/slide-05.jpg",
+      "04-quem-somos/slide-06.jpg"
+    ],
+    "legenda": "media/04-quem-somos/legenda.txt",
+    "data": "2026-11-20",
+    "hora": "18:00",
+    "status": "publicado",
+    "pilar": "bastidores",
+    "media_id": "18384565441234763",
+    "link": "https://www.instagram.com/p/Df-ozkcDOWH/",
+    "publicado_em": "2026-11-20 18:37"
+  },
+  {
+    "id": "05-projecta-gestao",
+    "tipo": "carrossel",
+    "arquivos": [
+      "05-projecta-gestao/slide-01.jpg",
+      "05-projecta-gestao/slide-02.jpg",
+      "05-projecta-gestao/slide-03.jpg",
+      "05-projecta-gestao/slide-04.jpg",
+      "05-projecta-gestao/slide-05.jpg",
+      "05-projecta-gestao/slide-06.jpg"
+    ],
+    "legenda": "media/05-projecta-gestao/legenda.txt",
+    "data": "2026-11-23",
+    "hora": "18:00",
+    "status": "publicado",
+    "substitui": "#3 Reel \"Gerencie seu escritório\" (arquivar o antigo depois de publicar)",
+    "pilar": "bastidores",
+    "media_id": "18101332139401937",
+    "link": "https://www.instagram.com/p/DgGKC-olhy_/",
+    "publicado_em": "2026-11-23 16:42"
+  },
+  {
+    "id": "06-antes-depois",
+    "tipo": "carrossel",
+    "arquivos": [
+      "06-antes-depois/slide-01.jpg",
+      "06-antes-depois/slide-02.jpg",
+      "06-antes-depois/slide-03.jpg",
+      "06-antes-depois/slide-04.jpg",
+      "06-antes-depois/slide-05.jpg"
+    ],
+    "legenda": "media/06-antes-depois/legenda.txt",
+    "data": "2026-11-25",
+    "hora": "10:00",
+    "status": "publicado",
+    "substitui": "#8 Antes/depois (arquivar o antigo depois de publicar)",
+    "pilar": "prova",
+    "media_id": "18087426824336251",
+    "link": "https://www.instagram.com/p/DgKueHUHOLX/",
+    "publicado_em": "2026-11-25 11:18"
+  },
+  {
+    "id": "22-novidades",
+    "tipo": "carrossel",
+    "arquivos": [
+      "22-novidades/slide-01.jpg",
+      "22-novidades/slide-02.jpg",
+      "22-novidades/slide-03.jpg",
+      "22-novidades/slide-04.jpg",
+      "22-novidades/slide-05.jpg",
+      "22-novidades/slide-06.jpg"
+    ],
+    "legenda": "media/22-novidades/legenda.txt",
+    "data": "2026-11-26",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "novidade"
+  },
+  {
+    "id": "08-dica-planilha",
+    "tipo": "carrossel",
+    "arquivos": [
+      "08-dica-planilha/slide-01.jpg",
+      "08-dica-planilha/slide-02.jpg",
+      "08-dica-planilha/slide-03.jpg",
+      "08-dica-planilha/slide-04.jpg",
+      "08-dica-planilha/slide-05.jpg",
+      "08-dica-planilha/slide-06.jpg",
+      "08-dica-planilha/slide-07.jpg"
+    ],
+    "legenda": "media/08-dica-planilha/legenda.txt",
+    "data": "2026-11-27",
+    "hora": "18:00",
+    "status": "publicado",
+    "substitui": "#25 \"5 desvantagens do CSV\" (arquivar o antigo depois de publicar)",
+    "pilar": "dica",
+    "media_id": "18110561897206969",
+    "link": "https://www.instagram.com/p/DgQWaMtlq4X/",
+    "publicado_em": "2026-11-27 15:43"
+  },
+  {
+    "id": "07-por-que-sistema",
+    "tipo": "carrossel",
+    "arquivos": [
+      "07-por-que-sistema/slide-01.jpg",
+      "07-por-que-sistema/slide-02.jpg",
+      "07-por-que-sistema/slide-03.jpg",
+      "07-por-que-sistema/slide-04.jpg",
+      "07-por-que-sistema/slide-05.jpg"
+    ],
+    "legenda": "media/07-por-que-sistema/legenda.txt",
+    "data": "2026-11-30",
+    "hora": "18:00",
+    "status": "publicado",
+    "substitui": "#17 \"Por que ter um sistema de gestão?\" (arquivar o antigo depois de publicar)",
+    "pilar": "dica",
+    "media_id": "18134472820691641",
+    "link": "https://www.instagram.com/p/DgYUw8oFr7Q/",
+    "publicado_em": "2026-11-30 18:02"
+  },
+  {
+    "id": "17-reel-mesa-posta",
+    "tipo": "reel",
+    "arquivos": [
+      "17-reel-mesa-posta/reel-mesa-posta.mp4"
+    ],
+    "legenda": "media/17-reel-mesa-posta/legenda.txt",
+    "data": "2026-12-01",
+    "hora": "18:00",
+    "status": "publicado",
+    "pilar": "",
+    "voz": "pt-BR-AntonioNeural",
+    "media_id": "17917176621480522",
+    "link": "https://www.instagram.com/reel/DgNekEwsgV_/",
+    "publicado_em": "2026-11-26 12:57"
+  },
+  {
+    "id": "16-reel-gestao",
+    "tipo": "reel",
+    "arquivos": [
+      "16-reel-gestao/reel-projecta-gestao.mp4"
+    ],
+    "legenda": "media/16-reel-gestao/legenda.txt",
+    "data": "2026-12-01",
+    "hora": "18:00",
+    "status": "publicado",
+    "pilar": "oferta",
+    "observacao": "Voz, legenda, batida e efeitos já estão no vídeo: não troque o áudio por música do app. Telas reais da base de demonstração, com nomes trocados. A troca APROVADO→PROJETO é animação ilustrativa e o rodapé avisa.",
+    "voz": "pt-BR-AntonioNeural",
+    "media_id": "18202376929391620",
+    "link": "https://www.instagram.com/reel/Df7XlzGjaXn/",
+    "publicado_em": "2026-11-19 12:09"
+  },
+  {
+    "id": "10-reel-site-novo",
+    "tipo": "reel",
+    "arquivos": [
+      "10-reel-site-novo/reel-site-novo.mp4"
+    ],
+    "legenda": "media/10-reel-site-novo/legenda.txt",
+    "data": "2026-12-02",
+    "hora": "12:00",
+    "status": "publicado",
+    "pilar": "bastidores",
+    "observacao": "Confirme que projectatech.com.br está no ar antes de aprovar (o vídeo mostra o domínio). Vídeo sem áudio: para mais alcance, publique pelo app com um áudio em alta.",
+    "historico": [
+      {
+        "quando": "2026-12-01 22:22",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Post alterado depois de enviado: voltou para pendente."
+      }
+    ],
+    "capa_s": 1.5,
+    "media_id": "18114468191339036",
+    "link": "https://www.instagram.com/reel/Dgc1ClbAmcT/",
+    "publicado_em": "2026-12-02 12:01"
+  },
+  {
+    "id": "21-reel-link-da-bio",
+    "tipo": "reel",
+    "arquivos": [
+      "21-reel-link-da-bio/reel-link-da-bio.mp4"
+    ],
+    "legenda": "media/21-reel-link-da-bio/legenda.txt",
+    "data": "2026-12-03",
+    "hora": "17:00",
+    "status": "aprovado",
+    "pilar": "",
+    "voz": "pt-BR-AntonioNeural",
+    "capa_s": 3
+  },
+  {
+    "id": "14-reel-3-sinais",
+    "tipo": "reel",
+    "arquivos": [
+      "14-reel-3-sinais/reel-3-sinais.mp4"
+    ],
+    "legenda": "media/14-reel-3-sinais/legenda.txt",
+    "data": "2026-12-04",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "dica",
+    "observacao": "Reel animado (sem gravar). Vídeo sem áudio: se puder, publique pelo app com um áudio em alta. Mesmo tema do carrossel 13, uma semana antes.",
+    "capa_s": 2
+  },
+  {
+    "id": "18-mesa-posta-bloquinho",
+    "tipo": "carrossel",
+    "arquivos": [
+      "18-mesa-posta-bloquinho/slide-01.jpg",
+      "18-mesa-posta-bloquinho/slide-02.jpg",
+      "18-mesa-posta-bloquinho/slide-03.jpg",
+      "18-mesa-posta-bloquinho/slide-04.jpg",
+      "18-mesa-posta-bloquinho/slide-05.jpg",
+      "18-mesa-posta-bloquinho/slide-06.jpg",
+      "18-mesa-posta-bloquinho/slide-07.jpg"
+    ],
+    "legenda": "media/18-mesa-posta-bloquinho/legenda.txt",
+    "data": "2026-12-07",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "Mesa Posta"
+  },
+  {
+    "id": "20-reel-procurei-no-google",
+    "tipo": "reel",
+    "arquivos": [
+      "20-reel-procurei-no-google/reel-procurei-no-google.mp4"
+    ],
+    "legenda": "media/20-reel-procurei-no-google/legenda.txt",
+    "data": "2026-12-08",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "oferta",
+    "voz": "pt-BR-AntonioNeural",
+    "capa_s": 1.5
+  },
+  {
+    "id": "12-case-organizacao",
+    "tipo": "carrossel",
+    "arquivos": [
+      "12-case-organizacao/slide-01.jpg",
+      "12-case-organizacao/slide-02.jpg",
+      "12-case-organizacao/slide-03.jpg",
+      "12-case-organizacao/slide-04.jpg",
+      "12-case-organizacao/slide-05.jpg",
+      "12-case-organizacao/slide-06.jpg",
+      "12-case-organizacao/slide-07.jpg"
+    ],
+    "legenda": "media/12-case-organizacao/legenda.txt",
+    "data": "2026-12-09",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "prova"
+  },
+  {
+    "id": "19-mesa-posta-fechar-mesa",
+    "tipo": "carrossel",
+    "arquivos": [
+      "19-mesa-posta-fechar-mesa/slide-01.jpg",
+      "19-mesa-posta-fechar-mesa/slide-02.jpg",
+      "19-mesa-posta-fechar-mesa/slide-03.jpg",
+      "19-mesa-posta-fechar-mesa/slide-04.jpg",
+      "19-mesa-posta-fechar-mesa/slide-05.jpg",
+      "19-mesa-posta-fechar-mesa/slide-06.jpg",
+      "19-mesa-posta-fechar-mesa/slide-07.jpg"
+    ],
+    "legenda": "media/19-mesa-posta-fechar-mesa/legenda.txt",
+    "data": "2026-12-10",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "Mesa Posta"
+  },
+  {
+    "id": "15-reel-planilha",
+    "tipo": "reel",
+    "arquivos": [
+      "15-reel-planilha/reel-planilha.mp4"
+    ],
+    "legenda": "media/15-reel-planilha/legenda.txt",
+    "data": "2026-12-11",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "dica",
+    "observacao": "Reel animado (sem gravar). Vídeo sem áudio: se puder, publique pelo app com um áudio em alta. Mesmo tema do carrossel 11, uma semana depois.",
+    "capa_s": 1.5
+  },
+  {
+    "id": "13-sinais-do-site",
+    "tipo": "carrossel",
+    "arquivos": [
+      "13-sinais-do-site/slide-01.jpg",
+      "13-sinais-do-site/slide-02.jpg",
+      "13-sinais-do-site/slide-03.jpg",
+      "13-sinais-do-site/slide-04.jpg",
+      "13-sinais-do-site/slide-05.jpg",
+      "13-sinais-do-site/slide-06.jpg",
+      "13-sinais-do-site/slide-07.jpg"
+    ],
+    "legenda": "media/13-sinais-do-site/legenda.txt",
+    "data": "2026-12-14",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "dica"
+  },
+  {
+    "id": "11-planilha-de-uma-pessoa",
+    "tipo": "carrossel",
+    "arquivos": [
+      "11-planilha-de-uma-pessoa/slide-01.jpg",
+      "11-planilha-de-uma-pessoa/slide-02.jpg",
+      "11-planilha-de-uma-pessoa/slide-03.jpg",
+      "11-planilha-de-uma-pessoa/slide-04.jpg",
+      "11-planilha-de-uma-pessoa/slide-05.jpg",
+      "11-planilha-de-uma-pessoa/slide-06.jpg",
+      "11-planilha-de-uma-pessoa/slide-07.jpg"
+    ],
+    "legenda": "media/11-planilha-de-uma-pessoa/legenda.txt",
+    "data": "2026-12-16",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "dica"
+  },
+  {
+    "id": "03-case-eixo-sul",
+    "tipo": "carrossel",
+    "arquivos": [
+      "03-case-eixo-sul/slide-01.jpg",
+      "03-case-eixo-sul/slide-02.jpg",
+      "03-case-eixo-sul/slide-03.jpg",
+      "03-case-eixo-sul/slide-04.jpg",
+      "03-case-eixo-sul/slide-05.jpg",
+      "03-case-eixo-sul/slide-06.jpg",
+      "03-case-eixo-sul/slide-07.jpg"
+    ],
+    "legenda": "media/03-case-eixo-sul/legenda.txt",
+    "data": "",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "prova",
+    "autorizacao": "EixoSul autorizou o uso como case (17/11/2026)"
+  }
+]
