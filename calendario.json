@@ -188,7 +188,7 @@
     "legenda": "media/21-reel-link-da-bio/legenda.txt",
     "data": "2026-12-03",
     "hora": "16:30",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "",
     "voz": "pt-BR-AntonioNeural",
     "capa_s": 3,
@@ -199,7 +199,10 @@
         "acao": "reagendou",
         "texto": "17:00 -> 16:30 para validar antes do corte da VPS"
       }
-    ]
+    ],
+    "media_id": "18146277370623204",
+    "link": "https://www.instagram.com/reel/Dgf475LR2Lg/",
+    "publicado_em": "2026-12-03 16:33"
   },
   {
     "id": "14-reel-3-sinais",
