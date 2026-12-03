@@ -16,3 +16,6 @@ segredos/
 
 # posts tirados do calendário pelo botão Remover (painel)
 removidos/
+autosync.log
+*.antes-*.bak
+*.py.bak

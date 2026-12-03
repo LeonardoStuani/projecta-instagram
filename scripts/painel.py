@@ -167,12 +167,13 @@ def legenda_de(e):
 GITHUB_IPS = ("140.82.121.3", "140.82.121.4", "140.82.112.3")
 
 
-def git(*args, check=False):
-    r = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+def git(*args, check=False, cwd=None):
+    cwd = cwd or ROOT
+    r = subprocess.run(["git", *args], cwd=cwd, capture_output=True, text=True, encoding="utf-8", errors="replace")
     falha_rede = r.returncode != 0 and args and args[0] in ("push", "pull", "fetch") and \
         any(s in (r.stderr or "") for s in ("Failed to connect to github.com", "Could not connect", "timed out", "Could not resolve host"))
     for ip in GITHUB_IPS if falha_rede else ():  # rota alternativa, só quando a normal não conecta
-        r = subprocess.run(["git", "-c", f"http.curloptResolve=github.com:443:{ip}", *args], cwd=ROOT,
+        r = subprocess.run(["git", "-c", f"http.curloptResolve=github.com:443:{ip}", *args], cwd=cwd,
                            capture_output=True, text=True, encoding="utf-8", errors="replace")
         if r.returncode == 0 or not any(s in (r.stderr or "") for s in ("Failed to connect", "Could not connect", "timed out")):
             break
@@ -539,6 +540,22 @@ def enviar_github(b):
         git("commit", "-m", msg, check=True)
     git("pull", "--rebase", "origin", "main")  # traz o que o robô publicou, se houver
     git("push", "-u", "origin", "main", check=True)
+    enviar_clientes(b)
+    return {"ok": True}
+
+
+CLIENTES_DIR = os.path.join(ROOT, "clientes")
+
+
+def enviar_clientes(b=None, check=True):
+    """Dados dos clientes: repositório privado próprio em clientes/ (o principal é público). PC e VPS trocam por ele."""
+    if not os.path.isdir(os.path.join(CLIENTES_DIR, ".git")) or not git("remote", cwd=CLIENTES_DIR).stdout.strip():
+        return {"ok": True, "clientes": "sem repositório"}
+    git("add", "-A", cwd=CLIENTES_DIR, check=check)
+    if git("diff", "--cached", "--quiet", cwd=CLIENTES_DIR).returncode != 0:
+        git("commit", "-m", (b or {}).get("mensagem") or "PC: alterações dos clientes", cwd=CLIENTES_DIR, check=check)
+    git("pull", "--rebase", "--autostash", "origin", "main", cwd=CLIENTES_DIR)
+    git("push", "-u", "origin", "main", cwd=CLIENTES_DIR, check=check)
     return {"ok": True}
 
 
@@ -1643,6 +1660,8 @@ def main():
         sys.exit(1)
     url = f"http://127.0.0.1:{PORT}"
     print(f"Painel do Instagram rodando em {url}  (Ctrl+C para fechar)")
+    if os.path.isdir(os.path.join(CLIENTES_DIR, ".git")) and git("remote", cwd=CLIENTES_DIR).stdout.strip():   # traz o que a VPS mudou (publicados, ações do portal), sem travar a abertura
+        threading.Thread(target=lambda: git("pull", "--rebase", "--autostash", "origin", "main", cwd=CLIENTES_DIR), daemon=True).start()
     if os.environ.get("PAINEL_AGENDADOR", "1") != "0":
         threading.Thread(target=agendador, daemon=True).start()
         n = sum(1 for c in clientes.listar() if not c.get("casa"))

@@ -1,0 +1,38 @@
+# VPS com nginx próprio (que já roda outros sistemas): NÃO usa Caddy, NÃO abre porta pública.
+# Guia completo: no repositório privado PLANO (documentos/VPS-instagram-guia-cowork.md)
+# Uso: cd /opt/projecta-insta/app/deploy && DOMINIO=insta.<ip-com-tracos>.sslip.io AGENDADOR=0 SYNC=0 \
+#        docker compose -f docker-compose.vps.yml -p projecta-insta up -d --build
+#   AGENDADOR=1 liga a publicação; SYNC=1 liga o ciclo de 2 min (git + Supabase). Os dois só no corte.
+services:
+  painel:
+    build: .
+    restart: unless-stopped
+    volumes:
+      - ..:/app                                   # repositório; clientes/ (repo privado), segredos/ e .env ficam aqui
+      - /opt/projecta-insta/ssh:/home/painel/.ssh:ro
+    environment:
+      PAINEL_URL_PUBLICA: https://${DOMINIO:?defina DOMINIO}
+      PAINEL_AGENDADOR: ${AGENDADOR:-0}
+      TZ: America/Sao_Paulo
+    ports: ["127.0.0.1:${PORTA:-8765}:8765"]      # só local; o nginx da VPS expõe por HTTPS
+    mem_limit: 300m
+    cpus: 0.5
+    logging: { driver: json-file, options: { max-size: "10m", max-file: "3" } }
+
+  sync:
+    build: { context: ., dockerfile: Dockerfile.sync }
+    restart: unless-stopped
+    volumes:
+      - ..:/app
+      - /opt/projecta-insta/plano:/plano          # clone parcial do PLANO: dashboard-projecta/scripts e src/lib
+      - /opt/projecta-insta/ssh:/home/node/.ssh:ro
+    environment:
+      SYNC_ESCOPO: instagram
+      SYNC_LIGADO: ${SYNC:-0}
+      DASH_AGENTE_DIR: /app
+      DASH_PLANO_DIR: /plano
+      TZ: America/Sao_Paulo
+    command: ["sh", "/app/deploy/ciclo.sh"]
+    mem_limit: 256m
+    cpus: 0.3
+    logging: { driver: json-file, options: { max-size: "10m", max-file: "3" } }
