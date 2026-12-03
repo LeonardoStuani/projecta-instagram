@@ -267,6 +267,19 @@
     ]
   },
   {
+    "id": "23-reel-em-construcao-ep1",
+    "tipo": "reel",
+    "arquivos": [
+      "23-reel-em-construcao-ep1/reel-em-construcao-ep1.mp4"
+    ],
+    "legenda": "media/23-reel-em-construcao-ep1/legenda.txt",
+    "data": "2026-12-09",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "bastidores",
+    "voz": "pt-BR-AntonioNeural"
+  },
+  {
     "id": "18-mesa-posta-bloquinho",
     "tipo": "carrossel",
     "arquivos": [
@@ -318,6 +331,19 @@
     ]
   },
   {
+    "id": "24-reel-teste-google",
+    "tipo": "reel",
+    "arquivos": [
+      "24-reel-teste-google/reel-teste-google.mp4"
+    ],
+    "legenda": "media/24-reel-teste-google/legenda.txt",
+    "data": "2026-12-14",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "dica",
+    "voz": "pt-BR-AntonioNeural"
+  },
+  {
     "id": "11-planilha-de-uma-pessoa",
     "tipo": "carrossel",
     "arquivos": [
@@ -342,6 +368,19 @@
         "texto": "Calendário de 5 semanas refeito em 03/12/2026."
       }
     ]
+  },
+  {
+    "id": "25-reel-instagram-nao-e-site",
+    "tipo": "reel",
+    "arquivos": [
+      "25-reel-instagram-nao-e-site/reel-instagram-nao-e-site.mp4"
+    ],
+    "legenda": "media/25-reel-instagram-nao-e-site/legenda.txt",
+    "data": "2026-12-16",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "dica",
+    "voz": "pt-BR-AntonioNeural"
   },
   {
     "id": "12-case-organizacao",
@@ -370,6 +409,32 @@
     ]
   },
   {
+    "id": "26-reel-em-construcao-ep2",
+    "tipo": "reel",
+    "arquivos": [
+      "26-reel-em-construcao-ep2/reel-em-construcao-ep2.mp4"
+    ],
+    "legenda": "media/26-reel-em-construcao-ep2/legenda.txt",
+    "data": "2026-12-18",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "bastidores",
+    "voz": "pt-BR-AntonioNeural"
+  },
+  {
+    "id": "27-reel-clinica",
+    "tipo": "reel",
+    "arquivos": [
+      "27-reel-clinica/reel-clinica.mp4"
+    ],
+    "legenda": "media/27-reel-clinica/legenda.txt",
+    "data": "2026-12-21",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "oferta",
+    "voz": "pt-BR-AntonioNeural"
+  },
+  {
     "id": "28-link-da-bio-do-seu-site",
     "tipo": "carrossel",
     "arquivos": [
@@ -387,6 +452,19 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "oferta"
+  },
+  {
+    "id": "29-reel-em-construcao-ep3",
+    "tipo": "reel",
+    "arquivos": [
+      "29-reel-em-construcao-ep3/reel-em-construcao-ep3.mp4"
+    ],
+    "legenda": "media/29-reel-em-construcao-ep3/legenda.txt",
+    "data": "2026-12-23",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "bastidores",
+    "voz": "pt-BR-AntonioNeural"
   },
   {
     "id": "30-checklist-2027",
@@ -407,6 +485,19 @@
     "hora": "10:00",
     "status": "pendente",
     "pilar": "dica"
+  },
+  {
+    "id": "31-reel-teste-celular",
+    "tipo": "reel",
+    "arquivos": [
+      "31-reel-teste-celular/reel-teste-celular.mp4"
+    ],
+    "legenda": "media/31-reel-teste-celular/legenda.txt",
+    "data": "2026-12-28",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "dica",
+    "voz": "pt-BR-AntonioNeural"
   },
   {
     "id": "19-mesa-posta-fechar-mesa",
@@ -435,6 +526,19 @@
     ]
   },
   {
+    "id": "32-reel-meta-2027",
+    "tipo": "reel",
+    "arquivos": [
+      "32-reel-meta-2027/reel-meta-2027.mp4"
+    ],
+    "legenda": "media/32-reel-meta-2027/legenda.txt",
+    "data": "2026-12-30",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "dica",
+    "voz": "pt-BR-AntonioNeural"
+  },
+  {
     "id": "33-pronto-ou-sob-medida",
     "tipo": "carrossel",
     "arquivos": [
@@ -451,6 +555,19 @@
     "hora": "10:00",
     "status": "pendente",
     "pilar": "oferta"
+  },
+  {
+    "id": "34-reel-em-construcao-ep4",
+    "tipo": "reel",
+    "arquivos": [
+      "34-reel-em-construcao-ep4/reel-em-construcao-ep4.mp4"
+    ],
+    "legenda": "media/34-reel-em-construcao-ep4/legenda.txt",
+    "data": "2027-01-04",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "bastidores",
+    "voz": "pt-BR-AntonioNeural"
   },
   {
     "id": "35-mesa-posta-4-passos",
@@ -471,6 +588,19 @@
     "pilar": "Mesa Posta"
   },
   {
+    "id": "36-reel-teste-whatsapp",
+    "tipo": "reel",
+    "arquivos": [
+      "36-reel-teste-whatsapp/reel-teste-whatsapp.mp4"
+    ],
+    "legenda": "media/36-reel-teste-whatsapp/legenda.txt",
+    "data": "2027-01-06",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "dica",
+    "voz": "pt-BR-AntonioNeural"
+  },
+  {
     "id": "37-em-construcao-o-projeto",
     "tipo": "carrossel",
     "arquivos": [
@@ -487,6 +617,19 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "bastidores"
+  },
+  {
+    "id": "38-reel-oficina",
+    "tipo": "reel",
+    "arquivos": [
+      "38-reel-oficina/reel-oficina.mp4"
+    ],
+    "legenda": "media/38-reel-oficina/legenda.txt",
+    "data": "2027-01-08",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "oferta",
+    "voz": "pt-BR-AntonioNeural"
   },
   {
     "id": "03-case-eixo-sul",
