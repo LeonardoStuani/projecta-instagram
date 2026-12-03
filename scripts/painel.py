@@ -162,8 +162,20 @@ def legenda_de(e):
     return open(p, encoding="utf-8").read().strip() if e.get("legenda") and os.path.exists(p) else ""
 
 
+# IPs globais do GitHub (faixa 140.82.112.0/20). Em 03/12/2026 o DNS mandava github.com para o servidor
+# do Brasil (4.228.31.150), que não respondia pela internet do escritório; estes respondiam.
+GITHUB_IPS = ("140.82.121.3", "140.82.121.4", "140.82.112.3")
+
+
 def git(*args, check=False):
     r = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    falha_rede = r.returncode != 0 and args and args[0] in ("push", "pull", "fetch") and \
+        any(s in (r.stderr or "") for s in ("Failed to connect to github.com", "Could not connect", "timed out", "Could not resolve host"))
+    for ip in GITHUB_IPS if falha_rede else ():  # rota alternativa, só quando a normal não conecta
+        r = subprocess.run(["git", "-c", f"http.curloptResolve=github.com:443:{ip}", *args], cwd=ROOT,
+                           capture_output=True, text=True, encoding="utf-8", errors="replace")
+        if r.returncode == 0 or not any(s in (r.stderr or "") for s in ("Failed to connect", "Could not connect", "timed out")):
+            break
     if check and r.returncode != 0:
         raise SystemExit((r.stderr or r.stdout).strip()[-800:])
     return r
