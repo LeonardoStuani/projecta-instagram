@@ -1,5 +1,5 @@
 # Ciclo de sincronização da VPS: git (dados e calendário) + sincronizar.mjs no escopo instagram.
 FROM node:22-alpine
-RUN apk add --no-cache git openssh-client && git config --system --add safe.directory '*' \
+RUN apk add --no-cache git openssh-client tzdata && git config --system --add safe.directory '*' \
     && git config --system user.name "projecta-vps" && git config --system user.email "vps@users.noreply.github.com"
 USER node

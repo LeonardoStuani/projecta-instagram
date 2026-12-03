@@ -7,6 +7,7 @@ services:
   painel:
     build: .
     restart: unless-stopped
+    init: true                                    # repassa o sinal de parada (restart/down sem esperar 10 s)
     volumes:
       - ..:/app                                   # repositório; clientes/ (repo privado), segredos/ e .env ficam aqui
       - /opt/projecta-insta/ssh:/home/painel/.ssh:ro
@@ -22,6 +23,7 @@ services:
   sync:
     build: { context: ., dockerfile: Dockerfile.sync }
     restart: unless-stopped
+    init: true                                    # sem isso o sh do ciclo (PID 1) ignora o sinal de parada
     volumes:
       - ..:/app
       - /opt/projecta-insta/plano:/plano          # clone parcial do PLANO: dashboard-projecta/scripts e src/lib
