@@ -187,11 +187,19 @@
     ],
     "legenda": "media/21-reel-link-da-bio/legenda.txt",
     "data": "2026-12-03",
-    "hora": "17:00",
+    "hora": "16:30",
     "status": "aprovado",
     "pilar": "",
     "voz": "pt-BR-AntonioNeural",
-    "capa_s": 3
+    "capa_s": 3,
+    "historico": [
+      {
+        "quando": "2026-12-03 16:18",
+        "quem": "agência",
+        "acao": "reagendou",
+        "texto": "17:00 -> 16:30 para validar antes do corte da VPS"
+      }
+    ]
   },
   {
     "id": "14-reel-3-sinais",
