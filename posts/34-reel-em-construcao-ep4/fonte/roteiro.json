@@ -1,33 +1,33 @@
 {
  "voz": "pt-BR-AntonioNeural",
  "bpm": 110,
- "drop": 4.4,
- "fim": 29.9,
- "corte_batida": 24.4,
+ "drop": 5.2,
+ "fim": 36.2,
+ "corte_batida": 28.7,
  "falas": [
   {
    "t": 0.3,
-   "texto": "Barbearia perde cliente sem perceber. Esse painel avisa antes."
+   "texto": "Reservar corte em poucos toques, sem baixar aplicativo. Olha como funciona."
   },
   {
-   "t": 4.4,
-   "texto": "Episódio quatro: o painel do dono, na barbearia que a gente tá construindo."
+   "t": 5.2,
+   "texto": "Último episódio da Tensini Barbieri: o cliente escolhe o serviço, o dia e o período."
   },
   {
-   "t": 10.0,
-   "texto": "Ele vê quem não volta faz tempo, pra chamar de novo."
+   "t": 11.6,
+   "texto": "A mensagem já sai pronta pro WhatsApp do Pedro. É só mandar."
   },
   {
-   "t": 14.9,
-   "texto": "Vê quanto entrou no dia, por barbeiro e por forma de pagamento."
+   "t": 16.9,
+   "texto": "Embaixo, o mapa, o endereço e o horário. Ninguém precisa perguntar onde fica."
   },
   {
-   "t": 20.1,
-   "texto": "E o cartão fidelidade fica no sistema, sem papelzinho perdido."
+   "t": 22.5,
+   "texto": "Site de barbearia é isso: bonito, rápido e com um caminho só até a cadeira."
   },
   {
-   "t": 24.6,
-   "texto": "Falta pouco pra estreia. Segue a Projecta."
+   "t": 28.9,
+   "texto": "Quer um assim pra sua barbearia? Chama no WhatsApp: link na bio."
   }
  ],
  "sfx": [
@@ -37,32 +37,32 @@
    "g": 0.5
   },
   {
-   "t": 4.2,
+   "t": 5.0,
    "tipo": "whoosh"
   },
   {
-   "t": 9.8,
+   "t": 11.4,
    "tipo": "whoosh"
   },
   {
-   "t": 14.7,
+   "t": 16.7,
    "tipo": "whoosh"
   },
   {
-   "t": 19.9,
+   "t": 22.3,
    "tipo": "whoosh"
   },
   {
-   "t": 24.4,
+   "t": 28.7,
    "tipo": "whoosh"
   },
   {
-   "t": 24.4,
+   "t": 28.7,
    "tipo": "impacto",
    "g": 0.5
   },
   {
-   "t": 28.3,
+   "t": 34.6,
    "tipo": "ding",
    "g": 0.45
   }

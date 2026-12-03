@@ -1,32 +1,32 @@
 {
  "voz": "pt-BR-AntonioNeural",
  "bpm": 110,
- "drop": 6.3,
- "fim": 36.2,
- "corte_batida": 30.7,
+ "drop": 7.1,
+ "fim": 37.4,
+ "corte_batida": 31.9,
  "falas": [
   {
    "t": 0.3,
-   "texto": "Cliente de barbearia não quer ler textão. Por isso esse site abre com vídeo."
+   "texto": "Corte bom não aparece em foto de banco de imagem. Por isso aqui é tudo real."
   },
   {
-   "t": 6.3,
-   "texto": "Episódio três: o barbeiro trabalhando na abertura, e o botão de reservar logo no topo."
+   "t": 7.1,
+   "texto": "Episódio três da Tensini Barbieri: os serviços, do corte à sobrancelha, cada um com o botão de reservar."
   },
   {
-   "t": 12.8,
-   "texto": "Depois vem o ritual: do cafezinho ao espelho, passo a passo."
+   "t": 14.7,
+   "texto": "Os cortes recentes vêm do Instagram da barbearia. Texturizado, degradê com topete."
   },
   {
-   "t": 17.6,
-   "texto": "Os serviços, os cortes recentes e o barbeiro, com foto e história."
+   "t": 20.0,
+   "texto": "E o barbeiro aparece com foto e com a frase dele: não corto cabelo, construo confiança."
   },
   {
-   "t": 22.9,
-   "texto": "No fim, o cliente escolhe o serviço, o dia e o período, e a mensagem sai pronta pro WhatsApp."
+   "t": 26.8,
+   "texto": "Fecha com a casa: tradição italiana, ritmo de casa, na Galeria Augusta."
   },
   {
-   "t": 30.9,
+   "t": 32.1,
    "texto": "Falta pouco pra estreia. Segue a Projecta."
   }
  ],
@@ -37,32 +37,32 @@
    "g": 0.5
   },
   {
-   "t": 6.1,
+   "t": 6.9,
    "tipo": "whoosh"
   },
   {
-   "t": 12.6,
+   "t": 14.5,
    "tipo": "whoosh"
   },
   {
-   "t": 17.4,
+   "t": 19.8,
    "tipo": "whoosh"
   },
   {
-   "t": 22.7,
+   "t": 26.6,
    "tipo": "whoosh"
   },
   {
-   "t": 30.7,
+   "t": 31.9,
    "tipo": "whoosh"
   },
   {
-   "t": 30.7,
+   "t": 31.9,
    "tipo": "impacto",
    "g": 0.5
   },
   {
-   "t": 34.6,
+   "t": 35.8,
    "tipo": "ding",
    "g": 0.45
   }

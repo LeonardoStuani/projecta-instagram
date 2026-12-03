@@ -1,26 +1,15 @@
-# Carrossel: Em construção, resumo do projeto da barbearia
+# Carrossel: Em construção, o resumo
 
 ```
-Barbearia em Lages: quantas cadeiras ficaram vazias essa semana porque o cliente esqueceu o horário?
+Site de barbearia em Lages: o resumo da série Em construção, com a Tensini Barbieri (@tensinibarbiere_).
 
-É o prejuízo que não aparece em lugar nenhum. O horário foi marcado por mensagem, ninguém lembrou o cliente, e a cadeira ficou parada.
+Em quatro partes: a abertura com vídeo do barbeiro, o ritual em seis passos, os cortes de verdade e a reserva que já manda a mensagem pronta pro WhatsApp do Pedro.
 
-O que isso custa:
-→ horário vazio que não volta
-→ cliente que some e ninguém percebe
-→ o dono fechando o caixa no caderno, no fim do dia
+Tem barbearia ou salão? Qual dessas partes faz falta no seu site? Comenta o número.
 
-Faz a conta hoje: quantos clientes não vieram no horário marcado nas últimas duas semanas?
+Salva pra mostrar pro seu sócio. E segue a @projectatech pra ver a estreia.
 
-É isso que estamos construindo pra uma barbearia daqui de Lages: um site próprio com reserva, a agenda pelo WhatsApp, lembrete um dia antes, a lista de quem sumiu, a fidelidade sem papel e o caixa do dia no celular. O nome ainda é surpresa, por isso o site aparece borrado.
-
-Acompanhou a série Em construção? Esse post junta tudo.
-
-Qual desses faz mais falta na sua barbearia ou salão? Comenta o número.
-
-Peça sua análise gratuita: link na bio.
-
-#Lages #LagesSC #SerraCatarinense #Barbearia #SistemaDeGestao
+#Lages #LagesSC #SerraCatarinense #Barbearia #CriacaoDeSites
 ```
 
-Série Em construção (barbearia de Lages, cliente sem autorização escrita para o nome: site BORRADO, sem nome nem logo). Telas do sistema = demo com dados fictícios (Barbearia Navalha), marcadas ilustrativas. Confirmar com o Leo o escopo final do cliente antes de aprovar.
+Série Em construção, foco no site (Leo, 03/12). Tensini Barbieri autorizada a aparecer com nome (Leo, 03/12/2026). Telas = prévia real do site (projectamenu.vercel.app/tensini-barbieri, capturada em 03/12). Sugestão: convidar @tensinibarbiere_ como colaborador do post (Collab) para aparecer no perfil deles também.

@@ -1,17 +1,15 @@
-# Reel: Em construção, ep. 4: o painel do dono
+# Reel: Em construção, ep. 4: a reserva
 
 ```
-Sistema pra barbearia: o painel do dono, no ep. 4 da série Em construção.
+Reserva de barbearia pelo site, sem baixar aplicativo: o ep. 4 da série Em construção, com a Tensini Barbieri (@tensinibarbiere_).
 
-Barbearia perde cliente sem perceber. No painel que estamos construindo, o dono vê quem não volta faz tempo, pra chamar de novo. Vê quanto entrou no dia, por barbeiro e por forma de pagamento. E a fidelidade fica no sistema, sem papelzinho perdido.
+O cliente escolhe o serviço, o dia e o período. A mensagem já sai pronta pro WhatsApp do Pedro, é só mandar. Embaixo, o mapa, o endereço e o horário, pra ninguém precisar perguntar onde fica.
 
-Telas ilustrativas, com dados fictícios. A estreia está chegando.
+Bonito, rápido e com um caminho só até a cadeira. A estreia está chegando.
 
-Dono de barbearia ou salão: qual desses números você queria ver todo dia? Comenta aqui.
+Tem barbearia ou salão e quer um site assim? Chama no WhatsApp: link na bio.
 
-Segue a @projectatech pra ver a estreia.
-
-#Lages #LagesSC #SerraCatarinense #Barbearia #SistemaDeGestao
+#Lages #LagesSC #SerraCatarinense #Barbearia #CriacaoDeSites
 ```
 
-Série Em construção.
+Série Em construção, foco no site (Leo, 03/12). Tensini Barbieri autorizada a aparecer com nome (Leo, 03/12/2026). Telas = prévia real do site (projectamenu.vercel.app/tensini-barbieri, capturada em 03/12). Sugestão: convidar @tensinibarbiere_ como colaborador do post (Collab) para aparecer no perfil deles também. CTA único: WhatsApp.

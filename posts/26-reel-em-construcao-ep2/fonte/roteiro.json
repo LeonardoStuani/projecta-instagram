@@ -1,33 +1,33 @@
 {
  "voz": "pt-BR-AntonioNeural",
  "bpm": 110,
- "drop": 5.2,
- "fim": 30.7,
- "corte_batida": 24.4,
+ "drop": 5.9,
+ "fim": 35.0,
+ "corte_batida": 27.9,
  "falas": [
   {
    "t": 0.3,
-   "texto": "Cadeira vazia custa caro. Olha como essa barbearia vai evitar isso."
+   "texto": "Cliente de barbearia não lê textão. Por isso esse site abre com vídeo."
   },
   {
-   "t": 5.2,
-   "texto": "Episódio dois: o cliente marca pelo WhatsApp, a qualquer hora."
+   "t": 5.9,
+   "texto": "Episódio dois da Tensini Barbieri: a primeira tela mostra o Pedro trabalhando, com o botão de reservar logo ali."
   },
   {
-   "t": 9.6,
-   "texto": "Ele escolhe o serviço, o dia e o horário, sem esperar ninguém responder."
+   "t": 13.9,
+   "texto": "Depois vem o ritual, em seis passos, da chegada com cafezinho até o espelho."
   },
   {
-   "t": 15.3,
-   "texto": "Um dia antes, chega o lembrete. Menos cadeira vazia por esquecimento."
+   "t": 20.0,
+   "texto": "Tesoura e pente. Degradê na shaver. Navalha no contorno."
   },
   {
-   "t": 20.1,
-   "texto": "E quem sumiu faz tempo recebe um convite pra voltar."
+   "t": 24.1,
+   "texto": "Cada passo com foto de verdade, da cadeira dele."
   },
   {
-   "t": 24.6,
-   "texto": "Ainda tem mais. Segue a Projecta pro episódio três."
+   "t": 28.1,
+   "texto": "No próximo episódio: os serviços e o barbeiro. Segue a Projecta."
   }
  ],
  "sfx": [
@@ -37,32 +37,32 @@
    "g": 0.5
   },
   {
-   "t": 5.0,
+   "t": 5.7,
    "tipo": "whoosh"
   },
   {
-   "t": 9.4,
+   "t": 13.7,
    "tipo": "whoosh"
   },
   {
-   "t": 15.1,
+   "t": 19.8,
    "tipo": "whoosh"
   },
   {
-   "t": 19.9,
+   "t": 23.9,
    "tipo": "whoosh"
   },
   {
-   "t": 24.4,
+   "t": 27.9,
    "tipo": "whoosh"
   },
   {
-   "t": 24.4,
+   "t": 27.9,
    "tipo": "impacto",
    "g": 0.5
   },
   {
-   "t": 29.1,
+   "t": 33.4,
    "tipo": "ding",
    "g": 0.45
   }

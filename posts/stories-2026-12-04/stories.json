@@ -266,12 +266,12 @@
    "pasta": "dia-5-construcao",
    "horario": "18h30",
    "postado": false,
-   "depois": "Quem votar \"A agenda\": \"Oi, [nome]! Você tem barbearia ou salão? Me conta como marca horário hoje.\"",
+   "depois": "Quem votar \"Tenho\" ou \"Quero ter\": \"Oi, [nome]! Me conta: o seu site hoje mostra os cortes de verdade?\"",
    "quadros": [
     {
      "n": 1,
      "tipo": "gravar",
-     "texto": "Sua tela do computador com código ou o projeto aberto (sem mostrar nome do cliente). Texto: \"Projeto novo saindo do forno.\"",
+     "texto": "Sua tela do computador com o site da Tensini aberto. Texto: \"Projeto novo saindo do forno.\"",
      "adesivo": "Localização: Lages, SC",
      "animado": {
       "m": "sistema",
@@ -282,12 +282,13 @@
     {
      "n": 2,
      "img": "02.png",
-     "sobre": "Apresenta a série sem dizer o nome do cliente.",
+     "sobre": "Apresenta a série e marca a barbearia (@tensinibarbiere_ no adesivo de menção).",
      "tela": {
       "kick": "Série nova",
-      "titulo": "Em construção: *uma barbearia de Lages.*",
-      "sub": "Site e sistema, do zero. O nome é surpresa."
-     }
+      "titulo": "Em construção: *o site da Tensini Barbieri.*",
+      "sub": "Uma barbearia do Centro de Lages, do zero."
+     },
+     "adesivo": "Menção: @tensinibarbiere_"
     },
     {
      "n": 3,
@@ -298,19 +299,19 @@
       "titulo": "Nos próximos *episódios:*",
       "tam": "m",
       "lista": [
-       "A agenda pelo WhatsApp",
-       "O site",
-       "O painel do dono"
+       "A abertura e o ritual",
+       "Os serviços e o barbeiro",
+       "A reserva pelo WhatsApp"
       ]
      }
     },
     {
      "n": 4,
      "img": "04.png",
-     "adesivo": "Enquete: O site / A agenda",
-     "sobre": "Enquete do que mostrar primeiro. Quem vota \"A agenda\" pode ter barbearia ou salão.",
+     "adesivo": "Enquete: Tenho site / Quero ter / Só Instagram",
+     "sobre": "Enquete. Quem vota \"Quero ter\" ou \"Só Instagram\" pode virar conversa.",
      "tela": {
-      "titulo": "O que você quer *ver primeiro?*",
+      "titulo": "E a sua barbearia: *tem site?*",
       "tam": "m"
      }
     },

@@ -1,19 +1,17 @@
-# Reel: Em construção, ep. 2: a agenda
+# Reel: Em construção, ep. 2: a abertura e o ritual
 
 ```
-Agenda pelo WhatsApp pra barbearia: o ep. 2 da série Em construção.
+Site de barbearia que abre com vídeo: o ep. 2 da série Em construção, com a Tensini Barbieri (@tensinibarbiere_).
 
-Cadeira vazia custa caro. No sistema que estamos construindo pra uma barbearia aqui de Lages, o cliente marca sozinho pelo WhatsApp: escolhe o serviço, o dia e o horário, sem esperar ninguém responder.
+Cliente de barbearia não lê textão. Por isso a primeira tela mostra o Pedro trabalhando, e o botão de reservar fica logo ali.
 
-Um dia antes, chega o lembrete. E quem sumiu faz tempo recebe um convite pra voltar.
+Depois vem o ritual, em seis passos: a chegada com cafezinho, tesoura e pente, degradê na shaver, navalha no contorno, finalização e o espelho. Cada passo com foto da cadeira dele, nada de banco de imagem.
 
-As telas são ilustrativas, com dados fictícios. O nome da barbearia continua segredo.
+Qual passo do ritual você mais curte quando vai cortar o cabelo? Comenta aqui.
 
-Na sua barbearia ou salão, quantos horários ficam vazios por esquecimento? Comenta aqui.
+Segue a @projectatech pro ep. 3.
 
-Segue a @projectatech pro ep. 3: o site.
-
-#Lages #LagesSC #SerraCatarinense #Barbearia #AgendaOnline
+#Lages #LagesSC #SerraCatarinense #Barbearia #CriacaoDeSites
 ```
 
-Série Em construção. Confirmar com o Leo que o WhatsApp (robô de agenda) entra mesmo no projeto da Tensini antes de aprovar.
+Série Em construção, foco no site (Leo, 03/12). Tensini Barbieri autorizada a aparecer com nome (Leo, 03/12/2026). Telas = prévia real do site (projectamenu.vercel.app/tensini-barbieri, capturada em 03/12). Sugestão: convidar @tensinibarbiere_ como colaborador do post (Collab) para aparecer no perfil deles também.

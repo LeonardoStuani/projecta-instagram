@@ -1,0 +1,56 @@
+{
+ "cenas": [
+  {
+   "tipo": "frase",
+   "em": 1,
+   "texto": "Aqui é *tudo real.*",
+   "sub": "Ep. 3: serviços, cortes e o barbeiro."
+  },
+  {
+   "tipo": "tela",
+   "em": 2,
+   "moldura": "cel",
+   "alto": true,
+   "img": "assets/servicos.jpg",
+   "titulo": "Cada serviço *com reserva.*",
+   "selo": "Em construção"
+  },
+  {
+   "tipo": "tela",
+   "em": 3,
+   "moldura": "cel",
+   "alto": true,
+   "img": "assets/cortes.jpg",
+   "titulo": "Saindo *na régua.*",
+   "selo": "Em construção"
+  },
+  {
+   "tipo": "tela",
+   "em": 4,
+   "moldura": "cel",
+   "alto": true,
+   "img": "assets/pedro.jpg",
+   "titulo": "O *barbeiro.*",
+   "selo": "Em construção"
+  },
+  {
+   "tipo": "tela",
+   "em": 5,
+   "moldura": "cel",
+   "alto": true,
+   "img": "assets/casa.jpg",
+   "titulo": "Tradição *italiana.*",
+   "selo": "Em construção"
+  },
+  {
+   "tipo": "fim",
+   "em": 6,
+   "titulo": "Falta *pouco.*",
+   "sub": "Site sob medida, feito aqui em Lages.",
+   "wpp": false,
+   "arroba": "@projectatech · segue pra ver a estreia"
+  }
+ ],
+ "serie": "Em construção · ep. 3",
+ "ilustrativo": "Prévia do site · em construção"
+}

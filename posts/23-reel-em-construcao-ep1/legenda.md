@@ -1,17 +1,17 @@
-# Reel: Em construção, ep. 1
+# Reel: Em construção, ep. 1: Tensini Barbieri
 
 ```
-Site e sistema pra uma barbearia de Lages: começou a série Em construção.
+Site de barbearia em Lages: começou a série Em construção, com o site novo da Tensini Barbieri (@tensinibarbiere_).
 
-Durante as próximas semanas, a gente mostra os bastidores de um projeto real: o site novo, feito do zero, e o sistema que vai cuidar da agenda, dos clientes e do caixa.
+Nas próximas semanas, a gente mostra os bastidores de um projeto real, parte por parte: a abertura com vídeo, o ritual, os serviços, os cortes e a reserva pelo WhatsApp.
 
-O nome da barbearia ainda é segredo. Por isso o site aparece borrado e as telas do sistema são ilustrativas, com dados fictícios.
+Ele ainda nem estreou. O que você vê aqui é a prévia, com as cores da marca e fotos de verdade da cadeira do Pedro.
 
-Tem uma barbearia ou um salão? Qual parte você quer ver primeiro: o site ou a agenda pelo WhatsApp? Comenta aqui.
+Tem barbearia ou salão? O que não pode faltar no site? Comenta aqui.
 
 Segue a @projectatech pra acompanhar o ep. 2.
 
 #Lages #LagesSC #SerraCatarinense #Barbearia #CriacaoDeSites
 ```
 
-Série Em construção. Cliente sem autorização escrita para o nome: site borrado, sem nome/logo. Telas do sistema = demo (Barbearia Navalha, dados fictícios). CTA único: seguir (a análise gratuita fica fora neste post).
+Série Em construção, foco no site (Leo, 03/12). Tensini Barbieri autorizada a aparecer com nome (Leo, 03/12/2026). Telas = prévia real do site (projectamenu.vercel.app/tensini-barbieri, capturada em 03/12). Sugestão: convidar @tensinibarbiere_ como colaborador do post (Collab) para aparecer no perfil deles também. CTA único: seguir.

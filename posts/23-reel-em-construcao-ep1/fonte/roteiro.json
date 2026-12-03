@@ -1,33 +1,33 @@
 {
  "voz": "pt-BR-AntonioNeural",
- "bpm": 108,
- "drop": 5.0,
- "fim": 28.4,
- "corte_batida": 21.8,
+ "bpm": 110,
+ "drop": 5.2,
+ "fim": 36.2,
+ "corte_batida": 29.1,
  "falas": [
   {
    "t": 0.3,
-   "texto": "Essa barbearia de Lages vai parar de perder horário. E o nome ainda é segredo."
+   "texto": "Site de barbearia não pode parecer site de contador. Olha esse."
   },
   {
-   "t": 5.0,
-   "texto": "Ela tá ganhando um site novo, feito do zero, pra quem procura no Google."
+   "t": 5.2,
+   "texto": "É o site novo da Tensini Barbieri, aqui de Lages. E ele ainda nem estreou."
   },
   {
-   "t": 10.0,
-   "texto": "E um sistema só dela, pra cuidar da agenda, dos clientes e do caixa."
+   "t": 11.6,
+   "texto": "Azul-marinho e dourado, as cores da marca. E o barbeiro trabalhando logo na abertura."
   },
   {
-   "t": 15.2,
-   "texto": "O cliente vai marcar pelo WhatsApp, sem esperar ninguém responder."
+   "t": 18.0,
+   "texto": "Os cortes que aparecem são da cadeira dele. Nada de foto de banco de imagem."
   },
   {
-   "t": 19.4,
-   "texto": "Qual barbearia? Só na estreia."
+   "t": 24.5,
+   "texto": "E o botão de reservar acompanha o cliente pelo site inteiro."
   },
   {
-   "t": 21.9,
-   "texto": "Segue a Projecta pra acompanhar a obra. Semana que vem tem mais."
+   "t": 29.3,
+   "texto": "Nas próximas semanas, a gente mostra cada parte. Segue a Projecta."
   }
  ],
  "sfx": [
@@ -37,28 +37,32 @@
    "g": 0.5
   },
   {
-   "t": 4.8,
+   "t": 5.0,
    "tipo": "whoosh"
   },
   {
-   "t": 9.8,
+   "t": 11.4,
    "tipo": "whoosh"
   },
   {
-   "t": 15.0,
+   "t": 17.8,
    "tipo": "whoosh"
   },
   {
-   "t": 19.2,
+   "t": 24.3,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 29.1,
+   "tipo": "whoosh"
+  },
+  {
+   "t": 29.1,
    "tipo": "impacto",
-   "g": 0.7
+   "g": 0.5
   },
   {
-   "t": 21.7,
-   "tipo": "whoosh"
-  },
-  {
-   "t": 26.6,
+   "t": 34.6,
    "tipo": "ding",
    "g": 0.45
   }
