@@ -14,7 +14,18 @@ legendas, plano, humanizador) criam o conteúdo; este fluxo publica.
 ## Antes de tudo
 1. Leia `instagram/voice.md` (ou `~/.claude/instagram/voice.md`). Ele manda no tom e nas regras.
 2. **Antes de criar qualquer post**, leia `instagram/referencias/benchmark-leventech.md`: princípios de autoridade (sistema visual travado, palavra-conceito na capa, legenda longa estruturada) e onde fazer melhor que a referência (pergunta ao leitor, Lages, tom próximo). Só princípios: nunca copiar texto, arte ou ideia da Leven.
-3. Rode `python3 scripts/ig.py plano` para ver o calendário atual.
+3. Leia `instagram/algoritmo.md` (manual do algoritmo da agência) e `instagram/aprendizados/ganchos-que-funcionam.md`
+   (placar dos ganchos medido nas nossas contas). Os dados do placar vencem a "prática de mercado".
+4. Rode `python3 scripts/ig.py plano` para ver o calendário atual.
+
+## Testes de gancho e aprendizado (desde 03/12/2026)
+- Reel importante sai em **2 variantes de gancho** como **Reels de teste** (só para quem não segue), no mesmo dia e hora.
+  O passo a passo está na skill ig-reel, seção "Testes de gancho": `ig.py teste-criar` → render → `ig.py teste-agendar`.
+- 48 h depois: `ig.py testes` aponta a vencedora. O Leo leva a vencedora ao perfil pelo app ("Compartilhar com seguidores").
+- Toda segunda: `ig.py desempenho`, `ig.py testes` e `ig.py aprender`. O plano da semana segue o placar
+  (70% do que funciona, 30% de exploração).
+- Se a Meta recusar o `trial_params`, o post fica em `erro`. **Nunca** tire o `trial` para "forçar": publicaria a
+  variante para os seguidores e estragaria o teste. Avise o Leo.
 
 ## Regras que não mudam
 - **Nada vai ao ar sem o Leo aprovar aquele post.** Aprovar = `ig.py aprovar <id>` feito por ele,

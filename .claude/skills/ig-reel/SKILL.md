@@ -37,6 +37,33 @@ silent stories). Before sending a reel to a client or scheduling it, check the M
 (ffmpeg `volumedetect`: mean_volume above about -40 dB). Reels 02 and 07 of the Eixo Sul and 10, 14 and 15
 of @projectatech had shipped silent before this fix.
 
+## Testes de gancho (Projecta and agency clients: mandatory)
+
+Since 2026-12-03 the agency learns which hooks work from real data instead of guessing.
+
+1. **Before writing any hook**, read `instagram/algoritmo.md` (the agency's algorithm manual) and the
+   scoreboard: `instagram/aprendizados/ganchos-que-funcionam.md` for @projectatech, or
+   `clientes/<slug>/aprendizados/ganchos-que-funcionam.md` for a client. Prefer the hook *types* at the top.
+   Keep about 30% exploration: one hook type that is low on the board or untested.
+2. Every Reel that matters gets **two variants**: the same body, with the **hook types different**
+   (e.g. challenge vs. story, question vs. cost). Write both, score both with `hookscore.py`, and show both
+   to Leo. The spoken hook must fit before the 2nd line (≈2.8 words/s); the script warns if it doesn't.
+3. Variant B:
+   `python scripts/ig.py teste-criar posts/<reel> B --fala "spoken hook" --tela "≤6 words, *highlight*" [--legenda "1st caption line"]`
+   creates `posts/<reel>-B` (1st line, 1st scene and 1st caption line replaced). Render it with
+   `node scripts/video/reel-cenas.mjs posts/<reel>-B`. Scene-based reels only (`fonte/cenas.json`).
+4. Schedule both as **trial reels** (shown only to non-followers, same day and time):
+   `python scripts/ig.py teste-agendar <reel> <reel>-B --data AAAA-MM-DD --hora 18:00`. Both enter
+   **pending**. Leo approves each one, as always. Captions must differ (the duplicate guard compares them).
+5. After 48 h: `python scripts/ig.py testes`. It scores (reach 30%, retention 35%, sends/reach 20%,
+   interactions/reach 15%), names the winner and updates the scoreboard. The winner goes to the profile
+   **in the app** (Reel → "Compartilhar com seguidores"): the API cannot graduate a trial reel.
+6. Weekly: `python scripts/ig.py aprender` scores every published Reel against the account median, so
+   the board also learns from normal posts.
+
+Clients: same commands with `--cliente <slug>`. The client approves both variants in the portal
+before anything is scheduled.
+
 ## Before you write
 
 1. Read `~/.claude/instagram/voice.md` if it exists. That is the user's voice

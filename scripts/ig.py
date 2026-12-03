@@ -14,6 +14,10 @@ Comandos (para um cliente da agência, comece com --cliente <slug>, ex.: ig.py -
   python3 scripts/ig.py comentarios [--n 5]        comentários recentes nos últimos N posts
   python3 scripts/ig.py responder <comment_id> "texto"   responde um comentário (sempre pede confirmação)
   python3 scripts/ig.py desempenho [--n 15]         validação semanal: alcance, envios/alcance, retenção por post
+  python3 scripts/ig.py teste-criar <pasta> B --fala "..." --tela "..."   variante do Reel trocando só o gancho
+  python3 scripts/ig.py teste-agendar <pasta-A> <pasta-B> --data AAAA-MM-DD --hora HH:MM   A e B como Reels de teste
+  python3 scripts/ig.py testes [--placar]         mede os testes (48 h), escolhe a vencedora, atualiza o placar de ganchos
+  python3 scripts/ig.py aprender [--n 30]         pontua todos os Reels publicados e soma ao placar de ganchos
   python3 scripts/ig.py renovar-token              não é necessário: o token de usuário do sistema não expira
 
 Variáveis de ambiente (arquivo .env na raiz ou secrets do GitHub):
@@ -231,6 +235,9 @@ def publish_entry(e):
         return ""
     if e["tipo"] == "reel":
         par = {"media_type": "REELS", "upload_type": "resumable", "caption": cap, "share_to_feed": "true", **local}
+        if e.get("trial"):  # Reel de teste (A/B de gancho): vai primeiro só para quem não segue. Sem fallback:
+            # se a Meta recusar, falha em vez de publicar para os seguidores (o que estragaria o teste).
+            par["trial_params"] = json.dumps({"graduation_strategy": e["trial"] if e["trial"] in ("MANUAL", "SS_PERFORMANCE") else "MANUAL"})
         if e.get("capa_s"):  # segundo do vídeo usado como capa (quando o quadro 0 é escuro ou vazio)
             par["thumb_offset"] = str(int(float(e["capa_s"]) * 1000))
         cid = criar(uid, par)
@@ -572,7 +579,9 @@ def cmd_renovar(a):
 
 CMDS = {"conta": cmd_conta, "preparar": cmd_preparar, "plano": cmd_plano, "aprovar": cmd_aprovar,
         "publicar": cmd_publicar, "agendados": cmd_agendados, "comentarios": cmd_comentarios,
-        "responder": cmd_responder, "renovar-token": cmd_renovar, "desempenho": cmd_desempenho}
+        "responder": cmd_responder, "renovar-token": cmd_renovar, "desempenho": cmd_desempenho,
+        "teste-criar": lambda a: __import__("testes").cmd_criar(a), "teste-agendar": lambda a: __import__("testes").cmd_agendar(a),
+        "testes": lambda a: __import__("testes").cmd_testes(a), "aprender": lambda a: __import__("testes").cmd_aprender(a)}
 
 if __name__ == "__main__":
     load_env()

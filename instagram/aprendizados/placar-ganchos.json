@@ -1,0 +1,44 @@
+{
+ "atualizado": "2026-12-03 17:26",
+ "tipos": [
+  {
+   "tipo": "direto",
+   "nome": "Benefício direto / afirmação",
+   "testes": 0,
+   "vitorias": 0,
+   "derrotas": 0,
+   "empates": 0,
+   "reels": 3,
+   "ganchos_vencedores": [],
+   "x_alcance": 1.57,
+   "x_retencao": 0.63,
+   "forca": 0.12
+  },
+  {
+   "tipo": "historia",
+   "nome": "História ou caso real",
+   "testes": 0,
+   "vitorias": 0,
+   "derrotas": 0,
+   "empates": 0,
+   "reels": 1,
+   "ganchos_vencedores": [],
+   "x_alcance": 1.0,
+   "x_retencao": 1.17,
+   "forca": 0.1
+  },
+  {
+   "tipo": "pergunta",
+   "nome": "Pergunta direta",
+   "testes": 0,
+   "vitorias": 0,
+   "derrotas": 0,
+   "empates": 0,
+   "reels": 3,
+   "ganchos_vencedores": [],
+   "x_alcance": 0.9,
+   "x_retencao": 1.15,
+   "forca": 0.03
+  }
+ ]
+}

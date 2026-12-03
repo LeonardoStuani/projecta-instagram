@@ -49,6 +49,13 @@ this week, the format, and the hook formula number from `ig-reel/hooks.json`.
 Not a topic, an angle. "AI" is not a plan. "The proposal we lost because the
 draft had an em dash in it" is a Reel.
 
+## Projecta: plan from the data
+
+Before planning, read `instagram/algoritmo.md` and the hook scoreboard
+(`instagram/aprendizados/ganchos-que-funcionam.md`, or `clientes/<slug>/aprendizados/` for a client).
+Split the week 70% proven hook types / 30% exploration. Mark at least one Reel per week as an A/B hook test
+(two variants as trial reels, see ig-reel → "Testes de gancho").
+
 ## When to post
 
 Post when the user's audience is awake and not at work. For most consumer

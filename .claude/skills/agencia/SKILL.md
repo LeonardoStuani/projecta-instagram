@@ -89,6 +89,11 @@ O painel cobra isto na aba Hoje de cada conta (função `ritmo`). "/agencia <slu
    tipo seguidos (Prova, Ensino, Opinião, Bastidor; Oferta a cada 15 dias), cada um com gancho de fórmula numerada
    (/ig-reel dá nota ao gancho: corte os fracos). Produza, rode o preparar como pendente e avise o Leo para enviar.
 5. **Stories de 3 a 5 quadros nos dias úteis**: "/agencia <slug> stories da semana" quando o painel avisar que acabam.
+6. **Testes de gancho** (manual: `instagram/algoritmo.md`): `python scripts/ig.py --cliente <slug> testes` fecha os
+   testes de 48 h e `... aprender` atualiza `clientes/<slug>/aprendizados/ganchos-que-funcionam.md`. Antes de escrever
+   ganchos do cliente, leia esse placar. Pelo menos 1 Reel por semana sai em 2 variantes (Reels de teste, skill ig-reel
+   → "Testes de gancho"), e **o cliente aprova as duas no portal**. Para o cliente, o relatório mensal mostra o placar
+   ("o que o seu público prefere").
 Todo mês (1ª segunda): **/ig-viral** no ramo e **/ig-profile** (nota de 0 a 100, nome com palavra de busca, bio, fixados).
 Regras de busca em toda legenda (a checagem do painel avisa): palavra de `palavras_busca` **nos primeiros 125 caracteres**,
 até 5 hashtags com as fixas, um CTA, pergunta para comentar, capa do reel definida (`capa_s`).
