@@ -22,7 +22,7 @@ for (const dia of st.dias) {
     const qs = new URLSearchParams({ m: a.m, t: a.t, tema: a.tema || "escuro", ...(a.img ? { img: a.img } : {}) }).toString();
     const nome = `dia-${dia.n}-q${q.n}.mp4`;
     const saida = join(RAIZ, pasta, nome);
-    const args = [join(AQUI, "renderizar.mjs"), join(AQUI, "story.html"), saida, "--q", qs];
+    const args = [join(AQUI, "renderizar.mjs"), join(AQUI, "story.html"), saida, "--q", qs, "--mudo"]; // a música entra no app do Instagram
     if (process.argv.includes("--preview")) args.push("--preview", "4");
     console.log(`${dia.data} quadro ${q.n}: ${a.m}`);
     execFileSync(process.execPath, args, { stdio: "inherit" });

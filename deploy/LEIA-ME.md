@@ -1,52 +1,42 @@
-# Painel da agência na nuvem (VPS)
+# Painel da agência na VPS
 
-Hoje o painel roda no seu PC. Ele já está pronto para ir para uma VPS quando você quiser.
-Na nuvem, três coisas passam a funcionar de qualquer lugar:
+**No ar desde 03/12/2026, ~16h42.** A VPS publica 24 h (@projectatech e clientes) e aplica em ~2 min o que o
+cliente faz no portal online (Vercel). O PC continua sendo o estúdio: produz, edita e aprova, mas não publica
+(`PAINEL_AGENDADOR=0` no `Abrir Painel Projecta.bat`).
 
-1. **Portal do cliente**: o link que você manda pelo WhatsApp abre no celular dele, em qualquer rede.
-2. **Conectar o Instagram por link**: o cliente toca em "Conectar meu Instagram", faz login e autoriza. Você não precisa pedir senha nem token.
-3. **Publicação dos clientes 24 h**: o agendador roda o tempo todo, sem depender do seu PC ligado.
-   Carrossel e foto dos clientes também passam a publicar, porque o painel serve as imagens por HTTPS.
+Guia completo, com regras de segurança e rollback: repositório privado PLANO, `documentos/VPS-instagram-guia-cowork.md`.
 
-O @projectatech continua sendo publicado pelo GitHub Actions, como hoje.
+## Como está montado
+- **Containers** (projeto `projecta-insta`, em `/opt/projecta-insta/app/deploy`, **sempre** com `-f docker-compose.vps.yml`):
+  - `painel`: o `painel.py` com o agendador, só em `127.0.0.1:8765`. Serve `/midia/<cliente>` (só post aprovado) para a Meta baixar as imagens.
+  - `sync`: o `ciclo.sh` a cada 2 min. Faz `git pull` (dados e calendário), `sincronizar.mjs` no escopo `instagram` e `git push`.
+- **HTTPS** pelo nginx que já existia na VPS (arquivo novo `conf.d/projecta-insta.conf` + certbot), em um subdomínio `sslip.io` da VPS.
+  **Não use o `docker-compose.yml` antigo**: ele sobe o Caddy em 80/443 e derruba o nginx e os outros sites.
+- **Dados:**
+  - `clientes/` é o repositório **privado** `projecta-agencia-dados`. O PC sincroniza a cada 10 min (tarefa "Projecta - sincronizar clientes") e a VPS a cada 2 min.
+  - `segredos/` e `.env` foram copiados à mão. Nunca vão para o git.
+- **Divisão do Supabase:** o PC sincroniza só leads, prospecção, demos e vitrine (`SYNC_ESCOPO=pc`); a VPS faz o resto (`instagram`).
+- **Reserva:** o GitHub Actions continua publicando o @projectatech se algo atrasar 25 min ou mais.
 
-## O que você precisa
-- Uma VPS Linux pequena (1 vCPU, 1 GB de RAM basta) com Docker. Ex.: Hostinger VPS, DigitalOcean, Hetzner.
-- Um subdomínio apontando para o IP da VPS (registro A), ex.: `painel.projectatech.com.br`.
-- Um app da Meta com o produto **API do Instagram com login do Instagram** (pode ser o mesmo app da Projecta):
-  - Em *Configurações do login de negócios do Instagram*, cadastre a URL de redirecionamento
-    `https://SEU-DOMINIO/conectar/retorno` (exatamente assim).
-  - Copie o **ID do app do Instagram** e a **chave secreta do app do Instagram**.
-  - Enquanto o app estiver em modo de desenvolvimento, cada cliente precisa ser adicionado como
-    *testador do Instagram* (Funções do app) e aceitar o convite no Instagram dele.
-    Para liberar para qualquer cliente sem convite: verificação da empresa + Análise do app pedindo
-    `instagram_business_basic`, `instagram_business_content_publish` e `instagram_business_manage_comments`.
-
-## Subir
+## Atualizar o código
 ```bash
-git clone https://github.com/LeonardoStuani/projecta-instagram.git && cd projecta-instagram
-# copie do seu PC para a VPS (por scp, nunca pelo git): .env, a pasta clientes/ e a pasta segredos/
-echo "META_APP_ID=..."     >> .env
-echo "META_APP_SECRET=..." >> .env
-cd deploy && DOMINIO=painel.seudominio.com.br docker compose up -d --build
-docker compose logs -f painel
+cd /opt/projecta-insta/app/deploy
+docker compose -f docker-compose.vps.yml -p projecta-insta exec painel git -C /app pull --ff-only   # como uid 1000, nunca como root
+DOMINIO=<subdominio-sslip> AGENDADOR=1 SYNC=1 docker compose -f docker-compose.vps.yml -p projecta-insta up -d --build
 ```
-No primeiro start, o painel cria `PAINEL_CHAVE` no `.env`. Seu acesso de agência é
-`https://SEU-DOMINIO/?chave=<PAINEL_CHAVE>`: abra uma vez em cada aparelho (vira cookie) e não compartilhe.
-Os links dos portais dos clientes mudam de endereço: reenvie a partir de *Conexões do cliente*.
+Se `AGENDADOR=1 SYNC=1` faltar no `up`, a publicação e a sincronização **desligam**. Para não depender de lembrar,
+deixe na VPS o arquivo `deploy/.env` (fora do git) com `DOMINIO=...`, `AGENDADOR=1` e `SYNC=1`.
 
-## Segurança
-- Na nuvem, todo acesso à agência exige a chave (inclusive "de dentro" do servidor).
-- Cada cliente só enxerga o próprio portal. "Gerar link novo" invalida o anterior.
-- Tokens dos clientes ficam em `segredos/<cliente>.env` na VPS. Faça backup cifrado dessa pasta.
-- Tokens do login do Instagram valem 60 dias. O painel renova sozinho quando passam de 20 dias.
-
-## Atualizar
+## Ver se está tudo bem
 ```bash
-git pull && cd deploy && docker compose restart painel
+cd /opt/projecta-insta/app/deploy
+docker compose -f docker-compose.vps.yml -p projecta-insta ps
+docker compose -f docker-compose.vps.yml -p projecta-insta logs --since 30m sync   # ciclos a cada 2 min, sem CONFLITO
+docker stats --no-stream | grep projecta-insta
 ```
 
-## Alternativa sem VPS
-Rodar no PC de vocês (ou em um PC interno do cliente) com o atalho
-"Abrir painel do Instagram (com celular)". O portal funciona só na mesma rede Wi-Fi, a conexão por link
-não funciona, e o cliente precisa ser conectado colando o token em *Conexões*.
+## Desligar (rollback)
+1. `docker compose -f docker-compose.vps.yml -p projecta-insta down` (só este projeto).
+2. No PC, tire `set PAINEL_AGENDADOR=0` do `Abrir Painel Projecta.bat` e `set SYNC_ESCOPO=pc` do `dashboard-projecta/scripts/sincronizar.bat`.
+
+O PC volta a publicar, como antes de 03/12.

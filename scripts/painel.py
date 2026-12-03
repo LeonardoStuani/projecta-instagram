@@ -1660,7 +1660,9 @@ def main():
         sys.exit(1)
     url = f"http://127.0.0.1:{PORT}"
     print(f"Painel do Instagram rodando em {url}  (Ctrl+C para fechar)")
-    if os.path.isdir(os.path.join(CLIENTES_DIR, ".git")) and git("remote", cwd=CLIENTES_DIR).stdout.strip():   # traz o que a VPS mudou (publicados, ações do portal), sem travar a abertura
+    # PC: traz o que a VPS mudou (publicados, ações do portal), sem travar a abertura. Na VPS (NUVEM) quem faz pull é o
+    # container sync (deploy/ciclo.sh): os dois ao mesmo tempo deram "Cannot rebase onto multiple branches" (03/12/2026).
+    if not NUVEM and os.path.isdir(os.path.join(CLIENTES_DIR, ".git")) and git("remote", cwd=CLIENTES_DIR).stdout.strip():
         threading.Thread(target=lambda: git("pull", "--rebase", "--autostash", "origin", "main", cwd=CLIENTES_DIR), daemon=True).start()
     if os.environ.get("PAINEL_AGENDADOR", "1") != "0":
         threading.Thread(target=agendador, daemon=True).start()
