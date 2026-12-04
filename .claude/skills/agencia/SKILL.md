@@ -142,6 +142,14 @@ e manda notificação do Windows ao Leo. Se a checagem falhar, fica "revisar" e 
 Rodando assim, sozinho: não pergunte nada, não escreva em pedidos.json, não mude status, termine no `preparar`.
 Log em `pedidos/<id>/producao.log`. Agendar e publicar continuam sendo clique do Leo.
 
+**Botão "Corrigir com Claude" (post do calendário com status `ajuste`):** o clique do Leo autoriza refazer a peça
+conforme o último "pediu ajuste" do cliente e reenviar ao portal. O painel roda `claude -p` (escreve só em
+`clientes/<slug>/posts/`), o Claude edita slides.json/legenda.md (cópia em `*.antes-ajuste.*`), renderiza e termina com
+`ig.py --cliente <slug> preparar <pasta> --manter` (troca mídia e legenda, MANTÉM data, status e histórico; o preparar
+sem --manter recria a entrada e apaga o histórico). Resultado em `posts/<id>/ajuste-resultado.json`, log em
+`posts/<id>/ajuste.log`. Se a checagem passar, o painel muda para `aguardando_cliente` com o recado. Ajuste feito à mão
+no Claude Code: use o mesmo `preparar --manter` e o Leo clica em Enviar.
+
 **Remover do calendário** (botão no post, qualquer status menos publicado): tira a entrada do calendario.json e move
 `posts/<id>` e `media/<id>` para `removidos/<id>-<data>/` (com `entrada-calendario.json`). Nada é apagado; some do
 portal no próximo sincronizar. Para voltar, mova as pastas de volta e rode o preparar.

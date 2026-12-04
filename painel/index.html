@@ -839,8 +839,10 @@ function checksHtml(c) {
   const li = [...c.erros.map(e => `<li class="e">✕ ${esc(e)}</li>`), ...c.avisos.map(a => `<li class="w">! ${esc(a)}</li>`)];
   return li.length ? li.join("") : `<li class="k">✓ Dentro das regras do voice.md</li>`;
 }
+let ABERTO = "";
 function openPost(id) {
   const p = S.posts.find(x => x.id === id); if (!p) return;
+  ABERTO = id;
   let idx = 0, texto = p.texto, timer;
   const pub = p.status === "publicado";
   $("#dlg-body").innerHTML = `<div class="dlg"><div class="left" id="ph"></div><div class="right">
@@ -876,6 +878,8 @@ function openPost(id) {
     CLI ? "Agendado. O painel publica no horário." : "Aprovado. Envie para o GitHub para valer.").then(r => r && openPost(p.id)));
   $("#f-env")?.addEventListener("click", e => run(e.currentTarget, async () => { if (dirty()) await salvar(); return api("/api/post/enviar-cliente", {id: p.id, nota: $("#f-nota")?.value || ""}); },
     "Enviado. Avise o cliente no WhatsApp que tem post para aprovar.").then(r => r && openPost(p.id)));
+  $("#f-aj")?.addEventListener("click", e => confirm("O Claude vai refazer este post conforme o pedido do cliente e reenviar para aprovação. Continuar?")
+    && run(e.currentTarget, () => api("/api/post/ajustar", {id: p.id}), "Corrigindo. Leva alguns minutos; você recebe um aviso quando terminar.").then(r => r && load().then(() => openPost(p.id))));
   $("#f-apc")?.addEventListener("click", e => confirm("Registrar que o cliente aprovou fora do portal (WhatsApp, ligação)?") && run(e.currentTarget, () => api("/api/portal/aprovar?c=" + encodeURIComponent(CLI), {id: p.id, texto: "Aprovado fora do portal."}), "Aprovação registrada.").then(r => r && openPost(p.id)));
   $("#f-u")?.addEventListener("click", e => run(e.currentTarget, () => api("/api/post/pendente", {id: p.id}), "Voltou para pendente.").then(() => openPost(p.id)));
   $("#f-rm")?.addEventListener("click", e => confirm(`Remover "${nomePost(p.id)}" do calendário?${CLI ? "\nEle some do portal do cliente na próxima sincronização." : ""}\nOs arquivos ficam guardados em removidos/.`)
@@ -898,13 +902,33 @@ function acoesCli(p) {
   else if (s === "aprovado") bt = `<button class="btn ghost" id="f-u">Desagendar</button>`;
   const dica = {pendente:"Enviar coloca o post no portal do cliente. Se editar depois, ele volta para rascunho.", ajuste:"Ajuste, salve e envie de novo.", erro:"Corrija e envie de novo.",
     aguardando_cliente:"Se editar agora, o post sai do portal e volta para rascunho.", aprovado_cliente:"Agendar libera a publicação automática no horário.", aprovado:"Sai sozinho no horário (o painel precisa estar aberto)."}[s] || "";
-  return `${s === "ajuste" && nota ? `<p class="alert err" style="cursor:default;margin:0"><b>O cliente pediu:</b> ${esc(nota)}</p>` : ""}
+  const aj = p.ajuste_claude, rod = aj?.estado === "rodando";
+  return `${s === "ajuste" && nota ? `<p class="alert err" style="cursor:default;margin:0"><b>O cliente pediu:</b> ${esc(nota)}</p>
+    <div class="actions" style="margin:0">${rod ? "" : `<button class="btn accent" id="f-aj">${aj ? "Corrigir com Claude de novo" : "Corrigir com Claude"}</button>`}
+      <span class="muted" style="font-size:13px">O Claude refaz os slides e a legenda conforme o pedido e reenvia ao cliente. Data e histórico ficam.</span></div>` : ""}
+    ${aj ? ajLinha(p) : ""}
     ${["pendente", "ajuste", "erro"].includes(s) ? `<div><label for="f-nota">Recado junto do post <span class="muted" style="font-weight:400">(opcional, o cliente vê)</span></label><input type="text" id="f-nota" placeholder="Ex.: usei a foto da obra de outubro"></div>` : ""}
     <div class="actions"><button class="btn" id="f-s">Salvar</button>${bt}<span class="muted" style="font-size:13px">${dica}</span></div>
     ${histHtml(p)}
     ${["aprovado_cliente", "aprovado"].includes(s) ? `<div class="danger"><div style="flex:1;min-width:200px"><b>Publicar agora</b><p class="muted" style="margin:2px 0 0;font-size:13px">Vai direto para o @${esc(contaAtual())}. Só posts que o cliente aprovou.</p></div>
       <label class="sr" for="f-cf">Digite PUBLICAR</label><input type="text" id="f-cf" placeholder="digite PUBLICAR" autocomplete="off"><button class="btn sm" id="f-pub" disabled>Publicar</button></div>` : ""}`;
 }
+function ajLinha(p) {
+  const a = p.ajuste_claude;
+  const log = `<a href="${file(`posts/${p.id}/ajuste.log`)}" target="_blank" rel="noopener">ver log</a>`;
+  if (a.estado === "rodando") return `<div class="prod" role="status"><span class="giro" aria-hidden="true"></span><div><b>Claude corrigindo</b> desde ${esc(a.inicio.slice(11))}<small>${esc(a.passo || "")}</small></div></div>`;
+  if (a.estado === "enviado") return `<div class="prod enviado"><div><b>Ajuste feito e reenviado ao cliente.</b> ${esc(a.resumo || "")}<small>${a.minutos ?? "?"} min · ${log}</small></div></div>`;
+  return `<div class="prod ${esc(a.estado)}"><div><b>${a.estado === "revisar" ? "Corrigido, falta revisar" : "Não deu certo"}:</b> ${esc(a.erro || "")}<small>${esc(a.resumo || "")} ${log}</small></div></div>`;
+}
+setInterval(async () => {
+  if (!CLI || !S?.posts?.some(x => x.ajuste_claude?.estado === "rodando") || digitando()) return;
+  const antes = Object.fromEntries(S.posts.map(x => [x.id, x.ajuste_claude?.estado]));
+  await load().catch(() => {});
+  S.posts.forEach(x => { if (antes[x.id] !== "rodando") return;
+    if (dlg.open && ABERTO === x.id) openPost(x.id);
+    if (x.ajuste_claude?.estado !== "rodando")
+      toast(x.ajuste_claude?.estado === "enviado" ? "Ajuste pronto: reenviado ao cliente." : "Ajuste terminou com aviso: abra o post.", x.ajuste_claude?.estado !== "enviado"); });
+}, 5000);
 function bindOpen() { document.querySelectorAll(".open").forEach(b => b.addEventListener("click", () => openPost(b.dataset.id))); }
 
 /* ---------- FEED ---------- */

@@ -375,6 +375,8 @@ def feed_foto(im, larg_max=1440):
 
 def cmd_preparar(a):
     from PIL import Image  # pip install pillow
+    manter = "--manter" in a
+    a = [x for x in a if x != "--manter"]
     pasta = a[0].rstrip("/")
     opts = dict(zip(a[1::2], a[2::2]))
     src = os.path.join(_root(), pasta) if not os.path.isabs(pasta) else pasta
@@ -429,6 +431,20 @@ def cmd_preparar(a):
         leg = leg.split("```")[1].strip()
     leg_rel = f"media/{pid}/legenda.txt"
     open(os.path.join(_root(), leg_rel), "w", encoding="utf-8").write(leg)
+    antigo = next((e for e in cal_load() if e["id"] == pid), None)
+    if manter:  # ajuste de post que já está no calendário: troca só mídia e legenda, mantém data/status/histórico
+        if not antigo:
+            sys.exit(f"{pid} não está no calendário: rode o preparar sem --manter.")
+        for f in os.listdir(out):  # some o slide que saiu do carrossel
+            if f != "legenda.txt" and f"{pid}/{f}" not in arquivos and f.rsplit(".", 1)[0][:6] in ("slide-", "foto-0", "story-"):
+                os.remove(os.path.join(out, f))
+        c = cal_load()
+        e = next(x for x in c if x["id"] == pid)
+        e.update(tipo=tipo, arquivos=arquivos, legenda=leg_rel, versao=datetime.now(TZ).strftime("%Y%m%d%H%M%S"))
+        cal_save(c)
+        print(f"OK: {pid} ({tipo}, {len(arquivos)} arquivo(s)) atualizado; data, status e histórico mantidos.")
+        imprimir_checklist(leg)
+        return
     c = [e for e in cal_load() if e["id"] != pid]
     novo = {"id": pid, "tipo": tipo, "arquivos": arquivos, "legenda": leg_rel,
             "data": opts.get("--data", ""), "hora": opts.get("--hora", "18:00"), "status": "pendente"}
