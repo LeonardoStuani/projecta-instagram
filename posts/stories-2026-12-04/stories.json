@@ -8,7 +8,7 @@
       "titulo": "3 sinais do site",
       "pasta": "dia-1-sinais",
       "horario": "12h00 ou 18h30",
-      "postado": false,
+      "postado": true,
       "depois": "Quem marcar \"Não sei\" na enquete: \"Oi, [nome]! Me manda o link do seu site que eu te digo em 2 minutos quais dos 3 sinais ele tem.\"",
       "quadros": [
         {

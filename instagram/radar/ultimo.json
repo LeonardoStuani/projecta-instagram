@@ -1,10 +1,10 @@
 {
-  "data": "2026-12-03",
-  "gerado_em": "2026-12-03 12:27",
+  "data": "2026-12-04",
+  "gerado_em": "2026-12-04 15:36",
   "conta": {
     "username": "projectatech",
     "seguidores": 51,
-    "posts": 25
+    "posts": 27
   },
   "permissoes": {
     "insights": true,
@@ -676,15 +676,66 @@
       ],
       "pilar": "bastidores",
       "post": "10-reel-site-novo",
-      "alcance": 8,
+      "alcance": 9,
       "salvos": 0,
       "compart": 0,
-      "views": 18,
+      "views": 19,
       "interacoes_api": 3,
       "interacoes": 3,
       "taxa": 5.88,
       "mult": 1.0,
       "dia_semana": "qua"
+    },
+    {
+      "id": "18146277370623204",
+      "data": "2026-12-03",
+      "hora": "19:33",
+      "tipo": "Reel",
+      "gancho": "O link da bio é a porta da sua empresa no Instagram. E quase sempre é uma lista de botões iguais.",
+      "legenda": "O link da bio é a porta da sua empresa no Instagram. E quase sempre é uma lista de botões iguais.\n\nO cliente abre, não sabe onde tocar e vai embora.\n\nO nosso mostra o que importa de cara: uma ação clara no topo, os serviços por ícone, um projeto real e o WhatsApp sempre à mão, com a mensagem pronta. Tudo no endereço da própria empresa.\n\nToca no link da nossa bio e vê funcionando.\n📲 Quer um assim? Chama no WhatsApp: (49) 99959-2640\n\nO link da sua bio hoje é uma lista ou uma vitrine?\n\n#Lages #LagesSC #SerraCatarinense #LinkNaBio #MarketingDigital",
+      "likes": 2,
+      "comentarios": 0,
+      "link": "https://www.instagram.com/reel/Dgf475LR2Lg/",
+      "temas": [
+        "WhatsApp e atendimento"
+      ],
+      "pilar": "",
+      "post": "21-reel-link-da-bio",
+      "alcance": 5,
+      "salvos": 1,
+      "compart": 0,
+      "views": 7,
+      "interacoes_api": 3,
+      "interacoes": 3,
+      "taxa": 5.88,
+      "mult": 1.0,
+      "dia_semana": "qui"
+    },
+    {
+      "id": "18214324810318017",
+      "data": "2026-12-03",
+      "hora": "16:37",
+      "tipo": "Carrossel",
+      "gancho": "Restaurante em Lages: na sua casa, a comanda ainda é de papel?",
+      "legenda": "Restaurante em Lages: na sua casa, a comanda ainda é de papel?\n\nO bloquinho parece que funciona. Até a sexta à noite, casa cheia, quando a folha some, a letra não se entende e a soma da mesa é feita de cabeça.\n\nO custo aparece em três lugares:\n→ Cozinha: pedido que não chegou ou saiu repetido\n→ Caixa: item servido e não cobrado\n→ Dono: o faturamento do dia só se sabe depois de somar papel\n\nRepara hoje: no fim da noite, compare o que saiu da cozinha com o que entrou no caixa. Bateu?\n\nPra isso a gente criou o Mesa Posta, o sistema de comandas da Projecta. O garçom lança no celular, sem instalar ",
+      "likes": 1,
+      "comentarios": 0,
+      "link": "https://www.instagram.com/p/Dgfkym3Fnef/",
+      "temas": [
+        "Sistema e gestão",
+        "WhatsApp e atendimento"
+      ],
+      "pilar": "",
+      "post": "18-mesa-posta-bloquinho",
+      "alcance": 9,
+      "salvos": 1,
+      "compart": 0,
+      "views": 31,
+      "interacoes_api": 2,
+      "interacoes": 2,
+      "taxa": 3.92,
+      "mult": 0.67,
+      "dia_semana": "qui"
     }
   ],
   "melhores": [
@@ -700,13 +751,13 @@
   "por_formato": [
     {
       "nome": "Reel",
-      "n": 8,
-      "media": 4.5
+      "n": 9,
+      "media": 4.33
     },
     {
       "nome": "Carrossel",
-      "n": 8,
-      "media": 3.62
+      "n": 9,
+      "media": 3.44
     },
     {
       "nome": "Imagem",
@@ -732,8 +783,8 @@
     },
     {
       "nome": "sem",
-      "n": 17,
-      "media": 3.29
+      "n": 19,
+      "media": 3.21
     },
     {
       "nome": "dica",
@@ -744,8 +795,8 @@
   "por_dia": [
     {
       "nome": "qui",
-      "n": 3,
-      "media": 6.33
+      "n": 5,
+      "media": 4.8
     },
     {
       "nome": "qua",
@@ -781,8 +832,8 @@
   "temas_meus": [
     {
       "nome": "WhatsApp e atendimento",
-      "n": 6,
-      "media": 6.0
+      "n": 8,
+      "media": 5.12
     },
     {
       "nome": "Google e ser encontrado",
@@ -801,8 +852,8 @@
     },
     {
       "nome": "Sistema e gestão",
-      "n": 20,
-      "media": 3.75
+      "n": 21,
+      "media": 3.67
     },
     {
       "nome": "Planilha e organização",
@@ -829,7 +880,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-05-10",
       "tipo": "Imagem",
       "gancho": "Modernizar sem parar a operação: a disciplina mais rara em projeto técnico de longo prazo.",
@@ -849,7 +900,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-05-10",
       "tipo": "Imagem",
       "gancho": "Garantia de Qualidade: a camada final antes da entrega ao cliente.",
@@ -870,7 +921,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-05-10",
       "tipo": "Imagem",
       "gancho": "Por trás de bancos e corretoras: doze anos atendendo operações que não podem parar.",
@@ -892,7 +943,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-05-10",
       "tipo": "Imagem",
       "gancho": "Em 2026, a IA está em quase todo lugar. A experiência continua escassa.",
@@ -914,7 +965,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-05-10",
       "tipo": "Imagem",
       "gancho": "Quatrocentos não é número de portfólio. É volume de operação. Ecossistema, no vocabulário",
@@ -937,7 +988,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2025-12-25",
       "tipo": "Carrossel",
       "gancho": "O Brasil está entre os países que mais sofrem com ciberataques e vazamentos de dados.",
@@ -957,7 +1008,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-05-11",
       "tipo": "Imagem",
       "gancho": "A Leven não contrata pra preencher vaga. Contrata pra manter um padrão que levou anos pra construir.",
@@ -977,7 +1028,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-05-09",
       "tipo": "Imagem",
       "gancho": "Antes da proposta, a análise.",
@@ -999,7 +1050,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2025-12-24",
       "tipo": "Carrossel",
       "gancho": "Nem sempre a empresa precisa “começar do zero”. Muitas vezes, o que falta é atualizar a base tecnológica para que o negócio volte a crescer com força, ou saia d",
@@ -1023,7 +1074,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-05-10",
       "tipo": "Imagem",
       "gancho": "Sistemas caem onde a arquitetura não previu.",
@@ -1043,7 +1094,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-05-09",
       "tipo": "Imagem",
       "gancho": "Estruturação técnica e cultura de alta performance.",
@@ -1063,7 +1114,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-05-11",
       "tipo": "Imagem",
       "gancho": "A maioria das empresas de tecnologia escolhe projetos confortáveis. A Leven escolheu ajudar todos.",
@@ -1146,7 +1197,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-03-28",
       "tipo": "Imagem",
       "gancho": "Alta performance não é slogan na Leven. É como cada projeto começa, se desenvolve e chega na mão do cliente.",
@@ -1168,7 +1219,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-05-11",
       "tipo": "Imagem",
       "gancho": "Alta performance não é slogan na Leven. É como cada projeto começa, se desenvolve e chega na mão do cliente.",
@@ -1190,7 +1241,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2025-12-29",
       "tipo": "Imagem",
       "gancho": "1. Segurança de dados",
@@ -1212,7 +1263,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2025-12-24",
       "tipo": "Imagem",
       "gancho": "Sabia que o principal fator de alavanca de muitas empresas hoje é o pilar tecnológico que sustenta operação, vendas e marketing?",
@@ -1236,7 +1287,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2025-12-24",
       "tipo": "Imagem",
       "gancho": "Muitas empresas têm ideias poderosas para crescer, inovar e se diferenciar no mercado, mas esbarram na mesma barreira: falta de estrutura tecnológica para tirar",
@@ -1257,7 +1308,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-03-17",
       "tipo": "Imagem",
       "gancho": "Uma software house com cultura de alta performance abre novos horizontes pra qualquer operação.",
@@ -1277,7 +1328,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2025-12-24",
       "tipo": "Imagem",
       "gancho": "Sabia que, hoje, a forma como sua empresa aparece no digital impacta diretamente na forma como ela é percebida pelo mercado?",
@@ -1403,7 +1454,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2025-12-29",
       "tipo": "Imagem",
       "gancho": "Você deseja um braço tecnológico para cuidar do pilar de tecnologia da sua empresa? Vai ser um prazer te atender.",
@@ -1509,7 +1560,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-03-17",
       "tipo": "Imagem",
       "gancho": "Performance de verdade começa no código.",
@@ -1529,7 +1580,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-09-22",
       "tipo": "Reel",
       "gancho": "Toda empresa que decide construir um sistema chega à mesma pergunta: qual é a melhor tecnologia para desenvolvê-lo.",
@@ -1550,7 +1601,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-09-29",
       "tipo": "Carrossel",
       "gancho": "Quem vive a operação sabe onde o processo emperra.",
@@ -1570,7 +1621,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-05-09",
       "tipo": "Imagem",
       "gancho": "Nove em cada dez clientes continuam.",
@@ -1654,7 +1705,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-03-29",
       "tipo": "Imagem",
       "gancho": "Sistemas, apps e infraestrutura. Três frentes que a Leven domina com o mesmo nível de engenharia.",
@@ -1674,7 +1725,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-03-29",
       "tipo": "Imagem",
       "gancho": "Seu próximo sistema começa aqui.",
@@ -1697,7 +1748,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-03-20",
       "tipo": "Imagem",
       "gancho": "Tudo o que a sua operação precisa em um só lugar.",
@@ -1801,7 +1852,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-07-24",
       "tipo": "Imagem",
       "gancho": "A diferença está na engenharia.",
@@ -1822,7 +1873,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-03-28",
       "tipo": "Imagem",
       "gancho": "A maioria das empresas de tecnologia escolhe projetos confortáveis. A Leven escolheu ajudar todos.",
@@ -1844,7 +1895,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-05-08",
       "tipo": "Reel",
       "gancho": "“Construímos tecnologia para durar.”",
@@ -1864,7 +1915,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-03-22",
       "tipo": "Imagem",
       "gancho": "Sair de 2,5 para 4,9 estrelas nas lojas de aplicativos não é sobre “deixar o app mais bonito”. É sobre resolver débito técnico e otimizar a arquitetura de inter",
@@ -1886,7 +1937,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-03-29",
       "tipo": "Imagem",
       "gancho": "Desse endereço saem, todos os dias, os projetos que movem a operação de cada cliente que confia na Leven.",
@@ -1969,7 +2020,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-08-12",
       "tipo": "Carrossel",
       "gancho": "O que a equipe faz quando o sistema não cobre a exceção?",
@@ -1991,7 +2042,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-08-10",
       "tipo": "Carrossel",
       "gancho": "Por que o sistema quebra justo no melhor dia?",
@@ -2035,7 +2086,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-10-09",
       "tipo": "Reel",
       "gancho": "Onde ficam os dados da sua empresa? Pouca gente sabe responder de cabeça, e é normal: enquanto tudo funciona, o servidor é invisível.",
@@ -2057,7 +2108,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-10-01",
       "tipo": "Carrossel",
       "gancho": "Nenhuma empresa escolhe o dia em que o sistema para.",
@@ -2078,7 +2129,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "data": "2026-12-01",
       "tipo": "Carrossel",
       "gancho": "O sistema deveria seguir o jeito que a sua empresa trabalha. Não o contrário.",
@@ -2301,7 +2352,7 @@
   "contas": [
     {
       "conta": "leventech",
-      "seguidores": 10412,
+      "seguidores": 10404,
       "posts": 40,
       "relevantes": 37,
       "mediana": 57.5
