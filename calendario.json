@@ -213,10 +213,13 @@
     "legenda": "media/14-reel-3-sinais/legenda.txt",
     "data": "2026-12-04",
     "hora": "18:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "dica",
     "observacao": "Reel animado (sem gravar). Vídeo sem áudio: se puder, publique pelo app com um áudio em alta. Mesmo tema do carrossel 13, uma semana antes.",
-    "capa_s": 2
+    "capa_s": 2,
+    "media_id": "17998068384027070",
+    "link": "https://www.instagram.com/reel/Dgin63EPsF5/",
+    "publicado_em": "2026-12-04 18:02"
   },
   {
     "id": "24-reel-teste-google-B",
