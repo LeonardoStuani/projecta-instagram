@@ -368,6 +368,9 @@ def salvar_post(b):
             open(md, "w", encoding="utf-8").write(f"{head}```\n{b['texto'].strip()}\n```{tail}")
         mudou = True
     aviso = None
+    if mudou and e.get("status") == "ajuste" and (e.get("ajuste_claude") or {}).get("estado") != "rodando":
+        e["ajuste_claude"] = {"estado": "corrigindo", "inicio": agora()}   # o cliente vê "Corrigindo"
+        _sincronizar_nuvem()
     if mudou and e.get("status") in ("aprovado", "aguardando_cliente", "aprovado_cliente"):
         cli = ig.CTX.get("slug")
         e["status"] = "pendente"
@@ -1174,6 +1177,33 @@ def _rodar_ajuste(slug, eid, cmd, env):
         job.update(estado="erro", erro=f"Falha ao concluir: {type(err).__name__}: {err}")
 
 
+def etapa_ajuste(e):
+    """Em que pé está o último pedido de ajuste (igual a etapaAjuste do dashboard-projecta/src/lib/portal-regras.mjs):
+    recebido → encaminhado (a agência abriu) → corrigindo → pronto (voltou para o cliente aprovar). None = sem ajuste aberto."""
+    h = e.get("historico", [])
+    i = max((k for k, x in enumerate(h) if x.get("acao") == "pediu ajuste"), default=-1)
+    if i < 0:
+        return None
+    if e.get("status") == "ajuste":
+        est = (e.get("ajuste_claude") or {}).get("estado")
+        return "corrigindo" if est in ("rodando", "revisar", "corrigindo") else "encaminhado" if est else "recebido"
+    if e.get("status") == "aguardando_cliente" and any(x.get("acao") == "enviou" for x in h[i + 1:]):
+        return "pronto"
+    return None
+
+
+def post_visto(b):
+    """O Leo abriu no painel um post em que o cliente pediu ajuste: o cliente passa a ver "Encaminhado para correção"."""
+    _so_cliente()
+    cal = ig.cal_load()
+    e = ig.find(cal, b.get("id", ""))
+    if e.get("status") == "ajuste" and not e.get("ajuste_claude"):
+        e["ajuste_claude"] = {"estado": "encaminhado", "inicio": agora()}
+        ig.cal_save(cal)
+        _sincronizar_nuvem()
+    return {"ok": True}
+
+
 def post_ajustar(b):
     import shutil
     slug = _so_cliente()
@@ -1212,6 +1242,7 @@ def post_ajustar(b):
     e["ajuste_claude"] = {"estado": "rodando", "inicio": agora(), "modelo": modelo}
     ig.cal_save(cal)
     threading.Thread(target=_rodar_ajuste, args=(slug, e["id"], cmd, env), daemon=True).start()
+    _sincronizar_nuvem()   # o cliente vê "Corrigindo" no portal online em segundos
     return {"ok": True}
 
 
@@ -1219,7 +1250,8 @@ def post_ajustar(b):
 def _post_portal(e):
     return {"id": e["id"], "tipo": e.get("tipo"), "data": e.get("data"), "hora": e.get("hora"), "status": e.get("status"),
             "texto": legenda_de(e), "midia": [f"media/{f}" for f in e.get("arquivos", [])], "link": e.get("link", ""),
-            "historico": e.get("historico", []), "voz": bool(e.get("voz")), "capa_s": e.get("capa_s")}
+            "historico": e.get("historico", []), "voz": bool(e.get("voz")), "capa_s": e.get("capa_s"),
+            "ajuste_etapa": etapa_ajuste(e)}
 
 
 def portal_estado(_=None):
@@ -1497,7 +1529,7 @@ POST_ROUTES = {
     "/api/cliente/desconectar": cliente_desconectar, "/api/cliente/media-base": cliente_media_base,
     "/api/cliente/nova-chave": cliente_nova_chave, "/api/post/enviar-cliente": enviar_cliente,
     "/api/pedido/atualizar": pedido_atualizar, "/api/pedido/produzir": pedido_produzir,
-    "/api/post/ajustar": post_ajustar,
+    "/api/post/ajustar": post_ajustar, "/api/post/visto": post_visto,
 }
 GET_ROUTES = {"/api/estado": lambda: estado(), "/api/comentarios": lambda: comentarios()}
 

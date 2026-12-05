@@ -843,6 +843,7 @@ let ABERTO = "";
 function openPost(id) {
   const p = S.posts.find(x => x.id === id); if (!p) return;
   ABERTO = id;
+  if (CLI && p.status === "ajuste" && !p.ajuste_claude) { p.ajuste_claude = {estado: "encaminhado"}; api("/api/post/visto", {id}).catch(() => {}); }
   let idx = 0, texto = p.texto, timer;
   const pub = p.status === "publicado";
   $("#dlg-body").innerHTML = `<div class="dlg"><div class="left" id="ph"></div><div class="right">
@@ -902,7 +903,7 @@ function acoesCli(p) {
   else if (s === "aprovado") bt = `<button class="btn ghost" id="f-u">Desagendar</button>`;
   const dica = {pendente:"Enviar coloca o post no portal do cliente. Se editar depois, ele volta para rascunho.", ajuste:"Ajuste, salve e envie de novo.", erro:"Corrija e envie de novo.",
     aguardando_cliente:"Se editar agora, o post sai do portal e volta para rascunho.", aprovado_cliente:"Agendar libera a publicação automática no horário.", aprovado:"Sai sozinho no horário (o painel precisa estar aberto)."}[s] || "";
-  const aj = p.ajuste_claude, rod = aj?.estado === "rodando";
+  const aj = ["rodando", "enviado", "revisar", "erro"].includes(p.ajuste_claude?.estado) ? p.ajuste_claude : null, rod = aj?.estado === "rodando";
   return `${s === "ajuste" && nota ? `<p class="alert err" style="cursor:default;margin:0"><b>O cliente pediu:</b> ${esc(nota)}</p>
     <div class="actions" style="margin:0">${rod ? "" : `<button class="btn accent" id="f-aj">${aj ? "Corrigir com Claude de novo" : "Corrigir com Claude"}</button>`}
       <span class="muted" style="font-size:13px">O Claude refaz os slides e a legenda conforme o pedido e reenvia ao cliente. Data e histórico ficam.</span></div>` : ""}
