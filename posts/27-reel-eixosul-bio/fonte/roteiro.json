@@ -1,0 +1,65 @@
+{
+ "voz": "externa: narracao-muse.mp3",
+ "bpm": 108,
+ "drop": 7.42,
+ "fim": 38.85,
+ "corte_batida": 31.49,
+ "falas": [
+  {
+   "t": 0.3,
+   "texto": "A bio é a primeira coisa que o cliente lê no seu Instagram. Olha o antes e depois da EixoSul."
+  },
+  {
+   "t": 7.42,
+   "texto": "Antes: tudo em maiúscula, endereço cortado e um link de WhatsApp cheio de números."
+  },
+  {
+   "t": 13.74,
+   "texto": "Depois: o que faz, onde atende, trinta anos, mil projetos. E um pedido claro: orçamento no link."
+  },
+  {
+   "t": 21.41,
+   "texto": "O link abre uma página da própria EixoSul, com o botão do WhatsApp logo na frente."
+  },
+  {
+   "t": 26.94,
+   "texto": "E dali o cliente chega no site, feito pela gente, aqui em Lages."
+  },
+  {
+   "t": 31.49,
+   "texto": "E a sua bio, vende ou só enfeita? Peça sua análise gratuita. Link na bio."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.25,
+   "tipo": "clique",
+   "g": 0.5
+  },
+  {
+   "t": 7.32,
+   "tipo": "whoosh",
+   "g": 0.4
+  },
+  {
+   "t": 13.64,
+   "tipo": "whoosh",
+   "g": 0.4
+  },
+  {
+   "t": 21.31,
+   "tipo": "whoosh",
+   "g": 0.4
+  },
+  {
+   "t": 26.84,
+   "tipo": "whoosh",
+   "g": 0.4
+  },
+  {
+   "t": 31.39,
+   "tipo": "impacto",
+   "g": 0.5
+  }
+ ]
+}

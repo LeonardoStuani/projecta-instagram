@@ -1,0 +1,12 @@
+{
+ "cenas": [
+  {"tipo": "frase", "em": 1, "texto": "A bio é a *primeira coisa* que o cliente lê.", "sub": "Antes e depois: EixoSul Engenharia."},
+  {"tipo": "tela", "em": 2, "moldura": "cel", "alto": true, "img": "assets/antes.jpg", "titulo": "*Antes.*", "selo": "Antes", "zoom": 1.35, "foco": "50% 28%"},
+  {"tipo": "tela", "em": 3, "moldura": "cel", "alto": true, "img": "assets/depois.jpg", "titulo": "*Depois.*", "selo": "Depois", "zoom": 1.35, "foco": "50% 22%"},
+  {"tipo": "tela", "em": 4, "moldura": "cel", "alto": true, "img": "assets/links.jpg", "titulo": "Um link *que leva ao WhatsApp.*", "selo": "eixosul.com/links"},
+  {"tipo": "tela", "em": 5, "moldura": "cel", "alto": true, "img": "assets/site.jpg", "titulo": "E um site *por trás.*", "selo": "eixosul.com"},
+  {"tipo": "fim", "em": 6, "titulo": "Sua bio *vende ou só enfeita?*", "sub": "Peça sua análise gratuita: link na bio.", "wpp": false, "arroba": "@projectatech · @eixosulengenharia"}
+ ],
+ "serie": "Antes e depois",
+ "ilustrativo": "Perfil real · autorizado pela EixoSul"
+}

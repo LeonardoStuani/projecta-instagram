@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Reel · eixosul-bio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../scripts/video/base.css">
+<link rel="stylesheet" href="../../../scripts/video/cenas.css">
+</head>
+<body>
+<div class="palco"></div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="legendas.js"></script>
+<script>window.CENAS = {
+ "cenas": [
+  {
+   "tipo": "frase",
+   "em": 1,
+   "texto": "A bio é a *primeira coisa* que o cliente lê.",
+   "sub": "Antes e depois: EixoSul Engenharia."
+  },
+  {
+   "tipo": "tela",
+   "em": 2,
+   "moldura": "cel",
+   "alto": true,
+   "img": "assets/antes.jpg",
+   "titulo": "*Antes.*",
+   "selo": "Antes",
+   "zoom": 1.35,
+   "foco": "50% 28%"
+  },
+  {
+   "tipo": "tela",
+   "em": 3,
+   "moldura": "cel",
+   "alto": true,
+   "img": "assets/depois.jpg",
+   "titulo": "*Depois.*",
+   "selo": "Depois",
+   "zoom": 1.35,
+   "foco": "50% 22%"
+  },
+  {
+   "tipo": "tela",
+   "em": 4,
+   "moldura": "cel",
+   "alto": true,
+   "img": "assets/links.jpg",
+   "titulo": "Um link *que leva ao WhatsApp.*",
+   "selo": "eixosul.com/links"
+  },
+  {
+   "tipo": "tela",
+   "em": 5,
+   "moldura": "cel",
+   "alto": true,
+   "img": "assets/site.jpg",
+   "titulo": "E um site *por trás.*",
+   "selo": "eixosul.com"
+  },
+  {
+   "tipo": "fim",
+   "em": 6,
+   "titulo": "Sua bio *vende ou só enfeita?*",
+   "sub": "Peça sua análise gratuita: link na bio.",
+   "wpp": false,
+   "arroba": "@projectatech · @eixosulengenharia"
+  }
+ ],
+ "serie": "Antes e depois",
+ "ilustrativo": "Perfil real · autorizado pela EixoSul",
+ "fim": 38.85
+};</script>
+<script src="../../../scripts/video/cenas.js"></script>
+<script src="../../../scripts/video/kit.js"></script>
+</body>
+</html>
