@@ -228,12 +228,11 @@
       "24-reel-teste-google/reel-teste-google.mp4"
     ],
     "legenda": "media/24-reel-teste-google/legenda.txt",
-    "data": "2026-12-05",
-    "hora": "10:00",
-    "status": "erro",
+    "data": "2026-12-06",
+    "hora": "10:30",
+    "status": "aprovado",
     "pilar": "dica",
     "voz": "pt-BR-AntonioNeural",
-    "trial": "MANUAL",
     "teste": {
       "grupo": "t-2026-12-05-reel-teste-google",
       "variante": "A",
@@ -247,9 +246,14 @@
         "quem": "agência",
         "acao": "teste",
         "texto": "Reel de teste A do grupo t-2026-12-05-reel-teste-google"
+      },
+      {
+        "quando": "2026-12-06 10:30",
+        "quem": "agência",
+        "acao": "reagendou",
+        "texto": "Meta recusou Reel de teste (conta abaixo do mínimo de seguidores). Sai como Reel normal, aprovado pelo Leo."
       }
-    ],
-    "erro": "Erro da API (400) em 17841478285323581/media: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error_user_msg\":\"A conta do Instagram não atende ao requisito de seguidores para reels de teste para criar reels de teste.\",\"error_user_title\":\"Número insuficiente de seguidores para reels de teste\",\"fbtrace_id\":\"AxSnpX4GubEc1zH5sYqeWly\"}}"
+    ]
   },
   {
     "id": "24-reel-teste-google-B",
@@ -259,10 +263,9 @@
     ],
     "legenda": "media/24-reel-teste-google-B/legenda.txt",
     "data": "2026-12-06",
-    "hora": "11:00",
+    "hora": "18:00",
     "status": "aprovado",
     "voz": "pt-BR-AntonioNeural",
-    "trial": "MANUAL",
     "teste": {
       "grupo": "t-2026-12-05-reel-teste-google",
       "variante": "B",
@@ -282,9 +285,15 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Post alterado depois de enviado: voltou para pendente."
+      },
+      {
+        "quando": "2026-12-06 10:30",
+        "quem": "agência",
+        "acao": "reagendou",
+        "texto": "Sem Reel de teste (conta abaixo do mínimo). Reel normal às 18h, aprovado pelo Leo."
       }
     ],
-    "pilar": ""
+    "pilar": "dica"
   },
   {
     "id": "20-reel-procurei-no-google",
