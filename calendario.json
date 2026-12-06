@@ -230,7 +230,7 @@
     "legenda": "media/27-reel-eixosul-bio/legenda.txt",
     "data": "2026-12-06",
     "hora": "14:00",
-    "status": "pendente",
+    "status": "publicado",
     "voz": "Muse · Helio",
     "colaboradores": [
       "eixosulengenharia"
@@ -244,7 +244,10 @@
         "acao": "aprovado pelo Leo",
         "texto": "Leo: posta hoje às 14h. Fica pendente no calendário para a VPS não publicar sem o Collab; o PC publica às 14h."
       }
-    ]
+    ],
+    "media_id": "17962394451269355",
+    "link": "https://www.instagram.com/reel/DgndZpkxHTv/",
+    "publicado_em": "2026-12-06 15:07"
   },
   {
     "id": "story-2026-12-04-dia-3",
