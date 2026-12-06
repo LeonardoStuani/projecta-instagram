@@ -243,6 +243,8 @@ def publish_entry(e):
         if e.get("trial"):  # Reel de teste (A/B de gancho): vai primeiro só para quem não segue. Sem fallback:
             # se a Meta recusar, falha em vez de publicar para os seguidores (o que estragaria o teste).
             par["trial_params"] = json.dumps({"graduation_strategy": e["trial"] if e["trial"] in ("MANUAL", "SS_PERFORMANCE") else "MANUAL"})
+        if e.get("colaboradores"):  # Collab: a conta convidada aceita pelo app e o Reel aparece nos dois perfis
+            par["collaborators"] = json.dumps([u.lstrip("@") for u in e["colaboradores"]][:3])
         if e.get("capa_s"):  # segundo do vídeo usado como capa (quando o quadro 0 é escuro ou vazio)
             par["thumb_offset"] = str(int(float(e["capa_s"]) * 1000))
         cid = criar(uid, par)

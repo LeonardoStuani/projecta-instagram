@@ -19,3 +19,6 @@ removidos/
 autosync.log
 *.antes-*.bak
 *.py.bak
+
+# gravações brutas enviadas pelo Leo (repo público)
+posts/*/fonte/original/
