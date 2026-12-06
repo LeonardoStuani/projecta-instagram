@@ -222,35 +222,6 @@
     "publicado_em": "2026-12-04 18:02"
   },
   {
-    "id": "24-reel-teste-google-B",
-    "tipo": "reel",
-    "arquivos": [
-      "24-reel-teste-google-B/reel-teste-google-B.mp4"
-    ],
-    "legenda": "media/24-reel-teste-google-B/legenda.txt",
-    "data": "2026-12-05",
-    "hora": "10:00",
-    "status": "erro",
-    "voz": "pt-BR-AntonioNeural",
-    "trial": "MANUAL",
-    "teste": {
-      "grupo": "t-2026-12-05-reel-teste-google",
-      "variante": "B",
-      "gancho": "Procurei oficina em Lages no Google. Achei três. Nenhuma era a sua.",
-      "tipo_gancho": "historia",
-      "duracao_s": 33.9
-    },
-    "historico": [
-      {
-        "quando": "2026-12-03 18:29",
-        "quem": "agência",
-        "acao": "teste",
-        "texto": "Reel de teste B do grupo t-2026-12-05-reel-teste-google"
-      }
-    ],
-    "erro": "Erro da API (400) em 17841478285323581/media: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error_user_msg\":\"A conta do Instagram não atende ao requisito de seguidores para reels de teste para criar reels de teste.\",\"error_user_title\":\"Número insuficiente de seguidores para reels de teste\",\"fbtrace_id\":\"ANyrK40ZtmiRljVvNstucus\"}}"
-  },
-  {
     "id": "24-reel-teste-google",
     "tipo": "reel",
     "arquivos": [
@@ -279,6 +250,41 @@
       }
     ],
     "erro": "Erro da API (400) em 17841478285323581/media: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error_user_msg\":\"A conta do Instagram não atende ao requisito de seguidores para reels de teste para criar reels de teste.\",\"error_user_title\":\"Número insuficiente de seguidores para reels de teste\",\"fbtrace_id\":\"AxSnpX4GubEc1zH5sYqeWly\"}}"
+  },
+  {
+    "id": "24-reel-teste-google-B",
+    "tipo": "reel",
+    "arquivos": [
+      "24-reel-teste-google-B/reel-teste-google-B.mp4"
+    ],
+    "legenda": "media/24-reel-teste-google-B/legenda.txt",
+    "data": "2026-12-06",
+    "hora": "11:00",
+    "status": "aprovado",
+    "voz": "pt-BR-AntonioNeural",
+    "trial": "MANUAL",
+    "teste": {
+      "grupo": "t-2026-12-05-reel-teste-google",
+      "variante": "B",
+      "gancho": "Procurei oficina em Lages no Google. Achei três. Nenhuma era a sua.",
+      "tipo_gancho": "historia",
+      "duracao_s": 33.9
+    },
+    "historico": [
+      {
+        "quando": "2026-12-03 18:29",
+        "quem": "agência",
+        "acao": "teste",
+        "texto": "Reel de teste B do grupo t-2026-12-05-reel-teste-google"
+      },
+      {
+        "quando": "2026-12-06 10:17",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Post alterado depois de enviado: voltou para pendente."
+      }
+    ],
+    "pilar": ""
   },
   {
     "id": "20-reel-procurei-no-google",
