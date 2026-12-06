@@ -1,32 +1,32 @@
 {
- "voz": "pt-BR-AntonioNeural",
+ "voz": "externa: narracao-muse.mp3",
  "bpm": 110,
- "drop": 5.9,
- "fim": 35.8,
- "corte_batida": 27.9,
+ "drop": 5.17,
+ "fim": 34.47,
+ "corte_batida": 27.31,
  "falas": [
   {
    "t": 0.3,
    "texto": "Paciente de clínica em Lages pesquisa no Google. E não acha a sua."
   },
   {
-   "t": 5.9,
+   "t": 5.17,
    "texto": "A paciente pesquisa o procedimento, abre três resultados e escolhe quem passa mais confiança."
   },
   {
-   "t": 12.0,
+   "t": 11.69,
    "texto": "Quem não tem site aparece só com um perfil e um telefone."
   },
   {
-   "t": 17.2,
+   "t": 15.96,
    "texto": "Um site com os procedimentos, fotos reais, endereço e WhatsApp te coloca na disputa."
   },
   {
-   "t": 23.3,
+   "t": 22.06,
    "texto": "E a primeira mensagem já chega pronta: qual procedimento, qual dia."
   },
   {
-   "t": 28.1,
+   "t": 27.31,
    "texto": "Projecta. Sites pra clínica, feitos em Lages. Análise gratuita no link da bio."
   }
  ],
@@ -37,34 +37,29 @@
    "g": 0.5
   },
   {
-   "t": 5.7,
-   "tipo": "whoosh"
+   "t": 5.07,
+   "tipo": "whoosh",
+   "g": 0.4
   },
   {
-   "t": 11.8,
-   "tipo": "whoosh"
+   "t": 11.59,
+   "tipo": "whoosh",
+   "g": 0.4
   },
   {
-   "t": 17.0,
-   "tipo": "whoosh"
+   "t": 15.86,
+   "tipo": "whoosh",
+   "g": 0.4
   },
   {
-   "t": 23.1,
-   "tipo": "whoosh"
+   "t": 21.96,
+   "tipo": "whoosh",
+   "g": 0.4
   },
   {
-   "t": 27.9,
-   "tipo": "whoosh"
-  },
-  {
-   "t": 27.9,
+   "t": 27.21,
    "tipo": "impacto",
    "g": 0.5
-  },
-  {
-   "t": 34.2,
-   "tipo": "ding",
-   "g": 0.45
   }
  ]
 }

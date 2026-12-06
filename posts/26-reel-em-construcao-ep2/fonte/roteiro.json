@@ -1,32 +1,32 @@
 {
- "voz": "pt-BR-AntonioNeural",
+ "voz": "externa: narracao-muse.mp3",
  "bpm": 110,
- "drop": 5.9,
- "fim": 35.0,
- "corte_batida": 27.9,
+ "drop": 5.14,
+ "fim": 32.84,
+ "corte_batida": 26.88,
  "falas": [
   {
    "t": 0.3,
    "texto": "Cliente de barbearia não lê textão. Por isso esse site abre com vídeo."
   },
   {
-   "t": 5.9,
+   "t": 5.14,
    "texto": "Episódio dois da Tensini Barbieri: a primeira tela mostra o Pedro trabalhando, com o botão de reservar logo ali."
   },
   {
-   "t": 13.9,
+   "t": 12.79,
    "texto": "Depois vem o ritual, em seis passos, da chegada com cafezinho até o espelho."
   },
   {
-   "t": 20.0,
+   "t": 18.47,
    "texto": "Tesoura e pente. Degradê na shaver. Navalha no contorno."
   },
   {
-   "t": 24.1,
+   "t": 23.31,
    "texto": "Cada passo com foto de verdade, da cadeira dele."
   },
   {
-   "t": 28.1,
+   "t": 26.88,
    "texto": "No próximo episódio: os serviços e o barbeiro. Segue a Projecta."
   }
  ],
@@ -37,34 +37,29 @@
    "g": 0.5
   },
   {
-   "t": 5.7,
-   "tipo": "whoosh"
+   "t": 5.04,
+   "tipo": "whoosh",
+   "g": 0.4
   },
   {
-   "t": 13.7,
-   "tipo": "whoosh"
+   "t": 12.69,
+   "tipo": "whoosh",
+   "g": 0.4
   },
   {
-   "t": 19.8,
-   "tipo": "whoosh"
+   "t": 18.37,
+   "tipo": "whoosh",
+   "g": 0.4
   },
   {
-   "t": 23.9,
-   "tipo": "whoosh"
+   "t": 23.21,
+   "tipo": "whoosh",
+   "g": 0.4
   },
   {
-   "t": 27.9,
-   "tipo": "whoosh"
-  },
-  {
-   "t": 27.9,
+   "t": 26.78,
    "tipo": "impacto",
    "g": 0.5
-  },
-  {
-   "t": 33.4,
-   "tipo": "ding",
-   "g": 0.45
   }
  ]
 }

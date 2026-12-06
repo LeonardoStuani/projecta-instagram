@@ -290,7 +290,7 @@
     "hora": "18:00",
     "status": "aprovado",
     "pilar": "oferta",
-    "voz": "pt-BR-AntonioNeural",
+    "voz": "Muse · Helio",
     "capa_s": 1.5,
     "historico": [
       {
@@ -299,7 +299,8 @@
         "acao": "editou",
         "texto": "Calendário de 5 semanas refeito em 03/12/2026."
       }
-    ]
+    ],
+    "versao": "20261206180427"
   },
   {
     "id": "13-sinais-do-site",
@@ -338,7 +339,8 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "bastidores",
-    "voz": "pt-BR-AntonioNeural"
+    "voz": "Muse · Helio",
+    "versao": "20261206180427"
   },
   {
     "id": "story-2026-12-04-dia-5",
@@ -479,7 +481,9 @@
         "acao": "editou",
         "texto": "Calendário de 5 semanas refeito em 03/12/2026."
       }
-    ]
+    ],
+    "versao": "20261206180427",
+    "voz": "Muse · Helio"
   },
   {
     "id": "story-2026-12-11-dia-2",
@@ -637,7 +641,8 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "dica",
-    "voz": "pt-BR-AntonioNeural"
+    "voz": "Muse · Helio",
+    "versao": "20261206180427"
   },
   {
     "id": "story-2026-12-11-dia-6",
@@ -706,7 +711,8 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "bastidores",
-    "voz": "pt-BR-AntonioNeural"
+    "voz": "Muse · Helio",
+    "versao": "20261206180427"
   },
   {
     "id": "27-reel-clinica",
@@ -719,7 +725,8 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "oferta",
-    "voz": "pt-BR-AntonioNeural"
+    "voz": "Muse · Helio",
+    "versao": "20261206180427"
   },
   {
     "id": "28-link-da-bio-do-seu-site",
@@ -751,7 +758,8 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "bastidores",
-    "voz": "pt-BR-AntonioNeural"
+    "voz": "Muse · Helio",
+    "versao": "20261206180428"
   },
   {
     "id": "30-checklist-2027",
@@ -784,7 +792,8 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "dica",
-    "voz": "pt-BR-AntonioNeural"
+    "voz": "Muse · Helio",
+    "versao": "20261206180428"
   },
   {
     "id": "19-mesa-posta-fechar-mesa",
@@ -823,7 +832,8 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "dica",
-    "voz": "pt-BR-AntonioNeural"
+    "voz": "Muse · Helio",
+    "versao": "20261206180428"
   },
   {
     "id": "33-pronto-ou-sob-medida",
@@ -854,7 +864,8 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "bastidores",
-    "voz": "pt-BR-AntonioNeural"
+    "voz": "Muse · Helio",
+    "versao": "20261206180428"
   },
   {
     "id": "35-mesa-posta-4-passos",
@@ -885,7 +896,8 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "dica",
-    "voz": "pt-BR-AntonioNeural"
+    "voz": "Muse · Helio",
+    "versao": "20261206180428"
   },
   {
     "id": "37-em-construcao-o-projeto",
@@ -916,7 +928,8 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "oferta",
-    "voz": "pt-BR-AntonioNeural"
+    "voz": "Muse · Helio",
+    "versao": "20261206180428"
   },
   {
     "id": "24-reel-teste-google",

@@ -1,32 +1,32 @@
 {
- "voz": "pt-BR-AntonioNeural",
+ "voz": "externa: narracao-muse.mp3",
  "bpm": 110,
- "drop": 7.1,
- "fim": 37.4,
- "corte_batida": 31.9,
+ "drop": 5.06,
+ "fim": 35.27,
+ "corte_batida": 30.81,
  "falas": [
   {
    "t": 0.3,
    "texto": "Corte bom não aparece em foto de banco de imagem. Por isso aqui é tudo real."
   },
   {
-   "t": 7.1,
+   "t": 5.06,
    "texto": "Episódio três da Tensini Barbieri: os serviços, do corte à sobrancelha, cada um com o botão de reservar."
   },
   {
-   "t": 14.7,
+   "t": 12.94,
    "texto": "Os cortes recentes vêm do Instagram da barbearia. Texturizado, degradê com topete."
   },
   {
-   "t": 20.0,
+   "t": 19.16,
    "texto": "E o barbeiro aparece com foto e com a frase dele: não corto cabelo, construo confiança."
   },
   {
-   "t": 26.8,
+   "t": 25.71,
    "texto": "Fecha com a casa: tradição italiana, ritmo de casa, na Galeria Augusta."
   },
   {
-   "t": 32.1,
+   "t": 30.81,
    "texto": "Falta pouco pra estreia. Segue a Projecta."
   }
  ],
@@ -37,34 +37,29 @@
    "g": 0.5
   },
   {
-   "t": 6.9,
-   "tipo": "whoosh"
+   "t": 4.96,
+   "tipo": "whoosh",
+   "g": 0.4
   },
   {
-   "t": 14.5,
-   "tipo": "whoosh"
+   "t": 12.84,
+   "tipo": "whoosh",
+   "g": 0.4
   },
   {
-   "t": 19.8,
-   "tipo": "whoosh"
+   "t": 19.06,
+   "tipo": "whoosh",
+   "g": 0.4
   },
   {
-   "t": 26.6,
-   "tipo": "whoosh"
+   "t": 25.61,
+   "tipo": "whoosh",
+   "g": 0.4
   },
   {
-   "t": 31.9,
-   "tipo": "whoosh"
-  },
-  {
-   "t": 31.9,
+   "t": 30.71,
    "tipo": "impacto",
    "g": 0.5
-  },
-  {
-   "t": 35.8,
-   "tipo": "ding",
-   "g": 0.45
   }
  ]
 }
