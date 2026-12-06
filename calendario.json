@@ -535,19 +535,19 @@
     "tipo": "story",
     "arquivos": [
       "stories/stories-2026-12-11/dia-2-caixinha/dia-2-q1.mp4",
-      "stories/stories-2026-12-11/dia-2-caixinha/02.png",
-      "stories/stories-2026-12-11/dia-2-caixinha/04.png"
+      "stories/stories-2026-12-11/dia-2-caixinha/02.png"
     ],
     "data": "2026-12-12",
     "hora": "10:00",
     "status": "aprovado",
     "pilar": "",
-    "observacao": "Stories automáticos: Sábado leve: pergunta o que quiser. Depois, no celular: quadro 3 (Caixinha de perguntas: \"O que você quer saber sobre site ou sistema?\").",
+    "observacao": "Stories automáticos: Sábado leve: pergunta o que quiser. Depois, no celular: quadro 3 (Caixinha de perguntas: \"O que você quer saber sobre site ou sistema?\"); quadro 4 (Respondo na segunda), depois da caixinha.",
     "story": {
       "semana": "stories-2026-12-11",
       "dia": 2,
       "celular": [
-        "quadro 3 (Caixinha de perguntas: \"O que você quer saber sobre site ou sistema?\")"
+        "quadro 3 (Caixinha de perguntas: \"O que você quer saber sobre site ou sistema?\")",
+        "quadro 4 (Respondo na segunda), depois da caixinha"
       ]
     },
     "historico": [
