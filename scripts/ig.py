@@ -11,7 +11,9 @@ Comandos (para um cliente da agência, comece com --cliente <slug>, ex.: ig.py -
   python3 scripts/ig.py aprovar <id>               marca um post como aprovado (a automação publica na data)
   python3 scripts/ig.py publicar <id> [--sim]      publica agora (pede confirmação, exceto com --sim)
   python3 scripts/ig.py agendados                  publica os aprovados cuja data/hora já passou (usado pelo GitHub Actions)
-  python3 scripts/ig.py comentarios [--n 5]        comentários recentes nos últimos N posts
+  python3 scripts/ig.py stories-agendar [stories-AAAA-MM-DD]   põe os dias de Stories no calendário (aprovados):
+                                                   publica sozinho vídeo e telas; enquete/caixinha/link/menção ficam p/ o celular
+  python3 scripts/ig.py comentarios [--n 5]      comentários recentes nos últimos N posts
   python3 scripts/ig.py responder <comment_id> "texto"   responde um comentário (sempre pede confirmação)
   python3 scripts/ig.py desempenho [--n 15]         validação semanal: alcance, envios/alcance, retenção por post
   python3 scripts/ig.py teste-criar <pasta> B --fala "..." --tela "..."   variante do Reel trocando só o gancho
@@ -146,6 +148,8 @@ def find(c, pid):
 
 
 def legenda(e):
+    if not e.get("legenda"):  # Story não tem legenda
+        return ""
     return open(os.path.join(_root(), e["legenda"]), encoding="utf-8").read().strip()
 
 
@@ -227,7 +231,8 @@ def publish_entry(e):
     if e["tipo"] == "story":  # um Story por quadro, na ordem; o link fica o do último
         mid = None
         for f in files[:10]:
-            cid = api("POST", f"{uid}/media", {"media_type": "STORIES", "image_url": media_url(f)})["id"]
+            fonte = {"video_url": media_url(f)} if f.lower().endswith((".mp4", ".mov")) else {"image_url": media_url(f)}
+            cid = api("POST", f"{uid}/media", {"media_type": "STORIES", **fonte})["id"]
             wait_ready(cid)
             mid = api("POST", f"{uid}/media_publish", {"creation_id": cid})["id"]
         e.update(status="publicado", media_id=mid, link="",
@@ -530,6 +535,85 @@ def cmd_agendados(a):
     print(f"{feitos} post(s) publicado(s).")
 
 
+ADESIVO_INTERATIVO = re.compile(r"^\s*(enquete|caixinha|pergunta|quiz|teste|link|men[cç][aã]o|contagem|controle|emoji|"
+                                r"rea[cç][aã]o|adicione|sorteio|doa[cç][aã]o|colabora)", re.I)
+
+
+def stories_quadros(semana, dia):
+    """Separa os quadros de um dia de Stories: os que a API publica sozinha (vídeo animado e telas sem adesivo
+    interativo) e os que ficam para o Leo no celular (enquete, caixinha, link, menção: a API não põe adesivo)."""
+    auto, celular = [], []
+    for q in dia.get("quadros", []):
+        ad = q.get("adesivo") or ""
+        if ADESIVO_INTERATIVO.match(ad):
+            celular.append(f"quadro {q.get('n')} ({ad})")
+            continue
+        if (q.get("tela") or {}).get("modelo"):  # fundo para colar resposta da caixinha: só no celular
+            celular.append(f"quadro {q.get('n')} (modelo para responder a caixinha)")
+            continue
+        if q.get("img"):
+            src = os.path.join("posts", semana, dia["pasta"], q["img"])
+        elif q.get("video"):
+            src = q["video"].replace("\\", "/")
+        else:  # "gravar" sem vídeo animado: só o Leo pode fazer
+            celular.append(f"quadro {q.get('n')} (gravar)")
+            continue
+        if os.path.isfile(os.path.join(_root(), src)):
+            auto.append(src)
+        else:
+            celular.append(f"quadro {q.get('n')} (arquivo {src} não existe)")
+    return auto, celular
+
+
+def cmd_stories_agendar(a):
+    """Põe os dias de Stories (posts/stories-*/stories.json) no calendário como itens "story" aprovados.
+    O agendador publica os quadros automáticos na hora do dia; o resto vai na observação, para o celular.
+    Copia a mídia para media/stories/<semana>/ (a Meta baixa pela URL pública da pasta media/)."""
+    import shutil
+    hora_padrao = a[a.index("--hora") + 1] if "--hora" in a[:-1] else "12:00"
+    semanas = [x for x in a if x.startswith("stories-") or "/stories-" in x.replace("\\", "/")]
+    base = os.path.join(_root(), "posts")
+    if not semanas:
+        semanas = sorted(d for d in os.listdir(base) if d.startswith("stories-") and os.path.isfile(os.path.join(base, d, "stories.json")))
+    hoje = datetime.now(TZ).strftime("%Y-%m-%d")
+    agora = datetime.now(TZ).strftime("%Y-%m-%d %H:%M")
+    c = cal_load(); ids = {e["id"] for e in c}; novos = 0
+    for s in semanas:
+        s = os.path.basename(s.rstrip("/\\"))
+        sj = json.load(open(os.path.join(base, s, "stories.json"), encoding="utf-8"))
+        for dia in sj.get("dias", []):
+            eid = f"story-{s[len('stories-'):]}-dia-{dia.get('n')}"
+            if eid in ids or dia.get("postado") or dia.get("auto") is False or not dia.get("data") or dia["data"] < hoje:
+                continue
+            m = re.search(r"(\d{1,2})h(\d{2})?", dia.get("horario") or "")
+            hora = f"{int(m.group(1)):02d}:{m.group(2) or '00'}" if m else hora_padrao
+            if f"{dia['data']} {hora}" <= agora:
+                continue
+            auto, celular = stories_quadros(s, dia)
+            if not auto:
+                print(f"{eid}: nenhum quadro automático, fica todo para o celular.")
+                continue
+            arquivos = []
+            for src in auto:
+                rel = f"stories/{s}/{dia['pasta']}/{os.path.basename(src)}"
+                os.makedirs(os.path.dirname(os.path.join(_media(), rel)), exist_ok=True)
+                shutil.copyfile(os.path.join(_root(), src), os.path.join(_media(), rel))
+                arquivos.append(rel)
+            obs = f"Stories automáticos: {dia.get('titulo', '')}."
+            if celular:
+                obs += " Depois, no celular: " + "; ".join(celular) + "."
+            c.append({"id": eid, "tipo": "story", "arquivos": arquivos, "data": dia["data"], "hora": hora,
+                      "status": "aprovado", "pilar": "", "observacao": obs,
+                      "story": {"semana": s, "dia": dia.get("n"), "celular": celular},
+                      "historico": [{"quando": agora, "quem": "agência", "acao": "agendou",
+                                     "texto": "Stories automáticos (regra do Leo, 06/12/2026)."}]})
+            ids.add(eid); novos += 1
+            print(f"{eid}: {dia['data']} {hora}, {len(arquivos)} quadro(s) automáticos" + (f", celular: {len(celular)}" if celular else ""))
+    c.sort(key=lambda e: (e.get("data") or "9999", e.get("hora") or ""))
+    cal_save(c)
+    print(f"{novos} dia(s) de Stories no calendário. Envie ao GitHub para a VPS publicar.")
+
+
 def cmd_comentarios(a):
     n = int(dict(zip(a[::2], a[1::2])).get("--n", 5))
     uid = user_id()
@@ -596,6 +680,7 @@ def cmd_renovar(a):
 CMDS = {"conta": cmd_conta, "preparar": cmd_preparar, "plano": cmd_plano, "aprovar": cmd_aprovar,
         "publicar": cmd_publicar, "agendados": cmd_agendados, "comentarios": cmd_comentarios,
         "responder": cmd_responder, "renovar-token": cmd_renovar, "desempenho": cmd_desempenho,
+        "stories-agendar": cmd_stories_agendar,
         "teste-criar": lambda a: __import__("testes").cmd_criar(a), "teste-agendar": lambda a: __import__("testes").cmd_agendar(a),
         "testes": lambda a: __import__("testes").cmd_testes(a), "aprender": lambda a: __import__("testes").cmd_aprender(a)}
 

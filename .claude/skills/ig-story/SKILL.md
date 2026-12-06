@@ -125,5 +125,10 @@ just text. Everything in Portuguese, following `instagram/voice.md`.
    renders each `animado` to `dia-N-q1.mp4` (6,5 s) and writes `"video"` into stories.json; the panel
    shows it with a download button. Open `previa.png` and every frame with a
    sticker: text must stay above y≈1050 so the sticker area is free.
-5. The panel (aba Stories) reads the folder by itself. Tell the user to click
-   **Enviar para o GitHub**. Nothing is posted automatically: Leo posts in the app.
+5. **Automatic publishing (Leo, 06/12/2026):** run `ig.py stories-agendar stories-AAAA-MM-DD`.
+   Each day becomes a `story` item (approved) in the calendar, at the day's `horario`. The VPS publishes
+   frame 1 (animated video) and image frames without an interactive sticker. Frames with poll, question box,
+   quiz, link, mention, or `tela.modelo` stay for Leo on the phone (the API cannot add stickers); they are
+   listed in the item's `observacao`. A day with `"auto": false` is skipped. Never write "hoje no feed" about
+   a feed post that is not on that same date in `calendario.json`. Then commit and push (`git push`); the
+   VPS pulls in 2 min.

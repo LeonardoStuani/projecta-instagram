@@ -261,7 +261,9 @@
             "sub": "Salva pra conferir com calma."
           }
         }
-      ]
+      ],
+      "auto": false,
+      "obs_auto": "Fica só no celular: responde a caixinha do dia 2 (05/12), que não foi postada."
     },
     {
       "n": 5,
@@ -357,9 +359,9 @@
         {
           "n": 2,
           "img": "02.png",
-          "sobre": "Os 3 problemas do carrossel de hoje, resumidos.",
+          "sobre": "Os 3 problemas do carrossel da comanda (já no feed), resumidos.",
           "tela": {
-            "kick": "Carrossel de hoje",
+            "kick": "No nosso feed",
             "titulo": "Onde a conta *se perde:*",
             "tam": "m",
             "lista": [

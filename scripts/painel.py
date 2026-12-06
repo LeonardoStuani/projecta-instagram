@@ -1486,10 +1486,15 @@ def publicar_projecta():
 
 def agendador():
     """Roda junto com o painel, a cada 5 min: @projectatech (na hora certa) e clientes da agência."""
-    import time
+    import time, importlib
     ultimo_renovar = None
+    ig_mtime = os.path.getmtime(ig.__file__)
     while True:
         try:
+            if os.path.getmtime(ig.__file__) != ig_mtime:  # ig.py mudou (git pull na VPS): usa o novo sem reiniciar
+                ig_mtime = os.path.getmtime(ig.__file__)
+                importlib.reload(ig)
+                print("Agendador: ig.py recarregado.")
             publicar_projecta()
             for c in clientes.listar():
                 if not c.get("casa"):
