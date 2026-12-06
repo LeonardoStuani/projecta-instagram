@@ -1,0 +1,394 @@
+{
+  "titulo": "Semana 5 · Planilha, prazos e o case EixoSul",
+  "resumo": "Conversa com o feed de 11 a 17/12: a planilha de uma pessoa só, sábado de perguntas, como funciona o prazo, as perguntas que se repetem no WhatsApp, Instagram x site e o case da EixoSul. Publicação automática (vídeo e telas); enquete, caixinha e link no celular.",
+  "dias": [
+    {
+      "n": 1,
+      "data": "2026-12-11",
+      "titulo": "A planilha de uma pessoa só",
+      "pasta": "dia-1-planilha",
+      "horario": "12h00",
+      "postado": false,
+      "depois": "Quem votar \"Ia ligar pra ela\": \"Oi, [nome]! Isso é mais comum do que parece. Quer que eu te mostre como fica o mesmo controle num sistema simples?\"",
+      "quadros": [
+        {
+          "n": 1,
+          "tipo": "gravar",
+          "texto": "Tela do computador com uma planilha cheia de abas. Texto: \"Quem mexe na planilha aí?\"",
+          "adesivo": "Localização: Lages, SC",
+          "animado": {
+            "m": "planilha",
+            "t": "Quem mexe *na planilha* aí?",
+            "tema": "escuro"
+          },
+          "video": "posts/stories-2026-12-11/dia-1-q1.mp4"
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "O teste do reel de hoje, em uma pergunta.",
+          "tela": {
+            "kick": "Teste rápido",
+            "titulo": "Se essa pessoa sumisse *amanhã...*",
+            "sub": "Alguém fecharia o mês sem ligar pra ela?"
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "A ideia central: o problema é o processo morar numa pessoa só.",
+          "tela": {
+            "fundo": "dark",
+            "titulo": "O problema não é *a planilha.*",
+            "sub": "É o processo morar na cabeça de uma pessoa só."
+          }
+        },
+        {
+          "n": 4,
+          "img": "04.png",
+          "adesivo": "Enquete: Fecharia tranquilo / Ia ligar pra ela",
+          "sobre": "Enquete. Quem responde \"Ia ligar pra ela\" é a conversa do direct.",
+          "tela": {
+            "kick": "Responde aí",
+            "titulo": "Alguém fecharia *o mês sem ela?*",
+            "tam": "m"
+          }
+        },
+        {
+          "n": 5,
+          "img": "05.png",
+          "adesivo": "Link: Falar no WhatsApp",
+          "sobre": "Chamada para conversar, em laranja.",
+          "tela": {
+            "fundo": "laranja",
+            "titulo": "Dá pra tirar o processo *da cabeça de uma pessoa.*",
+            "sub": "Manda uma mensagem no WhatsApp."
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "data": "2026-12-12",
+      "titulo": "Sábado leve: pergunta o que quiser",
+      "pasta": "dia-2-caixinha",
+      "horario": "10h00",
+      "postado": false,
+      "depois": "Separe as 2 melhores perguntas para responder na segunda (dia 3, quadro 4, no celular).",
+      "quadros": [
+        {
+          "n": 1,
+          "tipo": "gravar",
+          "texto": "Café na mesa, sábado de manhã. Texto: \"Sábado de café.\"",
+          "adesivo": "Localização: Lages, SC",
+          "animado": {
+            "m": "cafe",
+            "t": "Sábado *de café.*",
+            "tema": "claro"
+          },
+          "video": "posts/stories-2026-12-11/dia-2-q1.mp4"
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "Convite leve para perguntar, sem compromisso.",
+          "tela": {
+            "kick": "Sábado leve",
+            "titulo": "Pergunta sem *compromisso.*",
+            "sub": "Site, sistema, Google, WhatsApp: o que você quiser saber."
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "adesivo": "Caixinha de perguntas: \"O que você quer saber sobre site ou sistema?\"",
+          "sobre": "Caixinha de perguntas.",
+          "tela": {
+            "titulo": "Manda sua *pergunta:*",
+            "tam": "g"
+          }
+        },
+        {
+          "n": 4,
+          "img": "04.png",
+          "sobre": "Promete a resposta na segunda, sem expor quem perguntou.",
+          "tela": {
+            "fundo": "dark",
+            "titulo": "Respondo *na segunda.*",
+            "sub": "Sem mostrar o nome de quem perguntou."
+          }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "data": "2026-12-14",
+      "titulo": "Do pedido ao site no ar",
+      "pasta": "dia-3-prazos",
+      "horario": "12h00",
+      "postado": false,
+      "depois": "Quem perguntar prazo no direct: \"Oi, [nome]! Me conta o que a sua empresa faz que eu te mando a proposta em até 24h.\"",
+      "quadros": [
+        {
+          "n": 1,
+          "tipo": "gravar",
+          "texto": "Você no computador organizando arquivos de um projeto. Texto: \"Do pedido ao site no ar.\"",
+          "adesivo": "Localização: Lages, SC",
+          "animado": {
+            "m": "arquivos",
+            "t": "Do pedido *ao site no ar.*",
+            "tema": "escuro"
+          },
+          "video": "posts/stories-2026-12-11/dia-3-q1.mp4"
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "Os prazos reais, em lista (voice.md: proposta em 24h, landing page em até 7 dias).",
+          "tela": {
+            "kick": "Como funciona",
+            "titulo": "Sem surpresa *no prazo:*",
+            "tam": "m",
+            "lista": [
+              "Conversa pelo WhatsApp",
+              "Proposta em até 24h",
+              "Landing page no ar em até 7 dias"
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "Depois de pronto: suporte direto com quem desenvolveu.",
+          "tela": {
+            "fundo": "dark",
+            "titulo": "Alterações *pelo WhatsApp.*",
+            "sub": "Você fala direto com quem desenvolveu."
+          }
+        },
+        {
+          "n": 4,
+          "img": "04.png",
+          "sobre": "Fundo para colar uma pergunta da caixinha de sábado e responder por cima. Só no celular.",
+          "tela": {
+            "modelo": true,
+            "kick": "Da caixinha",
+            "titulo": "*[cole a pergunta aqui]*",
+            "sub": "[sua resposta em 1 ou 2 frases]"
+          }
+        },
+        {
+          "n": 5,
+          "img": "05.png",
+          "adesivo": "Link: Falar no WhatsApp",
+          "sobre": "Chamada para a proposta, em laranja.",
+          "tela": {
+            "fundo": "laranja",
+            "titulo": "Quer saber o prazo *do seu?*",
+            "sub": "A proposta sai em até 24h."
+          }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "data": "2026-12-15",
+      "titulo": "As perguntas que se repetem",
+      "pasta": "dia-4-repeticao",
+      "horario": "12h00",
+      "postado": false,
+      "depois": "Quem votar \"Todo dia\": \"Oi, [nome]! Um site com horário, endereço e serviços responde isso por você. Quer ver como ficaria o seu?\"",
+      "quadros": [
+        {
+          "n": 1,
+          "tipo": "gravar",
+          "texto": "Você no WhatsApp copiando e colando a mesma resposta. Texto: \"Respondendo o horário de novo?\"",
+          "adesivo": "Localização: Lages, SC",
+          "animado": {
+            "m": "copiar",
+            "t": "Respondendo o horário *de novo?*",
+            "tema": "claro"
+          },
+          "video": "posts/stories-2026-12-11/dia-4-q1.mp4"
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "As perguntas que todo dono responde no WhatsApp, em lista.",
+          "tela": {
+            "kick": "Todo dia no WhatsApp",
+            "titulo": "As mesmas *perguntas:*",
+            "tam": "m",
+            "lista": [
+              "Que horas abre?",
+              "Onde fica?",
+              "Faz esse serviço?"
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "A virada: o site responde antes da pergunta.",
+          "tela": {
+            "fundo": "dark",
+            "titulo": "O site responde *antes de perguntarem.*",
+            "sub": "Horário, endereço e serviços, 24 horas por dia."
+          }
+        },
+        {
+          "n": 4,
+          "img": "04.png",
+          "adesivo": "Enquete: Todo dia / Às vezes / Quase nunca",
+          "sobre": "Enquete. Quem vota \"Todo dia\" é a conversa do direct.",
+          "tela": {
+            "kick": "Responde aí",
+            "titulo": "Você responde isso *quantas vezes?*",
+            "tam": "m"
+          }
+        },
+        {
+          "n": 5,
+          "img": "05.png",
+          "adesivo": "Link: projectatech.com.br/analise-gratuita",
+          "sobre": "CTA padrão: análise gratuita.",
+          "tela": {
+            "fundo": "laranja",
+            "titulo": "Peça sua *análise gratuita.*",
+            "sub": "Link na bio."
+          }
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "data": "2026-12-16",
+      "titulo": "Instagram ou site?",
+      "pasta": "dia-5-opiniao",
+      "horario": "12h00",
+      "postado": false,
+      "depois": "Quem votar \"Só Instagram basta\": responda com respeito, sem discutir: \"Faz sentido pra muita gente! Só uma pergunta: quando alguém pesquisa o seu serviço no Google, quem aparece?\"",
+      "quadros": [
+        {
+          "n": 1,
+          "tipo": "gravar",
+          "texto": "Celular com o seu perfil do Instagram aberto. Texto: \"Quem te acha no Google?\"",
+          "adesivo": "Localização: Lages, SC",
+          "animado": {
+            "m": "lupa",
+            "t": "Quem te acha *no Google?*",
+            "tema": "escuro"
+          },
+          "video": "posts/stories-2026-12-11/dia-5-q1.mp4"
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "A primeira metade da opinião: o papel do Instagram.",
+          "tela": {
+            "kick": "Opinião",
+            "titulo": "O Instagram segura *quem já te segue.*"
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "A segunda metade: o papel do site.",
+          "tela": {
+            "fundo": "dark",
+            "titulo": "O site traz *quem ainda não te conhece.*",
+            "sub": "É ele que aparece quando alguém pesquisa no Google."
+          }
+        },
+        {
+          "n": 4,
+          "img": "04.png",
+          "adesivo": "Enquete: Precisa dos dois / Só Instagram basta",
+          "sobre": "Enquete de opinião. As duas respostas viram conversa.",
+          "tela": {
+            "kick": "Concorda?",
+            "titulo": "Sua empresa precisa *dos dois?*",
+            "tam": "m"
+          }
+        },
+        {
+          "n": 5,
+          "img": "05.png",
+          "adesivo": "Link: Falar no WhatsApp",
+          "sobre": "Chamada para a análise gratuita.",
+          "tela": {
+            "fundo": "laranja",
+            "titulo": "Seu Instagram tem *um site por trás?*",
+            "sub": "A análise é gratuita."
+          }
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "data": "2026-12-17",
+      "titulo": "Case EixoSul: do Excel ao sistema",
+      "pasta": "dia-6-eixosul",
+      "horario": "12h00",
+      "postado": false,
+      "depois": "Quem votar \"Planilha\" ou \"Caderno\": \"Oi, [nome]! Foi assim que a EixoSul começou também. Quer ver como ficou o sistema deles?\"",
+      "quadros": [
+        {
+          "n": 1,
+          "tipo": "gravar",
+          "texto": "Tela do sistema da EixoSul (dados fictícios). Texto: \"Do Excel ao sistema.\"",
+          "adesivo": "Localização: Lages, SC",
+          "animado": {
+            "m": "sistema",
+            "t": "Do Excel *ao sistema.*",
+            "tema": "escuro"
+          },
+          "video": "posts/stories-2026-12-11/dia-6-q1.mp4"
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "Apresenta o case com os dados conferidos no voice.md (autorizado em 17/11/2026).",
+          "tela": {
+            "kick": "Case real",
+            "titulo": "EixoSul Engenharia: *30+ anos, 1000+ projetos.*",
+            "tam": "m",
+            "sub": "Topografia, agrimensura e georreferenciamento em Lages."
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "Antes e depois, só com fatos do voice.md.",
+          "tela": {
+            "fundo": "dark",
+            "titulo": "Antes: *clientes no Excel.*",
+            "sub": "Depois: site eixosul.com e sistema com clientes, projetos, orçamentos e financeiro."
+          }
+        },
+        {
+          "n": 4,
+          "img": "04.png",
+          "adesivo": "Enquete: Planilha / Sistema / Caderno",
+          "sobre": "Enquete. Quem responde \"Planilha\" ou \"Caderno\" é a conversa do dia.",
+          "tela": {
+            "kick": "Responde aí",
+            "titulo": "Na sua empresa, *os clientes ficam:*",
+            "tam": "m"
+          }
+        },
+        {
+          "n": 5,
+          "img": "05.png",
+          "adesivo": "Link: Falar no WhatsApp",
+          "sobre": "Chamada para conversar, em laranja.",
+          "tela": {
+            "fundo": "laranja",
+            "titulo": "Quer sair *da planilha também?*",
+            "sub": "Manda uma mensagem no WhatsApp."
+          }
+        }
+      ]
+    }
+  ]
+}

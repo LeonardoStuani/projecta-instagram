@@ -479,6 +479,36 @@
     "publicado_em": "2026-12-03 13:37"
   },
   {
+    "id": "story-2026-12-11-dia-1",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2026-12-11/dia-1-planilha/dia-1-q1.mp4",
+      "stories/stories-2026-12-11/dia-1-planilha/02.png",
+      "stories/stories-2026-12-11/dia-1-planilha/03.png"
+    ],
+    "data": "2026-12-11",
+    "hora": "12:00",
+    "status": "aprovado",
+    "pilar": "",
+    "observacao": "Stories automáticos: A planilha de uma pessoa só. Depois, no celular: quadro 4 (Enquete: Fecharia tranquilo / Ia ligar pra ela); quadro 5 (Link: Falar no WhatsApp).",
+    "story": {
+      "semana": "stories-2026-12-11",
+      "dia": 1,
+      "celular": [
+        "quadro 4 (Enquete: Fecharia tranquilo / Ia ligar pra ela)",
+        "quadro 5 (Link: Falar no WhatsApp)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-06 10:53",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      }
+    ]
+  },
+  {
     "id": "15-reel-planilha",
     "tipo": "reel",
     "arquivos": [
@@ -497,6 +527,95 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Calendário de 5 semanas refeito em 03/12/2026."
+      }
+    ]
+  },
+  {
+    "id": "story-2026-12-11-dia-2",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2026-12-11/dia-2-caixinha/dia-2-q1.mp4",
+      "stories/stories-2026-12-11/dia-2-caixinha/02.png",
+      "stories/stories-2026-12-11/dia-2-caixinha/04.png"
+    ],
+    "data": "2026-12-12",
+    "hora": "10:00",
+    "status": "aprovado",
+    "pilar": "",
+    "observacao": "Stories automáticos: Sábado leve: pergunta o que quiser. Depois, no celular: quadro 3 (Caixinha de perguntas: \"O que você quer saber sobre site ou sistema?\").",
+    "story": {
+      "semana": "stories-2026-12-11",
+      "dia": 2,
+      "celular": [
+        "quadro 3 (Caixinha de perguntas: \"O que você quer saber sobre site ou sistema?\")"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-06 10:53",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      }
+    ]
+  },
+  {
+    "id": "story-2026-12-11-dia-3",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2026-12-11/dia-3-prazos/dia-3-q1.mp4",
+      "stories/stories-2026-12-11/dia-3-prazos/02.png",
+      "stories/stories-2026-12-11/dia-3-prazos/03.png"
+    ],
+    "data": "2026-12-14",
+    "hora": "12:00",
+    "status": "aprovado",
+    "pilar": "",
+    "observacao": "Stories automáticos: Do pedido ao site no ar. Depois, no celular: quadro 4 (modelo para responder a caixinha); quadro 5 (Link: Falar no WhatsApp).",
+    "story": {
+      "semana": "stories-2026-12-11",
+      "dia": 3,
+      "celular": [
+        "quadro 4 (modelo para responder a caixinha)",
+        "quadro 5 (Link: Falar no WhatsApp)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-06 10:53",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      }
+    ]
+  },
+  {
+    "id": "story-2026-12-11-dia-4",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2026-12-11/dia-4-repeticao/dia-4-q1.mp4",
+      "stories/stories-2026-12-11/dia-4-repeticao/02.png",
+      "stories/stories-2026-12-11/dia-4-repeticao/03.png"
+    ],
+    "data": "2026-12-15",
+    "hora": "12:00",
+    "status": "aprovado",
+    "pilar": "",
+    "observacao": "Stories automáticos: As perguntas que se repetem. Depois, no celular: quadro 4 (Enquete: Todo dia / Às vezes / Quase nunca); quadro 5 (Link: projectatech.com.br/analise-gratuita).",
+    "story": {
+      "semana": "stories-2026-12-11",
+      "dia": 4,
+      "celular": [
+        "quadro 4 (Enquete: Todo dia / Às vezes / Quase nunca)",
+        "quadro 5 (Link: projectatech.com.br/analise-gratuita)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-06 10:53",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
       }
     ]
   },
@@ -527,6 +646,36 @@
     ]
   },
   {
+    "id": "story-2026-12-11-dia-5",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2026-12-11/dia-5-opiniao/dia-5-q1.mp4",
+      "stories/stories-2026-12-11/dia-5-opiniao/02.png",
+      "stories/stories-2026-12-11/dia-5-opiniao/03.png"
+    ],
+    "data": "2026-12-16",
+    "hora": "12:00",
+    "status": "aprovado",
+    "pilar": "",
+    "observacao": "Stories automáticos: Instagram ou site?. Depois, no celular: quadro 4 (Enquete: Precisa dos dois / Só Instagram basta); quadro 5 (Link: Falar no WhatsApp).",
+    "story": {
+      "semana": "stories-2026-12-11",
+      "dia": 5,
+      "celular": [
+        "quadro 4 (Enquete: Precisa dos dois / Só Instagram basta)",
+        "quadro 5 (Link: Falar no WhatsApp)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-06 10:53",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      }
+    ]
+  },
+  {
     "id": "25-reel-instagram-nao-e-site",
     "tipo": "reel",
     "arquivos": [
@@ -538,6 +687,36 @@
     "status": "pendente",
     "pilar": "dica",
     "voz": "pt-BR-AntonioNeural"
+  },
+  {
+    "id": "story-2026-12-11-dia-6",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2026-12-11/dia-6-eixosul/dia-6-q1.mp4",
+      "stories/stories-2026-12-11/dia-6-eixosul/02.png",
+      "stories/stories-2026-12-11/dia-6-eixosul/03.png"
+    ],
+    "data": "2026-12-17",
+    "hora": "12:00",
+    "status": "aprovado",
+    "pilar": "",
+    "observacao": "Stories automáticos: Case EixoSul: do Excel ao sistema. Depois, no celular: quadro 4 (Enquete: Planilha / Sistema / Caderno); quadro 5 (Link: Falar no WhatsApp).",
+    "story": {
+      "semana": "stories-2026-12-11",
+      "dia": 6,
+      "celular": [
+        "quadro 4 (Enquete: Planilha / Sistema / Caderno)",
+        "quadro 5 (Link: Falar no WhatsApp)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-06 10:53",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      }
+    ]
   },
   {
     "id": "12-case-organizacao",
