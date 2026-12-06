@@ -265,9 +265,9 @@
       "24-reel-teste-google-B/reel-teste-google-B.mp4"
     ],
     "legenda": "media/24-reel-teste-google-B/legenda.txt",
-    "data": "2026-12-06",
-    "hora": "18:00",
-    "status": "aprovado",
+    "data": "",
+    "hora": "",
+    "status": "pendente",
     "voz": "pt-BR-AntonioNeural",
     "teste": {
       "grupo": "t-2026-12-05-reel-teste-google",
@@ -294,9 +294,17 @@
         "quem": "agência",
         "acao": "reagendou",
         "texto": "Sem Reel de teste (conta abaixo do mínimo). Reel normal às 18h, aprovado pelo Leo."
+      },
+      {
+        "quando": "2026-12-06 11:41",
+        "quem": "agência",
+        "acao": "voltou para pendente",
+        "texto": "Leo: teste só como Reel de teste, nunca no feed. Sem data até a conta ficar elegível."
       }
     ],
-    "pilar": "dica"
+    "pilar": "dica",
+    "trial": "MANUAL",
+    "observacao": "Só sai como Reel de teste (não vai ao feed). A Meta exige mais seguidores: aguardar a conta ficar elegível."
   },
   {
     "id": "story-2026-12-04-dia-3",
