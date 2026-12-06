@@ -228,9 +228,9 @@
       "24-reel-teste-google/reel-teste-google.mp4"
     ],
     "legenda": "media/24-reel-teste-google/legenda.txt",
-    "data": "2026-12-06",
-    "hora": "10:30",
-    "status": "publicado",
+    "data": "",
+    "hora": "",
+    "status": "pendente",
     "pilar": "dica",
     "voz": "pt-BR-AntonioNeural",
     "teste": {
@@ -252,11 +252,16 @@
         "quem": "agência",
         "acao": "reagendou",
         "texto": "Meta recusou Reel de teste (conta abaixo do mínimo de seguidores). Sai como Reel normal, aprovado pelo Leo."
+      },
+      {
+        "quando": "2026-12-06 11:41",
+        "quem": "agência",
+        "acao": "retirado",
+        "texto": "Saiu no feed por engano em 2026-12-06 10:33 (https://www.instagram.com/reel/Dgm-C5ghgbc/). Leo pediu para retirar: apagar pelo app (a API não deixa). Volta a pendente, só como Reel de teste."
       }
     ],
-    "media_id": "18108207794533698",
-    "link": "https://www.instagram.com/reel/Dgm-C5ghgbc/",
-    "publicado_em": "2026-12-06 10:33"
+    "trial": "MANUAL",
+    "observacao": "Só sai como Reel de teste (não vai ao feed). A Meta exige mais seguidores: aguardar a conta ficar elegível."
   },
   {
     "id": "24-reel-teste-google-B",
