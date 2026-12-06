@@ -36,17 +36,25 @@ env = np.sqrt(np.convolve(x ** 2, np.ones(J) / J, mode="same"))
 lim = max(env.max() * 0.03, 1e-4)
 fala = env > lim
 ini = int(np.argmax(fala)); fim_ = len(fala) - int(np.argmax(fala[::-1]))
-pausas, k = [], ini
-while k < fim_:
-    if not fala[k]:
-        j = k
-        while j < fim_ and not fala[j]:
-            j += 1
-        if (j - k) / SR >= 0.25:
-            pausas.append(((k + j) // 2, (j - k) / SR))
-        k = j
-    else:
-        k += 1
+def achar_pausas(minimo):
+    out, k = [], ini
+    while k < fim_:
+        if not fala[k]:
+            j = k
+            while j < fim_ and not fala[j]:
+                j += 1
+            if (j - k) / SR >= minimo:
+                out.append(((k + j) // 2, (j - k) / SR))
+            k = j
+        else:
+            k += 1
+    return out
+
+
+for minimo in (0.25, 0.18, 0.12, 0.08):  # frases curtas emendadas: aceita pausas menores
+    pausas = achar_pausas(minimo)
+    if len(pausas) >= n - 1:
+        break
 if len(pausas) < n - 1:
     sys.exit(f"A narração tem {len(pausas) + 1} trechos e o roteiro {n} falas. Confira se o texto é o mesmo.")
 

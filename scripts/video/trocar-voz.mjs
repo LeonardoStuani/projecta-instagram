@@ -32,6 +32,8 @@ for (const id of ids) {
   const pasta = join("posts", id);
   const fonte = join(RAIZ, pasta, "fonte");
   mkdirSync(join(fonte, "original"), { recursive: true });
+  const atual = join(fonte, "original", "narracao-muse.mp3");
+  if (!pedidos.length && existsSync(atual) && readFileSync(atual).equals(readFileSync(join(DOWN, mp3)))) continue; // já usa esta voz
   copyFileSync(join(DOWN, mp3), join(fonte, "original", "narracao-muse.mp3"));
   for (const f of readdirSync(join(RAIZ, pasta)).filter((f) => f.endsWith(".mp4"))) {
     const bk = join(fonte, "original", f.replace(/\.mp4$/, "-antonio.mp4"));

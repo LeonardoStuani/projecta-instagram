@@ -45,8 +45,8 @@
       case "tela": {
         const mol = c.moldura || "cel";
         const borra = (c.borrar || []).map(([x, y, w, h]) => `<div class="borra" data-r="${x},${y},${w},${h}"></div>`).join("");
-        const selo = c.selo ? `<span class="selo ${c.selo_ilus ? "ilus" : ""}" style="${mol === "pc" ? "right:40px;top:430px" : "right:250px;top:405px"}">${fmtTxt(c.selo)}</span>` : "";
-        return `${t}<div class="mold ${mol} ${c.alto ? "alto" : ""} ${c.desfocar ? "desfoca" : ""}"><img src="${c.img}" alt="">${borra}</div>${selo}`;
+        const selo = c.selo ? `<span class="selo ${c.selo_ilus ? "ilus" : ""}" style="${mol === "pc" ? "right:40px;top:430px" : (c.grande ? "right:220px;top:445px" : "right:250px;top:405px")}">${fmtTxt(c.selo)}</span>` : "";
+        return `${t}<div class="mold ${mol} ${c.alto ? "alto" : ""} ${c.grande ? "grande" : ""} ${c.desfocar ? "desfoca" : ""}"><img src="${c.img}" alt="">${borra}</div>${selo}`;
       }
       case "busca": return `${t}<div class="bx">${LUPA}<span class="q"></span><span class="cur"></span></div>
         ${[0, 1, 2].map((i) => `<div class="res r${i}" style="top:${650 + i * 140}px"><b></b><i></i></div>`).join("")}
