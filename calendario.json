@@ -291,7 +291,7 @@
     "legenda": "media/20-reel-procurei-no-google/legenda.txt",
     "data": "2026-12-07",
     "hora": "18:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "oferta",
     "voz": "Muse · Helio",
     "capa_s": 1.5,
@@ -303,7 +303,10 @@
         "texto": "Calendário de 5 semanas refeito em 03/12/2026."
       }
     ],
-    "versao": "20261206180427"
+    "versao": "20261206180427",
+    "media_id": "18201947548383676",
+    "link": "https://www.instagram.com/reel/DgqWKKOzqug/",
+    "publicado_em": "2026-12-07 18:01"
   },
   {
     "id": "13-sinais-do-site",
