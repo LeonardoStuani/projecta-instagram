@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=block" rel="stylesheet">
+<style>
+/* Painel de 3 posts fixados. Tela 3104x1350: cada post é um recorte 1080x1350 em x = 0, 1012, 2024.
+   No perfil o Instagram mostra só o miolo 3:4 de cada post (1012 px), então as emendas visíveis ficam em 1046 e 2058. */
+:root{--paper:#F3F1EA;--ink:#111110;--accent:#F04E12;--muted:#8E8A80;--line:rgba(243,241,234,.14)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:3104px;height:1350px;overflow:hidden}
+body{position:relative;font-family:"Instrument Sans",sans-serif;color:var(--paper);
+ background:
+  radial-gradient(900px 700px at 1560px 640px, rgba(240,78,18,.22), transparent 70%),
+  radial-gradient(1100px 800px at 2900px 1350px, rgba(60,70,120,.20), transparent 70%),
+  radial-gradient(900px 700px at 200px 0px, rgba(240,78,18,.10), transparent 70%),
+  #0E0E0D}
+.grade{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:92px 92px;opacity:.35;
+ mask-image:radial-gradient(1400px 900px at 1560px 680px,#000 20%,transparent 75%)}
+.abs{position:absolute}
+.marca{font-family:"Instrument Sans";font-weight:600;font-size:30px;letter-spacing:.14em;text-transform:uppercase;color:rgba(243,241,234,.75);display:flex;align-items:center;gap:16px}
+.marca i{width:22px;height:22px;background:var(--accent);display:block}
+.rotulo{font-weight:700;font-size:28px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+h1{font-family:"Bricolage Grotesque";font-weight:800;font-size:200px;line-height:.86;letter-spacing:-.06em}
+h1 em,h2 em,.serif{font-family:"Instrument Serif";font-style:italic;font-weight:400;letter-spacing:-.015em}
+h1 em{color:var(--accent)}
+.sub{font-family:"Instrument Serif";font-style:italic;font-size:76px;line-height:1.02;letter-spacing:-.015em;color:var(--paper)}
+.txt{font-size:34px;line-height:1.4;color:rgba(243,241,234,.72)}
+h2{font-family:"Bricolage Grotesque";font-weight:700;font-size:96px;line-height:.98;letter-spacing:-.045em}
+h2 em{color:var(--accent)}
+.etapas{list-style:none;display:flex;flex-direction:column;gap:0}
+.etapas li{display:flex;gap:30px;align-items:baseline;padding:30px 0;border-top:1px solid rgba(243,241,234,.18)}
+.etapas li:last-child{border-bottom:1px solid rgba(243,241,234,.18)}
+.etapas b{font-family:"Bricolage Grotesque";font-weight:700;font-size:30px;color:var(--accent);width:52px;flex:none}
+.etapas span{font-size:44px;font-weight:600;letter-spacing:-.01em}
+.etapas small{display:block;font-size:28px;font-weight:400;color:rgba(243,241,234,.6);margin-top:6px}
+.pilula{display:inline-flex;align-items:center;gap:14px;background:var(--accent);color:#fff;font-weight:700;font-size:34px;padding:22px 36px;border-radius:999px}
+.pilula svg{width:34px;height:34px}
+.rodape{position:absolute;top:1228px;font-size:26px;color:rgba(243,241,234,.5);letter-spacing:.01em}
+.linha{position:absolute;left:0;right:0;top:1196px;height:1px;background:rgba(243,241,234,.16)}
+/* notebook */
+.note{position:absolute;left:880px;top:300px;width:1240px}
+.tela{background:#1b1b1a;border-radius:30px 30px 0 0;padding:22px 22px 0;box-shadow:0 60px 140px rgba(0,0,0,.6),0 0 0 2px #2a2a28 inset}
+.tela .img{aspect-ratio:16/10;overflow:hidden;border-radius:6px 6px 0 0;background:#0c1a14}
+.tela img{width:100%;display:block}
+.base{height:34px;margin:0 -70px;background:linear-gradient(#cfccc4,#8d8a83);border-radius:0 0 26px 26px;position:relative}
+.base:before{content:"";position:absolute;left:50%;top:0;width:200px;height:12px;margin-left:-100px;background:#77746e;border-radius:0 0 12px 12px}
+/* celular */
+.cel{position:absolute;left:1690px;top:560px;width:330px;height:690px;background:#0d0d0c;border-radius:56px;padding:13px;box-shadow:0 50px 120px rgba(0,0,0,.65),0 0 0 3px #3a3a37}
+.cel .img{width:100%;height:100%;border-radius:44px;overflow:hidden;background:#0c1a14;padding-top:52px}
+.cel img{width:100%;display:block}
+.cel:after{content:"";position:absolute;left:50%;top:26px;width:96px;height:28px;margin-left:-48px;background:#000;border-radius:20px}
+.selo{position:absolute;left:1046px;top:200px;transform:translateX(-50%)}
+.legenda-case{position:absolute;left:1120px;top:1080px;font-size:26px;color:rgba(243,241,234,.55)}
+</style></head><body>
+<div class="grade"></div>
+
+<!-- POST 1 (esquerda): visível 34..1046 -->
+<div class="abs marca" style="left:110px;top:110px"><i></i>Projecta Tech</div>
+<div class="abs" style="left:110px;top:400px;width:880px">
+  <div class="rotulo" style="margin-bottom:40px">Estúdio de software · Lages-SC</div>
+  <h1>Projecta<em>.</em></h1>
+  <div class="sub" style="margin-top:46px">Sites e sistemas<br>sob medida.</div>
+  <p class="txt" style="margin-top:46px;max-width:700px">Código próprio, feito aqui na Serra Catarinense, pra empresa que quer ser achada e chamada no WhatsApp.</p>
+</div>
+
+<!-- POST 2 (meio): notebook + celular cruzando as emendas -->
+<div class="abs rotulo" style="left:1120px;top:150px;color:rgba(243,241,234,.7)">Case real · <span style="color:var(--accent)">EixoSul Engenharia</span></div>
+<div class="note"><div class="tela"><div class="img"><img src="site-desktop.png" alt=""></div></div><div class="base"></div></div>
+<div class="cel"><div class="img"><img src="celular.png" alt=""></div></div>
+
+<!-- POST 3 (direita): visível 2058..3070 -->
+<div class="abs" style="left:2180px;top:150px;width:800px">
+  <div class="rotulo" style="margin-bottom:34px">Como funciona</div>
+  <h2>Do WhatsApp<br>ao site <em>no ar.</em></h2>
+  <ul class="etapas" style="margin-top:56px">
+    <li><b>01</b><div><span>Conversa</span><small>pelo WhatsApp, sem compromisso</small></div></li>
+    <li><b>02</b><div><span>Proposta em 24h</span><small>feita pro seu negócio</small></div></li>
+    <li><b>03</b><div><span>Site no ar</span><small>landing page em até 7 dias</small></div></li>
+    <li><b>04</b><div><span>Ajustes</span><small>é só pedir pelo WhatsApp</small></div></li>
+  </ul>
+</div>
+
+<div class="linha"></div>
+<div class="rodape" style="left:110px">projectatech.com.br</div>
+<div class="rodape" style="left:1120px">Site feito pela Projecta · uso autorizado</div>
+<div class="rodape" style="left:2180px;top:1222px"><span class="pilula" style="font-size:28px;padding:14px 28px"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg>(49) 99959-2640</span></div>
+<script>document.fonts.ready.then(()=>{window.READY=true})</script>
+</body></html>
