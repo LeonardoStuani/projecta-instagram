@@ -131,7 +131,7 @@
       "titulo": "Teste: pesquisa você",
       "pasta": "dia-3-pesquisa",
       "horario": "12h00 ou 18h30",
-      "postado": false,
+      "postado": true,
       "depois": "Para quem votou \"Não apareci\": \"Oi, [nome]! Pesquisei aqui também. Quer que eu te mostre o que falta pra você aparecer? É de graça.\"",
       "quadros": [
         {
@@ -202,7 +202,7 @@
       "titulo": "Respostas da caixinha",
       "pasta": "dia-4-respostas",
       "horario": "12h00 ou 18h30",
-      "postado": false,
+      "postado": true,
       "depois": "Responda no direct cada pessoa que mandou pergunta, com o link do story da resposta.",
       "quadros": [
         {
