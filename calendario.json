@@ -259,7 +259,7 @@
     ],
     "data": "2026-12-07",
     "hora": "12:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "",
     "observacao": "Stories automáticos: Teste: pesquisa você. Depois, no celular: quadro 4 (Enquete: Apareci / Não apareci); quadro 5 (Link: Falar no WhatsApp).",
     "story": {
@@ -277,7 +277,10 @@
         "acao": "agendou",
         "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
       }
-    ]
+    ],
+    "media_id": "17938699662143587",
+    "link": "",
+    "publicado_em": "2026-12-07 12:05"
   },
   {
     "id": "20-reel-procurei-no-google",
