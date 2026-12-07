@@ -1,10 +1,10 @@
 {
-  "data": "2026-12-04",
-  "gerado_em": "2026-12-04 15:36",
+  "data": "2026-12-07",
+  "gerado_em": "2026-12-07 18:50",
   "conta": {
     "username": "projectatech",
-    "seguidores": 51,
-    "posts": 27
+    "seguidores": 551,
+    "posts": 34
   },
   "permissoes": {
     "insights": true,
@@ -34,7 +34,7 @@
       "views": 130,
       "interacoes_api": 3,
       "interacoes": 3,
-      "taxa": 5.88,
+      "taxa": 0.54,
       "mult": 1.0,
       "dia_semana": "dom"
     },
@@ -60,7 +60,7 @@
       "views": 118,
       "interacoes_api": 3,
       "interacoes": 3,
-      "taxa": 5.88,
+      "taxa": 0.54,
       "mult": 1.0,
       "dia_semana": "ter"
     },
@@ -86,7 +86,7 @@
       "views": 125,
       "interacoes_api": 4,
       "interacoes": 4,
-      "taxa": 7.84,
+      "taxa": 0.73,
       "mult": 1.33,
       "dia_semana": "sex"
     },
@@ -113,7 +113,7 @@
       "views": 128,
       "interacoes_api": 3,
       "interacoes": 3,
-      "taxa": 5.88,
+      "taxa": 0.54,
       "mult": 1.0,
       "dia_semana": "sex"
     },
@@ -140,7 +140,7 @@
       "views": 194,
       "interacoes_api": 5,
       "interacoes": 5,
-      "taxa": 9.8,
+      "taxa": 0.91,
       "mult": 1.67,
       "dia_semana": "sáb"
     },
@@ -167,7 +167,7 @@
       "views": 95,
       "interacoes_api": 3,
       "interacoes": 3,
-      "taxa": 5.88,
+      "taxa": 0.54,
       "mult": 1.0,
       "dia_semana": "dom"
     },
@@ -193,7 +193,7 @@
       "views": 94,
       "interacoes_api": 3,
       "interacoes": 3,
-      "taxa": 5.88,
+      "taxa": 0.54,
       "mult": 1.0,
       "dia_semana": "dom"
     },
@@ -221,7 +221,7 @@
       "views": 84,
       "interacoes_api": 3,
       "interacoes": 3,
-      "taxa": 5.88,
+      "taxa": 0.54,
       "mult": 1.0,
       "dia_semana": "qua"
     },
@@ -246,7 +246,7 @@
       "views": 34,
       "interacoes_api": 3,
       "interacoes": 3,
-      "taxa": 5.88,
+      "taxa": 0.54,
       "mult": 1.0,
       "dia_semana": "qua"
     },
@@ -272,7 +272,7 @@
       "views": 33,
       "interacoes_api": 3,
       "interacoes": 3,
-      "taxa": 5.88,
+      "taxa": 0.54,
       "mult": 1.0,
       "dia_semana": "ter"
     },
@@ -299,7 +299,7 @@
       "views": 26,
       "interacoes_api": 3,
       "interacoes": 3,
-      "taxa": 5.88,
+      "taxa": 0.54,
       "mult": 1.0,
       "dia_semana": "qui"
     },
@@ -325,7 +325,7 @@
       "views": 43,
       "interacoes_api": 3,
       "interacoes": 3,
-      "taxa": 5.88,
+      "taxa": 0.54,
       "mult": 1.0,
       "dia_semana": "dom"
     },
@@ -350,7 +350,7 @@
       "views": 25,
       "interacoes_api": 2,
       "interacoes": 2,
-      "taxa": 3.92,
+      "taxa": 0.36,
       "mult": 0.67,
       "dia_semana": "sáb"
     },
@@ -375,7 +375,7 @@
       "views": 41,
       "interacoes_api": 2,
       "interacoes": 2,
-      "taxa": 3.92,
+      "taxa": 0.36,
       "mult": 0.67,
       "dia_semana": "sex"
     },
@@ -403,7 +403,7 @@
       "views": 68,
       "interacoes_api": 4,
       "interacoes": 4,
-      "taxa": 7.84,
+      "taxa": 0.73,
       "mult": 1.33,
       "dia_semana": "ter"
     },
@@ -432,7 +432,7 @@
       "views": 62,
       "interacoes_api": 3,
       "interacoes": 3,
-      "taxa": 5.88,
+      "taxa": 0.54,
       "mult": 1.0,
       "dia_semana": "ter"
     },
@@ -457,10 +457,10 @@
       "alcance": 22,
       "salvos": 4,
       "compart": 0,
-      "views": 54,
+      "views": 59,
       "interacoes_api": 8,
       "interacoes": 7,
-      "taxa": 13.73,
+      "taxa": 1.27,
       "mult": 2.33,
       "dia_semana": "qua"
     },
@@ -482,13 +482,13 @@
       ],
       "pilar": "oferta",
       "post": "16-reel-gestao",
-      "alcance": 42,
+      "alcance": 43,
       "salvos": 2,
       "compart": 3,
-      "views": 57,
+      "views": 58,
       "interacoes_api": 11,
       "interacoes": 10,
-      "taxa": 19.61,
+      "taxa": 1.81,
       "mult": 3.33,
       "dia_semana": "qui"
     },
@@ -516,7 +516,7 @@
       "views": 65,
       "interacoes_api": 5,
       "interacoes": 5,
-      "taxa": 9.8,
+      "taxa": 0.91,
       "mult": 1.67,
       "dia_semana": "sex"
     },
@@ -536,13 +536,13 @@
       ],
       "pilar": "bastidores",
       "post": "05-projecta-gestao",
-      "alcance": 21,
+      "alcance": 22,
       "salvos": 3,
       "compart": 1,
-      "views": 43,
+      "views": 44,
       "interacoes_api": 5,
       "interacoes": 5,
-      "taxa": 9.8,
+      "taxa": 0.91,
       "mult": 1.67,
       "dia_semana": "seg"
     },
@@ -566,13 +566,13 @@
       ],
       "pilar": "prova",
       "post": "06-antes-depois",
-      "alcance": 24,
+      "alcance": 25,
       "salvos": 1,
       "compart": 1,
-      "views": 51,
+      "views": 52,
       "interacoes_api": 5,
       "interacoes": 5,
-      "taxa": 9.8,
+      "taxa": 0.91,
       "mult": 1.67,
       "dia_semana": "qua"
     },
@@ -598,7 +598,7 @@
       "views": 62,
       "interacoes_api": 8,
       "interacoes": 6,
-      "taxa": 11.76,
+      "taxa": 1.09,
       "mult": 2.0,
       "dia_semana": "qui"
     },
@@ -623,10 +623,10 @@
       "alcance": 15,
       "salvos": 0,
       "compart": 0,
-      "views": 33,
+      "views": 34,
       "interacoes_api": 1,
       "interacoes": 1,
-      "taxa": 1.96,
+      "taxa": 0.18,
       "mult": 0.33,
       "dia_semana": "sex"
     },
@@ -647,10 +647,10 @@
       ],
       "pilar": "dica",
       "post": "07-por-que-sistema",
-      "alcance": 10,
+      "alcance": 11,
       "salvos": 0,
       "compart": 0,
-      "views": 21,
+      "views": 23,
       "interacoes_api": 0,
       "interacoes": 0,
       "taxa": 0.0,
@@ -679,10 +679,10 @@
       "alcance": 9,
       "salvos": 0,
       "compart": 0,
-      "views": 19,
+      "views": 20,
       "interacoes_api": 3,
       "interacoes": 3,
-      "taxa": 5.88,
+      "taxa": 0.54,
       "mult": 1.0,
       "dia_semana": "qua"
     },
@@ -701,13 +701,13 @@
       ],
       "pilar": "",
       "post": "21-reel-link-da-bio",
-      "alcance": 5,
+      "alcance": 7,
       "salvos": 1,
       "compart": 0,
-      "views": 7,
+      "views": 13,
       "interacoes_api": 3,
       "interacoes": 3,
-      "taxa": 5.88,
+      "taxa": 0.54,
       "mult": 1.0,
       "dia_semana": "qui"
     },
@@ -727,15 +727,240 @@
       ],
       "pilar": "",
       "post": "18-mesa-posta-bloquinho",
-      "alcance": 9,
+      "alcance": 11,
       "salvos": 1,
       "compart": 0,
-      "views": 31,
+      "views": 41,
       "interacoes_api": 2,
       "interacoes": 2,
-      "taxa": 3.92,
+      "taxa": 0.36,
       "mult": 0.67,
       "dia_semana": "qui"
+    },
+    {
+      "id": "17998068384027070",
+      "data": "2026-12-04",
+      "hora": "21:02",
+      "tipo": "Reel",
+      "gancho": "Seu site está perdendo cliente sem você perceber?",
+      "legenda": "Seu site está perdendo cliente sem você perceber?\n\nNinguém liga para avisar que desistiu. A pessoa só fecha a aba e chama o concorrente. Por isso vale fazer três testes rápidos, hoje mesmo, no seu celular:\n\n1. Abra o site no 4G, fora do Wi-Fi. Se demorou, o cliente já foi.\n2. Conte quantos toques leva até chegar no WhatsApp. Mais de um é demais.\n3. Mostre a primeira tela para alguém por 5 segundos. Se a pessoa não entendeu o que você faz, o cliente também não vai entender.\n\nNenhum desses testes precisa de programa ou conhecimento técnico. Só o seu celular e alguns minutos.\n\nQuantos dos três o ",
+      "likes": 1,
+      "comentarios": 0,
+      "link": "https://www.instagram.com/reel/Dgin63EPsF5/",
+      "temas": [
+        "Site e landing page",
+        "WhatsApp e atendimento",
+        "Oferta e proposta"
+      ],
+      "pilar": "dica",
+      "post": "14-reel-3-sinais",
+      "alcance": 12,
+      "salvos": 0,
+      "compart": 0,
+      "views": 17,
+      "interacoes_api": 1,
+      "interacoes": 1,
+      "taxa": 0.18,
+      "mult": 0.33,
+      "dia_semana": "sex"
+    },
+    {
+      "id": "17962394451269355",
+      "data": "2026-12-06",
+      "hora": "18:07",
+      "tipo": "Reel",
+      "gancho": "Sua bio vende ou só enfeita?",
+      "legenda": "Sua bio vende ou só enfeita?\n\nAntes, a bio da EixoSul Engenharia era tudo em maiúscula, com o endereço cortado e um link de WhatsApp cheio de números.\n\nDepois: o que faz, onde atende, 30+ anos e 1000+ projetos, e um pedido claro, \"orçamento no link\". O link abre uma página da própria EixoSul, com o WhatsApp logo na frente, e dali o cliente chega no site eixosul.com, feito pela gente aqui em Lages.\n\nAbre o seu perfil agora e lê a bio como se fosse um cliente: em 3 segundos dá pra saber o que você faz e como pedir orçamento?\n\nPeça sua análise gratuita: link na bio.\n\n#Lages #LagesSC #SerraCatarin",
+      "likes": 1,
+      "comentarios": 0,
+      "link": "https://www.instagram.com/reel/DgndZpkxHTv/",
+      "temas": [
+        "Site e landing page",
+        "WhatsApp e atendimento",
+        "Oferta e proposta"
+      ],
+      "pilar": "prova",
+      "post": "27-reel-eixosul-bio",
+      "alcance": 31,
+      "salvos": 1,
+      "compart": 0,
+      "views": 52,
+      "interacoes_api": 4,
+      "interacoes": 2,
+      "taxa": 0.36,
+      "mult": 0.67,
+      "dia_semana": "dom"
+    },
+    {
+      "id": "18108207794533698",
+      "data": "2026-12-06",
+      "hora": "13:33",
+      "tipo": "Reel",
+      "gancho": "Teste de 1 minuto: sua empresa aparece no Google quando alguém de Lages pesquisa o que você faz?",
+      "legenda": "Teste de 1 minuto: sua empresa aparece no Google quando alguém de Lages pesquisa o que você faz?\n\nPega o celular e pesquisa o seu serviço mais a cidade. Tipo \"oficina em Lages\" ou \"clínica de estética em Lages\". Não vale pesquisar o nome da empresa: quem ainda não te conhece não sabe o seu nome.\n\nApareceu na primeira tela, com site, horário e WhatsApp? Ótimo. Apareceu só o concorrente? O cliente também só viu ele.\n\nComenta aqui: apareceu ou não apareceu?\n\nQuem não apareceu, a gente olha o seu caso de graça. Peça sua análise gratuita: link na bio.\n\n#Lages #LagesSC #SerraCatarinense #GoogleMeuNe",
+      "likes": 0,
+      "comentarios": 0,
+      "link": "https://www.instagram.com/reel/Dgm-C5ghgbc/",
+      "temas": [
+        "Site e landing page",
+        "Google e ser encontrado",
+        "WhatsApp e atendimento",
+        "Oferta e proposta"
+      ],
+      "pilar": null,
+      "post": null,
+      "alcance": 8,
+      "salvos": 0,
+      "compart": 0,
+      "views": 13,
+      "interacoes_api": 0,
+      "interacoes": 0,
+      "taxa": 0.0,
+      "mult": 0.0,
+      "dia_semana": "dom"
+    },
+    {
+      "id": "18201947548383676",
+      "data": "2026-12-07",
+      "hora": "21:01",
+      "tipo": "Reel",
+      "gancho": "Seu próximo cliente acabou de pegar o celular.",
+      "legenda": "Seu próximo cliente acabou de pegar o celular.\n\nEle pesquisou o que você faz, aqui em Lages, e apareceram os outros. Quando ele te acha, encontra só um perfil, sem horário nem endereço, e desiste. Em dez segundos ele já marcou com outro.\n\nPost some em dois dias. Site fica no ar 24 horas por dia, trazendo quem já está procurando o que você vende.\n\nSeu site no ar em 7 dias.\n📲 Chama no WhatsApp: (49) 99959-2640\n\nVocê aparece quando alguém pesquisa o seu serviço em Lages?\n\n#Lages #LagesSC #SerraCatarinense #CriacaoDeSites #GoogleMeuNegocio",
+      "likes": 0,
+      "comentarios": 0,
+      "link": "https://www.instagram.com/reel/DgqWKKOzqug/",
+      "temas": [
+        "Site e landing page",
+        "Google e ser encontrado",
+        "WhatsApp e atendimento"
+      ],
+      "pilar": "oferta",
+      "post": "20-reel-procurei-no-google",
+      "alcance": 0,
+      "salvos": 0,
+      "compart": 0,
+      "views": 1,
+      "interacoes_api": 0,
+      "interacoes": 0,
+      "taxa": 0.0,
+      "mult": 0.0,
+      "dia_semana": "seg"
+    },
+    {
+      "id": "17999755722047319",
+      "data": "2026-12-07",
+      "hora": "17:15",
+      "tipo": "Carrossel",
+      "gancho": "Seu site está trazendo cliente ou só existindo?",
+      "legenda": "Seu site está trazendo cliente ou só existindo?\n\nO problema de um site que perde cliente é que ele não avisa. Ninguém liga para dizer \"desisti porque não achei seu WhatsApp\". A pessoa só volta para o Google e chama o próximo.\n\nTrês sinais para você conferir agora, no celular:\n1. Demora para abrir fora do Wi-Fi. O cliente está no 4G, entre uma coisa e outra, e não espera.\n2. O WhatsApp está escondido. Conte os toques até abrir a conversa: mais de 1 é demais.\n3. A primeira tela não diz o que você faz. Mostre para alguém por 5 segundos: ela sabe o que você faz e onde fica?\n\nCada um desses custa c",
+      "likes": 1,
+      "comentarios": 0,
+      "link": "https://www.instagram.com/p/Dgp8WuynEom/",
+      "temas": [
+        "Site e landing page",
+        "Google e ser encontrado",
+        "WhatsApp e atendimento",
+        "Oferta e proposta"
+      ],
+      "pilar": null,
+      "post": null,
+      "alcance": 3,
+      "salvos": 0,
+      "compart": 0,
+      "views": 6,
+      "interacoes_api": 1,
+      "interacoes": 1,
+      "taxa": 0.18,
+      "mult": 0.33,
+      "dia_semana": "seg"
+    },
+    {
+      "id": "18123107537074149",
+      "data": "2026-12-07",
+      "hora": "10:53",
+      "tipo": "Imagem",
+      "gancho": "Prazer, Projecta.",
+      "legenda": "Prazer, Projecta. \n\nA gente é um estúdio de software de Lages que cria sites, landing pages e sistemas sob medida pra empresas da Serra Catarinense.\n\nCódigo próprio, não template genérico. Site que abre rápido, aparece no Google e leva o cliente direto pro seu WhatsApp.\n\nTambém fazemos sistema interno pra quem ainda controla tudo em planilha, caderno e WhatsApp.\n\nVocê tem uma empresa aqui na Serra? Conta nos comentários o seu ramo.\n\nPeça sua análise gratuita: link na bio.\n\n#Lages #LagesSC #SerraCatarinense #Sites #SistemaDeGestao",
+      "likes": 1,
+      "comentarios": 0,
+      "link": "https://www.instagram.com/p/DgpQpoBjsIB/",
+      "temas": [
+        "Site e landing page",
+        "Sistema e gestão",
+        "Planilha e organização",
+        "Google e ser encontrado",
+        "WhatsApp e atendimento",
+        "Oferta e proposta"
+      ],
+      "pilar": null,
+      "post": null,
+      "alcance": 7,
+      "salvos": 0,
+      "compart": 0,
+      "views": 15,
+      "interacoes_api": 1,
+      "interacoes": 1,
+      "taxa": 0.18,
+      "mult": 0.33,
+      "dia_semana": "seg"
+    },
+    {
+      "id": "17913805872571671",
+      "data": "2026-12-07",
+      "hora": "10:52",
+      "tipo": "Imagem",
+      "gancho": "Esse é o site da EixoSul Engenharia, aqui de Lages.",
+      "legenda": "Esse é o site da EixoSul Engenharia, aqui de Lages.\n\nAntes, a EixoSul não tinha site e controlava os clientes no Excel. Hoje tem o eixosul.com: rápido, feito primeiro pro celular, com o botão do WhatsApp na frente e o pedido de orçamento a um toque.\n\nPor trás do site, a equipe usa o Projecta Gestão: clientes, projetos, orçamentos e financeiro num lugar só.\n\nMais de 30 anos de experiência e mais de mil projetos entregues. Agora isso aparece pra quem procura no Google.\n\nSua empresa já tem um site que trabalha por ela?\n\nPeça sua análise gratuita: link na bio.\n\n#Lages #LagesSC #SerraCatarinense #S",
+      "likes": 2,
+      "comentarios": 0,
+      "link": "https://www.instagram.com/p/DgpQe0Rjh2k/",
+      "temas": [
+        "Site e landing page",
+        "Sistema e gestão",
+        "Planilha e organização",
+        "Google e ser encontrado",
+        "WhatsApp e atendimento",
+        "Prova, case e bastidor",
+        "Oferta e proposta"
+      ],
+      "pilar": null,
+      "post": null,
+      "alcance": 12,
+      "salvos": 0,
+      "compart": 0,
+      "views": 32,
+      "interacoes_api": 4,
+      "interacoes": 2,
+      "taxa": 0.36,
+      "mult": 0.67,
+      "dia_semana": "seg"
+    },
+    {
+      "id": "18609936460066593",
+      "data": "2026-12-07",
+      "hora": "10:50",
+      "tipo": "Imagem",
+      "gancho": "Como a gente coloca o site da sua empresa no ar?",
+      "legenda": "Como a gente coloca o site da sua empresa no ar?\n\n01 · Conversa pelo WhatsApp, sem compromisso.\n02 · Proposta em 24h, feita pro seu negócio.\n03 · Site no ar: landing page em até 7 dias. Website institucional em 2 a 4 semanas.\n04 · Ajustes depois? É só pedir pelo WhatsApp.\n\nSem pacote de prateleira e sem surpresa. Você fala direto com quem desenvolve.\n\nPeça sua análise gratuita: link na bio.\n\n#Lages #LagesSC #SerraCatarinense #CriacaoDeSites #LandingPage",
+      "likes": 1,
+      "comentarios": 0,
+      "link": "https://www.instagram.com/p/DgpQRBKDhtt/",
+      "temas": [
+        "Site e landing page",
+        "WhatsApp e atendimento",
+        "Oferta e proposta"
+      ],
+      "pilar": null,
+      "post": null,
+      "alcance": 4,
+      "salvos": 0,
+      "compart": 0,
+      "views": 20,
+      "interacoes_api": 1,
+      "interacoes": 1,
+      "taxa": 0.18,
+      "mult": 0.33,
+      "dia_semana": "seg"
     }
   ],
   "melhores": [
@@ -745,36 +970,31 @@
   ],
   "piores": [
     "18134472820691641",
-    "18110561897206969",
-    "18174711166391970"
+    "18108207794533698",
+    "18201947548383676"
   ],
   "por_formato": [
     {
       "nome": "Reel",
-      "n": 9,
-      "media": 4.33
+      "n": 13,
+      "media": 3.23
     },
     {
       "nome": "Carrossel",
-      "n": 9,
-      "media": 3.44
+      "n": 10,
+      "media": 3.2
     },
     {
       "nome": "Imagem",
-      "n": 9,
-      "media": 3.0
+      "n": 12,
+      "media": 2.58
     }
   ],
   "por_pilar": [
     {
       "nome": "oferta",
-      "n": 2,
-      "media": 8.5
-    },
-    {
-      "nome": "prova",
-      "n": 1,
-      "media": 5.0
+      "n": 3,
+      "media": 5.67
     },
     {
       "nome": "bastidores",
@@ -782,14 +1002,19 @@
       "media": 4.33
     },
     {
+      "nome": "prova",
+      "n": 2,
+      "media": 3.5
+    },
+    {
       "nome": "sem",
-      "n": 19,
-      "media": 3.21
+      "n": 24,
+      "media": 2.75
     },
     {
       "nome": "dica",
-      "n": 2,
-      "media": 0.5
+      "n": 3,
+      "media": 0.67
     }
   ],
   "por_dia": [
@@ -815,60 +1040,60 @@
     },
     {
       "nome": "sex",
-      "n": 5,
-      "media": 3.0
+      "n": 6,
+      "media": 2.67
     },
     {
       "nome": "dom",
-      "n": 4,
-      "media": 3.0
+      "n": 6,
+      "media": 2.33
     },
     {
       "nome": "seg",
-      "n": 2,
-      "media": 2.5
+      "n": 7,
+      "media": 1.43
     }
   ],
   "temas_meus": [
     {
-      "nome": "WhatsApp e atendimento",
-      "n": 8,
-      "media": 5.12
-    },
-    {
-      "nome": "Google e ser encontrado",
-      "n": 6,
-      "media": 4.17
-    },
-    {
-      "nome": "Oferta e proposta",
-      "n": 13,
-      "media": 4.15
-    },
-    {
-      "nome": "Site e landing page",
-      "n": 7,
-      "media": 4.14
-    },
-    {
       "nome": "Sistema e gestão",
-      "n": 21,
-      "media": 3.67
+      "n": 23,
+      "media": 3.48
     },
     {
       "nome": "Planilha e organização",
+      "n": 18,
+      "media": 3.22
+    },
+    {
+      "nome": "Oferta e proposta",
+      "n": 20,
+      "media": 3.1
+    },
+    {
+      "nome": "WhatsApp e atendimento",
       "n": 16,
-      "media": 3.44
+      "media": 3.06
     },
     {
       "nome": "Prova, case e bastidor",
-      "n": 3,
-      "media": 3.0
+      "n": 4,
+      "media": 2.75
+    },
+    {
+      "nome": "Google e ser encontrado",
+      "n": 11,
+      "media": 2.64
     },
     {
       "nome": "Outros",
       "n": 2,
       "media": 2.5
+    },
+    {
+      "nome": "Site e landing page",
+      "n": 15,
+      "media": 2.47
     },
     {
       "nome": "IA e automação",
@@ -880,17 +1105,17 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-05-10",
       "tipo": "Imagem",
       "gancho": "Modernizar sem parar a operação: a disciplina mais rara em projeto técnico de longo prazo.",
       "legenda": "Modernizar sem parar a operação: a disciplina mais rara em projeto técnico de longo prazo.\n\nSistema antigo em uso há cinco, dez ou quinze anos não é apenas software desatualizado. É um repositório de decisões de negócio acumuladas ao longo de gestões inteiras, em que cada regra resolve um caso real que apareceu em algum momento da operação e nunca foi formalmente documentada. \n\nTrocar esse sistema por outro mais moderno é tecnicamente possível. Trocar sem parar a operação que depende dele é o que separa fornecedor preparado de fornecedor que aprende com o cliente.\n\nNão existe migração instantâ",
-      "likes": 315,
+      "likes": 314,
       "comentarios": 6,
       "views": null,
-      "interacoes": 321,
+      "interacoes": 320,
       "mediana": 57.5,
-      "mult": 5.58,
+      "mult": 5.57,
       "link": "https://www.instagram.com/p/DYKjxWpkbt4/",
       "temas": [
         "Sistema e gestão"
@@ -900,7 +1125,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-05-10",
       "tipo": "Imagem",
       "gancho": "Garantia de Qualidade: a camada final antes da entrega ao cliente.",
@@ -921,7 +1146,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-05-10",
       "tipo": "Imagem",
       "gancho": "Por trás de bancos e corretoras: doze anos atendendo operações que não podem parar.",
@@ -943,7 +1168,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-05-10",
       "tipo": "Imagem",
       "gancho": "Em 2026, a IA está em quase todo lugar. A experiência continua escassa.",
@@ -965,7 +1190,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-05-10",
       "tipo": "Imagem",
       "gancho": "Quatrocentos não é número de portfólio. É volume de operação. Ecossistema, no vocabulário",
@@ -988,7 +1213,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2025-12-25",
       "tipo": "Carrossel",
       "gancho": "O Brasil está entre os países que mais sofrem com ciberataques e vazamentos de dados.",
@@ -1008,7 +1233,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-05-11",
       "tipo": "Imagem",
       "gancho": "A Leven não contrata pra preencher vaga. Contrata pra manter um padrão que levou anos pra construir.",
@@ -1028,7 +1253,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-05-09",
       "tipo": "Imagem",
       "gancho": "Antes da proposta, a análise.",
@@ -1050,7 +1275,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2025-12-24",
       "tipo": "Carrossel",
       "gancho": "Nem sempre a empresa precisa “começar do zero”. Muitas vezes, o que falta é atualizar a base tecnológica para que o negócio volte a crescer com força, ou saia d",
@@ -1074,7 +1299,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-05-10",
       "tipo": "Imagem",
       "gancho": "Sistemas caem onde a arquitetura não previu.",
@@ -1094,7 +1319,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-05-09",
       "tipo": "Imagem",
       "gancho": "Estruturação técnica e cultura de alta performance.",
@@ -1114,7 +1339,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-05-11",
       "tipo": "Imagem",
       "gancho": "A maioria das empresas de tecnologia escolhe projetos confortáveis. A Leven escolheu ajudar todos.",
@@ -1145,7 +1370,7 @@
       "comentarios": 0,
       "views": null,
       "interacoes": 9,
-      "mediana": 6.0,
+      "mediana": 6,
       "mult": 1.5,
       "link": "https://www.instagram.com/p/DfXFs3fD7Qs/",
       "temas": [
@@ -1166,7 +1391,7 @@
       "comentarios": 0,
       "views": null,
       "interacoes": 9,
-      "mediana": 6.0,
+      "mediana": 6,
       "mult": 1.5,
       "link": "https://www.instagram.com/p/DfR8INiCKn5/",
       "temas": [
@@ -1186,7 +1411,7 @@
       "comentarios": 0,
       "views": null,
       "interacoes": 9,
-      "mediana": 6.0,
+      "mediana": 6,
       "mult": 1.5,
       "link": "https://www.instagram.com/p/De1ggtaDApe/",
       "temas": [
@@ -1197,7 +1422,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-03-28",
       "tipo": "Imagem",
       "gancho": "Alta performance não é slogan na Leven. É como cada projeto começa, se desenvolve e chega na mão do cliente.",
@@ -1219,7 +1444,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-05-11",
       "tipo": "Imagem",
       "gancho": "Alta performance não é slogan na Leven. É como cada projeto começa, se desenvolve e chega na mão do cliente.",
@@ -1241,7 +1466,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2025-12-29",
       "tipo": "Imagem",
       "gancho": "1. Segurança de dados",
@@ -1263,7 +1488,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2025-12-24",
       "tipo": "Imagem",
       "gancho": "Sabia que o principal fator de alavanca de muitas empresas hoje é o pilar tecnológico que sustenta operação, vendas e marketing?",
@@ -1287,7 +1512,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2025-12-24",
       "tipo": "Imagem",
       "gancho": "Muitas empresas têm ideias poderosas para crescer, inovar e se diferenciar no mercado, mas esbarram na mesma barreira: falta de estrutura tecnológica para tirar",
@@ -1308,7 +1533,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-03-17",
       "tipo": "Imagem",
       "gancho": "Uma software house com cultura de alta performance abre novos horizontes pra qualquer operação.",
@@ -1328,7 +1553,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2025-12-24",
       "tipo": "Imagem",
       "gancho": "Sabia que, hoje, a forma como sua empresa aparece no digital impacta diretamente na forma como ela é percebida pelo mercado?",
@@ -1351,6 +1576,49 @@
       "fonte": "instagram",
       "conta": "korvena.tech",
       "seguidores": 47,
+      "data": "2026-12-02",
+      "tipo": "Carrossel",
+      "gancho": "Pagou pelo sistema e ainda precisa pedir ao fornecedor para mexer nele? O que faltou foi o handover.",
+      "legenda": "Pagou pelo sistema e ainda precisa pedir ao fornecedor para mexer nele? O que faltou foi o handover.\n\nHandover é a passagem formal do sistema para a sua empresa. Três coisas mudam de mão:\n→ Os acessos\n→ A documentação\n→ O conhecimento necessário para seguir com ele\n\nSem isso, qualquer ajuste depende de quem construiu. Uma correção simples vira pedido de orçamento, e trocar de time fica caro e lento.\n\nNa Korvena, o handover faz parte da etapa 5 de todo projeto, depois de até 15 dias de testes e correções. O código produzido no projeto é da sua empresa.\n\nDepois da entrega, a decisão é sua: a evo",
+      "likes": 7,
+      "comentarios": 0,
+      "views": null,
+      "interacoes": 7,
+      "mediana": 6,
+      "mult": 1.17,
+      "link": "https://www.instagram.com/p/DgdLDVaJZFY/",
+      "temas": [
+        "Sistema e gestão",
+        "IA e automação",
+        "Oferta e proposta"
+      ],
+      "relevancia": 5
+    },
+    {
+      "fonte": "instagram",
+      "conta": "korvena.tech",
+      "seguidores": 47,
+      "data": "2026-11-24",
+      "tipo": "Carrossel",
+      "gancho": "Dá para ver o sistema antes de ele ser desenvolvido? Dá. É para isso que serve o protótipo.",
+      "legenda": "Dá para ver o sistema antes de ele ser desenvolvido? Dá. É para isso que serve o protótipo.\n\nProtótipo é a representação visual das telas e dos fluxos do sistema, criada antes do código. Você vê por onde o usuário entra, o que ele preenche e aonde cada botão leva.\n\nNa Korvena, o protótipo é criado no Discovery, a etapa que define o que será construído antes de o desenvolvimento começar. Ele parte das funcionalidades priorizadas com você.\n\nPor que isso importa: mudar uma tela no protótipo é rápido. Mudar a mesma tela depois que ela foi programada envolve código, teste e entrega de novo. Com o p",
+      "likes": 7,
+      "comentarios": 0,
+      "views": null,
+      "interacoes": 7,
+      "mediana": 6,
+      "mult": 1.17,
+      "link": "https://www.instagram.com/p/DgIAyftSw7W/",
+      "temas": [
+        "Sistema e gestão",
+        "IA e automação"
+      ],
+      "relevancia": 4
+    },
+    {
+      "fonte": "instagram",
+      "conta": "korvena.tech",
+      "seguidores": 47,
       "data": "2026-11-15",
       "tipo": "Carrossel",
       "gancho": "Se eu contratar profissionais de fora, quem responde por eles?",
@@ -1359,7 +1627,7 @@
       "comentarios": 0,
       "views": null,
       "interacoes": 7,
-      "mediana": 6.0,
+      "mediana": 6,
       "mult": 1.17,
       "link": "https://www.instagram.com/p/DfxzcUhja-D/",
       "temas": [
@@ -1380,7 +1648,7 @@
       "comentarios": 0,
       "views": null,
       "interacoes": 7,
-      "mediana": 6.0,
+      "mediana": 6,
       "mult": 1.17,
       "link": "https://www.instagram.com/p/DfkzcdhifuK/",
       "temas": [
@@ -1402,7 +1670,7 @@
       "comentarios": 0,
       "views": null,
       "interacoes": 7,
-      "mediana": 6.0,
+      "mediana": 6,
       "mult": 1.17,
       "link": "https://www.instagram.com/p/DfMykviAQG0/",
       "temas": [
@@ -1423,7 +1691,7 @@
       "comentarios": 0,
       "views": null,
       "interacoes": 7,
-      "mediana": 6.0,
+      "mediana": 6,
       "mult": 1.17,
       "link": "https://www.instagram.com/p/De_6jXqDaUj/",
       "temas": [
@@ -1443,7 +1711,7 @@
       "comentarios": 0,
       "views": null,
       "interacoes": 7,
-      "mediana": 6.0,
+      "mediana": 6,
       "mult": 1.17,
       "link": "https://www.instagram.com/p/DeuHCoejgW4/",
       "temas": [
@@ -1454,7 +1722,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2025-12-29",
       "tipo": "Imagem",
       "gancho": "Você deseja um braço tecnológico para cuidar do pilar de tecnologia da sua empresa? Vai ser um prazer te atender.",
@@ -1477,49 +1745,6 @@
       "fonte": "instagram",
       "conta": "korvena.tech",
       "seguidores": 47,
-      "data": "2026-12-02",
-      "tipo": "Carrossel",
-      "gancho": "Pagou pelo sistema e ainda precisa pedir ao fornecedor para mexer nele? O que faltou foi o handover.",
-      "legenda": "Pagou pelo sistema e ainda precisa pedir ao fornecedor para mexer nele? O que faltou foi o handover.\n\nHandover é a passagem formal do sistema para a sua empresa. Três coisas mudam de mão:\n→ Os acessos\n→ A documentação\n→ O conhecimento necessário para seguir com ele\n\nSem isso, qualquer ajuste depende de quem construiu. Uma correção simples vira pedido de orçamento, e trocar de time fica caro e lento.\n\nNa Korvena, o handover faz parte da etapa 5 de todo projeto, depois de até 15 dias de testes e correções. O código produzido no projeto é da sua empresa.\n\nDepois da entrega, a decisão é sua: a evo",
-      "likes": 6,
-      "comentarios": 0,
-      "views": null,
-      "interacoes": 6,
-      "mediana": 6.0,
-      "mult": 1.0,
-      "link": "https://www.instagram.com/p/DgdLDVaJZFY/",
-      "temas": [
-        "Sistema e gestão",
-        "IA e automação",
-        "Oferta e proposta"
-      ],
-      "relevancia": 5
-    },
-    {
-      "fonte": "instagram",
-      "conta": "korvena.tech",
-      "seguidores": 47,
-      "data": "2026-11-24",
-      "tipo": "Carrossel",
-      "gancho": "Dá para ver o sistema antes de ele ser desenvolvido? Dá. É para isso que serve o protótipo.",
-      "legenda": "Dá para ver o sistema antes de ele ser desenvolvido? Dá. É para isso que serve o protótipo.\n\nProtótipo é a representação visual das telas e dos fluxos do sistema, criada antes do código. Você vê por onde o usuário entra, o que ele preenche e aonde cada botão leva.\n\nNa Korvena, o protótipo é criado no Discovery, a etapa que define o que será construído antes de o desenvolvimento começar. Ele parte das funcionalidades priorizadas com você.\n\nPor que isso importa: mudar uma tela no protótipo é rápido. Mudar a mesma tela depois que ela foi programada envolve código, teste e entrega de novo. Com o p",
-      "likes": 6,
-      "comentarios": 0,
-      "views": null,
-      "interacoes": 6,
-      "mediana": 6.0,
-      "mult": 1.0,
-      "link": "https://www.instagram.com/p/DgIAyftSw7W/",
-      "temas": [
-        "Sistema e gestão",
-        "IA e automação"
-      ],
-      "relevancia": 4
-    },
-    {
-      "fonte": "instagram",
-      "conta": "korvena.tech",
-      "seguidores": 47,
       "data": "2026-11-17",
       "tipo": "Carrossel",
       "gancho": "Contratar desenvolvedor ou terceirizar? Depende do que está faltando.",
@@ -1528,7 +1753,7 @@
       "comentarios": 0,
       "views": null,
       "interacoes": 6,
-      "mediana": 6.0,
+      "mediana": 6,
       "mult": 1.0,
       "link": "https://www.instagram.com/p/Df1_PTPFPGT/",
       "temas": [
@@ -1549,7 +1774,7 @@
       "comentarios": 0,
       "views": null,
       "interacoes": 6,
-      "mediana": 6.0,
+      "mediana": 6,
       "mult": 1.0,
       "link": "https://www.instagram.com/p/DfFEJI6Cbd1/",
       "temas": [
@@ -1560,7 +1785,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-03-17",
       "tipo": "Imagem",
       "gancho": "Performance de verdade começa no código.",
@@ -1580,7 +1805,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-09-22",
       "tipo": "Reel",
       "gancho": "Toda empresa que decide construir um sistema chega à mesma pergunta: qual é a melhor tecnologia para desenvolvê-lo.",
@@ -1601,7 +1826,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-09-29",
       "tipo": "Carrossel",
       "gancho": "Quem vive a operação sabe onde o processo emperra.",
@@ -1621,7 +1846,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-05-09",
       "tipo": "Imagem",
       "gancho": "Nove em cada dez clientes continuam.",
@@ -1650,7 +1875,7 @@
       "comentarios": 0,
       "views": null,
       "interacoes": 5,
-      "mediana": 6.0,
+      "mediana": 6,
       "mult": 0.83,
       "link": "https://www.instagram.com/p/DgFpvKFv3N3/",
       "temas": [
@@ -1672,7 +1897,7 @@
       "comentarios": 0,
       "views": null,
       "interacoes": 5,
-      "mediana": 6.0,
+      "mediana": 6,
       "mult": 0.83,
       "link": "https://www.instagram.com/p/Dfry61bmWyP/",
       "temas": [
@@ -1693,7 +1918,7 @@
       "comentarios": 0,
       "views": null,
       "interacoes": 5,
-      "mediana": 6.0,
+      "mediana": 6,
       "mult": 0.83,
       "link": "https://www.instagram.com/p/De9VwmQgcXQ/",
       "temas": [
@@ -1705,7 +1930,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-03-29",
       "tipo": "Imagem",
       "gancho": "Sistemas, apps e infraestrutura. Três frentes que a Leven domina com o mesmo nível de engenharia.",
@@ -1725,7 +1950,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-03-29",
       "tipo": "Imagem",
       "gancho": "Seu próximo sistema começa aqui.",
@@ -1748,7 +1973,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-03-20",
       "tipo": "Imagem",
       "gancho": "Tudo o que a sua operação precisa em um só lugar.",
@@ -1770,6 +1995,28 @@
       "fonte": "instagram",
       "conta": "korvena.tech",
       "seguidores": 47,
+      "data": "2026-12-04",
+      "tipo": "Carrossel",
+      "gancho": "Se o seu MVP tem tudo o que você imaginou, ele não é um MVP.",
+      "legenda": "Se o seu MVP tem tudo o que você imaginou, ele não é um MVP.\n\nMVP é a primeira versão de um produto, com o mínimo necessário para validar a tese com usuários reais. A pergunta que ele responde é uma só: alguém usa e paga por isso?\n\nFaz sentido quando a ideia ainda é uma aposta. Antes de investir no produto completo, você descobre o que funciona com clientes e dados reais, não com opinião.\n\nO difícil é cortar. Por isso, na Korvena, o Discovery vem antes do desenvolvimento e define o que entra agora e o que fica para depois. Funcionalidade que depende de um modelo de negócio ainda não validado é",
+      "likes": 4,
+      "comentarios": 0,
+      "views": null,
+      "interacoes": 4,
+      "mediana": 6,
+      "mult": 0.67,
+      "link": "https://www.instagram.com/p/DgimLv9saXC/",
+      "temas": [
+        "Sistema e gestão",
+        "IA e automação",
+        "Prova, case e bastidor"
+      ],
+      "relevancia": 2
+    },
+    {
+      "fonte": "instagram",
+      "conta": "korvena.tech",
+      "seguidores": 47,
       "data": "2026-11-11",
       "tipo": "Carrossel",
       "gancho": "Por que pagar por uma etapa que ainda não entrega o produto?",
@@ -1778,7 +2025,7 @@
       "comentarios": 0,
       "views": null,
       "interacoes": 4,
-      "mediana": 6.0,
+      "mediana": 6,
       "mult": 0.67,
       "link": "https://www.instagram.com/p/DfmidqvlNzW/",
       "temas": [
@@ -1799,7 +2046,7 @@
       "comentarios": 0,
       "views": null,
       "interacoes": 4,
-      "mediana": 6.0,
+      "mediana": 6,
       "mult": 0.67,
       "link": "https://www.instagram.com/p/DehFyymjudv/",
       "temas": [
@@ -1819,7 +2066,7 @@
       "comentarios": 0,
       "views": 26,
       "interacoes": 4,
-      "mediana": 6.0,
+      "mediana": 6,
       "mult": 0.67,
       "link": "https://www.instagram.com/reel/DeHRJlyjbZN/",
       "temas": [
@@ -1840,7 +2087,7 @@
       "comentarios": 0,
       "views": null,
       "interacoes": 4,
-      "mediana": 6.0,
+      "mediana": 6,
       "mult": 0.67,
       "link": "https://www.instagram.com/p/Dd6SSBzgYtU/",
       "temas": [
@@ -1852,7 +2099,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-07-24",
       "tipo": "Imagem",
       "gancho": "A diferença está na engenharia.",
@@ -1873,7 +2120,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-03-28",
       "tipo": "Imagem",
       "gancho": "A maioria das empresas de tecnologia escolhe projetos confortáveis. A Leven escolheu ajudar todos.",
@@ -1895,7 +2142,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-05-08",
       "tipo": "Reel",
       "gancho": "“Construímos tecnologia para durar.”",
@@ -1915,7 +2162,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-03-22",
       "tipo": "Imagem",
       "gancho": "Sair de 2,5 para 4,9 estrelas nas lojas de aplicativos não é sobre “deixar o app mais bonito”. É sobre resolver débito técnico e otimizar a arquitetura de inter",
@@ -1937,7 +2184,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-03-29",
       "tipo": "Imagem",
       "gancho": "Desse endereço saem, todos os dias, os projetos que movem a operação de cada cliente que confia na Leven.",
@@ -1966,7 +2213,7 @@
       "comentarios": 0,
       "views": null,
       "interacoes": 3,
-      "mediana": 6.0,
+      "mediana": 6,
       "mult": 0.5,
       "link": "https://www.instagram.com/p/DgBd7xWTwKm/",
       "temas": [
@@ -1988,7 +2235,7 @@
       "comentarios": 0,
       "views": null,
       "interacoes": 3,
-      "mediana": 6.0,
+      "mediana": 6,
       "mult": 0.5,
       "link": "https://www.instagram.com/p/Dd_bzOyFnx5/",
       "temas": [
@@ -2009,7 +2256,7 @@
       "comentarios": 0,
       "views": null,
       "interacoes": 3,
-      "mediana": 6.0,
+      "mediana": 6,
       "mult": 0.5,
       "link": "https://www.instagram.com/p/DbnqpclFmHI/",
       "temas": [
@@ -2020,7 +2267,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-08-12",
       "tipo": "Carrossel",
       "gancho": "O que a equipe faz quando o sistema não cobre a exceção?",
@@ -2042,7 +2289,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-08-10",
       "tipo": "Carrossel",
       "gancho": "Por que o sistema quebra justo no melhor dia?",
@@ -2074,7 +2321,7 @@
       "comentarios": 0,
       "views": null,
       "interacoes": 2,
-      "mediana": 6.0,
+      "mediana": 6,
       "mult": 0.33,
       "link": "https://www.instagram.com/p/DcRRHZ7lnK7/",
       "temas": [
@@ -2086,7 +2333,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-10-09",
       "tipo": "Reel",
       "gancho": "Onde ficam os dados da sua empresa? Pouca gente sabe responder de cabeça, e é normal: enquanto tudo funciona, o servidor é invisível.",
@@ -2108,7 +2355,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-10-01",
       "tipo": "Carrossel",
       "gancho": "Nenhuma empresa escolhe o dia em que o sistema para.",
@@ -2129,7 +2376,7 @@
     {
       "fonte": "instagram",
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "data": "2026-12-01",
       "tipo": "Carrossel",
       "gancho": "O sistema deveria seguir o jeito que a sua empresa trabalha. Não o contrário.",
@@ -2156,23 +2403,23 @@
     },
     {
       "nome": "Prova, case e bastidor",
-      "n": 21,
-      "media": 1.63
+      "n": 22,
+      "media": 1.59
     },
     {
       "nome": "Sistema e gestão",
-      "n": 56,
-      "media": 1.39
+      "n": 57,
+      "media": 1.38
     },
     {
       "nome": "IA e automação",
-      "n": 21,
-      "media": 1.23
+      "n": 22,
+      "media": 1.22
     },
     {
       "nome": "Oferta e proposta",
       "n": 5,
-      "media": 1.17
+      "media": 1.2
     },
     {
       "nome": "Planilha e organização",
@@ -2198,7 +2445,7 @@
     },
     {
       "nome": "Carrossel",
-      "n": 29,
+      "n": 30,
       "media": 0.98
     },
     {
@@ -2210,7 +2457,7 @@
   "ganchos": [
     {
       "texto": "Modernizar sem parar a operação: a disciplina mais rara em projeto técnico de longo prazo.",
-      "mult": 5.58,
+      "mult": 5.57,
       "conta": "leventech",
       "fonte": "instagram",
       "link": "https://www.instagram.com/p/DYKjxWpkbt4/"
@@ -2352,7 +2599,7 @@
   "contas": [
     {
       "conta": "leventech",
-      "seguidores": 10404,
+      "seguidores": 10395,
       "posts": 40,
       "relevantes": 37,
       "mediana": 57.5
@@ -2360,9 +2607,9 @@
     {
       "conta": "korvena.tech",
       "seguidores": 47,
-      "posts": 28,
-      "relevantes": 23,
-      "mediana": 6.0
+      "posts": 29,
+      "relevantes": 24,
+      "mediana": 6
     }
   ]
 }
