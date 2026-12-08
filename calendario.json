@@ -348,7 +348,7 @@
     ],
     "data": "2026-12-08",
     "hora": "14:30",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "",
     "observacao": "Stories automáticos: Seu site perde cliente sem avisar.",
     "story": {
@@ -363,7 +363,10 @@
         "acao": "agendou",
         "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
       }
-    ]
+    ],
+    "media_id": "18152830489604958",
+    "link": "",
+    "publicado_em": "2026-12-08 14:35"
   },
   {
     "id": "23-reel-em-construcao-ep1",
