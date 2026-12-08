@@ -350,7 +350,7 @@
           "texto": "Bloquinho de comanda em cima do balcão (pode ser foto de banco de imagem marcada, ou o seu). Texto: \"Na sua casa, a comanda ainda é de papel?\"",
           "adesivo": "Localização: Lages, SC",
           "animado": {
-            "m": "copiar",
+            "m": "comanda",
             "t": "A comanda ainda *é de papel?*",
             "tema": "claro"
           },

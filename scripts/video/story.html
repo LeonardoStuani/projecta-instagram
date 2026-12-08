@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Story animado</title>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="base.css">
 <style>
 /* Story animado (substitui o "quadro 1, você grava"). Uso: story.html?m=<motivo>&t=<frase>&tema=claro|escuro */
@@ -44,6 +44,28 @@ body.claro .marca{color:var(--ink)}
 .lista div span{width:76px;height:76px;border-radius:50%;border:5px solid #555;display:grid;place-items:center;font-size:44px;color:var(--accent)}
 .lupa{position:absolute;width:260px;height:260px;border-radius:50%;border:22px solid var(--accent);left:560px;top:60px}
 .lupa::after{content:"";position:absolute;width:30px;height:140px;background:var(--accent);border-radius:15px;right:-70px;bottom:-110px;transform:rotate(-45deg)}
+/* comanda de papel */
+.pad{position:absolute;left:170px;top:-250px;width:740px;height:1000px;transform:rotate(-3deg)}
+.sh{position:absolute;inset:0;border-radius:6px;background:#FFFBEF;box-shadow:0 2px 0 #E9E2CF,0 40px 70px -34px #0008}
+.sh.b1{transform:translate(10px,12px) rotate(1.2deg);background:#F7F1E0}
+.sh.b2{transform:translate(18px,22px) rotate(2.2deg);background:#EFE8D4}
+.fl{overflow:hidden;background-color:#FFFBEF;
+  background-image:linear-gradient(90deg,transparent 104px,#E8A3A3 104px,#E8A3A3 107px,transparent 107px),
+  repeating-linear-gradient(#0000 0 76px,#B9CCE3 76px 78px);background-position:0 0,0 226px;background-repeat:no-repeat,repeat-y;background-size:100% 100%,100% calc(100% - 226px)}
+.fl .tp{background:#FFFBEF;position:relative;z-index:1;height:120px;padding:26px 36px 0 40px;display:flex;justify-content:space-between;align-items:flex-start;border-bottom:3px dashed #D9CFB6}
+.fl .tp b{font:700 46px var(--display);letter-spacing:.14em;color:#B3261E}
+.fl .tp span{font:600 30px var(--sans);color:#B3261E;margin-top:12px}
+.fl .cp{background:#FFFBEF;position:relative;z-index:1;height:106px;display:flex;gap:60px;align-items:flex-end;padding:0 0 14px 40px;font:600 26px var(--sans);color:#8C877C;letter-spacing:.06em;text-transform:uppercase}
+.mao{font-family:"Caveat",cursive;font-weight:600;color:#1F3B8C;text-transform:none;letter-spacing:0}
+.fl .cp .mao{font-size:56px;margin-left:12px;display:inline-block}
+.ln{position:absolute;left:126px;right:40px;height:78px;display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:6px;font-size:60px;line-height:1}
+.ln .h{display:inline-block;white-space:nowrap}
+.risco{position:absolute;left:-10px;top:40px;height:6px;background:#1F3B8C;border-radius:3px;width:0}
+.mancha{position:absolute;right:70px;bottom:150px;width:230px;height:230px;border-radius:50%;
+  border:14px solid rgba(120,72,30,.22);box-shadow:inset 0 0 30px rgba(120,72,30,.14);opacity:0;transform:rotate(20deg) scale(.95)}
+.tot{position:absolute;left:126px;right:40px;bottom:58px;display:flex;justify-content:space-between;align-items:center;font-size:76px}
+.tot small{font:700 28px var(--sans);letter-spacing:.1em;color:#8C877C}
+.circ{position:absolute;overflow:visible}
 </style>
 </head>
 <body>
@@ -101,6 +123,30 @@ const M = {
   site(tl, c, q) {
     c.innerHTML = `<div class="fone"><div class="tela" style="background:#0c1f17"><img id="shot" src="${q.get("img")}" alt=""></div></div>`;
     tl.from(".fone", { y: 300, opacity: 0, duration: .8 }, .4).to("#shot", { y: -170, duration: 3.8, ease: "sine.inOut" }, 1.6);
+  },
+  comanda(tl, c) {
+    const it = [["2  X-salada", "64,00"], ["1  Coca 2L", "14,00"], ["1  Porção fritas", "32,00"], ["1  Suco", ""], ["1  Pudim", "12,00"]];
+    const linhas = it.map(([a, b], i) => `<div class="ln mao" style="top:${226 + i * 78 + 78 * 0}px"><span class="h">${a}${i === 3 ? '<i class="risco" id="risco"></i>' : ""}</span>` +
+      (i === 3 ? `<span class="h" id="troca" style="color:#1F3B8C">laranja?</span>` : `<span class="h">${b}</span>`) + `</div>`).join("");
+    c.innerHTML = `<div class="pad" id="pad"><div class="sh b2"></div><div class="sh b1"></div>
+      <div class="sh fl" id="folha"><div class="tp"><b>COMANDA</b><span>Nº 0427</span></div>
+        <div class="cp"><div>Mesa<span class="mao">7</span></div><div>Pessoas<span class="mao">4</span></div></div>
+        ${linhas}<div class="mancha" id="mancha"></div>
+        <div class="tot"><small>TOTAL</small><span class="mao" id="total" style="position:relative">R$ 1<span id="q" style="position:relative">?<svg class="circ" style="left:50%;top:50%;margin:-56px 0 0 -55px" width="110" height="120"><ellipse id="el" cx="55" cy="62" rx="46" ry="52" fill="none" stroke="#F04E12" stroke-width="7" stroke-linecap="round" transform="rotate(-14 55 62)"/></svg></span>7,50</span></div>
+      </div></div>`;
+    const escreve = (alvo, t, d = .5) => tl.fromTo(alvo, { clipPath: "inset(-20% 100% -20% 0)" }, { clipPath: "inset(-20% -12% -20% 0)", duration: d, ease: "none" }, t);
+    tl.from("#pad", { y: 520, rotate: 6, duration: .8, ease: "power3.out" }, .25);
+    escreve(".cp .mao", .9, .25);
+    const hs = [...c.querySelectorAll(".ln")];
+    hs.forEach((ln, i) => { const [a, b] = ln.querySelectorAll(".h"); const t = 1.2 + i * .52; escreve(a, t, .34); escreve(b, t + .32, .2); });
+    tl.set("#troca", { clipPath: "inset(-20% 100% -20% 0)" }, 0);
+    tl.to("#risco", { width: 190, duration: .22, ease: "power1.in" }, 3.0);
+    tl.to("#mancha", { opacity: 1, scale: 1, duration: .7, ease: "power2.out" }, 3.9);
+    escreve("#total", 4.0, .55);
+    const el = c.querySelector("#el"), L = el.getTotalLength();
+    tl.fromTo(el, { strokeDasharray: L, strokeDashoffset: L }, { strokeDashoffset: 0, duration: .45, ease: "power2.out" }, 4.7);
+    // a folha se solta do bloco e cai: o pedido some
+    tl.to("#folha", { y: 1250, x: 160, rotate: 16, duration: 1.15, ease: "power2.in" }, 5.4);
   },
   lupa(tl, c) {
     c.innerHTML = `<div class="lista"><div><span>✓</span>Google</div><div><span>✓</span>Site</div><div><span>✓</span>WhatsApp</div></div><div class="lupa" id="lupa"></div>`;
