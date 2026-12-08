@@ -1,0 +1,369 @@
+{
+  "titulo": "Semana 6 · Em construção, clínica e link da bio",
+  "resumo": "Conversa com o feed de 18 a 23/12: ep. 2 e 3 da série Em construção (Tensini Barbieri), clínica no Google, link da bio confuso, sábado de perguntas e o Natal. Publicação automática (vídeo e telas); enquete, caixinha e link no celular.",
+  "dias": [
+    {
+      "n": 1,
+      "data": "2026-12-18",
+      "titulo": "Em construção ep. 2: o site abre com vídeo",
+      "pasta": "dia-1-ep2",
+      "horario": "12h00",
+      "postado": false,
+      "depois": "Quem votar: \"Oi, [nome]! Valeu pelo voto. O ep. 2 sai hoje às 18h no feed, depois me conta o que achou.\"",
+      "quadros": [
+        {
+          "n": 1,
+          "tipo": "gravar",
+          "texto": "Story animado: Site de barbearia que abre com vídeo.",
+          "adesivo": "Localização: Lages, SC",
+          "animado": {
+            "m": "site",
+            "t": "Site de barbearia *que abre com vídeo.*",
+            "tema": "escuro",
+            "img": "assets/tensini-topo.jpg"
+          },
+          "video": "posts/stories-2026-12-18/dia-1-q1.mp4"
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "O gancho do ep. 2 da série (Tensini Barbieri, nome autorizado).",
+          "tela": {
+            "kick": "Em construção · ep. 2",
+            "titulo": "Cliente de barbearia *não lê textão.*",
+            "sub": "Por isso a primeira tela mostra o barbeiro trabalhando."
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "O porquê da escolha, em uma frase.",
+          "tela": {
+            "fundo": "dark",
+            "titulo": "O botão de reservar *fica logo ali.*",
+            "sub": "Sem rolar a página inteira pra achar."
+          }
+        },
+        {
+          "n": 4,
+          "img": "04.png",
+          "adesivo": "Enquete: Vídeo na abertura / Foto parada",
+          "sobre": "Enquete. Quem responde vira conversa no direct.",
+          "tela": {
+            "kick": "Responde aí",
+            "titulo": "No site, o que te prende *mais?*",
+            "tam": "m"
+          }
+        },
+        {
+          "n": 5,
+          "img": "05.png",
+          "adesivo": "Link: Falar no WhatsApp",
+          "sobre": "Chamada final, em laranja.",
+          "tela": {
+            "fundo": "laranja",
+            "titulo": "Tem barbearia *ou salão?*",
+            "sub": "Manda uma mensagem no WhatsApp."
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "data": "2026-12-19",
+      "titulo": "Sábado leve: pergunta o que quiser",
+      "pasta": "dia-2-caixinha",
+      "horario": "10h00",
+      "postado": false,
+      "depois": "Separe as 2 melhores perguntas e responda na segunda (21/12) pelo celular, com o fundo de resposta.",
+      "quadros": [
+        {
+          "n": 1,
+          "tipo": "gravar",
+          "texto": "Story animado: Sábado de perguntas.",
+          "adesivo": "Localização: Lages, SC",
+          "animado": {
+            "m": "caixinha",
+            "t": "Sábado de *perguntas.*",
+            "tema": "claro"
+          },
+          "video": "posts/stories-2026-12-18/dia-2-q1.mp4"
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "Convite leve para perguntar.",
+          "tela": {
+            "kick": "Sábado leve",
+            "titulo": "Pergunta sem *compromisso.*",
+            "sub": "Site, sistema, Google, WhatsApp: o que você quiser saber."
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "Promete a resposta, sem expor quem perguntou.",
+          "tela": {
+            "fundo": "dark",
+            "titulo": "Respondo *na segunda.*",
+            "sub": "Sem mostrar o nome de quem perguntou."
+          }
+        },
+        {
+          "n": 4,
+          "img": "04.png",
+          "adesivo": "Caixinha de perguntas: \"O que você quer saber sobre site ou sistema?\"",
+          "sobre": "Enquete. Quem responde vira conversa no direct.",
+          "tela": {
+            "titulo": "Manda sua *pergunta:*",
+            "tam": "g"
+          }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "data": "2026-12-21",
+      "titulo": "Clínica: a paciente acha a sua no Google?",
+      "pasta": "dia-3-clinica",
+      "horario": "12h00",
+      "postado": false,
+      "depois": "Quem votar \"Só Instagram\": \"Oi, [nome]! Quer que eu pesquise a sua clínica no Google e te mostre o que a paciente vê? É de graça.\"",
+      "quadros": [
+        {
+          "n": 1,
+          "tipo": "gravar",
+          "texto": "Story animado: A paciente pesquisa. Ela te acha?",
+          "adesivo": "Localização: Lages, SC",
+          "animado": {
+            "m": "lupa",
+            "t": "A paciente pesquisa. *Ela te acha?*",
+            "tema": "escuro"
+          },
+          "video": "posts/stories-2026-12-18/dia-3-q1.mp4"
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "O caminho da paciente, em lista.",
+          "tela": {
+            "kick": "Clínica de estética",
+            "titulo": "Ela abre *três resultados:*",
+            "tam": "m",
+            "lista": [
+              "Pesquisa o procedimento",
+              "Compara três clínicas",
+              "Escolhe quem passa confiança"
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "A virada: o site coloca a clínica na disputa.",
+          "tela": {
+            "fundo": "dark",
+            "titulo": "Só perfil e telefone *perde na comparação.*",
+            "sub": "Site com procedimentos, fotos reais e WhatsApp te coloca na disputa."
+          }
+        },
+        {
+          "n": 4,
+          "img": "04.png",
+          "adesivo": "Enquete: Tem site / Só Instagram",
+          "sobre": "Enquete. Quem responde vira conversa no direct.",
+          "tela": {
+            "kick": "Responde aí",
+            "titulo": "A sua clínica *tem site?*",
+            "tam": "m"
+          }
+        },
+        {
+          "n": 5,
+          "img": "05.png",
+          "adesivo": "Link: projectatech.com.br/analise-gratuita",
+          "sobre": "Chamada final, em laranja.",
+          "tela": {
+            "fundo": "laranja",
+            "titulo": "Peça sua *análise gratuita.*",
+            "sub": "Link na bio."
+          }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "data": "2026-12-22",
+      "titulo": "O link da bio que confunde",
+      "pasta": "dia-4-link-bio",
+      "horario": "12h00",
+      "postado": false,
+      "depois": "Quem votar \"5 ou mais\": \"Oi, [nome]! Me manda o seu link que eu te digo qual botão deixaria em primeiro. Sem custo.\"",
+      "quadros": [
+        {
+          "n": 1,
+          "tipo": "gravar",
+          "texto": "Story animado: Oito botões. Onde eu toco?",
+          "adesivo": "Localização: Lages, SC",
+          "animado": {
+            "m": "botoes",
+            "t": "Oito botões. *Onde eu toco?*",
+            "tema": "claro"
+          },
+          "video": "posts/stories-2026-12-18/dia-4-q1.mp4"
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "O problema, em uma tela.",
+          "tela": {
+            "kick": "Link da bio",
+            "titulo": "Oito botões *do mesmo tamanho.*",
+            "sub": "Nenhum diz por onde começar."
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "A regra: um caminho principal.",
+          "tela": {
+            "fundo": "dark",
+            "titulo": "Um caminho *até o WhatsApp.*",
+            "sub": "O resto fica embaixo, menor."
+          }
+        },
+        {
+          "n": 4,
+          "img": "04.png",
+          "adesivo": "Enquete: 1 ou 2 botões / 5 ou mais",
+          "sobre": "Enquete. Quem responde vira conversa no direct.",
+          "tela": {
+            "kick": "Conta aí",
+            "titulo": "Quantos botões *tem o seu?*",
+            "tam": "m"
+          }
+        },
+        {
+          "n": 5,
+          "img": "05.png",
+          "adesivo": "Link: Falar no WhatsApp",
+          "sobre": "Chamada final, em laranja.",
+          "tela": {
+            "fundo": "laranja",
+            "titulo": "Quer um link da bio *que leva pro WhatsApp?*",
+            "sub": "Manda uma mensagem."
+          }
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "data": "2026-12-23",
+      "titulo": "Em construção ep. 3: foto de verdade",
+      "pasta": "dia-5-ep3",
+      "horario": "12h00",
+      "postado": false,
+      "depois": "Responder cada voto com o link do ep. 3 no feed.",
+      "quadros": [
+        {
+          "n": 1,
+          "tipo": "gravar",
+          "texto": "Story animado: Corte de verdade, foto de verdade.",
+          "adesivo": "Localização: Lages, SC",
+          "animado": {
+            "m": "site",
+            "t": "Corte de verdade, *foto de verdade.*",
+            "tema": "escuro",
+            "img": "assets/tensini-cortes.jpg"
+          },
+          "video": "posts/stories-2026-12-18/dia-5-q1.mp4"
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "O gancho do ep. 3.",
+          "tela": {
+            "kick": "Em construção · ep. 3",
+            "titulo": "Corte bom *não sai de banco de imagem.*",
+            "sub": "No site, os cortes recentes vêm do Instagram da própria barbearia."
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "Os serviços com reserva.",
+          "tela": {
+            "fundo": "dark",
+            "titulo": "Cada serviço *com o seu botão.*",
+            "sub": "Do corte à sobrancelha."
+          }
+        },
+        {
+          "n": 4,
+          "img": "04.png",
+          "adesivo": "Enquete: As fotos dos cortes / O barbeiro",
+          "sobre": "Enquete. Quem responde vira conversa no direct.",
+          "tela": {
+            "kick": "Responde aí",
+            "titulo": "O que te faz *escolher a barbearia?*",
+            "tam": "m"
+          }
+        },
+        {
+          "n": 5,
+          "img": "05.png",
+          "adesivo": "Link: Falar no WhatsApp",
+          "sobre": "Chamada final, em laranja.",
+          "tela": {
+            "fundo": "laranja",
+            "titulo": "Seu site mostra *o seu trabalho?*",
+            "sub": "Manda uma mensagem no WhatsApp."
+          }
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "data": "2026-12-24",
+      "titulo": "Véspera de Natal",
+      "pasta": "dia-6-natal",
+      "horario": "10h00",
+      "postado": false,
+      "depois": "",
+      "quadros": [
+        {
+          "n": 1,
+          "tipo": "gravar",
+          "texto": "Story animado: Véspera de Natal em Lages.",
+          "adesivo": "Localização: Lages, SC",
+          "animado": {
+            "m": "cafe",
+            "t": "Véspera de Natal *em Lages.*",
+            "tema": "claro"
+          },
+          "video": "posts/stories-2026-12-18/dia-6-q1.mp4"
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "Agradecimento simples, sem venda.",
+          "tela": {
+            "kick": "Boas festas",
+            "titulo": "Obrigado por acompanhar *a Projecta em 2026.*",
+            "sub": "Cada pergunta e cada voto aqui virou conteúdo."
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "Desejo de Natal.",
+          "tela": {
+            "fundo": "dark",
+            "titulo": "Feliz Natal *pra você e pros seus.*",
+            "sub": "A gente volta no sábado."
+          }
+        }
+      ]
+    }
+  ]
+}

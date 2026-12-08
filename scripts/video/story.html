@@ -66,6 +66,11 @@ body.claro .marca{color:var(--ink)}
 .tot{position:absolute;left:126px;right:40px;bottom:58px;display:flex;justify-content:space-between;align-items:center;font-size:76px}
 .tot small{font:700 28px var(--sans);letter-spacing:.1em;color:#8C877C}
 .circ{position:absolute;overflow:visible}
+/* botões iguais (link da bio confuso) */
+.bts{position:absolute;left:190px;top:-200px;width:700px;display:flex;flex-direction:column;gap:22px}
+.bts div{height:84px;border-radius:42px;border:3px solid #3a3936;display:grid;place-items:center;font:600 30px var(--sans);color:#8C877C}
+body.claro .bts div{border-color:#CFCabd;background:#fff}
+#zap{position:absolute;left:190px;top:-200px;width:700px;height:84px;border-radius:42px;background:var(--ok);color:#fff;display:grid;place-items:center;font:700 32px var(--sans);opacity:0}
 </style>
 </head>
 <body>
@@ -147,6 +152,19 @@ const M = {
     tl.fromTo(el, { strokeDasharray: L, strokeDashoffset: L }, { strokeDashoffset: 0, duration: .45, ease: "power2.out" }, 4.7);
     // a folha se solta do bloco e cai: o pedido some
     tl.to("#folha", { y: 1250, x: 160, rotate: 16, duration: 1.15, ease: "power2.in" }, 5.4);
+  },
+  botoes(tl, c) {
+    const n = ["Link 1", "Link 2", "Link 3", "Link 4", "Link 5", "Link 6", "Link 7", "Link 8"];
+    c.innerHTML = `<div class="bts">${n.map((t) => `<div>${t}</div>`).join("")}</div><div id="zap">Falar no WhatsApp</div><div class="cursor" id="cur" style="left:560px;top:-80px"></div>`;
+    tl.from(".bts div", { y: 40, opacity: 0, duration: .35, stagger: .12, ease: "power2.out" }, .5)
+      .from("#cur", { opacity: 0, duration: .3 }, 1.6)
+      .to("#cur", { y: 420, x: -120, duration: .9, ease: "sine.inOut" }, 1.8)
+      .to("#cur", { y: 160, x: 60, duration: .8, ease: "sine.inOut" }, 2.8)
+      .to("#cur", { y: 640, x: -40, duration: .9, ease: "sine.inOut" }, 3.7)
+      .to(".bts div:nth-child(n+2)", { opacity: .18, duration: .4 }, 4.7)
+      .to("#zap", { opacity: 1, duration: .3 }, 4.8)
+      .to("#cur", { y: -110, x: 20, duration: .6, ease: "power2.out" }, 4.9)
+      .fromTo("#zap", { scale: 1 }, { scale: 1.06, duration: .25, yoyo: true, repeat: 1 }, 5.5);
   },
   lupa(tl, c) {
     c.innerHTML = `<div class="lista"><div><span>✓</span>Google</div><div><span>✓</span>Site</div><div><span>✓</span>WhatsApp</div></div><div class="lupa" id="lupa"></div>`;

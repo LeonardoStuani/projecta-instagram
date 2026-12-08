@@ -707,6 +707,36 @@
     ]
   },
   {
+    "id": "story-2026-12-18-dia-1",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2026-12-18/dia-1-ep2/dia-1-q1.mp4",
+      "stories/stories-2026-12-18/dia-1-ep2/02.png",
+      "stories/stories-2026-12-18/dia-1-ep2/03.png"
+    ],
+    "data": "2026-12-18",
+    "hora": "12:00",
+    "status": "aprovado",
+    "pilar": "",
+    "observacao": "Stories automáticos: Em construção ep. 2: o site abre com vídeo. Depois, no celular: quadro 4 (Enquete: Vídeo na abertura / Foto parada); quadro 5 (Link: Falar no WhatsApp).",
+    "story": {
+      "semana": "stories-2026-12-18",
+      "dia": 1,
+      "celular": [
+        "quadro 4 (Enquete: Vídeo na abertura / Foto parada)",
+        "quadro 5 (Link: Falar no WhatsApp)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-08 12:18",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      }
+    ]
+  },
+  {
     "id": "26-reel-em-construcao-ep2",
     "tipo": "reel",
     "arquivos": [
@@ -721,6 +751,65 @@
     "versao": "20261206180427"
   },
   {
+    "id": "story-2026-12-18-dia-2",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2026-12-18/dia-2-caixinha/dia-2-q1.mp4",
+      "stories/stories-2026-12-18/dia-2-caixinha/02.png",
+      "stories/stories-2026-12-18/dia-2-caixinha/03.png"
+    ],
+    "data": "2026-12-19",
+    "hora": "10:00",
+    "status": "aprovado",
+    "pilar": "",
+    "observacao": "Stories automáticos: Sábado leve: pergunta o que quiser. Depois, no celular: quadro 4 (Caixinha de perguntas: \"O que você quer saber sobre site ou sistema?\").",
+    "story": {
+      "semana": "stories-2026-12-18",
+      "dia": 2,
+      "celular": [
+        "quadro 4 (Caixinha de perguntas: \"O que você quer saber sobre site ou sistema?\")"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-08 12:18",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      }
+    ]
+  },
+  {
+    "id": "story-2026-12-18-dia-3",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2026-12-18/dia-3-clinica/dia-3-q1.mp4",
+      "stories/stories-2026-12-18/dia-3-clinica/02.png",
+      "stories/stories-2026-12-18/dia-3-clinica/03.png"
+    ],
+    "data": "2026-12-21",
+    "hora": "12:00",
+    "status": "aprovado",
+    "pilar": "",
+    "observacao": "Stories automáticos: Clínica: a paciente acha a sua no Google?. Depois, no celular: quadro 4 (Enquete: Tem site / Só Instagram); quadro 5 (Link: projectatech.com.br/analise-gratuita).",
+    "story": {
+      "semana": "stories-2026-12-18",
+      "dia": 3,
+      "celular": [
+        "quadro 4 (Enquete: Tem site / Só Instagram)",
+        "quadro 5 (Link: projectatech.com.br/analise-gratuita)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-08 12:18",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      }
+    ]
+  },
+  {
     "id": "27-reel-clinica",
     "tipo": "reel",
     "arquivos": [
@@ -733,6 +822,36 @@
     "pilar": "oferta",
     "voz": "Muse · Helio",
     "versao": "20261206180427"
+  },
+  {
+    "id": "story-2026-12-18-dia-4",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2026-12-18/dia-4-link-bio/dia-4-q1.mp4",
+      "stories/stories-2026-12-18/dia-4-link-bio/02.png",
+      "stories/stories-2026-12-18/dia-4-link-bio/03.png"
+    ],
+    "data": "2026-12-22",
+    "hora": "12:00",
+    "status": "aprovado",
+    "pilar": "",
+    "observacao": "Stories automáticos: O link da bio que confunde. Depois, no celular: quadro 4 (Enquete: 1 ou 2 botões / 5 ou mais); quadro 5 (Link: Falar no WhatsApp).",
+    "story": {
+      "semana": "stories-2026-12-18",
+      "dia": 4,
+      "celular": [
+        "quadro 4 (Enquete: 1 ou 2 botões / 5 ou mais)",
+        "quadro 5 (Link: Falar no WhatsApp)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-08 12:18",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      }
+    ]
   },
   {
     "id": "28-link-da-bio-do-seu-site",
@@ -754,6 +873,36 @@
     "pilar": "oferta"
   },
   {
+    "id": "story-2026-12-18-dia-5",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2026-12-18/dia-5-ep3/dia-5-q1.mp4",
+      "stories/stories-2026-12-18/dia-5-ep3/02.png",
+      "stories/stories-2026-12-18/dia-5-ep3/03.png"
+    ],
+    "data": "2026-12-23",
+    "hora": "12:00",
+    "status": "aprovado",
+    "pilar": "",
+    "observacao": "Stories automáticos: Em construção ep. 3: foto de verdade. Depois, no celular: quadro 4 (Enquete: As fotos dos cortes / O barbeiro); quadro 5 (Link: Falar no WhatsApp).",
+    "story": {
+      "semana": "stories-2026-12-18",
+      "dia": 5,
+      "celular": [
+        "quadro 4 (Enquete: As fotos dos cortes / O barbeiro)",
+        "quadro 5 (Link: Falar no WhatsApp)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-08 12:18",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      }
+    ]
+  },
+  {
     "id": "29-reel-em-construcao-ep3",
     "tipo": "reel",
     "arquivos": [
@@ -766,6 +915,33 @@
     "pilar": "bastidores",
     "voz": "Muse · Helio",
     "versao": "20261206180428"
+  },
+  {
+    "id": "story-2026-12-18-dia-6",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2026-12-18/dia-6-natal/dia-6-q1.mp4",
+      "stories/stories-2026-12-18/dia-6-natal/02.png",
+      "stories/stories-2026-12-18/dia-6-natal/03.png"
+    ],
+    "data": "2026-12-24",
+    "hora": "10:00",
+    "status": "aprovado",
+    "pilar": "",
+    "observacao": "Stories automáticos: Véspera de Natal.",
+    "story": {
+      "semana": "stories-2026-12-18",
+      "dia": 6,
+      "celular": []
+    },
+    "historico": [
+      {
+        "quando": "2026-12-08 12:18",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      }
+    ]
   },
   {
     "id": "30-checklist-2027",
@@ -788,6 +964,66 @@
     "pilar": "dica"
   },
   {
+    "id": "story-2026-12-26-dia-1",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2026-12-26/dia-1-checklist/dia-1-q1.mp4",
+      "stories/stories-2026-12-26/dia-1-checklist/02.png",
+      "stories/stories-2026-12-26/dia-1-checklist/03.png"
+    ],
+    "data": "2026-12-26",
+    "hora": "11:00",
+    "status": "aprovado",
+    "pilar": "",
+    "observacao": "Stories automáticos: Checklist de 2027. Depois, no celular: quadro 4 (Enquete: Tenho os 3 / Falta algum); quadro 5 (Link: projectatech.com.br/analise-gratuita).",
+    "story": {
+      "semana": "stories-2026-12-26",
+      "dia": 1,
+      "celular": [
+        "quadro 4 (Enquete: Tenho os 3 / Falta algum)",
+        "quadro 5 (Link: projectatech.com.br/analise-gratuita)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-08 12:18",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      }
+    ]
+  },
+  {
+    "id": "story-2026-12-26-dia-2",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2026-12-26/dia-2-celular/dia-2-q1.mp4",
+      "stories/stories-2026-12-26/dia-2-celular/02.png",
+      "stories/stories-2026-12-26/dia-2-celular/03.png"
+    ],
+    "data": "2026-12-28",
+    "hora": "12:00",
+    "status": "aprovado",
+    "pilar": "",
+    "observacao": "Stories automáticos: Teste de 1 minuto: o site no celular. Depois, no celular: quadro 4 (Enquete: Até 3 segundos / Mais de 3); quadro 5 (Link: projectatech.com.br/analise-gratuita).",
+    "story": {
+      "semana": "stories-2026-12-26",
+      "dia": 2,
+      "celular": [
+        "quadro 4 (Enquete: Até 3 segundos / Mais de 3)",
+        "quadro 5 (Link: projectatech.com.br/analise-gratuita)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-08 12:18",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      }
+    ]
+  },
+  {
     "id": "31-reel-teste-celular",
     "tipo": "reel",
     "arquivos": [
@@ -800,6 +1036,36 @@
     "pilar": "dica",
     "voz": "Muse · Helio",
     "versao": "20261206180428"
+  },
+  {
+    "id": "story-2026-12-26-dia-3",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2026-12-26/dia-3-mesa-posta/dia-3-q1.mp4",
+      "stories/stories-2026-12-26/dia-3-mesa-posta/02.png",
+      "stories/stories-2026-12-26/dia-3-mesa-posta/03.png"
+    ],
+    "data": "2026-12-29",
+    "hora": "15:00",
+    "status": "aprovado",
+    "pilar": "",
+    "observacao": "Stories automáticos: Restaurante: a fila do caixa. Depois, no celular: quadro 4 (Enquete: Fila todo dia / Só no fim de semana / Não tenho fila); quadro 5 (Link: projectatech.com.br/mesa-posta).",
+    "story": {
+      "semana": "stories-2026-12-26",
+      "dia": 3,
+      "celular": [
+        "quadro 4 (Enquete: Fila todo dia / Só no fim de semana / Não tenho fila)",
+        "quadro 5 (Link: projectatech.com.br/mesa-posta)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-08 12:18",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      }
+    ]
   },
   {
     "id": "19-mesa-posta-fechar-mesa",
@@ -828,6 +1094,36 @@
     ]
   },
   {
+    "id": "story-2026-12-26-dia-4",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2026-12-26/dia-4-meta/dia-4-q1.mp4",
+      "stories/stories-2026-12-26/dia-4-meta/02.png",
+      "stories/stories-2026-12-26/dia-4-meta/03.png"
+    ],
+    "data": "2026-12-30",
+    "hora": "12:00",
+    "status": "aprovado",
+    "pilar": "",
+    "observacao": "Stories automáticos: A meta de 2027: largar a planilha. Depois, no celular: quadro 4 (Enquete: Ainda na planilha / Já tenho sistema); quadro 5 (Link: Falar no WhatsApp).",
+    "story": {
+      "semana": "stories-2026-12-26",
+      "dia": 4,
+      "celular": [
+        "quadro 4 (Enquete: Ainda na planilha / Já tenho sistema)",
+        "quadro 5 (Link: Falar no WhatsApp)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-08 12:18",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      }
+    ]
+  },
+  {
     "id": "32-reel-meta-2027",
     "tipo": "reel",
     "arquivos": [
@@ -840,6 +1136,33 @@
     "pilar": "dica",
     "voz": "Muse · Helio",
     "versao": "20261206180428"
+  },
+  {
+    "id": "story-2026-12-26-dia-5",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2026-12-26/dia-5-ano-novo/dia-5-q1.mp4",
+      "stories/stories-2026-12-26/dia-5-ano-novo/02.png",
+      "stories/stories-2026-12-26/dia-5-ano-novo/03.png"
+    ],
+    "data": "2026-12-31",
+    "hora": "10:00",
+    "status": "aprovado",
+    "pilar": "",
+    "observacao": "Stories automáticos: Último dia de 2026.",
+    "story": {
+      "semana": "stories-2026-12-26",
+      "dia": 5,
+      "celular": []
+    },
+    "historico": [
+      {
+        "quando": "2026-12-08 12:18",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      }
+    ]
   },
   {
     "id": "33-pronto-ou-sob-medida",
@@ -860,6 +1183,66 @@
     "pilar": "oferta"
   },
   {
+    "id": "story-2027-01-02-dia-1",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2027-01-02/dia-1-pronto-ou-medida/dia-1-q1.mp4",
+      "stories/stories-2027-01-02/dia-1-pronto-ou-medida/02.png",
+      "stories/stories-2027-01-02/dia-1-pronto-ou-medida/03.png"
+    ],
+    "data": "2027-01-02",
+    "hora": "11:00",
+    "status": "aprovado",
+    "pilar": "",
+    "observacao": "Stories automáticos: Pronto ou sob medida?. Depois, no celular: quadro 4 (Enquete: Pronto / Sob medida / Ainda não sei); quadro 5 (Link: Falar no WhatsApp).",
+    "story": {
+      "semana": "stories-2027-01-02",
+      "dia": 1,
+      "celular": [
+        "quadro 4 (Enquete: Pronto / Sob medida / Ainda não sei)",
+        "quadro 5 (Link: Falar no WhatsApp)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-08 12:18",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      }
+    ]
+  },
+  {
+    "id": "story-2027-01-02-dia-2",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2027-01-02/dia-2-ep4/dia-2-q1.mp4",
+      "stories/stories-2027-01-02/dia-2-ep4/02.png",
+      "stories/stories-2027-01-02/dia-2-ep4/03.png"
+    ],
+    "data": "2027-01-04",
+    "hora": "12:00",
+    "status": "aprovado",
+    "pilar": "",
+    "observacao": "Stories automáticos: Em construção ep. 4: reserva sem aplicativo. Depois, no celular: quadro 4 (Enquete: Prefiro pelo site / Prefiro ligar); quadro 5 (Link: Falar no WhatsApp).",
+    "story": {
+      "semana": "stories-2027-01-02",
+      "dia": 2,
+      "celular": [
+        "quadro 4 (Enquete: Prefiro pelo site / Prefiro ligar)",
+        "quadro 5 (Link: Falar no WhatsApp)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-08 12:18",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      }
+    ]
+  },
+  {
     "id": "34-reel-em-construcao-ep4",
     "tipo": "reel",
     "arquivos": [
@@ -872,6 +1255,36 @@
     "pilar": "bastidores",
     "voz": "Muse · Helio",
     "versao": "20261206180428"
+  },
+  {
+    "id": "story-2027-01-02-dia-3",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2027-01-02/dia-3-mesa-posta/dia-3-q1.mp4",
+      "stories/stories-2027-01-02/dia-3-mesa-posta/02.png",
+      "stories/stories-2027-01-02/dia-3-mesa-posta/03.png"
+    ],
+    "data": "2027-01-05",
+    "hora": "15:00",
+    "status": "aprovado",
+    "pilar": "",
+    "observacao": "Stories automáticos: Mesa Posta: do pedido à conta fechada. Depois, no celular: quadro 4 (Enquete: Papel / Sistema / Os dois); quadro 5 (Link: projectatech.com.br/mesa-posta).",
+    "story": {
+      "semana": "stories-2027-01-02",
+      "dia": 3,
+      "celular": [
+        "quadro 4 (Enquete: Papel / Sistema / Os dois)",
+        "quadro 5 (Link: projectatech.com.br/mesa-posta)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-08 12:18",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      }
+    ]
   },
   {
     "id": "35-mesa-posta-4-passos",
@@ -892,6 +1305,36 @@
     "pilar": "Mesa Posta"
   },
   {
+    "id": "story-2027-01-02-dia-4",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2027-01-02/dia-4-toques/dia-4-q1.mp4",
+      "stories/stories-2027-01-02/dia-4-toques/02.png",
+      "stories/stories-2027-01-02/dia-4-toques/03.png"
+    ],
+    "data": "2027-01-06",
+    "hora": "12:00",
+    "status": "aprovado",
+    "pilar": "",
+    "observacao": "Stories automáticos: Teste de 1 minuto: toques até o WhatsApp. Depois, no celular: quadro 4 (Enquete: 1 toque / 2 toques / 3 ou mais); quadro 5 (Link: projectatech.com.br/analise-gratuita).",
+    "story": {
+      "semana": "stories-2027-01-02",
+      "dia": 4,
+      "celular": [
+        "quadro 4 (Enquete: 1 toque / 2 toques / 3 ou mais)",
+        "quadro 5 (Link: projectatech.com.br/analise-gratuita)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-08 12:18",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      }
+    ]
+  },
+  {
     "id": "36-reel-teste-whatsapp",
     "tipo": "reel",
     "arquivos": [
@@ -904,6 +1347,36 @@
     "pilar": "dica",
     "voz": "Muse · Helio",
     "versao": "20261206180428"
+  },
+  {
+    "id": "story-2027-01-02-dia-5",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2027-01-02/dia-5-resumo/dia-5-q1.mp4",
+      "stories/stories-2027-01-02/dia-5-resumo/02.png",
+      "stories/stories-2027-01-02/dia-5-resumo/03.png"
+    ],
+    "data": "2027-01-07",
+    "hora": "12:00",
+    "status": "aprovado",
+    "pilar": "",
+    "observacao": "Stories automáticos: Em construção: o resumo. Depois, no celular: quadro 4 (Enquete: 1 / 2 / 3 / 4); quadro 5 (Link: Falar no WhatsApp).",
+    "story": {
+      "semana": "stories-2027-01-02",
+      "dia": 5,
+      "celular": [
+        "quadro 4 (Enquete: 1 / 2 / 3 / 4)",
+        "quadro 5 (Link: Falar no WhatsApp)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-08 12:18",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      }
+    ]
   },
   {
     "id": "37-em-construcao-o-projeto",
@@ -922,6 +1395,36 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "bastidores"
+  },
+  {
+    "id": "story-2027-01-02-dia-6",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2027-01-02/dia-6-oficina/dia-6-q1.mp4",
+      "stories/stories-2027-01-02/dia-6-oficina/02.png",
+      "stories/stories-2027-01-02/dia-6-oficina/03.png"
+    ],
+    "data": "2027-01-08",
+    "hora": "12:00",
+    "status": "aprovado",
+    "pilar": "",
+    "observacao": "Stories automáticos: Oficina: o cliente acha a sua?. Depois, no celular: quadro 4 (Enquete: Tem site / Só Instagram / Nem um nem outro); quadro 5 (Link: projectatech.com.br/analise-gratuita).",
+    "story": {
+      "semana": "stories-2027-01-02",
+      "dia": 6,
+      "celular": [
+        "quadro 4 (Enquete: Tem site / Só Instagram / Nem um nem outro)",
+        "quadro 5 (Link: projectatech.com.br/analise-gratuita)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-08 12:18",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      }
+    ]
   },
   {
     "id": "38-reel-oficina",

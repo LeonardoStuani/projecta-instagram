@@ -1,0 +1,413 @@
+{
+  "titulo": "Semana 8 · Começando 2027",
+  "resumo": "Conversa com o feed de 02 a 08/01: pronto ou sob medida, ep. 4 e resumo da série Em construção, Mesa Posta em 4 passos, teste do WhatsApp e oficina. Publicação automática; enquete e link no celular.",
+  "dias": [
+    {
+      "n": 1,
+      "data": "2027-01-02",
+      "titulo": "Pronto ou sob medida?",
+      "pasta": "dia-1-pronto-ou-medida",
+      "horario": "11h00",
+      "postado": false,
+      "depois": "Quem votar \"Ainda não sei\": \"Oi, [nome]! Me conta em duas linhas o que a planilha faz hoje que eu te digo qual caminho faz sentido.\"",
+      "quadros": [
+        {
+          "n": 1,
+          "tipo": "gravar",
+          "texto": "Story animado: Sistema pronto ou sob medida?",
+          "adesivo": "Localização: Lages, SC",
+          "animado": {
+            "m": "sistema",
+            "t": "Sistema pronto *ou sob medida?*",
+            "tema": "escuro"
+          },
+          "video": "posts/stories-2027-01-02/dia-1-q1.mp4"
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "As duas saídas que parecem existir.",
+          "tela": {
+            "kick": "A dúvida de quem larga a planilha",
+            "titulo": "Parece que só existem *duas saídas.*",
+            "tam": "m",
+            "lista": [
+              "Um sistema enorme e genérico",
+              "Um projeto que demora meses"
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "A terceira via.",
+          "tela": {
+            "fundo": "dark",
+            "titulo": "Tem um meio do caminho: *do tamanho da sua empresa.*",
+            "sub": "Começa pelo que mais dói."
+          }
+        },
+        {
+          "n": 4,
+          "img": "04.png",
+          "adesivo": "Enquete: Pronto / Sob medida / Ainda não sei",
+          "sobre": "Enquete. Quem responde vira conversa no direct.",
+          "tela": {
+            "kick": "Responde aí",
+            "titulo": "Qual você *escolheria?*",
+            "tam": "m"
+          }
+        },
+        {
+          "n": 5,
+          "img": "05.png",
+          "adesivo": "Link: Falar no WhatsApp",
+          "sobre": "Chamada final, em laranja.",
+          "tela": {
+            "fundo": "laranja",
+            "titulo": "Na dúvida? *Me conta o seu caso.*",
+            "sub": "Manda uma mensagem no WhatsApp."
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "data": "2027-01-04",
+      "titulo": "Em construção ep. 4: reserva sem aplicativo",
+      "pasta": "dia-2-ep4",
+      "horario": "12h00",
+      "postado": false,
+      "depois": "Responder cada voto com o link do ep. 4 no feed.",
+      "quadros": [
+        {
+          "n": 1,
+          "tipo": "gravar",
+          "texto": "Story animado: Reserva pelo site, sem aplicativo.",
+          "adesivo": "Localização: Lages, SC",
+          "animado": {
+            "m": "site",
+            "t": "Reserva pelo site, *sem aplicativo.*",
+            "tema": "escuro",
+            "img": "assets/tensini-reservar.jpg"
+          },
+          "video": "posts/stories-2027-01-02/dia-2-q1.mp4"
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "O gancho do ep. 4.",
+          "tela": {
+            "kick": "Em construção · ep. 4",
+            "titulo": "Serviço, dia e período. *E pronto.*",
+            "sub": "A mensagem já sai pronta pro WhatsApp do barbeiro."
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "O resumo do caminho.",
+          "tela": {
+            "fundo": "dark",
+            "titulo": "Um caminho só *até a cadeira.*",
+            "sub": "Embaixo: mapa, endereço e horário."
+          }
+        },
+        {
+          "n": 4,
+          "img": "04.png",
+          "adesivo": "Enquete: Prefiro pelo site / Prefiro ligar",
+          "sobre": "Enquete. Quem responde vira conversa no direct.",
+          "tela": {
+            "kick": "Responde aí",
+            "titulo": "Como você *gosta de marcar?*",
+            "tam": "m"
+          }
+        },
+        {
+          "n": 5,
+          "img": "05.png",
+          "adesivo": "Link: Falar no WhatsApp",
+          "sobre": "Chamada final, em laranja.",
+          "tela": {
+            "fundo": "laranja",
+            "titulo": "Tem barbearia *ou salão?*",
+            "sub": "Manda uma mensagem no WhatsApp."
+          }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "data": "2027-01-05",
+      "titulo": "Mesa Posta: do pedido à conta fechada",
+      "pasta": "dia-3-mesa-posta",
+      "horario": "15h00 (entre o almoço e a janta)",
+      "postado": false,
+      "depois": "Quem votar \"Papel\": \"Oi, [nome]! Quer ver o Mesa Posta funcionando com o seu cardápio? Te mando um vídeo curto.\"",
+      "quadros": [
+        {
+          "n": 1,
+          "tipo": "gravar",
+          "texto": "Story animado: Do pedido à conta fechada.",
+          "adesivo": "Localização: Lages, SC",
+          "animado": {
+            "m": "comanda",
+            "t": "Do pedido *à conta fechada.*",
+            "tema": "claro"
+          },
+          "video": "posts/stories-2027-01-02/dia-3-q1.mp4"
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "O caminho do papel, em lista.",
+          "tela": {
+            "kick": "Restaurante",
+            "titulo": "O problema é *o caminho:*",
+            "tam": "m",
+            "lista": [
+              "Pedido no papel",
+              "Conta na calculadora",
+              "Dono só sabe o dia contando o caixa"
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "A virada: Mesa Posta.",
+          "tela": {
+            "fundo": "dark",
+            "titulo": "Mesa Posta: *4 passos no celular.*",
+            "sub": "Abre no navegador. Sem instalar nada."
+          }
+        },
+        {
+          "n": 4,
+          "img": "04.png",
+          "adesivo": "Enquete: Papel / Sistema / Os dois",
+          "sobre": "Enquete. Quem responde vira conversa no direct.",
+          "tela": {
+            "kick": "Responde aí",
+            "titulo": "Na sua casa, *a comanda é:*",
+            "tam": "m"
+          }
+        },
+        {
+          "n": 5,
+          "img": "05.png",
+          "adesivo": "Link: projectatech.com.br/mesa-posta",
+          "sobre": "Chamada final, em laranja.",
+          "tela": {
+            "fundo": "laranja",
+            "titulo": "Quer ver *funcionando?*",
+            "sub": "Manda MESA no WhatsApp."
+          }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "data": "2027-01-06",
+      "titulo": "Teste de 1 minuto: toques até o WhatsApp",
+      "pasta": "dia-4-toques",
+      "horario": "12h00",
+      "postado": false,
+      "depois": "Quem votar \"3 ou mais\": \"Oi, [nome]! Me manda o seu link que eu te mostro como deixar em um toque só.\"",
+      "quadros": [
+        {
+          "n": 1,
+          "tipo": "gravar",
+          "texto": "Story animado: Quantos toques até o seu WhatsApp?",
+          "adesivo": "Localização: Lages, SC",
+          "animado": {
+            "m": "botoes",
+            "t": "Quantos toques *até o seu WhatsApp?*",
+            "tema": "claro"
+          },
+          "video": "posts/stories-2027-01-02/dia-4-q1.mp4"
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "O teste em uma frase.",
+          "tela": {
+            "kick": "Teste de 1 minuto",
+            "titulo": "Abre o seu site *e conta os toques.*",
+            "sub": "Um toque? Perfeito. Três ou mais? O cliente cansou."
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "A segunda parte do teste.",
+          "tela": {
+            "fundo": "dark",
+            "titulo": "E a mensagem *já vem pronta?*",
+            "sub": "Mensagem pronta é menos gente desistindo no caminho."
+          }
+        },
+        {
+          "n": 4,
+          "img": "04.png",
+          "adesivo": "Enquete: 1 toque / 2 toques / 3 ou mais",
+          "sobre": "Enquete. Quem responde vira conversa no direct.",
+          "tela": {
+            "kick": "Testou?",
+            "titulo": "Quantos toques *deu o seu?*",
+            "tam": "m"
+          }
+        },
+        {
+          "n": 5,
+          "img": "05.png",
+          "adesivo": "Link: projectatech.com.br/analise-gratuita",
+          "sobre": "Chamada final, em laranja.",
+          "tela": {
+            "fundo": "laranja",
+            "titulo": "Peça sua *análise gratuita.*",
+            "sub": "Link na bio."
+          }
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "data": "2027-01-07",
+      "titulo": "Em construção: o resumo",
+      "pasta": "dia-5-resumo",
+      "horario": "12h00",
+      "postado": false,
+      "depois": "Quem votar: \"Oi, [nome]! Boa escolha. Quer ver como essa parte ficaria no site da sua empresa?\"",
+      "quadros": [
+        {
+          "n": 1,
+          "tipo": "gravar",
+          "texto": "Story animado: Em construção: o resumo.",
+          "adesivo": "Localização: Lages, SC",
+          "animado": {
+            "m": "site",
+            "t": "Em construção: *o resumo.*",
+            "tema": "escuro",
+            "img": "assets/tensini-pedro.jpg"
+          },
+          "video": "posts/stories-2027-01-02/dia-5-q1.mp4"
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "As 4 partes da série.",
+          "tela": {
+            "kick": "Série Em construção",
+            "titulo": "Um site de barbearia *em 4 partes:*",
+            "tam": "m",
+            "lista": [
+              "Abertura com vídeo",
+              "O ritual em seis passos",
+              "Os cortes de verdade",
+              "Reserva pelo WhatsApp"
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "Chamada para a estreia.",
+          "tela": {
+            "fundo": "dark",
+            "titulo": "A estreia *está chegando.*",
+            "sub": "Segue a @projectatech pra ver."
+          }
+        },
+        {
+          "n": 4,
+          "img": "04.png",
+          "adesivo": "Enquete: 1 / 2 / 3 / 4",
+          "sobre": "Enquete. Quem responde vira conversa no direct.",
+          "tela": {
+            "kick": "Responde aí",
+            "titulo": "Qual parte *faz falta no seu site?*",
+            "tam": "m"
+          }
+        },
+        {
+          "n": 5,
+          "img": "05.png",
+          "adesivo": "Link: Falar no WhatsApp",
+          "sobre": "Chamada final, em laranja.",
+          "tela": {
+            "fundo": "laranja",
+            "titulo": "Quer um site *assim?*",
+            "sub": "Manda uma mensagem no WhatsApp."
+          }
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "data": "2027-01-08",
+      "titulo": "Oficina: o cliente acha a sua?",
+      "pasta": "dia-6-oficina",
+      "horario": "12h00",
+      "postado": false,
+      "depois": "Quem votar \"Só Instagram\" ou \"Nem um nem outro\": \"Oi, [nome]! Quer que eu pesquise a sua oficina no Google e te mostre o que o cliente vê?\"",
+      "quadros": [
+        {
+          "n": 1,
+          "tipo": "gravar",
+          "texto": "Story animado: \"Mecânico perto de mim\": ele te acha?",
+          "adesivo": "Localização: Lages, SC",
+          "animado": {
+            "m": "lupa",
+            "t": "\"Mecânico perto de mim\": *ele te acha?*",
+            "tema": "escuro"
+          },
+          "video": "posts/stories-2027-01-02/dia-6-q1.mp4"
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "Como o cliente escolhe.",
+          "tela": {
+            "kick": "Oficina mecânica",
+            "titulo": "Ele vê três oficinas *e chama uma.*",
+            "sub": "Quem passa mais confiança leva o carro."
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "O que o site faz.",
+          "tela": {
+            "fundo": "dark",
+            "titulo": "O orçamento já chega *com o carro e o problema.*",
+            "sub": "Site com serviços, fotos da oficina e WhatsApp."
+          }
+        },
+        {
+          "n": 4,
+          "img": "04.png",
+          "adesivo": "Enquete: Tem site / Só Instagram / Nem um nem outro",
+          "sobre": "Enquete. Quem responde vira conversa no direct.",
+          "tela": {
+            "kick": "Responde aí",
+            "titulo": "A sua oficina *tem site?*",
+            "tam": "m"
+          }
+        },
+        {
+          "n": 5,
+          "img": "05.png",
+          "adesivo": "Link: projectatech.com.br/analise-gratuita",
+          "sobre": "Chamada final, em laranja.",
+          "tela": {
+            "fundo": "laranja",
+            "titulo": "Peça sua *análise gratuita.*",
+            "sub": "Link na bio."
+          }
+        }
+      ]
+    }
+  ]
+}

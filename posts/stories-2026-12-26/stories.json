@@ -1,0 +1,321 @@
+{
+  "titulo": "Semana 7 · Fechando 2026",
+  "resumo": "Conversa com o feed de 26 a 31/12: checklist de 2027, teste do celular, Mesa Posta no caixa, a meta de largar a planilha e o Ano-Novo. Publicação automática; enquete e link no celular.",
+  "dias": [
+    {
+      "n": 1,
+      "data": "2026-12-26",
+      "titulo": "Checklist de 2027",
+      "pasta": "dia-1-checklist",
+      "horario": "11h00",
+      "postado": false,
+      "depois": "Quem votar \"Falta algum\": \"Oi, [nome]! Me diz o nome da empresa que eu confiro os três pra você.\"",
+      "quadros": [
+        {
+          "n": 1,
+          "tipo": "gravar",
+          "texto": "Story animado: Sua empresa pronta pra 2027?",
+          "adesivo": "Localização: Lages, SC",
+          "animado": {
+            "m": "lupa",
+            "t": "Sua empresa *pronta pra 2027?*",
+            "tema": "escuro"
+          },
+          "video": "posts/stories-2026-12-26/dia-1-q1.mp4"
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "Três itens do checklist do post de hoje.",
+          "tela": {
+            "kick": "Checklist",
+            "titulo": "Antes de 2027, *confere:*",
+            "tam": "m",
+            "check": true,
+            "lista": [
+              "Aparece no Google em Lages",
+              "Site abre rápido no celular",
+              "WhatsApp a um toque"
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "A ideia central do post.",
+          "tela": {
+            "fundo": "dark",
+            "titulo": "O que falta *não aparece no caixa.*",
+            "sub": "Aparece no cliente que procurou e não achou."
+          }
+        },
+        {
+          "n": 4,
+          "img": "04.png",
+          "adesivo": "Enquete: Tenho os 3 / Falta algum",
+          "sobre": "Enquete. Quem responde vira conversa no direct.",
+          "tela": {
+            "kick": "Conta aí",
+            "titulo": "Quantos desses *você já tem?*",
+            "tam": "m"
+          }
+        },
+        {
+          "n": 5,
+          "img": "05.png",
+          "adesivo": "Link: projectatech.com.br/analise-gratuita",
+          "sobre": "Chamada final, em laranja.",
+          "tela": {
+            "fundo": "laranja",
+            "titulo": "Quer saber *o que falta?*",
+            "sub": "A análise é gratuita."
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "data": "2026-12-28",
+      "titulo": "Teste de 1 minuto: o site no celular",
+      "pasta": "dia-2-celular",
+      "horario": "12h00",
+      "postado": false,
+      "depois": "Quem votar \"Mais de 3\": \"Oi, [nome]! Me manda o link que eu te digo o que está deixando ele lento.\"",
+      "quadros": [
+        {
+          "n": 1,
+          "tipo": "gravar",
+          "texto": "Story animado: Abre o seu site no celular agora.",
+          "adesivo": "Localização: Lages, SC",
+          "animado": {
+            "m": "site",
+            "t": "Abre o seu site *no celular agora.*",
+            "tema": "escuro",
+            "img": "assets/eixosul-celular.png"
+          },
+          "video": "posts/stories-2026-12-26/dia-2-q1.mp4"
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "O teste em uma frase.",
+          "tela": {
+            "kick": "Teste de 1 minuto",
+            "titulo": "Fora do Wi-Fi, *conta os segundos.*",
+            "sub": "Passou de três? Tem cliente que já fechou a aba."
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "A segunda parte do teste.",
+          "tela": {
+            "fundo": "dark",
+            "titulo": "Agora acha o WhatsApp *sem dar zoom.*",
+            "sub": "Achou rápido? Ótimo. Não achou? Dá pra arrumar."
+          }
+        },
+        {
+          "n": 4,
+          "img": "04.png",
+          "adesivo": "Enquete: Até 3 segundos / Mais de 3",
+          "sobre": "Enquete. Quem responde vira conversa no direct.",
+          "tela": {
+            "kick": "Testou?",
+            "titulo": "Quanto tempo *deu o seu?*",
+            "tam": "m"
+          }
+        },
+        {
+          "n": 5,
+          "img": "05.png",
+          "adesivo": "Link: projectatech.com.br/analise-gratuita",
+          "sobre": "Chamada final, em laranja.",
+          "tela": {
+            "fundo": "laranja",
+            "titulo": "Peça sua *análise gratuita.*",
+            "sub": "Link na bio."
+          }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "data": "2026-12-29",
+      "titulo": "Restaurante: a fila do caixa",
+      "pasta": "dia-3-mesa-posta",
+      "horario": "15h00 (entre o almoço e a janta)",
+      "postado": false,
+      "depois": "Quem votar \"Fila todo dia\": \"Oi, [nome]! Quer ver o Mesa Posta fechando uma mesa? Te mando um vídeo curto.\"",
+      "quadros": [
+        {
+          "n": 1,
+          "tipo": "gravar",
+          "texto": "Story animado: A fila do caixa é de conta refeita?",
+          "adesivo": "Localização: Lages, SC",
+          "animado": {
+            "m": "comanda",
+            "t": "A fila do caixa *é de conta refeita?*",
+            "tema": "claro"
+          },
+          "video": "posts/stories-2026-12-26/dia-3-q1.mp4"
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "Por que a fila acontece.",
+          "tela": {
+            "kick": "Restaurante",
+            "titulo": "A fila quase nunca é *de gente demais.*",
+            "tam": "m",
+            "lista": [
+              "Item que não foi lançado",
+              "Mesa que juntou com outra",
+              "Cliente que não reconhece o pedido"
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "A virada: Mesa Posta.",
+          "tela": {
+            "fundo": "dark",
+            "titulo": "Mesa Posta: *a conta já chega pronta.*",
+            "sub": "Abre no navegador. Sem instalar nada."
+          }
+        },
+        {
+          "n": 4,
+          "img": "04.png",
+          "adesivo": "Enquete: Fila todo dia / Só no fim de semana / Não tenho fila",
+          "sobre": "Enquete. Quem responde vira conversa no direct.",
+          "tela": {
+            "kick": "Responde aí",
+            "titulo": "Na sua casa, *o caixa trava?*",
+            "tam": "m"
+          }
+        },
+        {
+          "n": 5,
+          "img": "05.png",
+          "adesivo": "Link: projectatech.com.br/mesa-posta",
+          "sobre": "Chamada final, em laranja.",
+          "tela": {
+            "fundo": "laranja",
+            "titulo": "Quer ver *funcionando?*",
+            "sub": "Manda MESA no WhatsApp."
+          }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "data": "2026-12-30",
+      "titulo": "A meta de 2027: largar a planilha",
+      "pasta": "dia-4-meta",
+      "horario": "12h00",
+      "postado": false,
+      "depois": "Quem votar \"Ainda na planilha\": \"Oi, [nome]! Me conta o que a planilha controla hoje que eu te mostro como ficaria num sistema simples.\"",
+      "quadros": [
+        {
+          "n": 1,
+          "tipo": "gravar",
+          "texto": "Story animado: A meta de 2027: largar a planilha.",
+          "adesivo": "Localização: Lages, SC",
+          "animado": {
+            "m": "planilha",
+            "t": "A meta de 2027: *largar a planilha.*",
+            "tema": "escuro"
+          },
+          "video": "posts/stories-2026-12-26/dia-4-q1.mp4"
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "O risco da pessoa da planilha.",
+          "tela": {
+            "kick": "Meta pra 2027",
+            "titulo": "Se a pessoa da planilha *sai de férias...*",
+            "sub": "Ninguém sabe o que está em aberto."
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "O que um sistema simples resolve.",
+          "tela": {
+            "fundo": "dark",
+            "titulo": "Cada um vê o que é seu. *O dono vê tudo.*",
+            "sub": "Não precisa ser gigante. Precisa ser do seu jeito."
+          }
+        },
+        {
+          "n": 4,
+          "img": "04.png",
+          "adesivo": "Enquete: Ainda na planilha / Já tenho sistema",
+          "sobre": "Enquete. Quem responde vira conversa no direct.",
+          "tela": {
+            "kick": "Responde aí",
+            "titulo": "2027 começa *com o quê?*",
+            "tam": "m"
+          }
+        },
+        {
+          "n": 5,
+          "img": "05.png",
+          "adesivo": "Link: Falar no WhatsApp",
+          "sobre": "Chamada final, em laranja.",
+          "tela": {
+            "fundo": "laranja",
+            "titulo": "Quer começar 2027 *fora da planilha?*",
+            "sub": "Manda uma mensagem no WhatsApp."
+          }
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "data": "2026-12-31",
+      "titulo": "Último dia de 2026",
+      "pasta": "dia-5-ano-novo",
+      "horario": "10h00",
+      "postado": false,
+      "depois": "",
+      "quadros": [
+        {
+          "n": 1,
+          "tipo": "gravar",
+          "texto": "Story animado: Último dia de 2026.",
+          "adesivo": "Localização: Lages, SC",
+          "animado": {
+            "m": "cafe",
+            "t": "Último dia *de 2026.*",
+            "tema": "claro"
+          },
+          "video": "posts/stories-2026-12-26/dia-5-q1.mp4"
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "Fechamento do ano, sem venda.",
+          "tela": {
+            "kick": "Fechando o ano",
+            "titulo": "2026 foi o ano *da Projecta nascer.*",
+            "sub": "Sites, sistemas e muita conversa aqui pelo direct."
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "Desejo de Ano-Novo.",
+          "tela": {
+            "fundo": "dark",
+            "titulo": "Feliz 2027. *A gente se vê no sábado.*",
+            "sub": "Bom descanso."
+          }
+        }
+      ]
+    }
+  ]
+}
