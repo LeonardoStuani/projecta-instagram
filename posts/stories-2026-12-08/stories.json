@@ -1,0 +1,64 @@
+{
+  "titulo": "Extra · 08/12 · 13 sinais do site",
+  "resumo": "Story extra de hoje, puxando o carrossel das 14h (3 sinais de que o site perde cliente). Tudo automático: vídeo e três telas, sem adesivo.",
+  "dias": [
+    {
+      "n": 1,
+      "data": "2026-12-08",
+      "titulo": "Seu site perde cliente sem avisar",
+      "pasta": "dia-1-sinais",
+      "horario": "14h30 (meia hora depois do carrossel)",
+      "postado": false,
+      "auto": true,
+      "depois": "Quem responder com o número nos comentários do post: agradecer e oferecer a análise gratuita.",
+      "quadros": [
+        {
+          "n": 1,
+          "tipo": "gravar",
+          "texto": "Story animado: Oito botões. Cadê o WhatsApp?",
+          "animado": {
+            "m": "botoes",
+            "t": "Oito botões. *Cadê o WhatsApp?*",
+            "tema": "claro"
+          },
+          "video": "posts/stories-2026-12-08/dia-1-q1.mp4"
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "O gancho do carrossel, em lista.",
+          "tela": {
+            "kick": "Novo no feed",
+            "titulo": "3 sinais de que o site *perde cliente:*",
+            "tam": "m",
+            "lista": [
+              "Demora pra abrir no 4G",
+              "WhatsApp escondido",
+              "Não diz o que você faz"
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "O problema: ninguém avisa.",
+          "tela": {
+            "fundo": "dark",
+            "titulo": "Ninguém liga pra dizer *que desistiu.*",
+            "sub": "A pessoa volta pro Google e chama o próximo."
+          }
+        },
+        {
+          "n": 4,
+          "img": "04.png",
+          "sobre": "Chamada para o post, sem adesivo.",
+          "tela": {
+            "fundo": "laranja",
+            "titulo": "Quantos dos 3 *o seu tem?*",
+            "sub": "Responde com o número no post de hoje."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -335,6 +335,34 @@
     ]
   },
   {
+    "id": "story-2026-12-08-dia-1",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2026-12-08/dia-1-sinais/dia-1-q1.mp4",
+      "stories/stories-2026-12-08/dia-1-sinais/02.png",
+      "stories/stories-2026-12-08/dia-1-sinais/03.png",
+      "stories/stories-2026-12-08/dia-1-sinais/04.png"
+    ],
+    "data": "2026-12-08",
+    "hora": "14:30",
+    "status": "aprovado",
+    "pilar": "",
+    "observacao": "Stories automáticos: Seu site perde cliente sem avisar.",
+    "story": {
+      "semana": "stories-2026-12-08",
+      "dia": 1,
+      "celular": []
+    },
+    "historico": [
+      {
+        "quando": "2026-12-08 13:52",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      }
+    ]
+  },
+  {
     "id": "23-reel-em-construcao-ep1",
     "tipo": "reel",
     "arquivos": [
