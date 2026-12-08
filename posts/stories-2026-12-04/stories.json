@@ -271,7 +271,7 @@
       "titulo": "Em construção: começou",
       "pasta": "dia-5-construcao",
       "horario": "18h30",
-      "postado": false,
+      "postado": true,
       "depois": "Quem votar \"Tenho\" ou \"Quero ter\": \"Oi, [nome]! Me conta: o seu site hoje mostra os cortes de verdade?\"",
       "quadros": [
         {
