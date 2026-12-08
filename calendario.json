@@ -323,7 +323,7 @@
     "legenda": "media/13-sinais-do-site/legenda.txt",
     "data": "2026-12-08",
     "hora": "14:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "dica",
     "historico": [
       {
@@ -332,7 +332,10 @@
         "acao": "editou",
         "texto": "Calendário de 5 semanas refeito em 03/12/2026."
       }
-    ]
+    ],
+    "media_id": "17999755722047319",
+    "link": "https://www.instagram.com/p/Dgp8WuynEom/",
+    "publicado_em": "2026-12-07 14:15"
   },
   {
     "id": "story-2026-12-08-dia-1",
