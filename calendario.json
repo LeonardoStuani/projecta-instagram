@@ -369,36 +369,6 @@
     "publicado_em": "2026-12-08 14:35"
   },
   {
-    "id": "story-2026-12-04-dia-5",
-    "tipo": "story",
-    "arquivos": [
-      "stories/stories-2026-12-04/dia-5-construcao/dia-5-q1.mp4",
-      "stories/stories-2026-12-04/dia-5-construcao/03.png"
-    ],
-    "data": "2026-12-09",
-    "hora": "18:30",
-    "status": "aprovado",
-    "pilar": "",
-    "observacao": "Stories automáticos: Em construção: começou. Depois, no celular: quadro 2 (Menção: @tensinibarbiere_); quadro 4 (Enquete: Tenho site / Quero ter / Só Instagram); quadro 5 (Link: Ver o ep. 1).",
-    "story": {
-      "semana": "stories-2026-12-04",
-      "dia": 5,
-      "celular": [
-        "quadro 2 (Menção: @tensinibarbiere_)",
-        "quadro 4 (Enquete: Tenho site / Quero ter / Só Instagram)",
-        "quadro 5 (Link: Ver o ep. 1)"
-      ]
-    },
-    "historico": [
-      {
-        "quando": "2026-12-06 10:26",
-        "quem": "agência",
-        "acao": "agendou",
-        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
-      }
-    ]
-  },
-  {
     "id": "story-2026-12-04-dia-6",
     "tipo": "story",
     "arquivos": [
@@ -406,9 +376,9 @@
       "stories/stories-2026-12-04/dia-6-comanda/02.png",
       "stories/stories-2026-12-04/dia-6-comanda/03.png"
     ],
-    "data": "2026-12-10",
+    "data": "2026-12-09",
     "hora": "15:00",
-    "status": "aprovado",
+    "status": "pendente",
     "pilar": "",
     "observacao": "Stories automáticos: Restaurante: comanda de papel. Depois, no celular: quadro 4 (Enquete: Papel / Sistema / Os dois); quadro 5 (Link: projectatech.com.br/mesa-posta).",
     "story": {
@@ -425,6 +395,12 @@
         "quem": "agência",
         "acao": "agendou",
         "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      },
+      {
+        "quando": "2026-12-09 15:23",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Post alterado depois de enviado: voltou para pendente."
       }
     ]
   },
@@ -456,6 +432,42 @@
     "media_id": "18214324810318017",
     "link": "https://www.instagram.com/p/Dgfkym3Fnef/",
     "publicado_em": "2026-12-03 13:37"
+  },
+  {
+    "id": "story-2026-12-04-dia-5",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2026-12-04/dia-5-construcao/dia-5-q1.mp4",
+      "stories/stories-2026-12-04/dia-5-construcao/03.png"
+    ],
+    "data": "2026-12-10",
+    "hora": "18:30",
+    "status": "pendente",
+    "pilar": "",
+    "observacao": "Stories automáticos: Em construção: começou. Depois, no celular: quadro 2 (Menção: @tensinibarbiere_); quadro 4 (Enquete: Tenho site / Quero ter / Só Instagram); quadro 5 (Link: Ver o ep. 1).",
+    "story": {
+      "semana": "stories-2026-12-04",
+      "dia": 5,
+      "celular": [
+        "quadro 2 (Menção: @tensinibarbiere_)",
+        "quadro 4 (Enquete: Tenho site / Quero ter / Só Instagram)",
+        "quadro 5 (Link: Ver o ep. 1)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-06 10:26",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      },
+      {
+        "quando": "2026-12-09 15:23",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Post alterado depois de enviado: voltou para pendente."
+      }
+    ]
   },
   {
     "id": "story-2026-12-11-dia-1",
