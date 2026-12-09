@@ -396,9 +396,7 @@ def aprovar(b):
             raise SystemExit("Conecte o Instagram do cliente antes de agendar (Conexões).")
         if e.get("tipo") != "reel" and not ig.CTX.get("IG_MEDIA_BASE_URL"):
             raise SystemExit("Imagens precisam de um endereço público (painel na nuvem, ou IG_MEDIA_BASE_URL do cliente). Reels funcionam sem isso.")
-        historico(e, "agência", "agendou", f"Agendado para {e['data']} {e.get('hora', '')}.")
-    e["status"] = "aprovado"
-    e.pop("erro", None)
+    ig.agendar_aprovado(cal, e, "cliente" if e.get("status") == "aprovado_cliente" else "agência")   # regra 09/12: hora passou → próximo horário livre (com rastro)
     ig.cal_save(cal)
     if ig.CTX.get("slug"):
         # a Meta baixa a imagem do painel online (/midia), que só entrega post aprovado: manda já, sem esperar a hora cheia
@@ -1273,6 +1271,7 @@ def portal_aprovar(b):
         raise SystemExit("Este post não está esperando a sua aprovação.")
     e["status"] = "aprovado_cliente"
     historico(e, "cliente", "aprovou", (b.get("texto") or "").strip())
+    ig.agendar_aprovado(cal, e, "cliente")   # regra 09/12: aprovou = agendado, sem passo manual
     ig.cal_save(cal)
     return {"ok": True}
 
@@ -1404,10 +1403,14 @@ def renovar_tokens():
 def publicar_vencidos(slug):
     """Publica os posts do cliente que VOCÊ agendou (status aprovado) e cuja hora já chegou."""
     ctx = clientes.contexto(slug)
-    if not ctx.get("IG_ACCESS_TOKEN"):
-        return
     with LOCK, ig.usar(ctx):
         cal = ig.cal_load()
+        feitos = ig.agendar_aprovados_pendentes(cal)   # aprovação vinda do portal online: agenda já, sem passo manual
+        if feitos:
+            ig.cal_save(cal)
+            print(f"[{slug}] agendado automaticamente: {', '.join(feitos)}")
+        if not ctx.get("IG_ACCESS_TOKEN"):
+            return
         agora_ = datetime.now(ig.TZ)
         for e in cal:
             if e.get("status") != "aprovado" or not e.get("data"):

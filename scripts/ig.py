@@ -473,12 +473,86 @@ def cmd_plano(a):
               + (f"  {e.get('link','')}" if e.get("link") else ""))
 
 
+# ---------- Regra de 09/12/2026: aprovado = agendado, sem passo manual ----------
+# Aprovou (cliente no portal ou Leo no painel) → o post vira "aprovado" (= agendado) na mesma hora.
+# Hora planejada ainda não chegou: fica nela. Já passou: vai para o próximo horário livre do mesmo dia
+# (horários que o perfil já usa no calendário); sem horário livre no dia, vai para o mesmo horário do dia seguinte.
+# A mesma regra existe em dashboard-projecta/src/lib/portal-regras.mjs (agendarAprovado): mexeu aqui, mexa lá.
+MARGEM_AGENDAR_MIN = 10   # horário livre precisa estar pelo menos 10 min à frente (o agendador roda a cada 5 min)
+STATUS_OCUPA = ("pendente", "aguardando_cliente", "ajuste", "aprovado_cliente", "aprovado", "publicado", "erro")
+
+
+def _dt(d, h):
+    return datetime.strptime(f"{d} {h}", "%Y-%m-%d %H:%M").replace(tzinfo=TZ)
+
+
+def proximo_horario_livre(cal, e, agora):
+    """(data, hora) para um post aprovado depois do horário planejado. Story só disputa horário com story."""
+    story = e.get("tipo") == "story"
+    hora0 = e.get("hora") or "18:00"
+    slots = sorted({x.get("hora") for x in cal if x.get("hora") and (x.get("tipo") == "story") == story} | {hora0})
+
+    def livre(d, h):
+        return not any(x is not e and x.get("data") == d and x.get("hora") == h
+                       and (x.get("tipo") == "story") == story and x.get("status") in STATUS_OCUPA for x in cal)
+
+    limite = agora + timedelta(minutes=MARGEM_AGENDAR_MIN)
+    dia = max(datetime.strptime(e["data"], "%Y-%m-%d").date() if e.get("data") else agora.date(), agora.date())
+    for h in slots:  # 1) mesmo dia, próximo horário livre
+        d = dia.isoformat()
+        if _dt(d, h) >= limite and livre(d, h):
+            return d, h
+    for n in range(1, 31):  # 2) mesmo horário do dia seguinte (ocupado: próximo horário livre daquele dia)
+        d = (dia + timedelta(days=n)).isoformat()
+        for h in [hora0] + [s for s in slots if s > hora0] + [s for s in slots if s < hora0]:
+            if livre(d, h):
+                return d, h
+    return (dia + timedelta(days=1)).isoformat(), hora0
+
+
+def agendar_aprovado(cal, e, quem="cliente", agora=None):
+    """Põe o post aprovado direto na fila de publicação (status aprovado) e registra o rastro em
+    e["agendamento_auto"]: quando foi aprovado, quando foi agendado, horário original e o novo."""
+    agora = agora or datetime.now(TZ)
+    ag = agora.strftime("%Y-%m-%d %H:%M")
+    aprovs = [h for h in e.get("historico", []) if h.get("acao") == "aprovou"]
+    aprovado_em = aprovs[-1]["quando"] if aprovs and quem == "cliente" else ag
+    d0, h0 = e.get("data") or "", e.get("hora") or "18:00"
+    if d0 and _dt(d0, h0) > agora:
+        d, h = d0, h0
+    else:
+        d, h = proximo_horario_livre(cal, e, agora)
+    remanejado = (d, h) != (d0, h0)
+    e.update(status="aprovado", data=d, hora=h)
+    e.pop("erro", None)
+    e["agendamento_auto"] = {"aprovado_em": aprovado_em, "aprovado_por": quem, "agendado_em": ag,
+                             "horario_original": f"{d0} {h0}".strip(), "agendado_para": f"{d} {h}", "remanejado": remanejado}
+    texto = f"Agendado automaticamente para {d} {h}."
+    if remanejado:
+        texto += (f" Remanejado de {d0} {h0}: a aprovação chegou depois do horário planejado." if d0
+                  else " O post não tinha data: entrou no próximo horário livre.")
+    e.setdefault("historico", []).append({"quando": ag, "quem": "agência", "acao": "agendou", "texto": texto})
+    return e["agendamento_auto"]
+
+
+def agendar_aprovados_pendentes(cal, agora=None):
+    """Rede de segurança: nenhum post fica parado em aprovado_cliente (ex.: aprovação que chegou pelo portal online
+    antes desta regra). Não toca em pendente nem aguardando_cliente. Devolve os ids agendados."""
+    feitos = []
+    for e in cal:
+        if e.get("status") == "aprovado_cliente":
+            agendar_aprovado(cal, e, "cliente", agora)
+            feitos.append(e["id"])
+    return feitos
+
+
 def cmd_aprovar(a):
     c = cal_load(); e = find(c, a[0])
     if not e["data"]:
         sys.exit("Defina a data antes: edite calendario.json ou rode preparar com --data.")
-    e["status"] = "aprovado"; cal_save(c)
-    print(f"Aprovado: {e['id']} sai em {e['data']} às {e['hora']} (horário de Brasília). Faça commit e push.")
+    r = agendar_aprovado(c, e, "agência"); cal_save(c)
+    extra = f" (remanejado de {r['horario_original']})" if r["remanejado"] else ""
+    print(f"Aprovado: {e['id']} sai em {e['data']} às {e['hora']}{extra} (horário de Brasília). Faça commit e push.")
 
 
 def cmd_publicar(a):
