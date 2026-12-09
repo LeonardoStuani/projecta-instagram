@@ -252,3 +252,33 @@ Um site com os serviços, fotos da oficina, endereço e WhatsApp te coloca no jo
 E o pedido de orçamento já chega com o carro e o problema escritos.
 Projecta. Sites pra oficina, feitos em Lages. Análise gratuita no link da bio.
 ```
+
+---
+
+## Extra · Vídeo comercial "Escritório Projecta" (16:9, fora da fila de Reels) · criado 09/12
+
+**Nome do arquivo:** `Narração escritorio-projecta.mp3`  
+**Tom:** Natural · **Velocidade:** 100%  
+**Orientações:** tom de apresentação de empresa, confiante e tranquilo. **Pausa longa (1 segundo) entre uma linha e outra**: é nela que o vídeo troca de cena. Dentro da mesma linha, pausa curta normal. Caprichar na última linha.
+
+**Texto:**
+
+```
+Essa é a Projecta. Um escritório onde cada sistema nasce com processo.
+Tudo começa na recepção: chegou o pedido de um sistema de gestão pra uma clínica.
+O comercial entende o negócio: agenda, pacientes e financeiro.
+A gerência quebra o projeto em etapas e coloca tudo no quadro.
+No andar de cima, a arquitetura desenha a base: telas, banco de dados e integrações.
+O design cria telas simples, pra quem usa todo dia.
+Front-end e back-end constroem juntos: o que a clínica vê e o motor por trás.
+Antes de qualquer entrega, o QA testa tudo, no computador e no celular.
+A segurança confere senhas, dados e LGPD.
+O DevOps prepara a publicação. Mas nada vai pro ar sem aprovação.
+O gerente valida e leva a entrega até a sala do CEO.
+Aqui, cada especialista é um agente de inteligência artificial. E a decisão final é humana: do nosso CEO.
+Depois de aprovado, o sistema entra no painel, no ar e acompanhado.
+Projecta. Sistemas sob medida, com processo, validação e aprovação final.
+```
+
+Depois de gerar: peça "monta o vídeo do escritório com a voz". O Claude roda
+`node escritorio-projecta/filme/gravar.mjs --audio "<Downloads>\Narração escritorio-projecta.mp3"` (mede as pausas e encaixa cada cena na fala).
