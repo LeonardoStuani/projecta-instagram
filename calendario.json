@@ -378,7 +378,7 @@
     ],
     "data": "2026-12-09",
     "hora": "15:30",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "",
     "observacao": "Stories automáticos: Restaurante: comanda de papel. Depois, no celular: quadro 4 (Enquete: Papel / Sistema / Os dois); quadro 5 (Link: projectatech.com.br/mesa-posta).",
     "story": {
@@ -401,8 +401,22 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Post alterado depois de enviado: voltou para pendente."
+      },
+      {
+        "quando": "2026-12-09 15:24",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2026-12-09 15:30."
       }
-    ]
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-09 15:24",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-09 15:24",
+      "horario_original": "2026-12-09 15:30",
+      "agendado_para": "2026-12-09 15:30",
+      "remanejado": false
+    }
   },
   {
     "id": "18-mesa-posta-bloquinho",
