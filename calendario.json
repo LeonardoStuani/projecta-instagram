@@ -369,20 +369,6 @@
     "publicado_em": "2026-12-08 14:35"
   },
   {
-    "id": "23-reel-em-construcao-ep1",
-    "tipo": "reel",
-    "arquivos": [
-      "23-reel-em-construcao-ep1/reel-em-construcao-ep1.mp4"
-    ],
-    "legenda": "media/23-reel-em-construcao-ep1/legenda.txt",
-    "data": "2026-12-09",
-    "hora": "18:00",
-    "status": "pendente",
-    "pilar": "bastidores",
-    "voz": "Muse · Helio",
-    "versao": "20261206180427"
-  },
-  {
     "id": "story-2026-12-04-dia-5",
     "tipo": "story",
     "arquivos": [
