@@ -3,7 +3,7 @@ rem Sincroniza os dados dos clientes (clientes/, repositório privado projecta-a
 rem Roda a cada 10 min pela tarefa "Projecta - sincronizar clientes". Log em autosync.log (na pasta do agente).
 rem Se o GitHub não conectar pela rota normal (aconteceu em 03/12/2026), tenta pelos IPs globais do GitHub.
 setlocal
-set "AG=C:\Users\Leo Stuani\Downloads\PLANO\projecta-instagram-agent\projecta-instagram-agent"
+set "AG=D:\PLANO\projecta-instagram-agent\projecta-instagram-agent"
 set "GIT=S:\Git\cmd\git.exe"
 set "LOG=%AG%\autosync.log"
 cd /d "%AG%\clientes" || exit /b 1
