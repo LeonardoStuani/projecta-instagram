@@ -458,7 +458,7 @@
     ],
     "data": "2026-12-11",
     "hora": "12:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "",
     "observacao": "Stories automáticos: A planilha de uma pessoa só. Depois, no celular: quadro 4 (Enquete: Fecharia tranquilo / Ia ligar pra ela); quadro 5 (Link: Falar no WhatsApp).",
     "story": {
@@ -476,7 +476,10 @@
         "acao": "agendou",
         "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
       }
-    ]
+    ],
+    "media_id": "17903002551615348",
+    "link": "",
+    "publicado_em": "2026-12-11 12:02"
   },
   {
     "id": "15-reel-planilha",
