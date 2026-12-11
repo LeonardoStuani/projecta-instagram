@@ -490,7 +490,7 @@
     "legenda": "media/15-reel-planilha/legenda.txt",
     "data": "2026-12-11",
     "hora": "18:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "dica",
     "observacao": "Reel animado (sem gravar). Vídeo sem áudio: se puder, publique pelo app com um áudio em alta. Mesmo tema do carrossel 11, uma semana depois.",
     "capa_s": 1.5,
@@ -503,7 +503,10 @@
       }
     ],
     "versao": "20261206180427",
-    "voz": "Muse · Helio"
+    "voz": "Muse · Helio",
+    "media_id": "18123047794786009",
+    "link": "https://www.instagram.com/reel/Dg0pi9zP_hR/",
+    "publicado_em": "2026-12-11 18:03"
   },
   {
     "id": "story-2026-12-11-dia-2",
