@@ -72,7 +72,8 @@ Comparativo completo em `instagram/hype-lab-comparativo.md`. Resumo:
 ## 6. Vídeo "Escritório Projecta"
 
 - Narração nova validada contra o texto (95%; a diferença é a grafia do reconhecedor).
-- Status do render: ver o fim deste relatório.
+- Renderizando com a voz nova desde 20h10 (cerca de 1 hora). Fica em `D:\PLANO\escritorio-projecta\filme\saida\escritorio-projecta.mp4`.
+  O vídeo anterior foi guardado em `filme/saida/antigos/antes-voz-nova-20261211/`.
 
 ## 7. Agentes e skills validados
 
@@ -88,3 +89,10 @@ Comparativo completo em `instagram/hype-lab-comparativo.md`. Resumo:
 1. ⚠️ Reiniciar o painel da VPS (comando acima) ou esperar o post de amanhã, 10h.
 2. ⚠️ Gravar 24-reel-teste-google e 24-reel-teste-google-B no Muse (fichas em `instagram/narracoes-muse.md`).
 3. Aprovar no painel da nuvem os posts pendentes (40 sai amanhã, 12/12, às 18h).
+
+## Conferência final (20h15)
+
+- Calendário de 11/12 a 08/01: 1 post no feed por dia, nenhum horário repetido, toda mídia existe.
+- 59 posts na fila: 0 erros na checagem. 3 avisos, todos de posts sem data (24 A/B e 03-case-eixo-sul).
+- Tudo enviado ao GitHub (commit 0321c5d). O GitHub já serve os vídeos novos (tamanho conferido).
+- Sincronia legenda × voz nos 13 reels: atraso médio de 0,02 a 0,03 s (o reel 40 chegava a 4 s de manhã).
