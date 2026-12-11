@@ -1,10 +1,47 @@
 {
- "bpm": 112, "drop": 3.4, "fim": 17.0, "corte_batida": 13.0,
+ "bpm": 112,
+ "drop": 5.07,
+ "fim": 15.47,
+ "corte_batida": 11.47,
  "falas": [
-  {"t": 0.3, "texto": "Seu cliente procurou você no Google em Lages..."},
-  {"t": 3.6, "texto": "e achou seu concorrente."},
-  {"t": 5.8, "texto": "Comenta GUIA e eu te mando no direct um script pronto"},
-  {"t": 9.5, "texto": "para descobrir onde a sua empresa aparece, e o que fazer para ser encontrada."}
+  {
+   "t": 0.3,
+   "texto": "Seu cliente procurou você no Google em Lages..."
+  },
+  {
+   "t": 5.07,
+   "texto": "e achou seu concorrente."
+  },
+  {
+   "t": 9.01,
+   "texto": "Comenta GUIA e eu te mando no direct um script pronto"
+  },
+  {
+   "t": 11.47,
+   "texto": "para descobrir onde a sua empresa aparece, e o que fazer para ser encontrada."
+  }
  ],
- "sfx": [{"t": 0.25, "tipo": "clique", "g": 0.5}, {"t": 3.5, "tipo": "impacto", "g": 0.5}, {"t": 5.7, "tipo": "whoosh", "g": 0.4}, {"t": 13.9, "tipo": "whoosh", "g": 0.4}]
+ "sfx": [
+  {
+   "t": 0.25,
+   "tipo": "clique",
+   "g": 0.5
+  },
+  {
+   "t": 4.97,
+   "tipo": "whoosh",
+   "g": 0.4
+  },
+  {
+   "t": 8.91,
+   "tipo": "whoosh",
+   "g": 0.4
+  },
+  {
+   "t": 11.37,
+   "tipo": "impacto",
+   "g": 0.5
+  }
+ ],
+ "voz": "externa: narracao-muse.mp3"
 }

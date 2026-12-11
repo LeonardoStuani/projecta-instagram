@@ -1,5 +1,7 @@
 # Narrações do Muse (voz Helio) · fila de Reels
 
+> **Tensini fora do ar até 2027 (11/12/2026):** não gravar as narrações dos reels 23, 26, 29 e 34.
+
 Atualizado em 06/12/2026. Para cada Reel: cole o TEXTO no painel de Narração do Muse, use as configurações da ficha, gere com a voz **Helio** e salve o mp3 em **Downloads** com o nome exato da ficha. Depois peça ao Claude "troca as vozes" (roda `node scripts/video/trocar-voz.mjs`).
 
 Regras para todas:

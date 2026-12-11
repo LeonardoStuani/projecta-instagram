@@ -4,6 +4,6 @@
   {"tipo": "frase", "em": 1, "tam": "m", "texto": "Restaurante em Lages: a comanda ainda é *de papel?*"},
   {"tipo": "lista", "em": 2, "titulo": "O papel *trava:*", "riscar": true, "itens": [["A cozinha", "cozinha"], ["O caixa", "caixa"], ["O cliente", "cliente"]]},
   {"tipo": "tela", "em": 3, "moldura": "cel", "img": "assets/lancar.png", "titulo": "No *Mesa Posta*", "zoom": 1.12},
-  {"tipo": "fim", "em": 3, "t": 12.9, "titulo": "Comenta *MESA*", "sub": "Eu te mostro com o cardápio da sua casa.", "wpp": false, "arroba": "@projectatech · Lages, SC"}
+  {"tipo": "fim", "em": 3, "antes_do_fim": 3.1, "titulo": "Comenta *MESA*", "sub": "Eu te mostro com o cardápio da sua casa.", "wpp": false, "arroba": "@projectatech · Lages, SC"}
  ]
 }

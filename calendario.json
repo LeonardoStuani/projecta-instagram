@@ -449,42 +449,6 @@
     "publicado_em": "2026-12-03 13:37"
   },
   {
-    "id": "story-2026-12-04-dia-5",
-    "tipo": "story",
-    "arquivos": [
-      "stories/stories-2026-12-04/dia-5-construcao/dia-5-q1.mp4",
-      "stories/stories-2026-12-04/dia-5-construcao/03.png"
-    ],
-    "data": "2026-12-10",
-    "hora": "18:30",
-    "status": "pendente",
-    "pilar": "",
-    "observacao": "Stories automáticos: Em construção: começou. Depois, no celular: quadro 2 (Menção: @tensinibarbiere_); quadro 4 (Enquete: Tenho site / Quero ter / Só Instagram); quadro 5 (Link: Ver o ep. 1).",
-    "story": {
-      "semana": "stories-2026-12-04",
-      "dia": 5,
-      "celular": [
-        "quadro 2 (Menção: @tensinibarbiere_)",
-        "quadro 4 (Enquete: Tenho site / Quero ter / Só Instagram)",
-        "quadro 5 (Link: Ver o ep. 1)"
-      ]
-    },
-    "historico": [
-      {
-        "quando": "2026-12-06 10:26",
-        "quem": "agência",
-        "acao": "agendou",
-        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
-      },
-      {
-        "quando": "2026-12-09 15:23",
-        "quem": "agência",
-        "acao": "editou",
-        "texto": "Post alterado depois de enviado: voltou para pendente."
-      }
-    ]
-  },
-  {
     "id": "story-2026-12-11-dia-1",
     "tipo": "story",
     "arquivos": [
@@ -579,7 +543,8 @@
     "status": "pendente",
     "pilar": "oferta",
     "voz": "pt-BR-AntonioNeural",
-    "observacao": "CTA: comenta GUIA. Direct no mesmo dia com o script (sem PDF). Marcar localização Lages no app. Narração provisória (Antonio); falta a Helio do Muse."
+    "observacao": "CTA: comenta GUIA. Direct no mesmo dia com o script (sem PDF). Marcar localização Lages no app. Narração provisória (Antonio); falta a Helio do Muse.",
+    "versao": "20261211075711"
   },
   {
     "id": "story-2026-12-13-dia-1",
@@ -622,7 +587,8 @@
     "status": "pendente",
     "pilar": "oferta",
     "voz": "pt-BR-AntonioNeural",
-    "observacao": "CTA: comenta MESA. Marcar localização Lages no app. Narração provisória (Antonio); falta a Helio do Muse."
+    "observacao": "CTA: comenta MESA. Marcar localização Lages no app. Narração provisória (Antonio); falta a Helio do Muse.",
+    "versao": "20261211075711"
   },
   {
     "id": "story-2026-12-11-dia-3",
@@ -827,50 +793,6 @@
     ]
   },
   {
-    "id": "story-2026-12-18-dia-1",
-    "tipo": "story",
-    "arquivos": [
-      "stories/stories-2026-12-18/dia-1-ep2/dia-1-q1.mp4",
-      "stories/stories-2026-12-18/dia-1-ep2/02.png",
-      "stories/stories-2026-12-18/dia-1-ep2/03.png"
-    ],
-    "data": "2026-12-18",
-    "hora": "12:00",
-    "status": "aprovado",
-    "pilar": "",
-    "observacao": "Stories automáticos: Em construção ep. 2: o site abre com vídeo. Depois, no celular: quadro 4 (Enquete: Vídeo na abertura / Foto parada); quadro 5 (Link: Falar no WhatsApp).",
-    "story": {
-      "semana": "stories-2026-12-18",
-      "dia": 1,
-      "celular": [
-        "quadro 4 (Enquete: Vídeo na abertura / Foto parada)",
-        "quadro 5 (Link: Falar no WhatsApp)"
-      ]
-    },
-    "historico": [
-      {
-        "quando": "2026-12-08 12:18",
-        "quem": "agência",
-        "acao": "agendou",
-        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
-      }
-    ]
-  },
-  {
-    "id": "26-reel-em-construcao-ep2",
-    "tipo": "reel",
-    "arquivos": [
-      "26-reel-em-construcao-ep2/reel-em-construcao-ep2.mp4"
-    ],
-    "legenda": "media/26-reel-em-construcao-ep2/legenda.txt",
-    "data": "2026-12-18",
-    "hora": "18:00",
-    "status": "pendente",
-    "pilar": "bastidores",
-    "voz": "Muse · Helio",
-    "versao": "20261206180427"
-  },
-  {
     "id": "story-2026-12-18-dia-2",
     "tipo": "story",
     "arquivos": [
@@ -991,50 +913,6 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "oferta"
-  },
-  {
-    "id": "story-2026-12-18-dia-5",
-    "tipo": "story",
-    "arquivos": [
-      "stories/stories-2026-12-18/dia-5-ep3/dia-5-q1.mp4",
-      "stories/stories-2026-12-18/dia-5-ep3/02.png",
-      "stories/stories-2026-12-18/dia-5-ep3/03.png"
-    ],
-    "data": "2026-12-23",
-    "hora": "12:00",
-    "status": "aprovado",
-    "pilar": "",
-    "observacao": "Stories automáticos: Em construção ep. 3: foto de verdade. Depois, no celular: quadro 4 (Enquete: As fotos dos cortes / O barbeiro); quadro 5 (Link: Falar no WhatsApp).",
-    "story": {
-      "semana": "stories-2026-12-18",
-      "dia": 5,
-      "celular": [
-        "quadro 4 (Enquete: As fotos dos cortes / O barbeiro)",
-        "quadro 5 (Link: Falar no WhatsApp)"
-      ]
-    },
-    "historico": [
-      {
-        "quando": "2026-12-08 12:18",
-        "quem": "agência",
-        "acao": "agendou",
-        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
-      }
-    ]
-  },
-  {
-    "id": "29-reel-em-construcao-ep3",
-    "tipo": "reel",
-    "arquivos": [
-      "29-reel-em-construcao-ep3/reel-em-construcao-ep3.mp4"
-    ],
-    "legenda": "media/29-reel-em-construcao-ep3/legenda.txt",
-    "data": "2026-12-23",
-    "hora": "18:00",
-    "status": "pendente",
-    "pilar": "bastidores",
-    "voz": "Muse · Helio",
-    "versao": "20261206180428"
   },
   {
     "id": "story-2026-12-18-dia-6",
@@ -1333,50 +1211,6 @@
     ]
   },
   {
-    "id": "story-2027-01-02-dia-2",
-    "tipo": "story",
-    "arquivos": [
-      "stories/stories-2027-01-02/dia-2-ep4/dia-2-q1.mp4",
-      "stories/stories-2027-01-02/dia-2-ep4/02.png",
-      "stories/stories-2027-01-02/dia-2-ep4/03.png"
-    ],
-    "data": "2027-01-04",
-    "hora": "12:00",
-    "status": "aprovado",
-    "pilar": "",
-    "observacao": "Stories automáticos: Em construção ep. 4: reserva sem aplicativo. Depois, no celular: quadro 4 (Enquete: Prefiro pelo site / Prefiro ligar); quadro 5 (Link: Falar no WhatsApp).",
-    "story": {
-      "semana": "stories-2027-01-02",
-      "dia": 2,
-      "celular": [
-        "quadro 4 (Enquete: Prefiro pelo site / Prefiro ligar)",
-        "quadro 5 (Link: Falar no WhatsApp)"
-      ]
-    },
-    "historico": [
-      {
-        "quando": "2026-12-08 12:18",
-        "quem": "agência",
-        "acao": "agendou",
-        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
-      }
-    ]
-  },
-  {
-    "id": "34-reel-em-construcao-ep4",
-    "tipo": "reel",
-    "arquivos": [
-      "34-reel-em-construcao-ep4/reel-em-construcao-ep4.mp4"
-    ],
-    "legenda": "media/34-reel-em-construcao-ep4/legenda.txt",
-    "data": "2027-01-04",
-    "hora": "18:00",
-    "status": "pendente",
-    "pilar": "bastidores",
-    "voz": "Muse · Helio",
-    "versao": "20261206180428"
-  },
-  {
     "id": "story-2027-01-02-dia-3",
     "tipo": "story",
     "arquivos": [
@@ -1467,54 +1301,6 @@
     "pilar": "dica",
     "voz": "Muse · Helio",
     "versao": "20261206180428"
-  },
-  {
-    "id": "story-2027-01-02-dia-5",
-    "tipo": "story",
-    "arquivos": [
-      "stories/stories-2027-01-02/dia-5-resumo/dia-5-q1.mp4",
-      "stories/stories-2027-01-02/dia-5-resumo/02.png",
-      "stories/stories-2027-01-02/dia-5-resumo/03.png"
-    ],
-    "data": "2027-01-07",
-    "hora": "12:00",
-    "status": "aprovado",
-    "pilar": "",
-    "observacao": "Stories automáticos: Em construção: o resumo. Depois, no celular: quadro 4 (Enquete: 1 / 2 / 3 / 4); quadro 5 (Link: Falar no WhatsApp).",
-    "story": {
-      "semana": "stories-2027-01-02",
-      "dia": 5,
-      "celular": [
-        "quadro 4 (Enquete: 1 / 2 / 3 / 4)",
-        "quadro 5 (Link: Falar no WhatsApp)"
-      ]
-    },
-    "historico": [
-      {
-        "quando": "2026-12-08 12:18",
-        "quem": "agência",
-        "acao": "agendou",
-        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
-      }
-    ]
-  },
-  {
-    "id": "37-em-construcao-o-projeto",
-    "tipo": "carrossel",
-    "arquivos": [
-      "37-em-construcao-o-projeto/slide-01.jpg",
-      "37-em-construcao-o-projeto/slide-02.jpg",
-      "37-em-construcao-o-projeto/slide-03.jpg",
-      "37-em-construcao-o-projeto/slide-04.jpg",
-      "37-em-construcao-o-projeto/slide-05.jpg",
-      "37-em-construcao-o-projeto/slide-06.jpg",
-      "37-em-construcao-o-projeto/slide-07.jpg"
-    ],
-    "legenda": "media/37-em-construcao-o-projeto/legenda.txt",
-    "data": "2027-01-07",
-    "hora": "18:00",
-    "status": "pendente",
-    "pilar": "bastidores"
   },
   {
     "id": "story-2027-01-02-dia-6",

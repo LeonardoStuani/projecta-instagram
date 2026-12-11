@@ -66,7 +66,9 @@
             "sub": "Manda uma mensagem no WhatsApp."
           }
         }
-      ]
+      ],
+      "auto": false,
+      "removido": "Tensini só vai colocar o site e o sistema em 2027 (pedido do Leo, 11/12/2026)."
     },
     {
       "n": 2,
@@ -320,7 +322,9 @@
             "sub": "Manda uma mensagem no WhatsApp."
           }
         }
-      ]
+      ],
+      "auto": false,
+      "removido": "Tensini só vai colocar o site e o sistema em 2027 (pedido do Leo, 11/12/2026)."
     },
     {
       "n": 6,
