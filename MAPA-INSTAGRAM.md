@@ -9,8 +9,8 @@ Atualizado em 11/12/2026.
 |---|---|---|
 | **Claude Code** | Cria, monta, renderiza, põe no calendário e sobe para o GitHub | esta pasta |
 | **Muse** | Lê os números, critica ganchos, narra (voz Helio), rascunha respostas | prompts em `.claude/skills/ig-ciclo/prompts.md` |
-| **Leo** | Aprova cada post, grava as narrações no Muse, responde directs à mão | painel `http://127.0.0.1:8765` |
-| **VPS / GitHub** | Publica o que está aprovado, de hora em hora | `.github/workflows/`, só depois do push |
+| **Leo** | Aprova cada post, grava as narrações no Muse, responde directs à mão | painel da nuvem (VPS, link com a chave); o painel do PC não publica |
+| **VPS / GitHub** | A VPS publica o aprovado na hora marcada (confere a cada 5 min) e puxa o GitHub a cada 2 min; o GitHub Actions é a reserva (atraso de 25 min ou mais) | `deploy/`, só depois do push. O painel da VPS reinicia sozinho quando o código muda; `/api/versao` mostra a versão no ar |
 
 ## Pedido → o que chamar → quem valida
 
@@ -19,7 +19,7 @@ Atualizado em 11/12/2026.
 | Calendário, plano da semana, ciclo de posts | skill `ig-ciclo` (7 passos) | Leo aprova o plano (passo 2) |
 | Reel novo | `ig-ciclo` passo 3 + `ig-reel` | Muse critica o gancho (passo 4) |
 | Legenda | `ig-caption` e depois `ig-human` | checagem do painel sem "!" |
-| Carrossel | `ig-carousel` | checagem do painel + prévia |
+| Carrossel | `ig-carousel` → `node scripts/carrossel/renderizar.mjs posts/<id>` (PNG) e, para animar, `node scripts/carrossel/animar.mjs posts/<id>` (cada slide vira MP4 de 5 s; o `preparar` usa os vídeos) | checagem do painel + prévia |
 | Stories da semana | `ig-story` (`"auto": false` no `stories.json`) | Leo, no painel (aba Stories) |
 | Narração | Muse, prompt 5 da `ig-ciclo` → `Narração <id>.mp3` em Downloads | ficha em `instagram/narracoes-muse.md` |
 | Trocar a voz / sincronizar a legenda | `node scripts/video/trocar-voz.mjs <id>` | conferir o MP4 (voz e legenda juntas) |

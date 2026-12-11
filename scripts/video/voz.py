@@ -43,7 +43,7 @@ os.makedirs(os.path.join(fonte, "voz"), exist_ok=True)
 # Sem ela o vídeo sai só com legenda e música: grava silêncio do tamanho estimado de cada fala
 # (15,5 caracteres por segundo + 0,35 s de respiro), para as cenas e as legendas terem tempo. --muda força isso.
 if not str(voz).startswith("pt-BR-") or "--muda" in sys.argv:
-    if str(voz).startswith("Muse") and "--muda" not in sys.argv:
+    if str(voz).startswith(("Muse", "externa")) and "--muda" not in sys.argv:  # voz do Muse já encaixada
         print("Voz: a narração do Muse já está encaixada (fonte/voz); nada a gerar.")
         sys.exit(0)
     CPS, PAUSA = 15.5, 0.35

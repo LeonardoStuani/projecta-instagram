@@ -1,4 +1,5 @@
 {
+ "look": "azul",
  "cenas": [
   {
    "tipo": "numero",
@@ -50,7 +51,7 @@
    "titulo": "Apareceu *ou não?*",
    "sub": "Comenta aqui embaixo. Quem não apareceu, a gente olha de graça.",
    "wpp": false,
-   "arroba": "@projectatech · análise gratuita no link da bio"
+   "arroba": "@projectatech · Lages, SC"
   }
  ],
  "serie": "Teste de 1 minuto · 1",

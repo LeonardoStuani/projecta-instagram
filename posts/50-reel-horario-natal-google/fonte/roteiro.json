@@ -1,22 +1,22 @@
 {
- "fim": 19.98,
- "drop": 4.84,
- "corte_batida": 14.32,
+ "fim": 18.45,
+ "drop": 4.48,
+ "corte_batida": 14.16,
  "falas": [
   {
    "t": 0.3,
    "texto": "Dia vinte e quatro, seu cliente pesquisa a sua empresa no Google."
   },
   {
-   "t": 4.84,
+   "t": 4.48,
    "texto": "Aparece aberto. Ele vai até lá e dá com a porta fechada."
   },
   {
-   "t": 8.81,
+   "t": 8.98,
    "texto": "No Google, dá pra marcar o horário especial de Natal e Ano Novo. Leva um minuto."
   },
   {
-   "t": 14.32,
+   "t": 14.16,
    "texto": "Comenta GOOGLE que eu te mostro onde fica."
   }
  ],
@@ -27,21 +27,21 @@
    "g": 0.5
   },
   {
-   "t": 4.74,
+   "t": 4.38,
    "tipo": "whoosh",
    "g": 0.4
   },
   {
-   "t": 8.71,
+   "t": 8.88,
    "tipo": "whoosh",
    "g": 0.4
   },
   {
-   "t": 14.22,
+   "t": 14.06,
    "tipo": "impacto",
    "g": 0.5
   }
  ],
- "voz": "falta a narração do Muse",
+ "voz": "externa: narracao-muse.mp3",
  "trilha": "lofi"
 }

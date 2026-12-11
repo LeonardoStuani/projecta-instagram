@@ -1,32 +1,32 @@
 {
  "voz": "externa: narracao-muse.mp3",
  "bpm": 110,
- "drop": 5.14,
- "fim": 26.16,
- "corte_batida": 22.16,
+ "drop": 5.31,
+ "fim": 27.22,
+ "corte_batida": 23.22,
  "falas": [
   {
    "t": 0.3,
    "texto": "Teste de um minuto, parte três: quantos toques até o seu WhatsApp?"
   },
   {
-   "t": 5.14,
+   "t": 5.31,
    "texto": "Abre o seu site, ou o link da bio, e conta."
   },
   {
-   "t": 8.16,
+   "t": 8.96,
    "texto": "Um toque? Perfeito. Três ou mais? O cliente já cansou."
   },
   {
-   "t": 12.94,
+   "t": 13.91,
    "texto": "E quando abre, a mensagem já vem pronta? Ou ele tem que pensar no que escrever?"
   },
   {
-   "t": 18.15,
+   "t": 19.11,
    "texto": "Mensagem pronta é menos gente desistindo no meio do caminho."
   },
   {
-   "t": 22.16,
+   "t": 23.22,
    "texto": "Comenta o seu número de toques."
   }
  ],
@@ -37,27 +37,27 @@
    "g": 0.5
   },
   {
-   "t": 5.04,
+   "t": 5.21,
    "tipo": "whoosh",
    "g": 0.4
   },
   {
-   "t": 8.06,
+   "t": 8.86,
    "tipo": "whoosh",
    "g": 0.4
   },
   {
-   "t": 12.84,
+   "t": 13.81,
    "tipo": "whoosh",
    "g": 0.4
   },
   {
-   "t": 18.05,
+   "t": 19.01,
    "tipo": "whoosh",
    "g": 0.4
   },
   {
-   "t": 22.06,
+   "t": 23.12,
    "tipo": "impacto",
    "g": 0.5
   }

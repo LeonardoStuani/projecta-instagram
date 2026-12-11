@@ -1,4 +1,5 @@
 {
+ "look": "azul",
  "cenas": [
   {
    "tipo": "frase",
@@ -50,7 +51,7 @@
    "titulo": "Quantos *toques?*",
    "sub": "Comenta aqui. A análise do seu é gratuita.",
    "wpp": false,
-   "arroba": "@projectatech · análise gratuita no link da bio"
+   "arroba": "@projectatech · Lages, SC"
   }
  ],
  "serie": "Teste de 1 minuto · 3"

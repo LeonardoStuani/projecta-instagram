@@ -69,7 +69,7 @@ main{padding:32px 40px 80px;min-width:0}
 
 /* next post */
 .next{display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:center}
-.next img{width:150px;aspect-ratio:4/5;object-fit:cover;border-radius:10px;display:block}
+.next img,.next video{width:150px;aspect-ratio:4/5;object-fit:cover;border-radius:10px;display:block}
 .count{font-family:var(--display);font-size:34px;font-weight:700;letter-spacing:-.04em;color:var(--accent)}
 
 /* alerts */
@@ -210,7 +210,7 @@ code{background:var(--stone);border-radius:6px;padding:1px 6px;font-size:13px}
   .step a,.card a{overflow-wrap:anywhere}
   .card{padding:18px}
   .card[style*="grid-template-columns:220px"]{grid-template-columns:1fr!important}
-  .next{grid-template-columns:96px 1fr;gap:14px}.next img{width:96px}
+  .next{grid-template-columns:96px 1fr;gap:14px}.next img,.next video{width:96px}
   .big{font-size:44px}
   .cm-post{grid-template-columns:64px 1fr;gap:12px;padding:12px}.cm-post img{width:64px}
   .weeks{grid-template-columns:1fr}
@@ -603,7 +603,7 @@ function vHoje() {
     <div class="card ink" style="grid-column:span 2">
       <p class="tag">Próximo post</p>
       ${prox ? `<div class="next" style="margin-top:12px">
-        <button class="open" data-id="${esc(prox.id)}" style="all:unset;cursor:pointer"><img src="${file(prox.midia[0])}" alt="Capa de ${esc(nomePost(prox.id))}"></button>
+        <button class="open" data-id="${esc(prox.id)}" style="all:unset;cursor:pointer">${prox.midia[0]?.endsWith(".mp4") ? `<video src="${file(prox.midia[0])}#t=${prox.capa_s||0.1}" muted preload="metadata" aria-label="Capa de ${esc(nomePost(prox.id))}"></video>` : `<img src="${file(prox.midia[0])}" alt="Capa de ${esc(nomePost(prox.id))}">`}</button>
         <div><p class="count">${cd}</p><h3 style="font-size:28px;margin-top:6px">${esc(nomePost(prox.id))}</h3>
         <p class="muted">${fmt(prox.data)} às ${prox.hora} · ${prox.tipo} · ${PIL[prox.pilar] || "sem pilar"}</p>
         <p style="margin-top:10px"><span class="status ${prox.status}">${stLbl(prox.status)}</span></p>

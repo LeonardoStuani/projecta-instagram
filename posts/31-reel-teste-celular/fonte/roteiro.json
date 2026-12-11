@@ -1,32 +1,32 @@
 {
  "voz": "externa: narracao-muse.mp3",
  "bpm": 110,
- "drop": 5.44,
- "fim": 24.65,
- "corte_batida": 20.65,
+ "drop": 5.89,
+ "fim": 25.13,
+ "corte_batida": 21.13,
  "falas": [
   {
    "t": 0.3,
    "texto": "Teste de um minuto, parte dois. Abre o site da sua empresa no celular. Agora."
   },
   {
-   "t": 5.44,
+   "t": 5.89,
    "texto": "Conta quantos segundos ele leva pra aparecer."
   },
   {
-   "t": 8.21,
+   "t": 8.84,
    "texto": "Passou de três segundos? Tem cliente que já fechou a aba."
   },
   {
-   "t": 12.21,
+   "t": 12.69,
    "texto": "Agora tenta achar o WhatsApp sem dar zoom."
   },
   {
-   "t": 15.27,
+   "t": 15.68,
    "texto": "Achou rápido? Ótimo. Não achou? Seu site tá espantando cliente."
   },
   {
-   "t": 20.65,
+   "t": 21.13,
    "texto": "Comenta quantos segundos deu o seu."
   }
  ],
@@ -37,27 +37,27 @@
    "g": 0.5
   },
   {
-   "t": 5.34,
+   "t": 5.79,
    "tipo": "whoosh",
    "g": 0.4
   },
   {
-   "t": 8.11,
+   "t": 8.74,
    "tipo": "whoosh",
    "g": 0.4
   },
   {
-   "t": 12.11,
+   "t": 12.59,
    "tipo": "whoosh",
    "g": 0.4
   },
   {
-   "t": 15.17,
+   "t": 15.58,
    "tipo": "whoosh",
    "g": 0.4
   },
   {
-   "t": 20.55,
+   "t": 21.03,
    "tipo": "impacto",
    "g": 0.5
   }

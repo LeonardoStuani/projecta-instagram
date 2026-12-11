@@ -69,7 +69,9 @@ window.RODAPE = "projectatech.com.br · WhatsApp (49) 99959-2640 · Lages-SC";
 window.montar = (t, i, total) => {
   const s = document.getElementById("s");
   s.className = t.fundo || "";
-  const pill = t.pill || (i === total ? "Análise gratuita" : "Arraste →");
+  // último slide: a pílula repete o CTA do texto ("Comenta SITE"); sem CTA no texto, chama para comentar
+  const cta = (t.texto || "").match(/Comenta\s+([A-ZÇÃÁÉÍÓÚÂÊÔ]{3,})/);
+  const pill = t.pill || (i === total ? (cta ? `Comenta ${cta[1]}` : "Comenta no post") : "Arraste →");
   s.innerHTML = `<div class="top"><span><i></i>Projecta Tech</span><span>${String(i).padStart(2, "0")} / ${String(total).padStart(2, "0")}</span></div>
   <div class="box">
     ${t.kick ? `<div class="kick">${fmt(t.kick)}</div>` : ""}

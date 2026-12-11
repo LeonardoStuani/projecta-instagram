@@ -1,26 +1,26 @@
 {
- "fim": 20.78,
- "drop": 4.2,
- "corte_batida": 14.86,
+ "fim": 20.44,
+ "drop": 4.5,
+ "corte_batida": 15.82,
  "falas": [
   {
    "t": 0.3,
    "texto": "Antes do Natal, três avisos que evitam cliente perdido."
   },
   {
-   "t": 4.2,
+   "t": 4.5,
    "texto": "Um: o horário especial no Google."
   },
   {
-   "t": 6.68,
+   "t": 6.57,
    "texto": "Dois: uma resposta automática no WhatsApp com os dias de atendimento."
   },
   {
-   "t": 11.48,
+   "t": 11.59,
    "texto": "Três: um story fixo nos destaques do Instagram."
   },
   {
-   "t": 14.86,
+   "t": 15.82,
    "texto": "Comenta LISTA que eu te mando o passo a passo."
   }
  ],
@@ -31,26 +31,26 @@
    "g": 0.5
   },
   {
-   "t": 4.1,
+   "t": 4.4,
    "tipo": "whoosh",
    "g": 0.4
   },
   {
-   "t": 6.58,
+   "t": 6.47,
    "tipo": "whoosh",
    "g": 0.4
   },
   {
-   "t": 11.38,
+   "t": 11.49,
    "tipo": "whoosh",
    "g": 0.4
   },
   {
-   "t": 14.76,
+   "t": 15.72,
    "tipo": "impacto",
    "g": 0.5
   }
  ],
- "voz": "falta a narração do Muse",
+ "voz": "externa: narracao-muse.mp3",
  "trilha": "clean"
 }

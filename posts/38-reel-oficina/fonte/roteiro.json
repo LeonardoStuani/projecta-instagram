@@ -1,32 +1,32 @@
 {
  "voz": "externa: narracao-muse.mp3",
  "bpm": 110,
- "drop": 5.67,
- "fim": 33.19,
- "corte_batida": 25.11,
+ "drop": 5.54,
+ "fim": 33.22,
+ "corte_batida": 25.08,
  "falas": [
   {
    "t": 0.3,
    "texto": "Sua oficina em Lages perde orçamento todo dia, e você nem fica sabendo."
   },
   {
-   "t": 5.67,
+   "t": 5.54,
    "texto": "O cliente pesquisa mecânico perto de mim, vê três oficinas e chama quem passa mais confiança."
   },
   {
-   "t": 12.45,
+   "t": 11.92,
    "texto": "Oficina só com perfil some nessa disputa."
   },
   {
-   "t": 15.89,
+   "t": 15.24,
    "texto": "Um site com os serviços, fotos da oficina, endereço e WhatsApp te coloca no jogo."
   },
   {
-   "t": 21.64,
+   "t": 21.21,
    "texto": "E o pedido de orçamento já chega com o carro e o problema escritos."
   },
   {
-   "t": 25.11,
+   "t": 25.08,
    "texto": "Projecta. Sites pra oficina, feitos em Lages. Análise gratuita no link da bio."
   }
  ],
@@ -37,27 +37,27 @@
    "g": 0.5
   },
   {
-   "t": 5.57,
+   "t": 5.44,
    "tipo": "whoosh",
    "g": 0.4
   },
   {
-   "t": 12.35,
+   "t": 11.82,
    "tipo": "whoosh",
    "g": 0.4
   },
   {
-   "t": 15.79,
+   "t": 15.14,
    "tipo": "whoosh",
    "g": 0.4
   },
   {
-   "t": 21.54,
+   "t": 21.11,
    "tipo": "whoosh",
    "g": 0.4
   },
   {
-   "t": 25.01,
+   "t": 24.98,
    "tipo": "impacto",
    "g": 0.5
   }

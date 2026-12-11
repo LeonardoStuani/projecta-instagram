@@ -1,32 +1,32 @@
 {
  "voz": "externa: narracao-muse.mp3",
  "bpm": 110,
- "drop": 6.37,
- "fim": 31.38,
- "corte_batida": 24.64,
+ "drop": 6.09,
+ "fim": 30.6,
+ "corte_batida": 23.75,
  "falas": [
   {
    "t": 0.3,
    "texto": "Meta de 2027 pra sua empresa: largar a planilha que só uma pessoa entende."
   },
   {
-   "t": 6.37,
+   "t": 6.09,
    "texto": "Se essa pessoa sai de férias, ninguém sabe o que tá em aberto."
   },
   {
-   "t": 10.13,
+   "t": 9.8,
    "texto": "Orçamento esquecido, cliente sem retorno, conta que ninguém cobrou."
   },
   {
-   "t": 14.86,
+   "t": 14.15,
    "texto": "Um sistema simples resolve: cada um vê o que é seu, e o dono vê tudo."
   },
   {
-   "t": 20.39,
+   "t": 19.36,
    "texto": "Não precisa ser gigante. Precisa ser do jeito que a sua empresa trabalha."
   },
   {
-   "t": 24.64,
+   "t": 23.75,
    "texto": "Projecta. Sistema sob medida, feito em Lages. Chama no WhatsApp."
   }
  ],
@@ -37,27 +37,27 @@
    "g": 0.5
   },
   {
-   "t": 6.27,
+   "t": 5.99,
    "tipo": "whoosh",
    "g": 0.4
   },
   {
-   "t": 10.03,
+   "t": 9.7,
    "tipo": "whoosh",
    "g": 0.4
   },
   {
-   "t": 14.76,
+   "t": 14.05,
    "tipo": "whoosh",
    "g": 0.4
   },
   {
-   "t": 20.29,
+   "t": 19.26,
    "tipo": "whoosh",
    "g": 0.4
   },
   {
-   "t": 24.54,
+   "t": 23.65,
    "tipo": "impacto",
    "g": 0.5
   }

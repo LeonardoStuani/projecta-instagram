@@ -1,23 +1,23 @@
 {
  "bpm": 112,
- "drop": 2.98,
- "fim": 14.87,
- "corte_batida": 8.56,
+ "drop": 2.62,
+ "fim": 14.85,
+ "corte_batida": 8.5,
  "falas": [
   {
    "t": 0.3,
    "texto": "Seu cliente procurou você no Google em Lages..."
   },
   {
-   "t": 2.98,
+   "t": 2.62,
    "texto": "e achou seu concorrente."
   },
   {
-   "t": 5.07,
+   "t": 5.0,
    "texto": "Comenta GUIA e eu te mando no direct um script pronto"
   },
   {
-   "t": 8.56,
+   "t": 8.5,
    "texto": "para descobrir onde a sua empresa aparece, e o que fazer para ser encontrada."
   }
  ],
@@ -28,17 +28,17 @@
    "g": 0.5
   },
   {
-   "t": 2.88,
+   "t": 2.52,
    "tipo": "whoosh",
    "g": 0.4
   },
   {
-   "t": 4.97,
+   "t": 4.9,
    "tipo": "whoosh",
    "g": 0.4
   },
   {
-   "t": 8.46,
+   "t": 8.4,
    "tipo": "impacto",
    "g": 0.5
   }

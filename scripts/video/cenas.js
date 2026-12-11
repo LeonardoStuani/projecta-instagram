@@ -70,7 +70,7 @@
         <div class="corpo">${c.msgs.map((m) => `<div class="m ${m[1] ? "eu" : ""}">${fmtTxt(m[0])}</div>`).join("")}</div></div>`;
       case "fim": return `<div class="logo">${LOGO}<span>projecta<i>.</i>tech</span></div><h2>${fmtTxt(c.titulo)}</h2>
         ${c.sub ? `<p class="sub">${fmtTxt(c.sub)}</p>` : ""}${c.wpp === false ? "" : `<div class="wpp">${ZAP}${fmtTxt(c.wpp || "(49) 99959-2640")}</div>`}
-        <p class="arroba">${fmtTxt(c.arroba || "@projectatech · análise gratuita no link da bio")}</p>`;
+        <p class="arroba">${fmtTxt(c.arroba || "@projectatech · Lages-SC")}</p>`;
     }
     throw new Error("tipo de cena desconhecido: " + c.tipo);
   }
@@ -109,8 +109,10 @@
       el.innerHTML = bl.map((w) => `<b>${w.w.replace(PONT, "")}</b>`).join(" ");
       box.appendChild(el);
       const a = bl[0].s - 0.04, nx = blocos[k + 1] && blocos[k + 1][0].s - 0.04;
-      const z = nx && nx < bl.at(-1).e + 0.5 ? nx : bl.at(-1).e + 0.25;
-      tl.fromTo(el, { opacity: 0, y: 40, scale: .86 }, { opacity: 1, y: 0, scale: 1, duration: .16, ease: "back.out(2.4)" }, a).set(el, { opacity: 0 }, z);
+      const z = Math.max(a + .06, nx && nx < bl.at(-1).e + 0.5 ? nx : bl.at(-1).e + 0.25);
+      // a entrada nunca passa do tempo do bloco: senão o "some" acontece antes dela acabar e a palavra fica presa na tela
+      const ent = Math.min(.16, (z - a) * .6);
+      tl.fromTo(el, { opacity: 0, y: 40, scale: .86 }, { opacity: 1, y: 0, scale: 1, duration: ent, ease: "back.out(2.4)" }, a).set(el, { opacity: 0 }, z);
       [...el.children].forEach((c, j) => {
         // caixa: a palavra dita ganha o fundo laranja · karaokê: acende e continua acesa · palavra: uma por vez, grande
         tl.set(c, { className: "on" }, bl[j].s).set(c, { className: L.leg === "karaoke" ? "dito" : "" }, bl[j].e)

@@ -1,19 +1,19 @@
 {
  "bpm": 116,
- "drop": 4.03,
- "fim": 16.41,
- "corte_batida": 8.78,
+ "drop": 4.02,
+ "fim": 16.04,
+ "corte_batida": 8.93,
  "falas": [
   {
    "t": 0.3,
    "texto": "Sexta à noite, casa cheia, e o pedido sumiu?"
   },
   {
-   "t": 4.03,
+   "t": 4.02,
    "texto": "Comanda de papel trava a cozinha, trava o caixa e trava o cliente."
   },
   {
-   "t": 8.78,
+   "t": 8.93,
    "texto": "Comenta MESA e eu te mostro como o Mesa Posta resolve isso com o cardápio da sua casa."
   }
  ],
@@ -24,12 +24,12 @@
    "g": 0.5
   },
   {
-   "t": 3.93,
+   "t": 3.92,
    "tipo": "whoosh",
    "g": 0.4
   },
   {
-   "t": 8.68,
+   "t": 8.83,
    "tipo": "impacto",
    "g": 0.5
   }

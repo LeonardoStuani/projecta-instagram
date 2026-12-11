@@ -1,7 +1,7 @@
 # Carrossel: 7 coisas para a sua empresa ter no ar em 2027
 
 ```
-Quantas destas 7 coisas a sua empresa já tem no ar pra 2027?
+Quantas destas 7 coisas a sua empresa em Lages já tem no ar pra 2027?
 
 Fim de ano é quando o dono finalmente para pra olhar o que funcionou. E o que falta quase nunca aparece no caixa: aparece no cliente que procurou e não achou.
 

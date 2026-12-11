@@ -415,7 +415,7 @@ def cmd_preparar(a):
     os.makedirs(out, exist_ok=True)
     pngs = sorted(f for f in os.listdir(src) if f.startswith("slide-") and f.endswith(".png"))
     fotos = sorted(f for f in os.listdir(src) if f.startswith("foto-") and f.lower().endswith(FOTO_EXT))
-    mp4 = sorted(f for f in os.listdir(src) if f.endswith(".mp4"))
+    mp4 = sorted(f for f in os.listdir(src) if f.endswith(".mp4") and not f.startswith("slide-"))  # slide-NN.mp4 = carrossel animado
     stories = sorted(f for f in os.listdir(src) if f.startswith("story-") and f.lower().endswith(FOTO_EXT))
     arquivos = []
     if stories:  # Story: cada quadro vira 1080x1920 (foto inteira sobre fundo desfocado), sem legenda
@@ -436,7 +436,13 @@ def cmd_preparar(a):
         arquivos = [f"{pid}/{mp4[0]}"]
         tipo = "reel"
     else:
+        import shutil
         for f in pngs:
+            vid = f.replace(".png", ".mp4")  # carrossel animado (scripts/carrossel/animar.mjs): o vídeo entra no lugar do PNG
+            if os.path.exists(os.path.join(src, vid)) and len(pngs) > 1:
+                shutil.copy(os.path.join(src, vid), os.path.join(out, vid))
+                arquivos.append(f"{pid}/{vid}")
+                continue
             jpg = f.replace(".png", ".jpg")
             Image.open(os.path.join(src, f)).convert("RGB").save(os.path.join(out, jpg), quality=95)
             arquivos.append(f"{pid}/{jpg}")

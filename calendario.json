@@ -543,7 +543,7 @@
     "pilar": "oferta",
     "voz": "Muse (Helio)",
     "observacao": "CTA: comenta MESA. Marcar localização Lages no app.",
-    "versao": "20261211075711"
+    "versao": "20261211193215"
   },
   {
     "id": "story-2026-12-11-dia-3",
@@ -579,17 +579,18 @@
     "id": "42-site-nao-vende",
     "tipo": "carrossel",
     "arquivos": [
-      "42-site-nao-vende/slide-01.jpg",
-      "42-site-nao-vende/slide-02.jpg",
-      "42-site-nao-vende/slide-03.jpg",
-      "42-site-nao-vende/slide-04.jpg"
+      "42-site-nao-vende/slide-01.mp4",
+      "42-site-nao-vende/slide-02.mp4",
+      "42-site-nao-vende/slide-03.mp4",
+      "42-site-nao-vende/slide-04.mp4"
     ],
     "legenda": "media/42-site-nao-vende/legenda.txt",
     "data": "2026-12-14",
     "hora": "18:00",
     "status": "pendente",
     "pilar": "dica",
-    "observacao": "CTA: comenta SITE. Marcar localização Lages no app."
+    "observacao": "CTA: comenta SITE. Marcar localização Lages no app.",
+    "versao": "20261211182847"
   },
   {
     "id": "story-2026-12-11-dia-4",
@@ -688,7 +689,7 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "dica",
-    "voz": "Muse · Helio",
+    "voz": "Muse (Helio)",
     "versao": "20261206180427"
   },
   {
@@ -787,7 +788,8 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "dica",
-    "voz": "falta a narração do Muse"
+    "voz": "Muse (Helio)",
+    "versao": "20261211194409"
   },
   {
     "id": "story-2026-12-18-dia-2",
@@ -913,7 +915,7 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "oferta",
-    "voz": "Muse · Helio",
+    "voz": "Muse (Helio)",
     "versao": "20261206180427"
   },
   {
@@ -1005,7 +1007,7 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "dica",
-    "voz": "falta a narração do Muse",
+    "voz": "Muse (Helio)",
     "versao": "20261211164247"
   },
   {
@@ -1221,7 +1223,7 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "dica",
-    "voz": "Muse · Helio",
+    "voz": "Muse (Helio)",
     "versao": "20261206180428"
   },
   {
@@ -1492,7 +1494,8 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "oferta",
-    "voz": "falta a narração do Muse"
+    "voz": "Muse (Helio)",
+    "versao": "20261211195720"
   },
   {
     "id": "story-especiais-fim-de-ano-dia-8",
@@ -1533,7 +1536,7 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "dica",
-    "voz": "falta a narração do Muse"
+    "voz": "Muse (Helio)"
   },
   {
     "id": "story-2027-01-02-dia-3",
@@ -1624,7 +1627,7 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "dica",
-    "voz": "Muse · Helio",
+    "voz": "Muse (Helio)",
     "versao": "20261206180428"
   },
   {
@@ -1666,7 +1669,8 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "dica",
-    "voz": "falta a narração do Muse"
+    "voz": "Muse (Helio)",
+    "versao": "20261211201151"
   },
   {
     "id": "story-2027-01-02-dia-6",
@@ -1709,7 +1713,7 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "oferta",
-    "voz": "Muse · Helio",
+    "voz": "Muse (Helio)",
     "versao": "20261206180428"
   },
   {
@@ -1723,7 +1727,7 @@
     "hora": "",
     "status": "pendente",
     "pilar": "dica",
-    "voz": "pt-BR-AntonioNeural",
+    "voz": "falta a narração do Muse",
     "teste": {
       "grupo": "t-2026-12-05-reel-teste-google",
       "variante": "A",
@@ -1752,7 +1756,8 @@
       }
     ],
     "trial": "MANUAL",
-    "observacao": "Só sai como Reel de teste (não vai ao feed). A Meta exige mais seguidores: aguardar a conta ficar elegível."
+    "observacao": "Só sai como Reel de teste (não vai ao feed). A Meta exige mais seguidores: aguardar a conta ficar elegível.",
+    "versao": "20261211194926"
   },
   {
     "id": "24-reel-teste-google-B",
@@ -1764,7 +1769,7 @@
     "data": "",
     "hora": "",
     "status": "pendente",
-    "voz": "pt-BR-AntonioNeural",
+    "voz": "falta a narração do Muse",
     "teste": {
       "grupo": "t-2026-12-05-reel-teste-google",
       "variante": "B",
@@ -1800,7 +1805,8 @@
     ],
     "pilar": "dica",
     "trial": "MANUAL",
-    "observacao": "Só sai como Reel de teste (não vai ao feed). A Meta exige mais seguidores: aguardar a conta ficar elegível."
+    "observacao": "Só sai como Reel de teste (não vai ao feed). A Meta exige mais seguidores: aguardar a conta ficar elegível.",
+    "versao": "20261211200952"
   },
   {
     "id": "03-case-eixo-sul",
