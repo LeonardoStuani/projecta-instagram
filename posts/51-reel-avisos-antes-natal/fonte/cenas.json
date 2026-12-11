@@ -11,18 +11,9 @@
    "em": 2,
    "titulo": "Antes de *fechar:*",
    "itens": [
-    [
-     "Horário no Google",
-     "Google"
-    ],
-    [
-     "Resposta no WhatsApp",
-     "WhatsApp"
-    ],
-    [
-     "Story nos destaques",
-     "destaques"
-    ]
+    "Horário no Google",
+    "Resposta no WhatsApp",
+    "Story nos destaques"
    ]
   },
   {

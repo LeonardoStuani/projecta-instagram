@@ -796,6 +796,48 @@
     ]
   },
   {
+    "id": "story-especiais-fim-de-ano-dia-1",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-especiais-fim-de-ano/dia-1-horario-natal/01.png",
+      "stories/stories-especiais-fim-de-ano/dia-1-horario-natal/02.png",
+      "stories/stories-especiais-fim-de-ano/dia-1-horario-natal/04.png"
+    ],
+    "data": "2026-12-18",
+    "hora": "12:00",
+    "status": "pendente",
+    "pilar": "",
+    "observacao": "Stories especiais de fim de ano: Natal: seu horário no Google. Depois, no celular: quadro 3 (Enquete: Já avisei / Esqueci).",
+    "story": {
+      "semana": "stories-especiais-fim-de-ano",
+      "dia": 1,
+      "celular": [
+        "quadro 3 (Enquete: Já avisei / Esqueci)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-11 15:21",
+        "quem": "agência",
+        "acao": "criou",
+        "texto": "Especial de fim de ano (ciclo Claude + Muse). Aguarda o OK do Leo."
+      }
+    ]
+  },
+  {
+    "id": "50-reel-horario-natal-google",
+    "tipo": "reel",
+    "arquivos": [
+      "50-reel-horario-natal-google/reel-horario-natal-google.mp4"
+    ],
+    "legenda": "media/50-reel-horario-natal-google/legenda.txt",
+    "data": "2026-12-18",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "dica",
+    "voz": "falta a narração do Muse"
+  },
+  {
     "id": "story-2026-12-18-dia-2",
     "tipo": "story",
     "arquivos": [
@@ -836,6 +878,34 @@
     "status": "pendente",
     "pilar": "oferta",
     "voz": "sem voz (só trilha)"
+  },
+  {
+    "id": "story-especiais-fim-de-ano-dia-2",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-especiais-fim-de-ano/dia-2-retrospectiva/01.png",
+      "stories/stories-especiais-fim-de-ano/dia-2-retrospectiva/02.png"
+    ],
+    "data": "2026-12-20",
+    "hora": "12:00",
+    "status": "pendente",
+    "pilar": "",
+    "observacao": "Stories especiais de fim de ano: 2026 em 4 telas. Depois, no celular: quadro 3 (Caixinha de perguntas: Qual tela você quer em 2027?).",
+    "story": {
+      "semana": "stories-especiais-fim-de-ano",
+      "dia": 2,
+      "celular": [
+        "quadro 3 (Caixinha de perguntas: Qual tela você quer em 2027?)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-11 15:21",
+        "quem": "agência",
+        "acao": "criou",
+        "texto": "Especial de fim de ano (ciclo Claude + Muse). Aguarda o OK do Leo."
+      }
+    ]
   },
   {
     "id": "45-especial-2026-em-4-telas",
@@ -944,6 +1014,49 @@
     "pilar": "oferta"
   },
   {
+    "id": "story-especiais-fim-de-ano-dia-3",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-especiais-fim-de-ano/dia-3-avisos/01.png",
+      "stories/stories-especiais-fim-de-ano/dia-3-avisos/02.png",
+      "stories/stories-especiais-fim-de-ano/dia-3-avisos/03.png"
+    ],
+    "data": "2026-12-23",
+    "hora": "12:00",
+    "status": "pendente",
+    "pilar": "",
+    "observacao": "Stories especiais de fim de ano: 3 avisos antes do Natal. Depois, no celular: quadro 4 (Enquete: Tudo certo / Falta).",
+    "story": {
+      "semana": "stories-especiais-fim-de-ano",
+      "dia": 3,
+      "celular": [
+        "quadro 4 (Enquete: Tudo certo / Falta)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-11 15:21",
+        "quem": "agência",
+        "acao": "criou",
+        "texto": "Especial de fim de ano (ciclo Claude + Muse). Aguarda o OK do Leo."
+      }
+    ]
+  },
+  {
+    "id": "51-reel-avisos-antes-natal",
+    "tipo": "reel",
+    "arquivos": [
+      "51-reel-avisos-antes-natal/reel-avisos-antes-natal.mp4"
+    ],
+    "legenda": "media/51-reel-avisos-antes-natal/legenda.txt",
+    "data": "2026-12-23",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "dica",
+    "voz": "falta a narração do Muse",
+    "versao": "20261211164247"
+  },
+  {
     "id": "story-2026-12-18-dia-6",
     "tipo": "story",
     "arquivos": [
@@ -982,6 +1095,34 @@
     "status": "pendente",
     "pilar": "bastidores",
     "voz": "sem voz (só trilha)"
+  },
+  {
+    "id": "story-especiais-fim-de-ano-dia-4",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-especiais-fim-de-ano/dia-4-natal/especial-natal.mp4",
+      "stories/stories-especiais-fim-de-ano/dia-4-natal/02.png"
+    ],
+    "data": "2026-12-25",
+    "hora": "11:00",
+    "status": "pendente",
+    "pilar": "",
+    "observacao": "Stories especiais de fim de ano: Feliz Natal. Depois, no celular: quadro 3 (Caixinha de perguntas: Manda um abraço).",
+    "story": {
+      "semana": "stories-especiais-fim-de-ano",
+      "dia": 4,
+      "celular": [
+        "quadro 3 (Caixinha de perguntas: Manda um abraço)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-11 15:21",
+        "quem": "agência",
+        "acao": "criou",
+        "texto": "Especial de fim de ano (ciclo Claude + Muse). Aguarda o OK do Leo."
+      }
+    ]
   },
   {
     "id": "43-especial-natal",
@@ -1045,6 +1186,47 @@
         "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
       }
     ]
+  },
+  {
+    "id": "story-especiais-fim-de-ano-dia-5",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-especiais-fim-de-ano/dia-5-metas/01.png",
+      "stories/stories-especiais-fim-de-ano/dia-5-metas/03.png"
+    ],
+    "data": "2026-12-27",
+    "hora": "12:00",
+    "status": "pendente",
+    "pilar": "",
+    "observacao": "Stories especiais de fim de ano: Uma meta só para 2027. Depois, no celular: quadro 2 (Enquete: Google / Sistema / Site / Orçamento).",
+    "story": {
+      "semana": "stories-especiais-fim-de-ano",
+      "dia": 5,
+      "celular": [
+        "quadro 2 (Enquete: Google / Sistema / Site / Orçamento)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-11 15:21",
+        "quem": "agência",
+        "acao": "criou",
+        "texto": "Especial de fim de ano (ciclo Claude + Muse). Aguarda o OK do Leo."
+      }
+    ]
+  },
+  {
+    "id": "47-especial-o-que-muda-2027",
+    "tipo": "reel",
+    "arquivos": [
+      "47-especial-o-que-muda-2027/especial-o-que-muda-2027.mp4"
+    ],
+    "legenda": "media/47-especial-o-que-muda-2027/legenda.txt",
+    "data": "2026-12-27",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "dica",
+    "voz": "sem voz (só trilha)"
   },
   {
     "id": "story-2026-12-26-dia-2",
@@ -1218,6 +1400,60 @@
     ]
   },
   {
+    "id": "48-especial-reveillon",
+    "tipo": "reel",
+    "arquivos": [
+      "48-especial-reveillon/especial-reveillon.mp4"
+    ],
+    "legenda": "media/48-especial-reveillon/legenda.txt",
+    "data": "2026-12-31",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "bastidores",
+    "voz": "sem voz (só trilha)"
+  },
+  {
+    "id": "story-especiais-fim-de-ano-dia-6",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-especiais-fim-de-ano/dia-6-ano-novo/especial-feliz-2027.mp4",
+      "stories/stories-especiais-fim-de-ano/dia-6-ano-novo/02.png"
+    ],
+    "data": "2027-01-01",
+    "hora": "11:00",
+    "status": "pendente",
+    "pilar": "",
+    "observacao": "Stories especiais de fim de ano: Feliz 2027. Depois, no celular: quadro 3 (Caixinha de perguntas: Sua ideia para 2027).",
+    "story": {
+      "semana": "stories-especiais-fim-de-ano",
+      "dia": 6,
+      "celular": [
+        "quadro 3 (Caixinha de perguntas: Sua ideia para 2027)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-11 15:21",
+        "quem": "agência",
+        "acao": "criou",
+        "texto": "Especial de fim de ano (ciclo Claude + Muse). Aguarda o OK do Leo."
+      }
+    ]
+  },
+  {
+    "id": "49-especial-feliz-2027",
+    "tipo": "reel",
+    "arquivos": [
+      "49-especial-feliz-2027/especial-feliz-2027.mp4"
+    ],
+    "legenda": "media/49-especial-feliz-2027/legenda.txt",
+    "data": "2027-01-01",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "bastidores",
+    "voz": "sem voz (só trilha)"
+  },
+  {
     "id": "33-pronto-ou-sob-medida",
     "tipo": "carrossel",
     "arquivos": [
@@ -1264,6 +1500,88 @@
         "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
       }
     ]
+  },
+  {
+    "id": "story-especiais-fim-de-ano-dia-7",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-especiais-fim-de-ano/dia-7-planilha/01.png",
+      "stories/stories-especiais-fim-de-ano/dia-7-planilha/03.png"
+    ],
+    "data": "2027-01-03",
+    "hora": "12:00",
+    "status": "pendente",
+    "pilar": "",
+    "observacao": "Stories especiais de fim de ano: Janeiro: sair da planilha. Depois, no celular: quadro 2 (Enquete: Planilha / Caderno / Sistema).",
+    "story": {
+      "semana": "stories-especiais-fim-de-ano",
+      "dia": 7,
+      "celular": [
+        "quadro 2 (Enquete: Planilha / Caderno / Sistema)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-11 15:21",
+        "quem": "agência",
+        "acao": "criou",
+        "texto": "Especial de fim de ano (ciclo Claude + Muse). Aguarda o OK do Leo."
+      }
+    ]
+  },
+  {
+    "id": "52-reel-sair-da-planilha",
+    "tipo": "reel",
+    "arquivos": [
+      "52-reel-sair-da-planilha/reel-sair-da-planilha.mp4"
+    ],
+    "legenda": "media/52-reel-sair-da-planilha/legenda.txt",
+    "data": "2027-01-03",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "oferta",
+    "voz": "falta a narração do Muse"
+  },
+  {
+    "id": "story-especiais-fim-de-ano-dia-8",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-especiais-fim-de-ano/dia-8-horario-volta/01.png",
+      "stories/stories-especiais-fim-de-ano/dia-8-horario-volta/02.png"
+    ],
+    "data": "2027-01-04",
+    "hora": "12:00",
+    "status": "pendente",
+    "pilar": "",
+    "observacao": "Stories especiais de fim de ano: Seu Google ainda está em dezembro?. Depois, no celular: quadro 3 (Enquete: Está certo / Vou arrumar).",
+    "story": {
+      "semana": "stories-especiais-fim-de-ano",
+      "dia": 8,
+      "celular": [
+        "quadro 3 (Enquete: Está certo / Vou arrumar)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-11 15:21",
+        "quem": "agência",
+        "acao": "criou",
+        "texto": "Especial de fim de ano (ciclo Claude + Muse). Aguarda o OK do Leo."
+      }
+    ]
+  },
+  {
+    "id": "53-reel-horario-dezembro",
+    "tipo": "reel",
+    "arquivos": [
+      "53-reel-horario-dezembro/reel-horario-dezembro.mp4"
+    ],
+    "legenda": "media/53-reel-horario-dezembro/legenda.txt",
+    "data": "2027-01-04",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "dica",
+    "voz": "falta a narração do Muse"
   },
   {
     "id": "story-2027-01-02-dia-3",
@@ -1356,6 +1674,47 @@
     "pilar": "dica",
     "voz": "Muse · Helio",
     "versao": "20261206180428"
+  },
+  {
+    "id": "story-especiais-fim-de-ano-dia-9",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-especiais-fim-de-ano/dia-9-copiar-dados/01.png",
+      "stories/stories-especiais-fim-de-ano/dia-9-copiar-dados/03.png"
+    ],
+    "data": "2027-01-07",
+    "hora": "12:00",
+    "status": "pendente",
+    "pilar": "",
+    "observacao": "Stories especiais de fim de ano: Quanto tempo você copia dado?. Depois, no celular: quadro 2 (Enquete: Menos de 1h / 1 a 3h / Mais de 3h).",
+    "story": {
+      "semana": "stories-especiais-fim-de-ano",
+      "dia": 9,
+      "celular": [
+        "quadro 2 (Enquete: Menos de 1h / 1 a 3h / Mais de 3h)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-11 15:21",
+        "quem": "agência",
+        "acao": "criou",
+        "texto": "Especial de fim de ano (ciclo Claude + Muse). Aguarda o OK do Leo."
+      }
+    ]
+  },
+  {
+    "id": "54-reel-copiar-dados",
+    "tipo": "reel",
+    "arquivos": [
+      "54-reel-copiar-dados/reel-copiar-dados.mp4"
+    ],
+    "legenda": "media/54-reel-copiar-dados/legenda.txt",
+    "data": "2027-01-07",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "dica",
+    "voz": "falta a narração do Muse"
   },
   {
     "id": "story-2027-01-02-dia-6",

@@ -3,7 +3,7 @@
  "bpm": 110,
  "drop": 6.37,
  "fim": 31.38,
- "corte_batida": 25.18,
+ "corte_batida": 24.64,
  "falas": [
   {
    "t": 0.3,
@@ -26,7 +26,7 @@
    "texto": "Não precisa ser gigante. Precisa ser do jeito que a sua empresa trabalha."
   },
   {
-   "t": 25.18,
+   "t": 24.64,
    "texto": "Projecta. Sistema sob medida, feito em Lages. Chama no WhatsApp."
   }
  ],
@@ -57,7 +57,7 @@
    "g": 0.4
   },
   {
-   "t": 25.08,
+   "t": 24.54,
    "tipo": "impacto",
    "g": 0.5
   }
