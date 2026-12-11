@@ -1,5 +1,5 @@
 """Monta a trilha de um Reel narrado: voz (falas do Kokoro em fonte/voz/l1..lN.wav), batida original
-sintetizada (sem música de terceiros), efeitos (whoosh, clique, impacto, subida) e legendas palavra a palavra.
+sintetizada (sem música de terceiros, 5 trilhas calmas que se revezam), efeitos (whoosh, clique, impacto, subida) e legendas palavra a palavra.
 
 Uso: python scripts/video/trilha.py posts/<pasta>
 Lê  posts/<pasta>/fonte/roteiro.json  {"bpm", "fim", "falas":[{"t":inicio,"texto"}], "sfx":[{"t","tipo"}], "drop"}
@@ -57,66 +57,173 @@ for k, f in enumerate(rot["falas"], 1):
         legendas.append({"w": w, "s": round(f["t"] + acc, 3), "e": round(f["t"] + acc + d, 3), "fala": k})
         acc += d
 
-# ---------- batida ----------
-bpm = rot["bpm"]
+# ---------- música de fundo (original, sintetizada) ----------
+# Trilhas calmas e limpas que se revezam entre os Reels. Escolha em roteiro.json: "trilha": "lofi" | "ambiente" |
+# "piano" | "marimba" | "clean". Sem o campo, a trilha sai do nome da pasta (cada Reel fica com uma).
+# Antes do "drop" só o fundo suave; no "corte_batida" a percussão para e entra o final próprio de cada trilha.
+ESTILOS = {
+    # bpm, acordes (baixo, notas), percussão, instrumento, final
+    "lofi":     {"bpm": 84, "perc": "lofi", "inst": "rhodes",
+                 "acordes": [(87.31, [174.6, 220.0, 261.6, 329.6]), (82.41, [164.8, 196.0, 246.9, 293.7]),
+                             (73.42, [146.8, 174.6, 220.0, 261.6]), (65.41, [130.8, 164.8, 196.0, 246.9])]},  # Fmaj7 Em7 Dm7 Cmaj7
+    "ambiente": {"bpm": 72, "perc": None, "inst": "sino",
+                 "acordes": [(73.42, [293.7, 370.0, 440.0, 659.3]), (61.74, [246.9, 293.7, 370.0, 554.4]),
+                             (49.0, [196.0, 246.9, 293.7, 440.0]), (55.0, [220.0, 277.2, 329.6, 493.9])]},   # D Bm G A
+    "piano":    {"bpm": 90, "perc": "leve", "inst": "piano",
+                 "acordes": [(49.0, [196.0, 246.9, 293.7, 392.0]), (46.25, [185.0, 220.0, 293.7, 370.0]),
+                             (41.2, [164.8, 196.0, 246.9, 329.6]), (65.41, [130.8, 164.8, 196.0, 261.6])]},  # G D/F# Em C
+    "marimba":  {"bpm": 96, "perc": "shaker", "inst": "marimba",
+                 "acordes": [(82.41, [329.6, 415.3, 493.9, 659.3]), (69.3, [277.2, 329.6, 415.3, 554.4]),
+                             (55.0, [220.0, 277.2, 329.6, 440.0]), (61.74, [246.9, 311.1, 370.0, 493.9])]},  # E C#m A B
+    "clean":    {"bpm": 100, "perc": "clean", "inst": "pulso",
+                 "acordes": [(58.27, [233.1, 293.7, 349.2, 440.0]), (49.0, [196.0, 233.1, 293.7, 349.2]),
+                             (77.78, [155.6, 196.0, 233.1, 293.7]), (87.31, [174.6, 220.0, 261.6, 349.2])]},  # Bbmaj7 Gm7 Ebmaj7 F
+}
+ORDEM = list(ESTILOS)
+nome_estilo = rot.get("trilha") or ORDEM[sum(map(ord, os.path.basename(os.path.normpath(pasta)))) % len(ORDEM)]
+E = ESTILOS[nome_estilo]
+bpm = E["bpm"]
 beat = 60 / bpm
-drop = rot["drop"]  # a batida "cai" aqui (ex.: no "Olha isso")
-t_ = np.arange(int(SR * 0.5)) / SR
+drop = rot["drop"]
+corte = rot.get("corte_batida") or rot["fim"]
+rng_m = np.random.default_rng(sum(map(ord, nome_estilo)))
 
 
-def kick():
-    f = 150 * np.exp(-t_ * 28) + 45
-    return (np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t_ * 9)).astype("float32")
+def passa_baixa(x, a=0.15):
+    """Filtro de 1 polo: deixa o som mais redondo (menos agudo)."""
+    y = np.empty_like(x); acc = 0.0
+    for i, v in enumerate(x):
+        acc += a * (v - acc); y[i] = acc
+    return y
 
 
-def hat():
-    n = rng.standard_normal(int(SR * 0.06)).astype("float32")
-    n = np.diff(n, prepend=0)  # passa-alta simples
-    return n * np.exp(-np.arange(len(n)) / SR * 70) * 0.35
+def tt_(d):
+    return np.arange(int(SR * d)) / SR
 
 
-def clap():
-    n = rng.standard_normal(int(SR * 0.18)).astype("float32")
-    return np.diff(n, prepend=0) * np.exp(-np.arange(len(n)) / SR * 22) * 0.5
+def kick_suave():
+    t = tt_(0.35)
+    f = 95 * np.exp(-t * 30) + 48
+    return (np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 12)).astype("float32")
 
 
-def nota(freq, dur, tipo="baixo"):
-    tt = np.arange(int(SR * dur)) / SR
-    if tipo == "baixo":
-        s = np.sign(np.sin(2 * np.pi * freq * tt)) * 0.5 + np.sin(2 * np.pi * freq * tt)
-        a = np.minimum(1, tt * 80) * np.exp(-tt * 3)
-    else:  # pad
-        s = sum(np.sin(2 * np.pi * freq * m * tt + m) / m for m in (1, 2, 3)) + 0.4 * np.sin(2 * np.pi * freq * 1.003 * tt)
-        a = np.minimum(1, tt * 3) * np.minimum(1, (dur - tt) * 4)
-    return (s * a).astype("float32")
+def shaker(d=0.05):
+    n = rng_m.standard_normal(int(SR * d)).astype("float32")
+    n = n - passa_baixa(n, 0.3)  # só o agudo, bem leve
+    return n * np.exp(-tt_(d) * 60) * 0.25
+
+
+def palma_suave():
+    n = rng_m.standard_normal(int(SR * 0.12)).astype("float32")
+    return passa_baixa(np.diff(n, prepend=0), 0.35) * np.exp(-tt_(0.12) * 30) * 0.6
+
+
+def rhodes(f, d):
+    t = tt_(d)
+    s = np.sin(2 * np.pi * f * t) + 0.18 * np.sin(2 * np.pi * 2 * f * t) * np.exp(-t * 6)
+    return (s * np.minimum(1, t * 60) * np.exp(-t * 1.6) * (1 + 0.12 * np.sin(2 * np.pi * 4.5 * t))).astype("float32")
+
+
+def piano(f, d):
+    t = tt_(d)
+    s = sum(np.sin(2 * np.pi * f * m * t) * a * np.exp(-t * (2 + m)) for m, a in ((1, 1), (2, 0.35), (3, 0.12)))
+    return (s * np.minimum(1, t * 200)).astype("float32")
+
+
+def marimba(f, d):
+    t = tt_(min(d, 0.6))
+    s = np.sin(2 * np.pi * f * t) * np.exp(-t * 9) + 0.25 * np.sin(2 * np.pi * 4 * f * t) * np.exp(-t * 30)
+    return (s * np.minimum(1, t * 300)).astype("float32")
+
+
+def sino(f, d):
+    t = tt_(max(d, 1.2))
+    s = sum(np.sin(2 * np.pi * f * m * t) * a for m, a in ((1, 0.6), (2.0, 0.2), (3.01, 0.08)))
+    return (s * np.minimum(1, t * 150) * np.exp(-t * 2.2)).astype("float32")
+
+
+def pad(f, d):
+    t = tt_(d)
+    s = np.sin(2 * np.pi * f * t) + 0.5 * np.sin(2 * np.pi * f * 1.004 * t + 1) + 0.25 * np.sin(2 * np.pi * f * 2 * t)
+    return (s * np.minimum(1, t * 1.5) * np.minimum(1, (d - t) * 2)).astype("float32")
+
+
+def baixo(f, d):
+    t = tt_(d)
+    return (np.sin(2 * np.pi * f * t) * np.minimum(1, t * 40) * np.minimum(1, (d - t) * 20)).astype("float32")
 
 
 musica = np.zeros(N, "float32")
-K, H, C = kick(), hat(), clap()
-acordes = [(110.0, [220, 261.6, 329.6]), (87.31, [174.6, 220, 261.6]), (130.8, [261.6, 329.6, 392]), (98.0, [196, 246.9, 293.7])]  # Am F C G
-# antes do drop: só pad + subida (tensão no gancho)
-n_beat = int((rot["fim"] - drop) / beat) + 1
-for b in range(-int(drop / beat), n_beat):
-    tb = drop + b * beat
-    if tb < 0:
+K, SH, PA = kick_suave(), shaker(), palma_suave()
+compasso = beat * 4
+n_comp = int(rot["fim"] / compasso) + 2
+for c in range(n_comp):
+    tc = c * compasso
+    if tc >= rot["fim"]:
+        break
+    raiz, notas = E["acordes"][c % 4]
+    ativo = tc + compasso > drop and tc < corte  # parte com ritmo
+    # fundo: pad o tempo todo (antes do drop é só ele)
+    for fr in notas[:3]:
+        por(musica, pad(fr, compasso), tc, 0.035)
+    if not ativo:
         continue
-    compasso = (b // 4) % 4
-    raiz, pad = acordes[compasso]
-    if b % 4 == 0:
-        for fr in pad:
-            por(musica, nota(fr, beat * 4, "pad"), tb, 0.05)
-    if tb >= drop:
-        por(musica, K, tb, 0.9)
-        por(musica, H, tb + beat / 2, 1.0)
-        if b % 2 == 1:
-            por(musica, C, tb, 0.6)
-        por(musica, nota(raiz / 2 if b % 2 else raiz, beat * 0.9), tb, 0.22)
-# final: a batida para no CTA e fica só o pad
-corte = rot.get("corte_batida")
-if corte:
+    for b in range(4):
+        tb = tc + b * beat
+        if tb < drop or tb >= corte:
+            continue
+        sw = beat * 0.06 if E["perc"] == "lofi" else 0  # leve balanço
+        # percussão
+        p = E["perc"]
+        if p == "lofi":
+            if b in (0, 2): por(musica, K, tb, 0.45)
+            if b in (1, 3): por(musica, PA, tb, 0.25)
+            por(musica, SH, tb + beat / 2 + sw, 0.5)
+        elif p == "leve":
+            if b == 0: por(musica, K, tb, 0.35)
+            por(musica, SH, tb + beat / 2, 0.3)
+        elif p == "shaker":
+            for q in range(4): por(musica, SH, tb + q * beat / 4, 0.35 if q % 2 else 0.2)
+            if b == 0: por(musica, K, tb, 0.3)
+        elif p == "clean":
+            por(musica, K, tb, 0.4)
+            if b in (1, 3): por(musica, PA, tb, 0.2)
+            por(musica, SH, tb + beat / 2, 0.35)
+        # baixo
+        if E["perc"] and b in (0, 2):
+            por(musica, baixo(raiz, beat * 1.8), tb, 0.16)
+        # instrumento
+        i = E["inst"]
+        if i == "rhodes" and b in (0, 2):
+            for fr in notas: por(musica, rhodes(fr, beat * 2), tb + sw, 0.045)
+        elif i == "piano":
+            for q in range(2): por(musica, piano(notas[(b * 2 + q) % 4], beat), tb + q * beat / 2, 0.08)
+        elif i == "marimba":
+            padrao = (0, 2, 1, 3, 2, 0, 3, 1)
+            for q in range(2):
+                if (b * 2 + q) % 3 != 2: por(musica, marimba(notas[padrao[(b * 2 + q) % 8]], beat / 2), tb + q * beat / 2, 0.09)
+        elif i == "sino":
+            por(musica, sino(notas[(b + c) % 4] * 2, beat * 2), tb, 0.04)
+        elif i == "pulso":
+            for q in range(2):  # acorde pulsando em colcheias, abre depois do kick
+                for fr in notas[:3]: por(musica, rhodes(fr * 2, beat / 2) * np.linspace(0.3, 1, int(SR * beat / 2)).astype("float32"), tb + q * beat / 2, 0.022)
+
+# final próprio de cada trilha (no lugar do mesmo pad de antes)
+if corte < rot["fim"]:
     i = int(corte * SR)
-    sobra = musica[i:].copy()
-    musica[i:] = sobra * np.linspace(1, 0.15, len(sobra))
+    musica[i:] *= np.linspace(1, 0, len(musica) - i) ** 2
+    raiz, notas = E["acordes"][0]
+    resto = max(1.5, rot["fim"] - corte)
+    finais = {
+        "lofi":     lambda: [por(musica, rhodes(fr, resto), corte + k * 0.06, 0.05) for k, fr in enumerate(notas)],
+        "ambiente": lambda: [por(musica, sino(fr * 2, resto), corte + k * 0.35, 0.05) for k, fr in enumerate(notas[::-1])],
+        "piano":    lambda: [por(musica, piano(fr, resto), corte + k * 0.12, 0.09) for k, fr in enumerate(notas + [notas[0] * 2])],
+        "marimba":  lambda: [por(musica, marimba(fr, 0.6), corte + k * beat / 2, 0.1) for k, fr in enumerate([notas[0], notas[2], notas[3], notas[0] * 2])],
+        "clean":    lambda: [por(musica, pad(fr, resto), corte, 0.045) for fr in (notas[0], notas[0] * 1.5, notas[0] * 2)],
+    }
+    finais[nome_estilo]()
+    por(musica, baixo(raiz, min(resto, 2.5)), corte, 0.12)
+print(f"trilha: {nome_estilo} ({bpm} bpm)")
 
 # ---------- efeitos ----------
 sfx = np.zeros(N, "float32")
@@ -171,8 +278,9 @@ for e in rot["sfx"]:
 env = np.abs(voz)
 jan = int(SR * 0.12)
 env = np.convolve(env, np.ones(jan) / jan, mode="same")
-duck = 1 - 0.6 * np.clip(env / 0.08, 0, 1)
-mix = voz * 1.0 + musica * 0.55 * duck + sfx * 0.7
+duck = 1 - 0.7 * np.clip(env / 0.08, 0, 1)
+musica = musica / (np.abs(musica).max() + 1e-9) * 0.9
+mix = voz * 1.0 + musica * 0.22 * duck + sfx * 0.55  # música bem abaixo da voz
 # fade de entrada e saída
 f = int(SR * 0.04)
 mix[:f] *= np.linspace(0, 1, f)

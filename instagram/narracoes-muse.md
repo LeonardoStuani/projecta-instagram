@@ -1,6 +1,6 @@
 # Narrações do Muse (voz Helio) · fila de Reels
 
-> **Tensini fora do ar até 2027 (11/12/2026):** não gravar as narrações dos reels 23, 26, 29 e 34.
+> Tensini fora até 2027 (11/12/2026): as fichas dos reels 23, 26, 29 e 34 foram para removidos/
 
 Atualizado em 06/12/2026. Para cada Reel: cole o TEXTO no painel de Narração do Muse, use as configurações da ficha, gere com a voz **Helio** e salve o mp3 em **Downloads** com o nome exato da ficha. Depois peça ao Claude "troca as vozes" (roda `node scripts/video/trocar-voz.mjs`).
 
@@ -12,15 +12,11 @@ Regras para todas:
 | Ordem | Post | Reel | Status | Gerar até |
 |---|---|---|---|---|
 | 1 | 07/12 18:00 | 20-reel-procurei-no-google | aprovado | 06/12 |
-| 2 | 09/12 18:00 | 23-reel-em-construcao-ep1 | pendente | 08/12 |
 | 3 | 11/12 18:00 | 15-reel-planilha | aprovado | 10/12 |
 | 4 | 16/12 18:00 | 25-reel-instagram-nao-e-site | pendente | 15/12 |
-| 5 | 18/12 18:00 | 26-reel-em-construcao-ep2 | pendente | 17/12 |
 | 6 | 21/12 18:00 | 27-reel-clinica | pendente | 20/12 |
-| 7 | 23/12 18:00 | 29-reel-em-construcao-ep3 | pendente | 22/12 |
 | 8 | 28/12 18:00 | 31-reel-teste-celular | pendente | 27/12 |
 | 9 | 30/12 18:00 | 32-reel-meta-2027 | pendente | 29/12 |
-| 10 | 04/01 18:00 | 34-reel-em-construcao-ep4 | pendente | 03/01 |
 | 11 | 06/01 18:00 | 36-reel-teste-whatsapp | pendente | 05/01 |
 | 12 | 08/01 18:00 | 38-reel-oficina | pendente | 07/01 |
 
@@ -42,25 +38,6 @@ Quando aparece, é só um perfil. Ele procura horário, endereço... e desiste.
 Em dez segundos, ele já marcou com outro.
 O post some em dois dias. O site fica no ar 24 horas, trazendo quem já quer comprar.
 Projecta. Seu negócio encontrado no Google. Chama no WhatsApp.
-```
-
----
-
-## 2. 23-reel-em-construcao-ep1 · post 09/12 18:00 · ainda pendente de aprovação
-
-**Nome do arquivo:** `Narração 23-reel-em-construcao-ep1.mp3`  
-**Tom:** Natural · **Velocidade:** 100%  
-**Orientações:** pausa curta entre as frases de cada linha; tom de conversa, de quem fala com o dono de uma empresa de Lages; caprichar na pergunta ou chamada final.
-
-**Texto:**
-
-```
-Site de barbearia não pode parecer site de contador. Olha esse.
-É o site novo da Tensini Barbieri, aqui de Lages. E ele ainda nem estreou.
-Azul-marinho e dourado, as cores da marca. E o barbeiro trabalhando logo na abertura.
-Os cortes que aparecem são da cadeira dele. Nada de foto de banco de imagem.
-E o botão de reservar acompanha o cliente pelo site inteiro.
-Nas próximas semanas, a gente mostra cada parte. Segue a Projecta.
 ```
 
 ---
@@ -105,25 +82,6 @@ Projecta. Site com código próprio, feito em Lages. Pede a análise gratuita no
 
 ---
 
-## 5. 26-reel-em-construcao-ep2 · post 18/12 18:00 · ainda pendente de aprovação
-
-**Nome do arquivo:** `Narração 26-reel-em-construcao-ep2.mp3`  
-**Tom:** Natural · **Velocidade:** 100%  
-**Orientações:** pausa curta entre as frases de cada linha; tom de conversa, de quem fala com o dono de uma empresa de Lages; caprichar na pergunta ou chamada final.
-
-**Texto:**
-
-```
-Cliente de barbearia não lê textão. Por isso esse site abre com vídeo.
-Episódio dois da Tensini Barbieri: a primeira tela mostra o Pedro trabalhando, com o botão de reservar logo ali.
-Depois vem o ritual, em seis passos, da chegada com cafezinho até o espelho.
-Tesoura e pente. Degradê na shaver. Navalha no contorno.
-Cada passo com foto de verdade, da cadeira dele.
-No próximo episódio: os serviços e o barbeiro. Segue a Projecta.
-```
-
----
-
 ## 6. 27-reel-clinica · post 21/12 18:00 · ainda pendente de aprovação
 
 **Nome do arquivo:** `Narração 27-reel-clinica.mp3`  
@@ -139,25 +97,6 @@ Quem não tem site aparece só com um perfil e um telefone.
 Um site com os procedimentos, fotos reais, endereço e WhatsApp te coloca na disputa.
 E a primeira mensagem já chega pronta: qual procedimento, qual dia.
 Projecta. Sites pra clínica, feitos em Lages. Análise gratuita no link da bio.
-```
-
----
-
-## 7. 29-reel-em-construcao-ep3 · post 23/12 18:00 · ainda pendente de aprovação
-
-**Nome do arquivo:** `Narração 29-reel-em-construcao-ep3.mp3`  
-**Tom:** Natural · **Velocidade:** 100%  
-**Orientações:** pausa curta entre as frases de cada linha; tom de conversa, de quem fala com o dono de uma empresa de Lages; caprichar na pergunta ou chamada final.
-
-**Texto:**
-
-```
-Corte bom não aparece em foto de banco de imagem. Por isso aqui é tudo real.
-Episódio três da Tensini Barbieri: os serviços, do corte à sobrancelha, cada um com o botão de reservar.
-Os cortes recentes vêm do Instagram da barbearia. Texturizado, degradê com topete.
-E o barbeiro aparece com foto e com a frase dele: não corto cabelo, construo confiança.
-Fecha com a casa: tradição italiana, ritmo de casa, na Galeria Augusta.
-Falta pouco pra estreia. Segue a Projecta.
 ```
 
 ---
@@ -196,25 +135,6 @@ Orçamento esquecido, cliente sem retorno, conta que ninguém cobrou.
 Um sistema simples resolve: cada um vê o que é seu, e o dono vê tudo.
 Não precisa ser gigante. Precisa ser do jeito que a sua empresa trabalha.
 Projecta. Sistema sob medida, feito em Lages. Chama no WhatsApp.
-```
-
----
-
-## 10. 34-reel-em-construcao-ep4 · post 04/01 18:00 · ainda pendente de aprovação
-
-**Nome do arquivo:** `Narração 34-reel-em-construcao-ep4.mp3`  
-**Tom:** Natural · **Velocidade:** 100%  
-**Orientações:** pausa curta entre as frases de cada linha; tom de conversa, de quem fala com o dono de uma empresa de Lages; caprichar na pergunta ou chamada final.
-
-**Texto:**
-
-```
-Reservar corte em poucos toques, sem baixar aplicativo. Olha como funciona.
-Último episódio da Tensini Barbieri: o cliente escolhe o serviço, o dia e o período.
-A mensagem já sai pronta pro WhatsApp do Pedro. É só mandar.
-Embaixo, o mapa, o endereço e o horário. Ninguém precisa perguntar onde fica.
-Site de barbearia é isso: bonito, rápido e com um caminho só até a cadeira.
-Quer um assim pra sua barbearia? Chama no WhatsApp: link na bio.
 ```
 
 ---

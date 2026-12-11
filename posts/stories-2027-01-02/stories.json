@@ -1,6 +1,6 @@
 {
   "titulo": "Semana 8 · Começando 2027",
-  "resumo": "Conversa com o feed de 02 a 08/01: pronto ou sob medida, ep. 4 e resumo da série Em construção, Mesa Posta em 4 passos, teste do WhatsApp e oficina. Publicação automática; enquete e link no celular.",
+  "resumo": "Conversa com o feed de 02 a 08/01: pronto ou sob medida, Mesa Posta em 4 passos, teste do WhatsApp e oficina. Publicação automática; enquete e link no celular.",
   "dias": [
     {
       "n": 1,
@@ -70,74 +70,6 @@
           }
         }
       ]
-    },
-    {
-      "n": 2,
-      "data": "2027-01-04",
-      "titulo": "Em construção ep. 4: reserva sem aplicativo",
-      "pasta": "dia-2-ep4",
-      "horario": "12h00",
-      "postado": false,
-      "depois": "Responder cada voto com o link do ep. 4 no feed.",
-      "quadros": [
-        {
-          "n": 1,
-          "tipo": "gravar",
-          "texto": "Story animado: Reserva pelo site, sem aplicativo.",
-          "adesivo": "Localização: Lages, SC",
-          "animado": {
-            "m": "site",
-            "t": "Reserva pelo site, *sem aplicativo.*",
-            "tema": "escuro",
-            "img": "assets/tensini-reservar.jpg"
-          },
-          "video": "posts/stories-2027-01-02/dia-2-q1.mp4"
-        },
-        {
-          "n": 2,
-          "img": "02.png",
-          "sobre": "O gancho do ep. 4.",
-          "tela": {
-            "kick": "Em construção · ep. 4",
-            "titulo": "Serviço, dia e período. *E pronto.*",
-            "sub": "A mensagem já sai pronta pro WhatsApp do barbeiro."
-          }
-        },
-        {
-          "n": 3,
-          "img": "03.png",
-          "sobre": "O resumo do caminho.",
-          "tela": {
-            "fundo": "dark",
-            "titulo": "Um caminho só *até a cadeira.*",
-            "sub": "Embaixo: mapa, endereço e horário."
-          }
-        },
-        {
-          "n": 4,
-          "img": "04.png",
-          "adesivo": "Enquete: Prefiro pelo site / Prefiro ligar",
-          "sobre": "Enquete. Quem responde vira conversa no direct.",
-          "tela": {
-            "kick": "Responde aí",
-            "titulo": "Como você *gosta de marcar?*",
-            "tam": "m"
-          }
-        },
-        {
-          "n": 5,
-          "img": "05.png",
-          "adesivo": "Link: Falar no WhatsApp",
-          "sobre": "Chamada final, em laranja.",
-          "tela": {
-            "fundo": "laranja",
-            "titulo": "Tem barbearia *ou salão?*",
-            "sub": "Manda uma mensagem no WhatsApp."
-          }
-        }
-      ],
-      "auto": false,
-      "removido": "Tensini só vai colocar o site e o sistema em 2027 (pedido do Leo, 11/12/2026)."
     },
     {
       "n": 3,
@@ -273,80 +205,6 @@
           }
         }
       ]
-    },
-    {
-      "n": 5,
-      "data": "2027-01-07",
-      "titulo": "Em construção: o resumo",
-      "pasta": "dia-5-resumo",
-      "horario": "12h00",
-      "postado": false,
-      "depois": "Quem votar: \"Oi, [nome]! Boa escolha. Quer ver como essa parte ficaria no site da sua empresa?\"",
-      "quadros": [
-        {
-          "n": 1,
-          "tipo": "gravar",
-          "texto": "Story animado: Em construção: o resumo.",
-          "adesivo": "Localização: Lages, SC",
-          "animado": {
-            "m": "site",
-            "t": "Em construção: *o resumo.*",
-            "tema": "escuro",
-            "img": "assets/tensini-pedro.jpg"
-          },
-          "video": "posts/stories-2027-01-02/dia-5-q1.mp4"
-        },
-        {
-          "n": 2,
-          "img": "02.png",
-          "sobre": "As 4 partes da série.",
-          "tela": {
-            "kick": "Série Em construção",
-            "titulo": "Um site de barbearia *em 4 partes:*",
-            "tam": "m",
-            "lista": [
-              "Abertura com vídeo",
-              "O ritual em seis passos",
-              "Os cortes de verdade",
-              "Reserva pelo WhatsApp"
-            ]
-          }
-        },
-        {
-          "n": 3,
-          "img": "03.png",
-          "sobre": "Chamada para a estreia.",
-          "tela": {
-            "fundo": "dark",
-            "titulo": "A estreia *está chegando.*",
-            "sub": "Segue a @projectatech pra ver."
-          }
-        },
-        {
-          "n": 4,
-          "img": "04.png",
-          "adesivo": "Enquete: 1 / 2 / 3 / 4",
-          "sobre": "Enquete. Quem responde vira conversa no direct.",
-          "tela": {
-            "kick": "Responde aí",
-            "titulo": "Qual parte *faz falta no seu site?*",
-            "tam": "m"
-          }
-        },
-        {
-          "n": 5,
-          "img": "05.png",
-          "adesivo": "Link: Falar no WhatsApp",
-          "sobre": "Chamada final, em laranja.",
-          "tela": {
-            "fundo": "laranja",
-            "titulo": "Quer um site *assim?*",
-            "sub": "Manda uma mensagem no WhatsApp."
-          }
-        }
-      ],
-      "auto": false,
-      "removido": "Tensini só vai colocar o site e o sistema em 2027 (pedido do Leo, 11/12/2026)."
     },
     {
       "n": 6,
