@@ -611,7 +611,8 @@ def checar_texto(b):
 # =====================================================================
 # AGÊNCIA: clientes, portal de aprovação, pedidos, conexão do Instagram
 # =====================================================================
-REINICIA_SOZINHO = True  # o agendador reinicia o painel da nuvem quando o código muda (ver _codigo_mudou)
+REINICIA_SOZINHO = True
+INICIO = datetime.now().strftime("%Y-%m-%d %H:%M")  # quando este processo subiu (rota /api/versao)  # o agendador reinicia o painel da nuvem quando o código muda (ver _codigo_mudou)
 NUVEM = bool(os.environ.get("PAINEL_URL_PUBLICA"))   # rodando atrás de HTTPS público (VPS/Docker)
 ETAPAS_PORTAL = ("aguardando_cliente", "ajuste", "aprovado_cliente", "aprovado", "publicado", "erro")
 TIPOS_PEDIDO = {"post": "Post no feed", "story": "Story", "reel": "Reel", "sugestao": "Sugestão de assunto", "outro": "Outro"}
@@ -1704,6 +1705,9 @@ class Handler(BaseHTTPRequestHandler):
         q = {k: v[0] for k, v in urllib.parse.parse_qs(u.query).items()}
         partes = u.path.strip("/").split("/")
 
+        if u.path == "/api/versao":  # público e sem dados: confere de fora se o painel subiu com o código novo
+            return self._send(200, {"codigo": datetime.fromtimestamp(os.path.getmtime(os.path.abspath(__file__))).strftime("%Y-%m-%d %H:%M"),
+                                    "no_ar_desde": INICIO})
         # ----- rotas do cliente (portal), da Meta (mídia pública) e da conexão -----
         if partes[0] == "midia" and len(partes) >= 3:
             full = midia_publica(partes[1], "/".join(partes[2:]))
