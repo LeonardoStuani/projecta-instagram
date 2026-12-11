@@ -32,7 +32,7 @@ legendas, plano, humanizador) criam o conteúdo; este fluxo publica.
   ou um "sim" explícito no chat para aquele post específico. Um OK vale para um post.
 - **Respostas a comentários sempre pedem confirmação** (`ig.py responder` pergunta antes de enviar).
 - Não comentar em perfis de terceiros, não mandar DM, não seguir ninguém.
-- Sem preços. Máximo 5 hashtags. CTA "Peça sua análise gratuita: link na bio." Local Lages-SC.
+- Sem preços. Máximo 5 hashtags. CTA "Comenta PALAVRA" no fim (1 palavra em maiúsculas: SITE, MESA, GUIA...; o Leo responde no direct à mão). Também vale "Manda PALAVRA no WhatsApp". Local Lages-SC.
 - Nunca inventar números, depoimentos ou resultados. O que faltar vai entre [colchetes] e não é publicado.
 - Telas de sistema sempre com dados fictícios, marcadas como ilustrativas.
 - Nunca imprimir, commitar ou colar o token (`IG_ACCESS_TOKEN`). Ele fica só no `.env` (fora do git) e no secret do GitHub.

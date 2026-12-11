@@ -1,0 +1,56 @@
+{
+ "fim": 24.84,
+ "drop": 5.3,
+ "corte_batida": 18.54,
+ "falas": [
+  {
+   "t": 0.3,
+   "texto": "Quanto tempo por semana você perde copiando dado de um lugar para outro?"
+  },
+  {
+   "t": 5.3,
+   "texto": "Do WhatsApp para a planilha. Da planilha para o orçamento. Do orçamento para o financeiro."
+  },
+  {
+   "t": 11.45,
+   "texto": "Uma hora por dia já passa de vinte horas no mês."
+  },
+  {
+   "t": 14.9,
+   "texto": "Com um sistema, a informação é digitada uma vez só."
+  },
+  {
+   "t": 18.54,
+   "texto": "Comenta SISTEMA que eu te mostro onde dá pra cortar."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.25,
+   "tipo": "clique",
+   "g": 0.5
+  },
+  {
+   "t": 5.2,
+   "tipo": "whoosh",
+   "g": 0.4
+  },
+  {
+   "t": 11.35,
+   "tipo": "whoosh",
+   "g": 0.4
+  },
+  {
+   "t": 14.8,
+   "tipo": "whoosh",
+   "g": 0.4
+  },
+  {
+   "t": 18.44,
+   "tipo": "impacto",
+   "g": 0.5
+  }
+ ],
+ "voz": "falta a narração do Muse",
+ "trilha": "ambiente"
+}

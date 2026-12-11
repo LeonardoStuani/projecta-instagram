@@ -1,0 +1,47 @@
+{
+ "fim": 20.24,
+ "drop": 4.91,
+ "corte_batida": 14.77,
+ "falas": [
+  {
+   "t": 0.3,
+   "texto": "Voltou do recesso? Pesquisa agora o nome da sua empresa no Google."
+  },
+  {
+   "t": 4.91,
+   "texto": "Se ainda aparece o horário de dezembro, o cliente acha que você está fechado."
+  },
+  {
+   "t": 10.23,
+   "texto": "Corrige o horário, responde as avaliações do fim de ano e pronto."
+  },
+  {
+   "t": 14.77,
+   "texto": "Comenta GOOGLE que eu confiro com você."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.25,
+   "tipo": "clique",
+   "g": 0.5
+  },
+  {
+   "t": 4.81,
+   "tipo": "whoosh",
+   "g": 0.4
+  },
+  {
+   "t": 10.13,
+   "tipo": "whoosh",
+   "g": 0.4
+  },
+  {
+   "t": 14.67,
+   "tipo": "impacto",
+   "g": 0.5
+  }
+ ],
+ "voz": "falta a narração do Muse",
+ "trilha": "piano"
+}

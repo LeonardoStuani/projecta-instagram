@@ -1,0 +1,47 @@
+{
+ "fim": 21.14,
+ "drop": 4.2,
+ "corte_batida": 14.45,
+ "falas": [
+  {
+   "t": 0.3,
+   "texto": "Janeiro é o mês de arrumar a casa. E a planilha também."
+  },
+  {
+   "t": 4.2,
+   "texto": "Cada um tem uma versão, ninguém sabe qual é a certa, e o orçamento se perde."
+  },
+  {
+   "t": 9.45,
+   "texto": "Um sistema simples junta clientes, orçamentos e financeiro num lugar só."
+  },
+  {
+   "t": 14.45,
+   "texto": "Comenta SISTEMA que eu te mostro como fica na sua empresa."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.25,
+   "tipo": "clique",
+   "g": 0.5
+  },
+  {
+   "t": 4.1,
+   "tipo": "whoosh",
+   "g": 0.4
+  },
+  {
+   "t": 9.35,
+   "tipo": "whoosh",
+   "g": 0.4
+  },
+  {
+   "t": 14.35,
+   "tipo": "impacto",
+   "g": 0.5
+  }
+ ],
+ "voz": "falta a narração do Muse",
+ "trilha": "lofi"
+}

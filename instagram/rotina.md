@@ -33,7 +33,7 @@ O painel avisa em **Hoje** quando o radar passa de 7 dias. A pesquisa antiga do 
 - Clientes: "/agencia <cliente> rotina da semana" (skill agencia, seção Rotina de crescimento). Zara é página de teste e fica de fora.
 
 ## Regras que valem sempre
-- Sem preços. No máximo 5 hashtags (#Lages #LagesSC #SerraCatarinense + 2). CTA: "Peça sua análise gratuita: link na bio."
+- Sem preços. No máximo 5 hashtags (#Lages #LagesSC #SerraCatarinense + 2). CTA "Comenta PALAVRA" no fim (1 palavra em maiúsculas: SITE, MESA, GUIA...; o Leo responde no direct à mão). Também vale "Manda PALAVRA no WhatsApp".
 - Cliente citado só com autorização (Eixo Sul: autorizada em 17/11/2026). Telas de sistema sempre com dados fictícios e marcadas como ilustrativas.
 - Copie a fórmula, nunca o vídeo de outra pessoa.
 - Não comente, não siga e não mande DM pela automação: só pelo app, por você.

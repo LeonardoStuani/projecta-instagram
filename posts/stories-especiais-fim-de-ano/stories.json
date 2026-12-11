@@ -1,0 +1,407 @@
+{
+  "titulo": "Especiais de fim de ano",
+  "resumo": "Stories dos dias que estavam vazios de 18/12 a 07/01: Natal, Ano Novo e os temas dos posts do dia. Entram pendentes, para o Leo aprovar.",
+  "dias": [
+    {
+      "n": 1,
+      "data": "2026-12-18",
+      "titulo": "Natal: seu horário no Google",
+      "pasta": "dia-1-horario-natal",
+      "horario": "12h00",
+      "postado": false,
+      "auto": false,
+      "depois": "Quem votar \"Esqueci\": \"Oi, [nome]! Quer que eu te mostre onde muda o horário especial no Google? Leva 1 minuto.\"",
+      "quadros": [
+        {
+          "n": 1,
+          "img": "01.png",
+          "adesivo": "Localização: Lages, SC",
+          "sobre": "Abertura.",
+          "tela": {
+            "fundo": "dark",
+            "kick": "Fim de ano",
+            "titulo": "Seu horário de Natal *está no Google?*"
+          }
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "O problema.",
+          "tela": {
+            "kick": "Acontece todo ano",
+            "titulo": "Feriado sem aviso = *cliente na porta fechada.*"
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "adesivo": "Enquete: Já avisei / Esqueci",
+          "sobre": "Enquete.",
+          "tela": {
+            "titulo": "Você já avisou o *horário especial?*",
+            "tam": "m"
+          }
+        },
+        {
+          "n": 4,
+          "img": "04.png",
+          "sobre": "Chama para o reel.",
+          "tela": {
+            "fundo": "laranja",
+            "kick": "Reel de hoje",
+            "titulo": "Como ajustar *em 1 minuto.*",
+            "tam": "m"
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "data": "2026-12-20",
+      "titulo": "2026 em 4 telas",
+      "pasta": "dia-2-retrospectiva",
+      "horario": "12h00",
+      "postado": false,
+      "auto": false,
+      "depois": "Quem responder a caixinha: \"Boa! Me conta mais do seu negócio que eu te digo por onde começar.\"",
+      "quadros": [
+        {
+          "n": 1,
+          "img": "01.png",
+          "adesivo": "Localização: Lages, SC",
+          "sobre": "Abertura.",
+          "tela": {
+            "fundo": "dark",
+            "kick": "Retrospectiva",
+            "titulo": "2026 em *4 telas.*"
+          }
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "O resumo do post.",
+          "tela": {
+            "kick": "Feito em Lages",
+            "titulo": "Site, sistema, comandas e *gestão.*",
+            "sub": "Projecta, EixoSul, Mesa Posta e Projecta Gestão."
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "adesivo": "Caixinha de perguntas: Qual tela você quer em 2027?",
+          "sobre": "Caixinha.",
+          "tela": {
+            "titulo": "Qual tela a sua empresa *precisa em 2027?*",
+            "tam": "m"
+          }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "data": "2026-12-23",
+      "titulo": "3 avisos antes do Natal",
+      "pasta": "dia-3-avisos",
+      "horario": "12h00",
+      "postado": false,
+      "auto": false,
+      "depois": "Quem votar \"Falta\": \"Quer um modelo de mensagem de fim de ano para o WhatsApp? Te mando agora.\"",
+      "quadros": [
+        {
+          "n": 1,
+          "img": "01.png",
+          "adesivo": "Localização: Lages, SC",
+          "sobre": "Abertura.",
+          "tela": {
+            "fundo": "dark",
+            "kick": "Checklist",
+            "titulo": "3 avisos *antes do Natal.*"
+          }
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "Aviso 1.",
+          "tela": {
+            "kick": "1 de 3",
+            "titulo": "Horário no *Google.*",
+            "sub": "Horário especial de 24, 25 e 31."
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "Aviso 2.",
+          "tela": {
+            "kick": "2 de 3",
+            "titulo": "Mensagem no *WhatsApp.*",
+            "sub": "Resposta automática com os dias de atendimento."
+          }
+        },
+        {
+          "n": 4,
+          "img": "04.png",
+          "adesivo": "Enquete: Tudo certo / Falta",
+          "sobre": "Aviso 3 + enquete.",
+          "tela": {
+            "kick": "3 de 3",
+            "titulo": "Destaque no *Instagram.*",
+            "sub": "Um story fixo com o horário de fim de ano."
+          }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "data": "2026-12-25",
+      "titulo": "Feliz Natal",
+      "pasta": "dia-4-natal",
+      "horario": "11h00",
+      "postado": false,
+      "auto": false,
+      "depois": "Responder cada abraço da caixinha com um obrigado curto.",
+      "quadros": [
+        {
+          "n": 1,
+          "video": "posts/43-especial-natal/especial-natal.mp4",
+          "sobre": "O especial animado de Natal."
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "Mensagem.",
+          "tela": {
+            "fundo": "dark",
+            "kick": "25 de dezembro",
+            "titulo": "Feliz Natal, *Lages.*",
+            "sub": "Obrigado por construir 2026 com a gente."
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "adesivo": "Caixinha de perguntas: Manda um abraço",
+          "sobre": "Caixinha.",
+          "tela": {
+            "titulo": "Deixa seu *abraço* aqui.",
+            "tam": "m"
+          }
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "data": "2026-12-27",
+      "titulo": "Uma meta só para 2027",
+      "pasta": "dia-5-metas",
+      "horario": "12h00",
+      "postado": false,
+      "auto": false,
+      "depois": "Quem votar: \"Boa escolha! Te mando o primeiro passo dessa meta no direct?\"",
+      "quadros": [
+        {
+          "n": 1,
+          "img": "01.png",
+          "adesivo": "Localização: Lages, SC",
+          "sobre": "Abertura.",
+          "tela": {
+            "fundo": "dark",
+            "kick": "Metas 2027",
+            "titulo": "Uma meta só *pra 2027.*"
+          }
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "adesivo": "Enquete: Google / Sistema / Site / Orçamento",
+          "sobre": "Enquete.",
+          "tela": {
+            "titulo": "Qual é a *sua?*",
+            "tam": "m"
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "Chama para o post.",
+          "tela": {
+            "fundo": "laranja",
+            "kick": "Post de hoje",
+            "titulo": "Comenta *META* e o número.",
+            "tam": "m"
+          }
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "data": "2027-01-01",
+      "titulo": "Feliz 2027",
+      "pasta": "dia-6-ano-novo",
+      "horario": "11h00",
+      "postado": false,
+      "auto": false,
+      "depois": "Responder as ideias da caixinha e oferecer uma conversa sem compromisso.",
+      "quadros": [
+        {
+          "n": 1,
+          "video": "posts/49-especial-feliz-2027/especial-feliz-2027.mp4",
+          "sobre": "O especial animado de Ano Novo."
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "Mensagem.",
+          "tela": {
+            "fundo": "dark",
+            "kick": "1º de janeiro",
+            "titulo": "Versão 2027 *no ar.*",
+            "sub": "Feliz Ano Novo, Lages."
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "adesivo": "Caixinha de perguntas: Sua ideia para 2027",
+          "sobre": "Caixinha.",
+          "tela": {
+            "titulo": "Qual ideia você tira do *papel em 2027?*",
+            "tam": "m"
+          }
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "data": "2027-01-03",
+      "titulo": "Janeiro: sair da planilha",
+      "pasta": "dia-7-planilha",
+      "horario": "12h00",
+      "postado": false,
+      "auto": false,
+      "depois": "Quem votar \"Planilha\" ou \"Caderno\": \"Quantas pessoas mexem nesse controle aí? Te mostro como fica num sistema simples.\"",
+      "quadros": [
+        {
+          "n": 1,
+          "img": "01.png",
+          "adesivo": "Localização: Lages, SC",
+          "sobre": "Abertura.",
+          "tela": {
+            "fundo": "dark",
+            "kick": "Janeiro",
+            "titulo": "Hora de *sair da planilha.*"
+          }
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "adesivo": "Enquete: Planilha / Caderno / Sistema",
+          "sobre": "Enquete.",
+          "tela": {
+            "titulo": "Hoje você controla *em quê?*",
+            "tam": "m"
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "Chama para o reel.",
+          "tela": {
+            "fundo": "laranja",
+            "kick": "Reel de hoje",
+            "titulo": "Comenta *SISTEMA* no reel.",
+            "tam": "m"
+          }
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "data": "2027-01-04",
+      "titulo": "Seu Google ainda está em dezembro?",
+      "pasta": "dia-8-horario-volta",
+      "horario": "12h00",
+      "postado": false,
+      "auto": false,
+      "depois": "Quem votar \"Vou arrumar\": \"Quer que eu confira com você? Me manda o nome da empresa.\"",
+      "quadros": [
+        {
+          "n": 1,
+          "img": "01.png",
+          "adesivo": "Localização: Lages, SC",
+          "sobre": "Abertura.",
+          "tela": {
+            "fundo": "dark",
+            "kick": "Voltou?",
+            "titulo": "Seu Google ainda está *em dezembro?*"
+          }
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "sobre": "O teste.",
+          "tela": {
+            "kick": "Teste de 1 minuto",
+            "titulo": "Pesquisa o nome da *sua empresa.*",
+            "sub": "Confere o horário que aparece."
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "adesivo": "Enquete: Está certo / Vou arrumar",
+          "sobre": "Enquete.",
+          "tela": {
+            "titulo": "E aí, *está certo?*",
+            "tam": "m"
+          }
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "data": "2027-01-07",
+      "titulo": "Quanto tempo você copia dado?",
+      "pasta": "dia-9-copiar-dados",
+      "horario": "12h00",
+      "postado": false,
+      "auto": false,
+      "depois": "Quem votar \"Mais de 3h\": \"Isso dá mais de 12 horas por mês. Quer ver onde dá pra cortar?\"",
+      "quadros": [
+        {
+          "n": 1,
+          "img": "01.png",
+          "adesivo": "Localização: Lages, SC",
+          "sobre": "Abertura.",
+          "tela": {
+            "fundo": "dark",
+            "kick": "Conta rápida",
+            "titulo": "Quanto tempo você *copia dado* por semana?"
+          }
+        },
+        {
+          "n": 2,
+          "img": "02.png",
+          "adesivo": "Enquete: Menos de 1h / 1 a 3h / Mais de 3h",
+          "sobre": "Enquete.",
+          "tela": {
+            "titulo": "Chuta *um número.*",
+            "tam": "m"
+          }
+        },
+        {
+          "n": 3,
+          "img": "03.png",
+          "sobre": "Chama para o reel.",
+          "tela": {
+            "fundo": "laranja",
+            "kick": "Reel de hoje",
+            "titulo": "Comenta *SISTEMA* no reel.",
+            "tam": "m"
+          }
+        }
+      ]
+    }
+  ]
+}

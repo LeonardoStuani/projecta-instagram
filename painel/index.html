@@ -854,7 +854,7 @@ function openPost(id) {
     <div><p class="tag">${p.tipo} · ${pl(p.midia.length, "arquivo", "arquivos")} · ${esc(p.id)}</p><h2 id="dlg-t" style="font-size:34px;margin-top:6px">${esc(nomePost(p.id))}</h2>
       <p style="margin-top:8px"><span class="status ${p.status}">${stLbl(p.status)}</span>${p.link ? ` <a href="${esc(p.link)}" target="_blank" rel="noopener">ver no Instagram ↗</a>` : ""}${p.substitui ? `<span class="muted" style="font-size:13px"> · substitui ${esc(p.substitui)}</span>` : ""}</p>
       ${p.teste ? `<p style="font-size:13px;margin-top:8px;padding:8px 10px;border-radius:8px;background:rgba(240,78,18,.10)">🧪 <b>Teste de gancho · variante ${esc(p.teste.variante)}</b> (grupo ${esc(p.teste.grupo)}). Sai como <b>Reel de teste</b>: só quem não segue vê. 48 h depois, <code>ig.py testes</code> aponta a vencedora, que vai ao perfil pelo app.</p>` : ""}
-      ${p.voz ? `<p class="muted" style="font-size:13px;margin-top:8px">🎙️ Narração: <b>${esc(p.voz.replace(/^pt-BR-|Neural$/g, ""))}</b> (voz padrão pt-BR) · publique com o áudio original</p>` : ""}
+      ${p.voz ? `<p class="muted" style="font-size:13px;margin-top:8px">🎙️ Narração: <b>${esc(p.voz.replace(/^pt-BR-|Neural$/g, ""))}</b>${/^pt-BR-/.test(p.voz) ? " (voz provisória: falta a narração do Muse)" : ""} · publique com o áudio original</p>` : ""}
       ${p.observacao ? `<p class="alert warn" style="margin-top:10px;cursor:default">${esc(p.observacao)}</p>` : ""}</div>
     <div class="row"><div><label for="f-d">Data</label><input type="date" id="f-d" value="${p.data||""}" ${pub?"disabled":""}></div>
       <div><label for="f-h">Hora</label><input type="time" id="f-h" value="${p.hora||"18:00"}" ${pub?"disabled":""}></div>

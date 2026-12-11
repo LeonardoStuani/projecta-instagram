@@ -231,3 +231,66 @@ Sexta à noite, casa cheia, e o pedido sumiu?
 Comanda de papel trava a cozinha, trava o caixa e trava o cliente.
 Comenta MESA e eu te mostro como o Mesa Posta resolve isso com o cardápio da sua casa.
 ```
+
+---
+
+## Fila nova (criada em 11/12/2026) · o vídeo já está pronto, só com legenda: falta a voz
+
+Grave cada uma com a voz **Helio**, Tom Natural, Velocidade 100%. Salve em Downloads com o nome exato e peça "troca as vozes".
+
+### 50-reel-horario-natal-google · post 18/12 18:00
+
+**Nome do arquivo:** `Narração 50-reel-horario-natal-google.mp3`
+
+```
+Dia vinte e quatro, seu cliente pesquisa a sua empresa no Google.
+Aparece aberto. Ele vai até lá e dá com a porta fechada.
+No Google, dá pra marcar o horário especial de Natal e Ano Novo. Leva um minuto.
+Comenta GOOGLE que eu te mostro onde fica.
+```
+
+### 51-reel-avisos-antes-natal · post 23/12 18:00
+
+**Nome do arquivo:** `Narração 51-reel-avisos-antes-natal.mp3`
+
+```
+Antes do Natal, três avisos que evitam cliente perdido.
+Um: o horário especial no Google.
+Dois: uma resposta automática no WhatsApp com os dias de atendimento.
+Três: um story fixo nos destaques do Instagram.
+Comenta LISTA que eu te mando o passo a passo.
+```
+
+### 52-reel-sair-da-planilha · post 03/01 18:00
+
+**Nome do arquivo:** `Narração 52-reel-sair-da-planilha.mp3`
+
+```
+Janeiro é o mês de arrumar a casa. E a planilha também.
+Cada um tem uma versão, ninguém sabe qual é a certa, e o orçamento se perde.
+Um sistema simples junta clientes, orçamentos e financeiro num lugar só.
+Comenta SISTEMA que eu te mostro como fica na sua empresa.
+```
+
+### 53-reel-horario-dezembro · post 04/01 18:00
+
+**Nome do arquivo:** `Narração 53-reel-horario-dezembro.mp3`
+
+```
+Voltou do recesso? Pesquisa agora o nome da sua empresa no Google.
+Se ainda aparece o horário de dezembro, o cliente acha que você está fechado.
+Corrige o horário, responde as avaliações do fim de ano e pronto.
+Comenta GOOGLE que eu confiro com você.
+```
+
+### 54-reel-copiar-dados · post 07/01 18:00
+
+**Nome do arquivo:** `Narração 54-reel-copiar-dados.mp3`
+
+```
+Quanto tempo por semana você perde copiando dado de um lugar para outro?
+Do WhatsApp para a planilha. Da planilha para o orçamento. Do orçamento para o financeiro.
+Uma hora por dia já passa de vinte horas no mês.
+Com um sistema, a informação é digitada uma vez só.
+Comenta SISTEMA que eu te mostro onde dá pra cortar.
+```

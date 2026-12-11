@@ -1,0 +1,34 @@
+{
+ "cenas": [
+  {
+   "tipo": "busca",
+   "em": 1,
+   "consulta": "sua empresa em lages",
+   "voce": "Fechado até dia 5?",
+   "primeiro": "1º · Concorrente aberto"
+  },
+  {
+   "tipo": "frase",
+   "em": 2,
+   "fundo": "escuro",
+   "texto": "O cliente acha que você está *fechado.*"
+  },
+  {
+   "tipo": "lista",
+   "em": 3,
+   "titulo": "Em *1 minuto:*",
+   "itens": [
+    "Corrige o horário",
+    "Responde as avaliações"
+   ]
+  },
+  {
+   "tipo": "fim",
+   "em": 4,
+   "titulo": "Comenta *GOOGLE*",
+   "sub": "Eu confiro com você.",
+   "wpp": false,
+   "arroba": "@projectatech · Lages, SC"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+# Mapa do Instagram · quem chamar e quem valida
+
+Tudo do Instagram da Projecta mora em `D:\PLANO\projecta-instagram-agent\`. Comece por aqui.
+Atualizado em 11/12/2026.
+
+## Quem faz o quê
+
+| Quem | Papel | Onde |
+|---|---|---|
+| **Claude Code** | Cria, monta, renderiza, põe no calendário e sobe para o GitHub | esta pasta |
+| **Muse** | Lê os números, critica ganchos, narra (voz Helio), rascunha respostas | prompts em `.claude/skills/ig-ciclo/prompts.md` |
+| **Leo** | Aprova cada post, grava as narrações no Muse, responde directs à mão | painel `http://127.0.0.1:8765` |
+| **VPS / GitHub** | Publica o que está aprovado, de hora em hora | `.github/workflows/`, só depois do push |
+
+## Pedido → o que chamar → quem valida
+
+| Pedido | Chame | Valida antes de seguir |
+|---|---|---|
+| Calendário, plano da semana, ciclo de posts | skill `ig-ciclo` (7 passos) | Leo aprova o plano (passo 2) |
+| Reel novo | `ig-ciclo` passo 3 + `ig-reel` | Muse critica o gancho (passo 4) |
+| Legenda | `ig-caption` e depois `ig-human` | checagem do painel sem "!" |
+| Carrossel | `ig-carousel` | checagem do painel + prévia |
+| Stories da semana | `ig-story` (`"auto": false` no `stories.json`) | Leo, no painel (aba Stories) |
+| Narração | Muse, prompt 5 da `ig-ciclo` → `Narração <id>.mp3` em Downloads | ficha em `instagram/narracoes-muse.md` |
+| Trocar a voz / sincronizar a legenda | `node scripts/video/trocar-voz.mjs <id>` | conferir o MP4 (voz e legenda juntas) |
+| Postar, agendar, aprovar | skill `projecta-instagram` (`ig.py aprovar`) | **só o Leo aprova** |
+| Comentários e directs | `ig-reply`, `ig-dm` (Muse rascunha no passo 7) | Leo envia à mão (ManyChat desligado) |
+| Ideias que estão funcionando | `ig-viral`, radar (`scripts/radar.py`) | Leo escolhe |
+| Auditoria do que saiu | `ig-audit`, `ig-profile` | placar em `instagram/aprendizados/` |
+| Cliente da agência (não o @projectatech) | skill `agencia` | cliente aprova no portal |
+
+## Regras que a checagem confere
+
+Arquivo das regras: `instagram/voice.md`. A checagem automática fica em `scripts/painel.py` (`checar`).
+
+- **CTA no fim:** "Comenta PALAVRA" (1 palavra em maiúsculas: SITE, MESA, GUIA...). Também valem "Manda PALAVRA no WhatsApp" e o antigo "link na bio". Um CTA por post.
+- Sem preço. Máximo 5 hashtags, com #Lages #LagesSC #SerraCatarinense.
+- Cliente só com autorização (`instagram/autorizacoes.json`). Tensini: fora até 2027.
+- 1 post no feed por dia, às 18h. Todo post é animado. Tudo entra como `pendente`.
+
+## Vídeo: voz, legenda e trilha
+
+- **Voz:** só a narração do Muse (Helio). O Antonio (`pt-BR-AntonioNeural`) é só provisório. O painel avisa quando falta a narração do Muse.
+- **Legenda sincronizada:** `scripts/video/voz_externa.py` reconhece a narração com o faster-whisper (local, modelo em `D:\PLANO\ferramentas\modelos`) e grava o tempo real de cada palavra em `fonte/voz/palavras.json`. O `trilha.py` usa esse tempo nas legendas.
+- **Trilha:** 5 trilhas calmas e originais (`lofi`, `ambiente`, `piano`, `marimba`, `clean`) em `scripts/video/trilha.py`. Defina `"trilha"` no `roteiro.json`, diferente dos reels vizinhos.
+
+## Antes de subir (conferência)
+
+1. Calendário: 1 post de feed por dia, sem data/hora repetida, novos como `pendente`.
+2. Painel sem "!" nos posts da fila.
+3. Reel: voz do Muse, legenda junto com a voz, trilha diferente da do vizinho.
+4. `git pull --rebase` e depois `git push` (a VPS só vê o que está no GitHub).
+
+## Outros arquivos
+
+| Arquivo | Para quê |
+|---|---|
+| `calendario.json` | o que sai, quando e em que status |
+| `posts/<id>/` | artes e fonte dos vídeos · `media/<id>/` é a versão que o Instagram baixa |
+| `instagram/algoritmo.md` | manual do algoritmo e dos testes A/B |
+| `instagram/rotina.md`, `rotina-mesa-posta.md` | rotina semanal e pilar Mesa Posta |
+| `removidos/` | posts tirados do calendário (fora do git) |
+| `../kit-generico-instagram-claude/` | kit genérico antigo (7 comandos, sem dados). Só referência |

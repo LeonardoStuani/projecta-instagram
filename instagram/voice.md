@@ -60,7 +60,7 @@ Para carrossel de autoridade (problema invisível, prova real, diagnóstico). Re
 4. **Verificação simples**: um teste que o leitor faz hoje, em 1 minuto, sem ajuda.
 5. **Solução**: como se resolve, sem jargão e sem preço.
 6. **Prova**: só dado real (EixoSul, prazos, o próprio site). O que faltar vai em [colchetes] e não é publicado.
-7. **Pergunta final**: puxa comentário ("quantos dos 3 o seu tem?"). Depois, o CTA padrão e as hashtags.
+7. **Pergunta final**: puxa comentário ("quantos dos 3 o seu tem?"). Depois, o CTA ("Comenta PALAVRA") e as hashtags.
 
 Entre 800 e 1.800 caracteres. Parágrafos curtos, um emoji no máximo.
 
@@ -70,8 +70,9 @@ Todo slide de carrossel e todo story: `projectatech.com.br · WhatsApp (49) 9995
 
 ## A chamada
 
-- **CTA padrão (fim de todo post):** "Peça sua análise gratuita: link na bio."
-- **Palavra-chave alternativa:** SITE ("manda SITE no WhatsApp").
+- **CTA padrão (fim de todo post, desde 11/12/2026):** "Comenta PALAVRA", uma palavra em maiúsculas ligada ao post (SITE, MESA, GUIA...). Pede interação nos comentários; o Leo responde no direct à mão (ManyChat desligado).
+- **Também valem:** "Manda PALAVRA no WhatsApp" e o antigo "Peça sua análise gratuita: link na bio." Um CTA só por post.
+- A checagem do painel (scripts/painel.py, CTA_ACEITOS) aceita as três formas.
 - **Link da bio:** https://projectatech.com.br/analise-gratuita (enquanto o site não estiver no ar: linktr.ee/projectatech).
 - **WhatsApp:** https://wa.me/5549999592640
 

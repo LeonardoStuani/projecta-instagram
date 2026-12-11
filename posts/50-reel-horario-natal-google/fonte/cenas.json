@@ -1,0 +1,36 @@
+{
+ "cenas": [
+  {
+   "tipo": "frase",
+   "em": 1,
+   "tam": "m",
+   "texto": "Dia 24, seu cliente *pesquisa você* no Google."
+  },
+  {
+   "tipo": "frase",
+   "em": 2,
+   "fundo": "escuro",
+   "texto": "Aparece *aberto.*",
+   "sub": "A porta está fechada."
+  },
+  {
+   "tipo": "lista",
+   "em": 3,
+   "titulo": "Horário *especial*",
+   "itens": [
+    "24 de dezembro",
+    "25 de dezembro",
+    "31 de dezembro",
+    "1º de janeiro"
+   ]
+  },
+  {
+   "tipo": "fim",
+   "em": 4,
+   "titulo": "Comenta *GOOGLE*",
+   "sub": "Eu te mostro onde muda.",
+   "wpp": false,
+   "arroba": "@projectatech · Lages, SC"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Especial · Véspera de Natal</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500&display=block" rel="stylesheet">
+<link rel="stylesheet" href="../../../scripts/video/base.css">
+<link rel="stylesheet" href="../../../scripts/video/especial.css">
+<style>
+  .predio{position:absolute;left:150px;top:300px;width:780px;height:880px}
+  .cel{position:absolute;width:78px;height:70px;border-radius:9px;background:#1f1d1a;border:2px solid #2e2a25}
+  .cel::before{content:"";position:absolute;left:8px;top:7px;width:5px;height:5px;border-radius:50%;background:#4a453d;
+       box-shadow:8px 0 #4a453d,16px 0 #4a453d}
+  .lua{position:absolute;right:120px;top:190px;width:70px;height:70px;border-radius:50%;box-shadow:inset -20px -8px 0 0 #F3F1EA}
+</style>
+</head>
+<body>
+<div class="palco">
+  <div class="fundo"></div>
+  <div class="neve" id="neve"></div>
+  <div class="marca" id="marca">projecta<i>.</i>tech</div>
+  <div class="ilus" id="tag">24 de dezembro</div>
+  <div class="lua" id="lua"></div>
+  <div class="predio" id="predio"></div>
+  <div class="titulo" id="titulo" style="top:1270px;font-size:120px"><span class="w" id="t1">Boa noite</span><br><span class="w" id="t2">de <em>Natal.</em></span></div>
+  <div class="sub" id="sub" style="top:1540px">Que a casa fique cheia e a mesa, farta. Um abraço de Lages.</div>
+  <div class="rodape" id="rodape"><b>projectatech.com.br</b> · Lages-SC</div>
+  <div class="grao"></div>
+</div>
+<script src="../../../scripts/video/especial.js"></script>
+<script>
+const E = Especial(12);
+E.neve(E.$("neve"), 70);
+// prédio de 8 x 10 janelinhas; o desenho "24" acende em laranja, o resto em luz de casa
+const COLS = 8, ROWS = 10, cels = [];
+const desenho = [  // 24 em 8 colunas (linhas 2 a 7)
+  "........",
+  ".##..#.#",
+  "...#.#.#",
+  "..#..###",
+  ".#.....#",
+  ".###...#",
+];
+for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++) {
+  const el = document.createElement("div");
+  el.className = "cel";
+  Object.assign(el.style, { left: c * 98 + "px", top: r * 88 + "px" });
+  E.$("predio").appendChild(el);
+  const d = desenho[r - 2] && desenho[r - 2][c] === "#";
+  cels.push({ el, r, c, d, a: d ? 0 : 1.2 + E.rnd() * 4.2, cor: E.rnd() < 0.5 ? "#F3D7A6" : "#FFB37A" });
+}
+E.quadro((t) => {
+  E.$("lua").style.opacity = E.ease(E.seg(t, 0.4, 1.2));
+  cels.forEach((x) => {
+    const entra = E.ease(E.seg(t, 0.2 + x.r * 0.06, 0.6 + x.r * 0.06));
+    x.el.style.opacity = entra;
+    let on = 0, cor = x.cor;
+    if (x.d) { on = E.ease(E.seg(t, 5.2 + x.c * 0.06, 5.6 + x.c * 0.06)); cor = "#F04E12"; }
+    else if (t > x.a) on = (0.55 + 0.45 * Math.sin(t * 1.3 + x.a * 7)) * (1 - 0.85 * E.ease(E.seg(t, 4.8, 5.6)));
+    on = E.clamp(on);
+    x.el.style.background = on > (x.d ? 0.05 : 0.2) ? cor : "#1f1d1a";
+    x.el.style.opacity = entra * (on > (x.d ? 0.05 : 0.2) ? 0.35 + 0.65 * on : 1);
+    x.el.style.boxShadow = on > (x.d ? 0.05 : 0.2) ? `0 0 ${18 * on}px ${cor}` : "none";
+  });
+  const sobe = E.ease(E.seg(t, 6.2, 7.4));
+  E.$("predio").style.transform = `translateY(${-sobe * 90}px) scale(${1 - sobe * 0.12})`;
+  E.sobe(E.$("t1"), t, 6.8); E.sobe(E.$("t2"), t, 7.1);
+  E.sobe(E.$("sub"), t, 7.9, 0.7, 24);
+  E.$("rodape").style.opacity = E.ease(E.seg(t, 8.5, 9.1));
+});
+E.pronto();
+</script>
+</body>
+</html>

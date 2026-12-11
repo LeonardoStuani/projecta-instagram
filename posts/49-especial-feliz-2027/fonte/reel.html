@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Especial · Feliz 2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500&display=block" rel="stylesheet">
+<link rel="stylesheet" href="../../../scripts/video/base.css">
+<link rel="stylesheet" href="../../../scripts/video/especial.css">
+<style>
+  .fogos{position:absolute;inset:0}
+  .fogos i{position:absolute;width:16px;height:16px;border-radius:3px;margin:-8px 0 0 -8px;box-shadow:0 0 12px currentColor}
+  .rastro{position:absolute;width:6px;height:40px;border-radius:3px;margin-left:-3px;background:linear-gradient(#F3F1EA,transparent)}
+  .ano{position:absolute;left:0;right:0;top:620px;text-align:center;font-family:var(--display);font-weight:700;font-size:330px;
+       letter-spacing:-.06em;line-height:1;color:var(--paper)}
+  .ano em{font-size:1em;letter-spacing:-.03em}
+  .versao{position:absolute;left:0;right:0;top:560px;text-align:center;font:500 34px "JetBrains Mono",monospace;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="palco">
+  <div class="fundo"></div>
+  <div class="fogos" id="fogos"></div>
+  <div class="marca" id="marca">projecta<i>.</i>tech</div>
+  <div class="ilus" id="tag">1º de janeiro</div>
+  <div class="versao" id="versao">versão 2027 · no ar</div>
+  <div class="ano" id="ano">20<em>27</em></div>
+  <div class="titulo" id="titulo" style="top:1140px;font-size:112px"><span class="w" id="t1">Feliz</span> <span class="w" id="t2"><em>Ano Novo,</em></span><br><span class="w" id="t3">Lages.</span></div>
+  <div class="sub" id="sub" style="top:1420px">Que 2027 seja o ano de tirar as ideias do papel.</div>
+  <div class="rodape" id="rodape"><b>projectatech.com.br</b> · Lages-SC</div>
+  <div class="grao"></div>
+</div>
+<script src="../../../scripts/video/especial.js"></script>
+<script>
+const E = Especial(12);
+// fogos de pixels: cada um sobe, explode em quadradinhos e cai devagar
+const cores = ["#F04E12", "#F3F1EA", "#FFB37A"];
+const fogos = [
+  { x: 300, y: 420, a: 0.4 }, { x: 790, y: 360, a: 1.1 }, { x: 540, y: 300, a: 1.9 },
+  { x: 220, y: 700, a: 2.6 }, { x: 860, y: 640, a: 3.2 }, { x: 520, y: 420, a: 6.4 }, { x: 260, y: 300, a: 7.6 }, { x: 820, y: 300, a: 8.6 },
+].map((f, k) => {
+  const r = document.createElement("div"); r.className = "rastro"; E.$("fogos").appendChild(r);
+  const ps = [];
+  for (let i = 0; i < 52; i++) {
+    const el = document.createElement("i");
+    el.style.background = cores[(i + k) % 3];
+    E.$("fogos").appendChild(el);
+    const ang = (i / 52) * Math.PI * 2 + E.rnd() * 0.2, v = 240 + E.rnd() * 260;
+    ps.push({ el, dx: Math.cos(ang) * v, dy: Math.sin(ang) * v });
+  }
+  return { ...f, r, ps };
+});
+E.quadro((t) => {
+  fogos.forEach((f) => {
+    const sobe = E.seg(t, f.a, f.a + 0.7), boom = E.seg(t, f.a + 0.7, f.a + 2.4);
+    f.r.style.opacity = sobe > 0 && sobe < 1 ? 0.9 : 0;
+    f.r.style.left = f.x + "px";
+    f.r.style.top = 1920 - (1920 - f.y) * E.ease(sobe) + "px";
+    f.ps.forEach((p) => {
+      const e = E.ease(boom);
+      p.el.style.opacity = boom > 0 && boom < 1 ? 1 - boom * boom : 0;
+      p.el.style.transform = `translate(${f.x + p.dx * e}px,${f.y + p.dy * e + 120 * boom * boom}px) scale(${1 - boom * 0.6})`;
+    });
+  });
+  E.$("versao").style.opacity = E.ease(E.seg(t, 3.6, 4.2)) * (1 - E.ease(E.seg(t, 6.0, 6.5)));
+  const a = E.back(E.seg(t, 3.8, 4.6)), sai = E.ease(E.seg(t, 6.0, 6.8));
+  E.$("ano").style.opacity = E.clamp(E.seg(t, 3.8, 4.1) * 3);
+  E.$("ano").style.transform = `translateY(${(1 - a) * 80 - sai * 300}px) scale(${(0.8 + 0.2 * a) * (1 - sai * 0.45)})`;
+  E.sobe(E.$("t1"), t, 6.6); E.sobe(E.$("t2"), t, 6.85); E.sobe(E.$("t3"), t, 7.1);
+  E.sobe(E.$("sub"), t, 7.8, 0.7, 24);
+  E.$("rodape").style.opacity = E.ease(E.seg(t, 8.4, 9.0));
+});
+E.pronto();
+</script>
+</body>
+</html>

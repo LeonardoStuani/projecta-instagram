@@ -3,7 +3,7 @@
  "bpm": 110,
  "drop": 5.02,
  "fim": 34.98,
- "corte_batida": 26.78,
+ "corte_batida": 26.35,
  "falas": [
   {
    "t": 0.3,
@@ -26,7 +26,7 @@
    "texto": "O Instagram segura quem já te segue. O site traz quem ainda não te conhece."
   },
   {
-   "t": 26.78,
+   "t": 26.35,
    "texto": "Projecta. Site com código próprio, feito em Lages. Pede a análise gratuita no link da bio."
   }
  ],
@@ -57,7 +57,7 @@
    "g": 0.4
   },
   {
-   "t": 26.68,
+   "t": 26.25,
    "tipo": "impacto",
    "g": 0.5
   }

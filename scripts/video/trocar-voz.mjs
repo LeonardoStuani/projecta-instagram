@@ -5,7 +5,7 @@
 //  - Reel do molde de cenas (fonte/cenas.json): as cenas acompanham o tempo da voz nova.
 //  - Reel do molde antigo (só fonte/reel.html): a voz entra nos tempos atuais (--manter-tempos).
 // A ficha de cada narração está em instagram/narracoes-muse.md.
-import { existsSync, readdirSync, copyFileSync, mkdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, copyFileSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve, dirname } from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
@@ -48,6 +48,15 @@ for (const id of ids) {
     const mp4 = readdirSync(join(RAIZ, pasta)).find((f) => f.endsWith(".mp4"));
     run(PY, ["scripts/video/trilha.py", pasta]);
     run("node", ["scripts/video/renderizar.mjs", join(pasta, "fonte", "reel.html"), join(pasta, mp4)]);
+  }
+  // o painel mostra a voz pelo calendário: marca a do Muse (antes ficava "Antonio" ou "falta a narração")
+  const calAtual = JSON.parse(readFileSync(join(RAIZ, "calendario.json"), "utf8"));
+  const e = calAtual.find((x) => x.id === id);
+  const mp4 = readdirSync(join(RAIZ, pasta)).find((f) => f.endsWith(".mp4"));
+  if (mp4 && existsSync(join(RAIZ, "media", id))) copyFileSync(join(RAIZ, pasta, mp4), join(RAIZ, "media", id, mp4));  // versão que o Instagram baixa
+  if (e) {
+    e.voz = "Muse (Helio)";
+    writeFileSync(join(RAIZ, "calendario.json"), JSON.stringify(calAtual, null, 2) + "\n");
   }
   feitos++;
 }

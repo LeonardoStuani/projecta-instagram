@@ -545,8 +545,8 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "oferta",
-    "voz": "pt-BR-AntonioNeural",
-    "observacao": "CTA: comenta GUIA. Direct no mesmo dia com o script (sem PDF). Marcar localização Lages no app. Narração provisória (Antonio); falta a Helio do Muse.",
+    "voz": "Muse (Helio)",
+    "observacao": "CTA: comenta GUIA. Direct no mesmo dia com o script (sem PDF). Marcar localização Lages no app.",
     "versao": "20261211075711"
   },
   {
@@ -589,8 +589,8 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "oferta",
-    "voz": "pt-BR-AntonioNeural",
-    "observacao": "CTA: comenta MESA. Marcar localização Lages no app. Narração provisória (Antonio); falta a Helio do Muse.",
+    "voz": "Muse (Helio)",
+    "observacao": "CTA: comenta MESA. Marcar localização Lages no app.",
     "versao": "20261211075711"
   },
   {
@@ -825,6 +825,32 @@
     ]
   },
   {
+    "id": "44-especial-site-24h",
+    "tipo": "reel",
+    "arquivos": [
+      "44-especial-site-24h/especial-site-24h.mp4"
+    ],
+    "legenda": "media/44-especial-site-24h/legenda.txt",
+    "data": "2026-12-19",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "oferta",
+    "voz": "sem voz (só trilha)"
+  },
+  {
+    "id": "45-especial-2026-em-4-telas",
+    "tipo": "reel",
+    "arquivos": [
+      "45-especial-2026-em-4-telas/especial-2026-em-4-telas.mp4"
+    ],
+    "legenda": "media/45-especial-2026-em-4-telas/legenda.txt",
+    "data": "2026-12-20",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "prova",
+    "voz": "sem voz (só trilha)"
+  },
+  {
     "id": "story-2026-12-18-dia-3",
     "tipo": "story",
     "arquivos": [
@@ -943,6 +969,32 @@
         "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
       }
     ]
+  },
+  {
+    "id": "46-especial-vespera-natal",
+    "tipo": "reel",
+    "arquivos": [
+      "46-especial-vespera-natal/especial-vespera-natal.mp4"
+    ],
+    "legenda": "media/46-especial-vespera-natal/legenda.txt",
+    "data": "2026-12-24",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "bastidores",
+    "voz": "sem voz (só trilha)"
+  },
+  {
+    "id": "43-especial-natal",
+    "tipo": "reel",
+    "arquivos": [
+      "43-especial-natal/especial-natal.mp4"
+    ],
+    "legenda": "media/43-especial-natal/legenda.txt",
+    "data": "2026-12-25",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "bastidores",
+    "voz": "sem voz (só trilha)"
   },
   {
     "id": "30-checklist-2027",

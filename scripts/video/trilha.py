@@ -38,10 +38,19 @@ def por(buf, x, t, g=1.0):
 # ---------- voz + legendas ----------
 voz = np.zeros(N, "float32")
 legendas = []
+# tempo real de cada palavra (voz_externa.py + alinhar.py); sem ele, estimado pelo tamanho da palavra
+_pp = os.path.join(fonte, "voz", "palavras.json")
+PAL = json.load(open(_pp, encoding="utf-8")) if os.path.exists(_pp) else None
+if PAL and (len(PAL) != len(rot["falas"]) or any(len(p) != len(f["texto"].split()) for p, f in zip(PAL, rot["falas"]))):
+    PAL = None  # o texto do roteiro mudou depois da sincronia
 for k, f in enumerate(rot["falas"], 1):
     x = carregar(os.path.join(fonte, "voz", f"l{k}.wav"))
     x = x / (np.abs(x).max() + 1e-9) * 0.9
     por(voz, x, f["t"])
+    if PAL:
+        for w, s0, e0 in PAL[k - 1]:
+            legendas.append({"w": w, "s": round(f["t"] + s0, 3), "e": round(f["t"] + e0, 3), "fala": k})
+        continue
     # tempo de cada palavra proporcional ao tamanho, com pausa extra depois de pontuação
     ws = f["texto"].split()
     pesos = [len(w.strip(",.?!:")) + 2 + (3 if w[-1] in ",.?!:" else 0) for w in ws]
@@ -286,7 +295,8 @@ f = int(SR * 0.04)
 mix[:f] *= np.linspace(0, 1, f)
 f = int(SR * 0.8)
 mix[-f:] *= np.linspace(1, 0, f)
-mix = mix / (np.abs(mix).max() + 1e-9) * 0.95
+# Post só com música (especiais, ou reel esperando a narração do Muse): volume mais baixo.
+mix = mix / (np.abs(mix).max() + 1e-9) * (0.95 if np.abs(voz).max() > 1e-3 else 0.55)
 os.makedirs(os.path.join(fonte, "audio"), exist_ok=True)
 sf.write(os.path.join(fonte, "audio", "mix.wav"), mix, SR)
 sf.write(os.path.join(fonte, "audio", "so-voz.wav"), voz / (np.abs(voz).max() + 1e-9) * 0.95, SR)

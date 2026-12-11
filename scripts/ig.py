@@ -308,7 +308,15 @@ RODAPE = "projectatech.com.br · WhatsApp · Lages-SC"
 
 
 def _antes_do_cta(leg):
-    return leg.lower().split("peça sua análise gratuita")[0]
+    low = leg.lower()
+    for marca in ("peça sua análise gratuita", "\ncomenta ", "\nmanda "):
+        if marca in low:
+            return low.split(marca)[0]
+    return low
+
+
+# CTA (voice.md, 11/12/2026): "Comenta PALAVRA" é o padrão; "Manda PALAVRA no WhatsApp" e "link na bio" também valem.
+_CTA_RX = r"(?i:\bcomenta)\s+[A-ZÇÃÁÉÍÓÚÂÊÔ]{3,}\b|(?i:\b(manda|chama)\b[^\n]*\bwhatsapp\b)|(?i:link na bio)"
 
 
 CHECKLIST = [
@@ -317,7 +325,7 @@ CHECKLIST = [
     ("Gancho com até 9 palavras no 1º slide", None),
     ("Legenda: pergunta → sinal → custo → verificação → solução → prova → pergunta",
      lambda t: len(t) >= 700 and t.strip().split("\n")[0].rstrip().endswith("?") and "?" in _antes_do_cta(t)[-400:]),
-    ("1 CTA só (análise gratuita: link na bio)", lambda t: t.lower().count("link na bio") == 1),
+    ("CTA no fim (Comenta PALAVRA, Manda PALAVRA no WhatsApp ou link na bio)", lambda t: bool(re.search(_CTA_RX, t))),
     ("Localização Lages-SC (no app ou no agendamento) + até 5 hashtags",
      lambda t: 0 < len([w for w in t.split() if w.startswith("#")]) <= 5),
     ("Nada inventado: nenhum [colchete] sobrando", lambda t: "[" not in t),

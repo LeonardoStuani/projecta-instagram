@@ -1,0 +1,25 @@
+/* Especiais animados (datas e temas) · mesma linha do Natal: fundo grafite, janelas de navegador, laranja da marca.
+   Usar junto com base.css. Cada especial: posts/<id>/fonte/reel.html + especial.js. */
+.fundo{position:absolute;inset:0;background:radial-gradient(120% 70% at 50% 38%,#1d1b18 0%,#111110 60%,#0b0b0a 100%)}
+.neve{position:absolute;inset:0;pointer-events:none}
+.neve i{position:absolute;width:6px;height:6px;background:var(--paper);border-radius:1px}
+.jan{position:absolute;border-radius:16px;background:#1f1d1a;border:2px solid #34302a;overflow:hidden;
+     box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.jan>b{position:absolute;left:0;right:0;top:0;height:30px;background:#2a2723;border-bottom:2px solid #34302a;
+     font:500 15px "JetBrains Mono",monospace;color:var(--muted);line-height:28px;padding-left:66px;white-space:nowrap}
+.jan>b::before{content:"";position:absolute;left:14px;top:10px;width:9px;height:9px;border-radius:50%;
+     background:#5b554c;box-shadow:15px 0 #5b554c,30px 0 #5b554c}
+.jan .lin{position:absolute;left:20px;height:10px;border-radius:5px;background:#3a352e}
+.jan.lar{background:var(--accent);border-color:#ff7a45}
+.jan.lar>b{background:#d8430f;border-color:#ff7a45;color:#ffd9c7}
+.jan.lar .lin{background:rgba(255,255,255,.35)}
+.jan.claro{background:var(--paper);border-color:#fff;color:var(--ink)}
+.jan.claro>b{background:var(--stone);border-color:#fff}
+.jan.claro .lin{background:#cfcabd}
+.mono{font-family:"JetBrains Mono",monospace;font-weight:500}
+.titulo{position:absolute;left:60px;right:60px;text-align:center;font-family:var(--display);font-weight:700;
+     font-size:132px;line-height:.95;letter-spacing:-.05em;color:var(--paper)}
+.titulo em{font-size:1.06em;letter-spacing:-.02em}
+.sub{position:absolute;left:110px;right:110px;text-align:center;font-size:40px;line-height:1.3;color:#c9c4b8}
+.rodape b{color:var(--paper);font-weight:600}
+.brilho{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(240,78,18,.5) 0%,rgba(240,78,18,0) 65%)}

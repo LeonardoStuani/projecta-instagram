@@ -26,7 +26,10 @@ LAN_IP = None
 CHAVE = None
 
 PILARES = {"dica": 40, "bastidores": 25, "prova": 20, "oferta": 15}
-CTA = "peça sua análise gratuita: link na bio"
+CTA = "Comenta PALAVRA"  # CTA dos vídeos novos (11/12/2026): pede comentário com 1 palavra em maiúsculas
+# Também valem "Manda PALAVRA no WhatsApp" e o antigo "Peça sua análise gratuita: link na bio".
+CTA_ACEITOS = r"(?i:\bcomenta)\s+[A-ZÇÃÁÉÍÓÚÂÊÔ]{3,}\b|(?i:\b(manda|chama)\b[^\n]*\bwhatsapp\b)|(?i:link na bio)"
+CTA_MSG = 'Falta o CTA no fim: "Comenta PALAVRA" (ex.: Comenta SITE) ou "Manda PALAVRA no WhatsApp".'
 HASH_FIXAS = ["#lages", "#lagessc", "#serracatarinense"]
 PROIBIDAS = ["alavancar", "disruptivo", "transformação digital", "solução robusta", "no mundo de hoje", "potencialize"]
 PROMESSAS = ["primeira posição", "primeiro lugar no google", "1º lugar", "garantimos", "garantia de resultado", "dobrar seu faturamento"]
@@ -83,7 +86,7 @@ def regras():
     slug = ig.CTX.get("slug")
     if not slug:
         return {"cta": CTA, "hashtags_fixas": HASH_FIXAS, "proibidas": PROIBIDAS, "promessas": PROMESSAS,
-                "cta_alternativo": r"\b(manda|chama)\b[^\n]*\bwhatsapp\b",
+                "cta_alternativo": CTA_ACEITOS, "cta_msg": CTA_MSG,
                 "palavras_busca": BUSCA, "max_hashtags": 5, "max_emojis": 1, "sem_preco": True, "pilares": PILARES,
                 "dica_busca": "site, sistema de gestão, Lages…"}
     return clientes.carregar(slug)["regras"]
@@ -112,11 +115,12 @@ def checar(texto, entrada=None):
     mx = int(R.get("max_hashtags") or 5)
     if len(tags) > mx:
         erros.append(f"{len(tags)} hashtags. O máximo é {mx}.")
-    # CTA alternativo aceito (voice.md: palavra-chave no WhatsApp, ex. "Manda MESA no WhatsApp: link na bio")
+    # CTAs aceitos (voice.md): "Comenta PALAVRA" (padrão), "Manda PALAVRA no WhatsApp" ou "link na bio".
+    # Procura também no texto original: "Comenta SITE" exige a palavra em maiúsculas.
     alt = R.get("cta_alternativo")
-    cta_alt_ok = bool(alt) and re.search(alt, low)
-    if cta and cta not in low and not cta_alt_ok:
-        erros.append(f'Falta o CTA "{R.get("cta")}" (ou "Manda PALAVRA no WhatsApp").')
+    cta_alt_ok = bool(alt) and (re.search(alt, low) or re.search(alt, t))
+    if cta and cta.lower() not in low and not cta_alt_ok:
+        erros.append(R.get("cta_msg") or f'Falta o CTA "{R.get("cta")}" (ou "Manda PALAVRA no WhatsApp").')
     if not ig.CTX.get("slug"):
         for cliente, ok in aut_load().items():
             if not ok and cliente.lower() in low:
@@ -1418,6 +1422,10 @@ def publicar_vencidos(slug):
             quando = datetime.strptime(f"{e['data']} {e.get('hora') or '18:00'}", "%Y-%m-%d %H:%M").replace(tzinfo=ig.TZ)
             if quando > agora_:
                 continue
+            # No PC, o calendário do cliente pode estar atrasado em relação à VPS (sem git pull): um post vencido há
+            # muito tempo provavelmente já saiu pela VPS. Publicar de novo duplicaria o post (11/12/2026, Eixo Sul).
+            if not NUVEM and (agora_ - quando).total_seconds() > JANELA_PAINEL * 60:
+                continue
             try:
                 link = ig.publish_entry(e)
                 historico(e, "agência", "publicou", link)
@@ -1874,7 +1882,9 @@ def main():
     # container sync (deploy/ciclo.sh): os dois ao mesmo tempo deram "Cannot rebase onto multiple branches" (03/12/2026).
     if not NUVEM and os.path.isdir(os.path.join(CLIENTES_DIR, ".git")) and git("remote", cwd=CLIENTES_DIR).stdout.strip():
         threading.Thread(target=lambda: git("pull", "--rebase", "--autostash", "origin", "main", cwd=CLIENTES_DIR), daemon=True).start()
-    if os.environ.get("PAINEL_AGENDADOR", "1") != "0":
+    # Quem publica é a VPS (NUVEM). No PC o agendador fica desligado por padrão: um painel aberto à mão, sem o
+    # PAINEL_AGENDADOR=0 do atalho, republicou 2 posts da Eixo Sul com o calendário atrasado (11/12/2026).
+    if os.environ.get("PAINEL_AGENDADOR", "1" if NUVEM else "0") != "0":
         threading.Thread(target=agendador, daemon=True).start()
         n = sum(1 for c in clientes.listar() if not c.get("casa"))
         if n:

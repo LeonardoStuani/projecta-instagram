@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Especial · Réveillon</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500&display=block" rel="stylesheet">
+<link rel="stylesheet" href="../../../scripts/video/base.css">
+<link rel="stylesheet" href="../../../scripts/video/especial.css">
+<style>
+  .term{position:absolute;left:46px;right:46px;top:70px;font:500 34px/1.6 "JetBrains Mono",monospace;color:#c9c4b8;white-space:pre}
+  .term .p{color:var(--accent)}
+  .term .ok{color:#6fcf97}
+  .barra{position:absolute;left:46px;right:46px;top:430px;height:40px;border-radius:10px;background:#2a2723;overflow:hidden}
+  .barra i{position:absolute;left:0;top:0;bottom:0;background:var(--accent);border-radius:10px}
+  .pct{position:absolute;right:46px;top:486px;font:500 30px "JetBrains Mono",monospace;color:var(--muted)}
+  .conta{position:absolute;left:0;right:0;top:1150px;text-align:center;font:500 300px/1 "JetBrains Mono",monospace;color:var(--paper)}
+</style>
+</head>
+<body>
+<div class="palco">
+  <div class="fundo"></div>
+  <div class="neve" id="neve"></div>
+  <div class="marca" id="marca">projecta<i>.</i>tech</div>
+  <div class="ilus" id="tag">31 de dezembro</div>
+  <div id="cena"></div>
+  <div class="conta" id="conta"></div>
+  <div class="titulo" id="titulo" style="top:1250px"><span class="w" id="t1">Até já,</span> <span class="w" id="t2"><em>2026.</em></span></div>
+  <div class="sub" id="sub" style="top:1420px">Obrigado pelo ano. A gente se vê do outro lado.</div>
+  <div class="rodape" id="rodape"><b>projectatech.com.br</b> · Lages-SC</div>
+  <div class="grao"></div>
+</div>
+<script src="../../../scripts/video/especial.js"></script>
+<script>
+const E = Especial(12);
+E.neve(E.$("neve"), 30);
+const linhas = [
+  ["<span class='p'>$</span> projecta atualizar --ano 2027", 0.9],
+  ["Salvando 2026............ <span class='ok'>ok</span>", 2.0],
+  ["Guardando o que deu certo <span class='ok'>ok</span>", 2.6],
+  ["Baixando 365 dias novos...", 3.2],
+];
+const jan = E.janela(E.$("cena"), { x: 70, y: 470, w: 940, h: 560, cor: "", titulo: "terminal · 31/12", linhas: 0,
+  html: `<div class="term" id="term"></div><div class="barra"><i id="bar"></i></div><div class="pct" id="pct">0%</div>` });
+E.quadro((t) => {
+  const p = E.back(E.seg(t, 0.3, 1.0));
+  jan.style.opacity = E.clamp(E.seg(t, 0.3, 0.6) * 2);
+  jan.style.transform = `translateY(${(1 - p) * 80}px)`;
+  // digita a 1ª linha, as outras aparecem inteiras
+  E.$("term").innerHTML = linhas.map(([txt, a], i) => {
+    if (t < a) return "";
+    if (i === 0) { const cru = "$ projecta atualizar --ano 2027"; const n = Math.round(E.seg(t, a, a + 0.9) * cru.length);
+      return "<span class='p'>$</span>" + cru.slice(1, n); }
+    return txt;
+  }).filter(Boolean).join("\n");
+  const pr = E.ease(E.seg(t, 3.4, 6.2));
+  E.$("bar").style.width = pr * 100 + "%";
+  E.$("pct").textContent = Math.round(pr * 100) + "%";
+  E.$("pct").style.color = pr >= 1 ? "#6fcf97" : "";
+  // contagem 3, 2, 1
+  const c = E.$("conta");
+  const k = t < 6.4 ? 0 : t < 7.0 ? 3 : t < 7.6 ? 2 : t < 8.2 ? 1 : 0;
+  c.textContent = k ? String(k) : "";
+  const f = k ? (t - 6.4) % 0.6 / 0.6 : 0;
+  c.style.opacity = k ? 1 - f * 0.7 : 0;
+  c.style.transform = `scale(${1.25 - 0.25 * E.ease(f * 2)})`;
+  c.style.color = k === 1 ? "#F04E12" : "";
+  // texto final
+  const s = E.ease(E.seg(t, 8.0, 8.8));
+  jan.style.transform += ` translateY(${-s * 220}px) scale(${1 - s * 0.18})`;
+  E.sobe(E.$("t1"), t, 8.3); E.sobe(E.$("t2"), t, 8.55);
+  E.sobe(E.$("sub"), t, 9.2, 0.7, 24);
+  E.$("rodape").style.opacity = E.ease(E.seg(t, 9.6, 10.2));
+});
+E.pronto();
+</script>
+</body>
+</html>

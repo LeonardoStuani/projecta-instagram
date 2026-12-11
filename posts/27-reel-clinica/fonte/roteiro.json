@@ -3,7 +3,7 @@
  "bpm": 110,
  "drop": 5.17,
  "fim": 34.47,
- "corte_batida": 27.31,
+ "corte_batida": 26.64,
  "falas": [
   {
    "t": 0.3,
@@ -26,7 +26,7 @@
    "texto": "E a primeira mensagem já chega pronta: qual procedimento, qual dia."
   },
   {
-   "t": 27.31,
+   "t": 26.64,
    "texto": "Projecta. Sites pra clínica, feitos em Lages. Análise gratuita no link da bio."
   }
  ],
@@ -57,7 +57,7 @@
    "g": 0.4
   },
   {
-   "t": 27.21,
+   "t": 26.54,
    "tipo": "impacto",
    "g": 0.5
   }

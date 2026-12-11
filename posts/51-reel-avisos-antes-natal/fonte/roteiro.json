@@ -1,0 +1,56 @@
+{
+ "fim": 20.78,
+ "drop": 4.2,
+ "corte_batida": 14.86,
+ "falas": [
+  {
+   "t": 0.3,
+   "texto": "Antes do Natal, três avisos que evitam cliente perdido."
+  },
+  {
+   "t": 4.2,
+   "texto": "Um: o horário especial no Google."
+  },
+  {
+   "t": 6.68,
+   "texto": "Dois: uma resposta automática no WhatsApp com os dias de atendimento."
+  },
+  {
+   "t": 11.48,
+   "texto": "Três: um story fixo nos destaques do Instagram."
+  },
+  {
+   "t": 14.86,
+   "texto": "Comenta LISTA que eu te mando o passo a passo."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.25,
+   "tipo": "clique",
+   "g": 0.5
+  },
+  {
+   "t": 4.1,
+   "tipo": "whoosh",
+   "g": 0.4
+  },
+  {
+   "t": 6.58,
+   "tipo": "whoosh",
+   "g": 0.4
+  },
+  {
+   "t": 11.38,
+   "tipo": "whoosh",
+   "g": 0.4
+  },
+  {
+   "t": 14.76,
+   "tipo": "impacto",
+   "g": 0.5
+  }
+ ],
+ "voz": "falta a narração do Muse",
+ "trilha": "clean"
+}

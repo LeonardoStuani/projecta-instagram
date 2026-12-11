@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Especial de Natal · Projecta</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500&display=block" rel="stylesheet">
+<link rel="stylesheet" href="../../../scripts/video/base.css">
+<style>
+  /* Especial de Natal: árvore montada com janelas de navegador, cursor que vira estrela, luzes e neve de pixels.
+     Tudo calculado a partir de t (window.render), para o quadro sair igual em qualquer renderização. */
+  .fundo{position:absolute;inset:0;background:radial-gradient(120% 70% at 50% 38%,#1d1b18 0%,#111110 60%,#0b0b0a 100%)}
+  .neve{position:absolute;inset:0}
+  .neve i{position:absolute;width:6px;height:6px;background:var(--paper);border-radius:1px}
+  .arvore{position:absolute;left:0;right:0;top:470px;height:900px;transform-origin:50% 0}
+  .jan{position:absolute;border-radius:14px;background:#1f1d1a;border:2px solid #34302a;overflow:hidden;
+       box-shadow:0 18px 40px rgba(0,0,0,.45)}
+  .jan b{position:absolute;left:0;right:0;top:0;height:22px;background:#2a2723;border-bottom:2px solid #34302a}
+  .jan b::before{content:"";position:absolute;left:12px;top:7px;width:8px;height:8px;border-radius:50%;
+       background:#5b554c;box-shadow:14px 0 #5b554c,28px 0 #5b554c}
+  .jan s{position:absolute;left:16px;height:8px;border-radius:4px;background:#3a352e}
+  .jan.lar{background:var(--accent);border-color:#ff7a45}
+  .jan.lar b{background:#d8430f;border-color:#ff7a45}
+  .jan.lar s{background:rgba(255,255,255,.35)}
+  .jan.claro{background:var(--paper);border-color:#fff}
+  .jan.claro b{background:var(--stone);border-color:#fff}
+  .jan.claro s{background:#cfcabd}
+  .luz{position:absolute;width:24px;height:24px;z-index:3;border-radius:50%;margin:-12px 0 0 -12px;border:3px solid rgba(17,17,16,.6)}
+  .tronco{position:absolute;left:50%;width:120px;height:90px;margin-left:-60px;border-radius:12px;background:#2a2723;
+       border:2px solid #34302a;font:500 26px "JetBrains Mono",monospace;color:var(--muted);
+       display:flex;align-items:center;justify-content:center}
+  .estrela{position:absolute;left:50%;top:398px;width:0;height:0}
+  .cursor{position:absolute;left:-7px;top:-46px;width:14px;height:92px;background:var(--accent);border-radius:3px}
+  .star{position:absolute;left:-70px;top:-70px;width:140px;height:140px}
+  .brilho{position:absolute;left:-180px;top:-180px;width:360px;height:360px;border-radius:50%;
+       background:radial-gradient(circle,rgba(240,78,18,.55) 0%,rgba(240,78,18,0) 65%)}
+  .titulo{position:absolute;left:0;right:0;top:1290px;text-align:center;font-family:var(--display);font-weight:700;
+       font-size:148px;line-height:.95;letter-spacing:-.05em;color:var(--paper)}
+  .titulo em{font-size:1.08em;letter-spacing:-.02em}
+  .sub{position:absolute;left:120px;right:120px;top:1640px;text-align:center;font-size:40px;line-height:1.3;color:#c9c4b8}
+  .rodape b{color:var(--paper);font-weight:600}
+</style>
+</head>
+<body>
+<div class="palco">
+  <div class="fundo"></div>
+  <div class="neve" id="neve"></div>
+  <div class="marca" id="marca">projecta<i>.</i>tech</div>
+  <div class="ilus" id="tag">Lages · Natal 2026</div>
+  <div class="arvore" id="arvore"></div>
+  <div class="estrela" id="estrela">
+    <div class="brilho" id="brilho"></div>
+    <div class="cursor" id="cursor"></div>
+    <svg class="star" id="star" viewBox="-50 -50 100 100"><path fill="#F04E12" d="M0,-46 L11,-14 L45,-14 L18,6 L28,40 L0,20 L-28,40 L-18,6 L-45,-14 L-11,-14 Z"/></svg>
+  </div>
+  <div class="titulo" id="titulo"><span class="w" id="t1">Feliz</span> <span class="w" id="t2"><em>Natal,</em></span><br><span class="w" id="t3">Lages.</span></div>
+  <div class="sub" id="sub">Obrigado por construir 2026 com a gente.</div>
+  <div class="rodape" id="rodape"><b>projectatech.com.br</b> · Lages-SC</div>
+  <div class="grao"></div>
+</div>
+<script>
+(() => {
+  const DUR = 12;
+  const $ = (id) => document.getElementById(id);
+  const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+  const ease = (x) => 1 - Math.pow(1 - clamp(x), 3);                       // desacelera
+  const back = (x) => { x = clamp(x); const c = 1.4; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+  const seg = (t, a, b) => clamp((t - a) / (b - a));
+  // aleatório fixo (mesma neve em todo quadro)
+  let sem = 7; const rnd = () => (sem = (sem * 16807) % 2147483647) / 2147483647;
+
+  // ---- árvore: 7 fileiras de janelas, de cima (1) para baixo (7) ----
+  const arv = $("arvore"), W = 1080, janelas = [], luzes = [];
+  const fileiras = [1, 2, 2, 3, 3, 4, 4];
+  const cores = ["", "lar", "", "claro", "", "lar", "", "", "claro", "lar", "", "", "lar", "", "claro", "", "", "lar", ""];
+  let y = 0, k = 0;
+  fileiras.forEach((n, f) => {
+    const larg = 130 + f * 10, alt = 92, gap = 14;
+    const total = n * larg + (n - 1) * gap + f * 14;   // a árvore abre para baixo
+    const passo = (total - larg) / Math.max(1, n - 1);
+    for (let i = 0; i < n; i++) {
+      const x = n === 1 ? W / 2 - larg / 2 : W / 2 - total / 2 + i * passo;
+      const el = document.createElement("div");
+      el.className = "jan " + (cores[k % cores.length] || "");
+      el.innerHTML = `<b></b><s style="top:40px;width:${50 + (k * 23) % 50}%"></s><s style="top:58px;width:${30 + (k * 37) % 40}%"></s>`;
+      Object.assign(el.style, { left: x + "px", top: y + "px", width: larg + "px", height: alt + "px" });
+      arv.appendChild(el);
+      janelas.push({ el, ordem: k, f, x, y });
+      k++;
+    }
+    y += 104;
+  });
+  const tronco = document.createElement("div");
+  tronco.className = "tronco"; tronco.textContent = "</>"; tronco.style.top = y + 6 + "px";
+  arv.appendChild(tronco);
+  // luzes: uma em cada janela (canto de baixo, alternando lados), acendem de cima para baixo
+  const corLuz = ["#F04E12", "#F3F1EA", "#FFB37A"];
+  janelas.forEach((j, i) => {
+    if (j.f === 0) return;
+    const el = document.createElement("div");
+    el.className = "luz";
+    const larg = parseFloat(j.el.style.width);
+    Object.assign(el.style, { left: j.x + (i % 2 ? larg - 18 : 18) + "px", top: j.y + 96 + "px", background: corLuz[i % 3] });
+    arv.appendChild(el);
+    luzes.push({ el, n: luzes.length });
+  });
+  // neve de pixels
+  const neve = $("neve"), flocos = [];
+  for (let i = 0; i < 70; i++) {
+    const el = document.createElement("i");
+    neve.appendChild(el);
+    flocos.push({ el, x: rnd() * W, v: 40 + rnd() * 70, fase: rnd() * 1920, s: 0.5 + rnd(), o: 0.15 + rnd() * 0.5 });
+  }
+
+  window.DUR = DUR;
+  window.render = (t) => {
+    // neve: cai sempre, entra de leve
+    const nv = ease(seg(t, 0, 1.2));
+    flocos.forEach((p) => {
+      const yy = (p.fase + t * p.v) % 1980 - 30;
+      p.el.style.transform = `translate(${p.x + Math.sin(t * 0.8 + p.fase) * 14}px,${yy}px) scale(${p.s})`;
+      p.el.style.opacity = p.o * nv;
+    });
+    // marca e etiqueta
+    $("marca").style.opacity = ease(seg(t, 0.2, 0.9));
+    $("tag").style.opacity = ease(seg(t, 0.4, 1.1));
+    // cursor piscando no topo (0 a 1.6 s), depois vira estrela
+    const vira = seg(t, 4.4, 5.0);
+    const pisca = t < 4.4 ? (Math.floor(t * 2.2) % 2 ? 0.25 : 1) : 1 - vira;
+    $("cursor").style.opacity = ease(seg(t, 0.3, 0.6)) * pisca;
+    $("cursor").style.transform = `scaleY(${1 - 0.6 * vira})`;
+    const st = back(seg(t, 4.6, 5.4));
+    $("star").style.transform = `scale(${st}) rotate(${(1 - ease(seg(t, 4.6, 5.6))) * -72 + Math.sin(t * 1.4) * 3}deg)`;
+    $("star").style.opacity = clamp(st * 1.5);
+    $("brilho").style.opacity = ease(seg(t, 4.8, 5.8)) * (0.75 + 0.25 * Math.sin(t * 3));
+    // janelas caem no lugar, de cima para baixo (0.8 a 4.2 s)
+    janelas.forEach((j) => {
+      const a = 0.8 + j.ordem * 0.17, p = back(seg(t, a, a + 0.55));
+      j.el.style.opacity = clamp(seg(t, a, a + 0.15) * 3);
+      j.el.style.transform = `translateY(${(1 - p) * -160}px) scale(${0.85 + 0.15 * p})`;
+    });
+    tronco.style.opacity = ease(seg(t, 3.9, 4.3));
+    // luzes acendem em cascata e piscam devagar
+    luzes.forEach((l) => {
+      const a = 5.2 + l.n * 0.05, on = ease(seg(t, a, a + 0.2));
+      const pis = 0.55 + 0.45 * Math.sin(t * 2.4 + l.n * 1.7);
+      l.el.style.opacity = on * pis;
+      l.el.style.boxShadow = `0 0 ${10 + 14 * pis}px ${l.el.style.background}`;
+      l.el.style.transform = `scale(${0.4 + 0.6 * on})`;
+    });
+    // texto
+    ["t1", "t2", "t3"].forEach((id, i) => {
+      const p = back(seg(t, 6.0 + i * 0.22, 6.7 + i * 0.22));
+      $(id).style.opacity = clamp(seg(t, 6.0 + i * 0.22, 6.3 + i * 0.22));
+      $(id).style.transform = `translateY(${(1 - p) * 70}px)`;
+    });
+    const s = ease(seg(t, 7.3, 8.0));
+    $("sub").style.opacity = s; $("sub").style.transform = `translateY(${(1 - s) * 24}px)`;
+    $("rodape").style.opacity = ease(seg(t, 8.2, 8.8));
+    // a árvore sobe um pouco e respira no fim
+    const sobe = ease(seg(t, 5.6, 7.2));
+    const esc = 1.12 - sobe * 0.24 + Math.sin(t * 1.2) * 0.004, dy = -sobe * 150;
+    $("arvore").style.transform = `translateY(${dy}px) scale(${esc})`;
+    $("estrela").style.transform = `translateY(${dy - 72 * (esc - 1)}px) scale(${0.9 + esc * 0.1})`;
+    // fade de saída
+    document.querySelector(".palco").style.opacity = 1 - ease(seg(t, DUR - 0.6, DUR));
+  };
+  document.fonts.ready.then(() => { window.render(0); window.READY = true; });
+})();
+</script>
+</body>
+</html>

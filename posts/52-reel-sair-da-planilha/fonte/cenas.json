@@ -1,0 +1,35 @@
+{
+ "cenas": [
+  {
+   "tipo": "frase",
+   "em": 1,
+   "tam": "m",
+   "texto": "Janeiro: hora de *sair da planilha.*"
+  },
+  {
+   "tipo": "lista",
+   "em": 2,
+   "titulo": "A planilha *trava:*",
+   "riscar": true,
+   "itens": [
+    "Cada um com uma versão",
+    "Ninguém sabe a certa",
+    "Orçamento perdido"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "em": 3,
+   "valor": "1 lugar",
+   "sub": "Clientes, orçamentos e financeiro."
+  },
+  {
+   "tipo": "fim",
+   "em": 4,
+   "titulo": "Comenta *SISTEMA*",
+   "sub": "Eu te mostro como fica na sua empresa.",
+   "wpp": false,
+   "arroba": "@projectatech · Lages, SC"
+  }
+ ]
+}

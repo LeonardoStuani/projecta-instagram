@@ -31,6 +31,8 @@ Siga os 7 passos em ordem. Cada um tem dono. Os prompts prontos estão em `promp
 - Story novo entra `pendente`: use `"auto": false` no `stories.json` (o `stories-agendar` aprovaria sozinho).
 - ManyChat e resposta automática: **desligados** (pedido do Leo em 10/12/2026). Direct é enviado à mão.
 - A Muse só lê as bases. Mudança no calendário é do Claude Code.
+- CTA no fim: "Comenta PALAVRA" (a checagem do painel também aceita "Manda PALAVRA no WhatsApp").
+- Passo 6: `trocar-voz.mjs` já sincroniza a legenda palavra a palavra (faster-whisper). Cada reel leva um `"trilha"` diferente do vizinho.
 - Medir salvamentos, compartilhamentos, directs e cliques no site, não curtidas.
 
 ## Conferência final

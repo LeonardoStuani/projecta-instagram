@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Especial · Dezembro de folga, seu site não</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500&display=block" rel="stylesheet">
+<link rel="stylesheet" href="../../../scripts/video/base.css">
+<link rel="stylesheet" href="../../../scripts/video/especial.css">
+<style>
+  .site .hero{position:absolute;left:44px;top:96px;right:44px;font-family:var(--display);font-weight:700;font-size:58px;
+       line-height:1;letter-spacing:-.04em;color:var(--ink)}
+  .site .hero em{color:var(--accent)}
+  .site .txt{position:absolute;left:44px;top:250px;width:420px;height:12px;border-radius:6px;background:#cfcabd}
+  .site .zap{position:absolute;left:44px;top:330px;padding:20px 30px;border-radius:40px;background:#1F7A4D;color:#fff;
+       font-weight:600;font-size:28px}
+  .site .foto{position:absolute;right:44px;top:240px;width:300px;height:330px;border-radius:14px;
+       background:linear-gradient(160deg,#e3ddcf,#cfc7b5)}
+  .relogio{position:absolute;right:100px;top:230px;font-size:64px;color:var(--paper);letter-spacing:-.02em}
+  .ceu{position:absolute;left:100px;top:236px;width:56px;height:56px;border-radius:50%}
+  .noti{position:absolute;left:150px;width:780px;height:118px;border-radius:22px;background:#1f1d1a;border:2px solid #34302a;
+       box-shadow:0 20px 50px rgba(0,0,0,.5);padding:22px 28px 0 110px;color:var(--paper);font-size:30px;line-height:1.25}
+  .noti small{display:block;color:var(--muted);font-size:22px;margin-top:6px}
+  .noti::before{content:"";position:absolute;left:26px;top:26px;width:62px;height:62px;border-radius:16px;background:var(--accent)}
+  .noti.zap::before{background:#1F7A4D}
+</style>
+</head>
+<body>
+<div class="palco">
+  <div class="fundo"></div>
+  <div class="neve" id="neve"></div>
+  <div class="marca" id="marca">projecta<i>.</i>tech</div>
+  <div class="ilus" id="tag">Ilustrativo</div>
+  <div class="ceu" id="ceu"></div>
+  <div class="relogio mono" id="relogio">18:00</div>
+  <div id="cena"></div>
+  <div class="noti" id="n1" style="top:760px">Novo contato pelo site<small>23:41 · sábado</small></div>
+  <div class="noti zap" id="n2" style="top:900px">Pedido de orçamento no WhatsApp<small>02:15 · domingo</small></div>
+  <div class="noti" id="n3" style="top:1040px">"Vocês atendem dia 26?"<small>08:57 · domingo</small></div>
+  <div class="titulo" id="titulo" style="top:1250px;font-size:112px"><span class="w" id="t1">Dezembro de folga.</span><br><span class="w" id="t2"><em>Seu site, não.</em></span></div>
+  <div class="sub" id="sub" style="top:1540px">Ele recebe contato 24 horas por dia, até no feriado.</div>
+  <div class="rodape" id="rodape"><b>projectatech.com.br</b> · Lages-SC</div>
+  <div class="grao"></div>
+</div>
+<script src="../../../scripts/video/especial.js"></script>
+<script>
+const E = Especial(12);
+E.neve(E.$("neve"), 40);
+const site = E.janela(E.$("cena"), { x: 100, y: 330, w: 880, h: 660, cor: "claro", titulo: "seunegocio.com.br", linhas: 0,
+  html: `<div class="hero">Seu negócio,<br>aberto <em>sempre.</em></div><i class="txt"></i><i class="txt" style="top:276px;width:340px"></i><div class="zap">Chamar no WhatsApp</div><div class="foto"></div>` });
+site.classList.add("site");
+E.quadro((t) => {
+  // site entra
+  const p = E.back(E.seg(t, 0.3, 1.1));
+  site.style.opacity = E.clamp(E.seg(t, 0.3, 0.6) * 2);
+  site.style.transform = `translateY(${(1 - p) * 80}px) scale(${0.94 + 0.06 * p})`;
+  // relógio: 18h de sábado até 9h de domingo, entre 1 e 6 s
+  const h = (18 + Math.floor(E.seg(t, 1.0, 6.0) * 15)) % 24;
+  E.$("relogio").textContent = String(h).padStart(2, "0") + ":" + (t < 6 ? String(Math.floor((t * 97) % 60)).padStart(2, "0") : "00");
+  E.$("relogio").style.opacity = E.ease(E.seg(t, 0.6, 1.0));
+  // lua vira sol
+  const dia = E.ease(E.seg(t, 4.6, 6.0));
+  const ceu = E.$("ceu");
+  ceu.style.opacity = E.ease(E.seg(t, 0.6, 1.0));
+  ceu.style.background = dia > 0.5 ? "#F04E12" : "transparent";
+  ceu.style.boxShadow = dia > 0.5 ? `0 0 ${30 * dia}px rgba(240,78,18,.8)` : "inset -16px -6px 0 0 #F3F1EA";
+  // notificações chegam pela direita e o site desce para o fundo
+  [["n1", 2.0], ["n2", 3.2], ["n3", 4.4]].forEach(([id, a]) => {
+    const q = E.back(E.seg(t, a, a + 0.6));
+    const el = E.$(id);
+    el.style.opacity = E.clamp(E.seg(t, a, a + 0.25) * 2) * (1 - E.ease(E.seg(t, 6.4, 7.0)));
+    el.style.transform = `translateX(${(1 - q) * 700}px)`;
+  });
+  site.style.filter = `brightness(${1 - 0.35 * E.ease(E.seg(t, 2.0, 2.6))})`;
+  // sai o site, entra o texto
+  const s = E.ease(E.seg(t, 6.4, 7.2));
+  site.style.transform += ` translateY(${-s * 120}px) scale(${1 - s * 0.25})`;
+  E.sobe(E.$("t1"), t, 6.8); E.sobe(E.$("t2"), t, 7.1);
+  E.sobe(E.$("sub"), t, 7.8, 0.7, 24);
+  E.$("rodape").style.opacity = E.ease(E.seg(t, 8.4, 9.0));
+});
+E.pronto();
+</script>
+</body>
+</html>

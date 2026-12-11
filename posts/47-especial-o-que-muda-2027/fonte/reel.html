@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Especial · O que muda em 2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500&display=block" rel="stylesheet">
+<link rel="stylesheet" href="../../../scripts/video/base.css">
+<link rel="stylesheet" href="../../../scripts/video/especial.css">
+<style>
+  .lista{position:absolute;left:52px;right:52px;top:80px}
+  .lista h4{font:500 28px "JetBrains Mono",monospace;color:var(--muted);margin-bottom:34px}
+  .item{position:relative;padding-left:84px;height:104px;font-size:44px;line-height:60px;color:var(--paper);white-space:nowrap}
+  .box{position:absolute;left:0;top:6px;width:50px;height:50px;border-radius:12px;border:3px solid #5b554c}
+  .box svg{position:absolute;inset:4px}
+  .car{display:inline-block;width:4px;height:46px;background:var(--accent);vertical-align:-8px;margin-left:4px}
+</style>
+</head>
+<body>
+<div class="palco">
+  <div class="fundo"></div>
+  <div class="neve" id="neve"></div>
+  <div class="marca" id="marca">projecta<i>.</i>tech</div>
+  <div class="ilus" id="tag">Metas 2027</div>
+  <div id="cena"></div>
+  <div class="titulo" id="titulo" style="top:1180px;font-size:112px"><span class="w" id="t1">O que muda no seu</span><br><span class="w" id="t2">negócio em <em>2027?</em></span></div>
+  <div class="sub" id="sub" style="top:1460px">Escolha uma. A gente ajuda a tirar do papel.</div>
+  <div class="rodape" id="rodape"><b>projectatech.com.br</b> · Lages-SC</div>
+  <div class="grao"></div>
+</div>
+<script src="../../../scripts/video/especial.js"></script>
+<script>
+const E = Especial(12);
+E.neve(E.$("neve"), 30);
+const itens = ["Ser achado no Google em Lages", "Sair da planilha", "Atender pelo site 24 horas", "Responder orçamento no mesmo dia"];
+const check = `<svg viewBox="0 0 40 40"><path d="M8 21 L17 30 L33 11" fill="none" stroke="#F04E12" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>`;
+const jan = E.janela(E.$("cena"), { x: 90, y: 380, w: 900, h: 600, cor: "", titulo: "metas-2027.txt", linhas: 0,
+  html: `<div class="lista"><h4>// o que muda em 2027</h4>${itens.map((_, i) => `<div class="item"><span class="box">${check}</span><span id="tx${i}"></span><span class="car" id="car${i}"></span></div>`).join("")}</div>` });
+E.quadro((t) => {
+  const p = E.back(E.seg(t, 0.3, 1.1));
+  jan.style.opacity = E.clamp(E.seg(t, 0.3, 0.6) * 2);
+  jan.style.transform = `translateY(${(1 - p) * 80}px) scale(${0.94 + 0.06 * p})`;
+  itens.forEach((txt, i) => {
+    const a = 1.2 + i * 1.25, n = Math.round(E.seg(t, a, a + 0.85) * txt.length);
+    E.$("tx" + i).textContent = txt.slice(0, n);
+    const ativo = t >= a - 0.2 && t < a + 1.25 && t < 6.2;
+    E.$("car" + i).style.opacity = ativo ? (Math.floor(t * 3) % 2 ? 0.2 : 1) : 0;
+    const v = jan.querySelectorAll(".box path")[i];
+    v.style.strokeDashoffset = 1 - E.ease(E.seg(t, a + 0.9, a + 1.2));
+    jan.querySelectorAll(".box")[i].style.borderColor = t > a + 0.9 ? "#F04E12" : "#5b554c";
+  });
+  const s = E.ease(E.seg(t, 6.4, 7.3));
+  jan.style.transform += ` translateY(${-s * 150}px) scale(${1 - s * 0.2})`;
+  E.sobe(E.$("t1"), t, 6.9); E.sobe(E.$("t2"), t, 7.2);
+  E.sobe(E.$("sub"), t, 8.0, 0.7, 24);
+  E.$("rodape").style.opacity = E.ease(E.seg(t, 8.6, 9.2));
+});
+E.pronto();
+</script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+{
+ "cenas": [
+  {
+   "tipo": "frase",
+   "em": 1,
+   "tam": "m",
+   "texto": "Quanto tempo você *copia dado* por semana?"
+  },
+  {
+   "tipo": "lista",
+   "em": 2,
+   "titulo": "O caminho do *retrabalho:*",
+   "itens": [
+    "WhatsApp → planilha",
+    "Planilha → orçamento",
+    "Orçamento → financeiro"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "em": 3,
+   "valor": "20h+",
+   "sub": "por mês, com 1 hora por dia."
+  },
+  {
+   "tipo": "frase",
+   "em": 4,
+   "texto": "Digitou *uma vez só.*"
+  },
+  {
+   "tipo": "fim",
+   "em": 5,
+   "titulo": "Comenta *SISTEMA*",
+   "sub": "Eu te mostro onde dá pra cortar.",
+   "wpp": false,
+   "arroba": "@projectatech · Lages, SC"
+  }
+ ]
+}
