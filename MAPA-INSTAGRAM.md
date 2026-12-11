@@ -40,15 +40,18 @@ Arquivo das regras: `instagram/voice.md`. A checagem automática fica em `script
 
 ## Vídeo: voz, legenda e trilha
 
-- **Voz:** só a narração do Muse (Helio). O Antonio (`pt-BR-AntonioNeural`) é só provisório. O painel avisa quando falta a narração do Muse.
+- **Voz:** só a narração do Muse (Helio). **Sem voz provisória** (Leo, 11/12/2026): sem o mp3, o roteiro leva `"voz": "falta a narração do Muse"`, o `voz.py` grava silêncio do tamanho das falas e o vídeo sai só com legenda e música. O Antonio fica só para clientes da agência. O painel avisa quando falta a narração.
+- **Validar a narração:** antes de encaixar, o whisper compara o que foi gravado com o roteiro (frase faltando ou trocada aparece na hora).
 - **Legenda sincronizada:** `scripts/video/voz_externa.py` reconhece a narração com o faster-whisper (local, modelo em `D:\PLANO\ferramentas\modelos`) e grava o tempo real de cada palavra em `fonte/voz/palavras.json`. O `trilha.py` usa esse tempo nas legendas.
 - **Trilha:** 5 trilhas calmas e originais (`lofi`, `ambiente`, `piano`, `marimba`, `clean`) em `scripts/video/trilha.py`. Defina `"trilha"` no `roteiro.json`, diferente dos reels vizinhos.
+- **Áudio de estúdio (11/12/2026):** o `trilha.py` trata a voz (corta ronco, compressor, presença, de-esser, limitador) e entrega o mix em -14 LUFS com pico -1,5 dB, o volume das redes. Só música: -19 LUFS.
+- **Looks (11/12/2026):** `"look"` no `cenas.json` muda a cara inteira do reel. `noite` (escuro e laranja, câmera desce), `papel` (editorial claro, título serifado, câmera para o lado, legenda karaokê), `azul` (tecnologia, entrada com zoom e desfoque, destaque azul), `bloco` (cores chapadas, corte seco com flash, uma palavra grande por vez). Todos, menos o `noite`, dão um "zoom no ritmo" na palavra do CTA e nos números. **Nunca 2 reels seguidos com o mesmo look.** Sem `look`, sai `noite`. Dá para trocar só uma parte: `"transicao"` (chicote, lateral, zoom, corte), `"legenda"` (caixa, karaoke, palavra), `"punch"` (true/false).
 
 ## Antes de subir (conferência)
 
 1. Calendário: 1 post de feed por dia, sem data/hora repetida, novos como `pendente`.
 2. Painel sem "!" nos posts da fila.
-3. Reel: voz do Muse, legenda junto com a voz, trilha diferente da do vizinho.
+3. Reel: voz do Muse, legenda junto com a voz, trilha e look diferentes dos do vizinho.
 4. `git pull --rebase` e depois `git push` (a VPS só vê o que está no GitHub).
 
 ## Outros arquivos

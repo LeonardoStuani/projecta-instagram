@@ -294,3 +294,35 @@ Uma hora por dia já passa de vinte horas no mês.
 Com um sistema, a informação é digitada uma vez só.
 Comenta SISTEMA que eu te mostro onde dá pra cortar.
 ```
+
+---
+
+## Teste A/B 24 (sem data) · refazer com a voz do Muse (pedido do Leo, 11/12/2026)
+
+As duas versões só mudam a **primeira frase** (o gancho). Grave as duas com a voz **Helio**, Tom Natural, Velocidade 100%, com uma pausa curta entre as linhas. O vídeo já está pronto, só com legenda.
+
+### 24-reel-teste-google · versão A
+
+**Nome do arquivo:** `Narração 24-reel-teste-google.mp3`
+
+```
+Pesquisa o que você faz em Lages. Se não aparecer, o cliente foi pro concorrente.
+É uma missão de um minuto: pega o celular e pesquisa o seu serviço, mais a cidade.
+Tipo: oficina em Lages. Não vale pesquisar o nome da sua empresa.
+Você apareceu na primeira tela? Com site, horário e WhatsApp?
+Se só apareceu o concorrente, o cliente também só viu ele.
+Comenta aqui: apareceu ou não apareceu?
+```
+
+### 24-reel-teste-google-B · versão B
+
+**Nome do arquivo:** `Narração 24-reel-teste-google-B.mp3`
+
+```
+Procurei oficina em Lages no Google. Achei três. Nenhuma era a sua.
+É uma missão de um minuto: pega o celular e pesquisa o seu serviço, mais a cidade.
+Tipo: oficina em Lages. Não vale pesquisar o nome da sua empresa.
+Você apareceu na primeira tela? Com site, horário e WhatsApp?
+Se só apareceu o concorrente, o cliente também só viu ele.
+Comenta aqui: apareceu ou não apareceu?
+```

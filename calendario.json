@@ -369,57 +369,6 @@
     "publicado_em": "2026-12-08 14:35"
   },
   {
-    "id": "story-2026-12-04-dia-6",
-    "tipo": "story",
-    "arquivos": [
-      "stories/stories-2026-12-04/dia-6-comanda/dia-6-q1.mp4",
-      "stories/stories-2026-12-04/dia-6-comanda/02.png",
-      "stories/stories-2026-12-04/dia-6-comanda/03.png"
-    ],
-    "data": "2026-12-09",
-    "hora": "15:30",
-    "status": "erro",
-    "pilar": "",
-    "observacao": "Stories automáticos: Restaurante: comanda de papel. Depois, no celular: quadro 4 (Enquete: Papel / Sistema / Os dois); quadro 5 (Link: projectatech.com.br/mesa-posta).",
-    "story": {
-      "semana": "stories-2026-12-04",
-      "dia": 6,
-      "celular": [
-        "quadro 4 (Enquete: Papel / Sistema / Os dois)",
-        "quadro 5 (Link: projectatech.com.br/mesa-posta)"
-      ]
-    },
-    "historico": [
-      {
-        "quando": "2026-12-06 10:26",
-        "quem": "agência",
-        "acao": "agendou",
-        "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
-      },
-      {
-        "quando": "2026-12-09 15:23",
-        "quem": "agência",
-        "acao": "editou",
-        "texto": "Post alterado depois de enviado: voltou para pendente."
-      },
-      {
-        "quando": "2026-12-09 15:24",
-        "quem": "agência",
-        "acao": "agendou",
-        "texto": "Agendado automaticamente para 2026-12-09 15:30."
-      }
-    ],
-    "agendamento_auto": {
-      "aprovado_em": "2026-12-09 15:24",
-      "aprovado_por": "agência",
-      "agendado_em": "2026-12-09 15:24",
-      "horario_original": "2026-12-09 15:30",
-      "agendado_para": "2026-12-09 15:30",
-      "remanejado": false
-    },
-    "erro": "Erro da API (400) em 17841478285323581/media_publish: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"Não foi possível encontrar a mídia com 17.906.532.102.609.511.\",\"error_user_title\":\"Mídia não encontrada\",\"fbtrace_id\":\"AH8JKlFOfDvTtIilHTKteoC\"}}"
-  },
-  {
     "id": "18-mesa-posta-bloquinho",
     "tipo": "carrossel",
     "arquivos": [
@@ -1372,7 +1321,7 @@
     "hora": "18:00",
     "status": "pendente",
     "pilar": "dica",
-    "voz": "Muse · Helio",
+    "voz": "Muse (Helio)",
     "versao": "20261206180428"
   },
   {

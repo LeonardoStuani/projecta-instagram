@@ -82,3 +82,37 @@
 .chunk b.on{background:var(--hl,#F04E12);color:#fff;text-shadow:none}
 .leg.escuro .chunk{color:var(--ink);text-shadow:none}
 .leg.escuro .chunk b.on{color:#fff}
+
+/* ---------- Looks (cenas.json "look"): variam a cara do feed. Sem look = "noite", o padrão de sempre. ---------- */
+.flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:30;pointer-events:none}
+.palco{transform-origin:50% 45%}
+.cn .in{position:absolute;inset:0}
+/* azul: tecnologia, noite azul com o laranja da marca */
+.cn.azul{background:radial-gradient(900px 700px at 82% 6%,#38BDF840,transparent 60%),radial-gradient(800px 800px at 8% 96%,#F04E1230,transparent 62%),linear-gradient(180deg,#0B1D44,#060E24);color:#fff}
+.cn.azul .grade{opacity:.5;background-image:linear-gradient(#7DD3FC14 2px,transparent 2px),linear-gradient(90deg,#7DD3FC14 2px,transparent 2px);background-size:60px 60px}
+.look-azul .ct,.look-azul .fr{text-shadow:0 0 40px #38BDF833}
+.look-azul .ls b{background:linear-gradient(135deg,#F04E12,#FF8A4C)}
+/* papel: editorial, título serifado, fio no topo e número da cena */
+.look-papel .cn.papel::before{content:"";position:absolute;left:72px;right:72px;top:300px;height:3px;background:var(--ink);z-index:2}
+.look-papel .cn::after{content:attr(data-n);position:absolute;right:72px;top:255px;font-size:24px;font-weight:700;letter-spacing:.12em;color:var(--muted)}
+.look-papel .fr{font-family:var(--serif);font-weight:400;font-size:150px;line-height:.95;letter-spacing:-.035em}
+.look-papel .fr.m{font-size:122px}
+.look-papel .fr em{font-family:var(--display);font-style:normal;font-weight:800;letter-spacing:-.055em}
+.look-papel .ct{font-family:var(--serif);font-weight:400;font-size:92px;letter-spacing:-.03em}
+.look-papel .ct em{font-family:var(--display);font-style:normal;font-weight:800}
+.look-papel .cn.papel .grade{opacity:.08}
+/* bloco: cores chapadas alternando, tipo enorme */
+.look-bloco .fr{font-size:150px;text-transform:uppercase;letter-spacing:-.06em;line-height:.88}
+.look-bloco .fr.m{font-size:118px}
+.look-bloco .cn .grade{opacity:0}
+.look-bloco .cn.laranja .ls b{background:var(--ink)}
+/* legendas: karaokê (acende palavra a palavra) e palavra (uma por vez, grande) */
+.leg-karaoke .chunk b{opacity:.38;transition:none}
+.leg-karaoke .chunk b.on,.leg-karaoke .chunk b.dito{opacity:1}
+.leg-karaoke .chunk b.on{background:none;color:var(--hl,#F04E12)}
+.leg-karaoke .leg.escuro .chunk b.on{color:var(--hl,#F04E12)}
+.leg-palavra .chunk{font-size:132px;letter-spacing:-.05em}
+.leg-palavra .chunk b.on{background:none;color:#fff}
+.leg-palavra .leg.escuro .chunk b.on{color:var(--ink)}
+.leg-palavra .leg .chunk b{padding:0}
+.leg-karaoke .chunk b{margin:0 .1em}

@@ -27,6 +27,33 @@ def carregar(caminho):
     return x
 
 
+def ffmpeg_filtro(x, filtro):
+    """Passa o áudio por um filtro do ffmpeg (mesma taxa e duração; os filtros usados não deslocam o tempo)."""
+    import subprocess, tempfile
+    import imageio_ffmpeg
+    d = tempfile.mkdtemp()
+    a, b = os.path.join(d, "a.wav"), os.path.join(d, "b.wav")
+    sf.write(a, x, SR, subtype="FLOAT")
+    r = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", a, "-af", filtro,
+                        "-ar", str(SR), "-ac", "1", "-c:a", "pcm_f32le", b], capture_output=True)
+    if r.returncode != 0:
+        print("aviso: filtro de estúdio falhou, sigo sem ele:", r.stderr.decode(errors="ignore")[-200:])
+        return x
+    y, _ = sf.read(b, dtype="float32")
+    y = y[:len(x)] if len(y) >= len(x) else np.pad(y, (0, len(x) - len(y)))
+    return y.astype("float32")
+
+
+# Cadeia de estúdio da voz: corta ronco (high-pass), deixa o volume uniforme (compressor), dá presença
+# (realce em 3 kHz), suaviza o "s" chiado (de-esser) e segura picos (limitador).
+VOZ_ESTUDIO = ("highpass=f=85,lowpass=f=15000,acompressor=threshold=-21dB:ratio=3.5:attack=4:release=90:makeup=2.5,"
+               "equalizer=f=220:t=q:w=1.0:g=-1.5,equalizer=f=3200:t=q:w=1.4:g=2.5,equalizer=f=10000:t=h:w=0.7:g=1.5,"
+               "deesser=i=0.5:m=0.5:f=0.5,alimiter=limit=0.89:level=disabled")
+# Volume final no padrão das redes (-14 LUFS integrado, pico -1,5 dB). Só música: mais baixo (-19 LUFS).
+MASTER_VOZ = "loudnorm=I=-14:TP=-1.5:LRA=9"
+MASTER_MUSICA = "loudnorm=I=-19:TP=-2:LRA=9"
+
+
 def por(buf, x, t, g=1.0):
     i = int(t * SR)
     if i >= len(buf):
@@ -284,6 +311,9 @@ for e in rot["sfx"]:
     por(sfx, x, max(0, t0), e.get("g", 0.5))
 
 # ---------- mixagem: música abaixa quando a voz fala ----------
+tem_voz = np.abs(voz).max() > 1e-3
+if tem_voz:
+    voz = ffmpeg_filtro(voz / (np.abs(voz).max() + 1e-9) * 0.7, VOZ_ESTUDIO)
 env = np.abs(voz)
 jan = int(SR * 0.12)
 env = np.convolve(env, np.ones(jan) / jan, mode="same")
@@ -296,7 +326,9 @@ mix[:f] *= np.linspace(0, 1, f)
 f = int(SR * 0.8)
 mix[-f:] *= np.linspace(1, 0, f)
 # Post só com música (especiais, ou reel esperando a narração do Muse): volume mais baixo.
-mix = mix / (np.abs(mix).max() + 1e-9) * (0.95 if np.abs(voz).max() > 1e-3 else 0.55)
+mix = mix / (np.abs(mix).max() + 1e-9) * (0.95 if tem_voz else 0.55)
+mix = ffmpeg_filtro(mix, MASTER_VOZ if tem_voz else MASTER_MUSICA)
+mix = np.clip(mix, -0.98, 0.98)
 os.makedirs(os.path.join(fonte, "audio"), exist_ok=True)
 sf.write(os.path.join(fonte, "audio", "mix.wav"), mix, SR)
 sf.write(os.path.join(fonte, "audio", "so-voz.wav"), voz / (np.abs(voz).max() + 1e-9) * 0.95, SR)

@@ -273,9 +273,10 @@ def publish_entry(e):
         kids = []
         imgs = files[:10]
         for i, f in enumerate(imgs):
-            par = {"image_url": media_url(f), "is_carousel_item": "true"}
-            if not f.lower().endswith((".mp4", ".mov")):
-                par["alt_text"] = alt_de(e, i, len(imgs))
+            if f.lower().endswith((".mp4", ".mov")):  # carrossel animado: o item de vídeo vai como VIDEO + video_url
+                par = {"media_type": "VIDEO", "video_url": media_url(f), "is_carousel_item": "true"}
+            else:
+                par = {"image_url": media_url(f), "is_carousel_item": "true", "alt_text": alt_de(e, i, len(imgs))}
             k = criar(uid, par)
             wait_ready(k)
             kids.append(k)
@@ -466,8 +467,9 @@ def cmd_preparar(a):
     if opts.get("--pilar"):
         novo["pilar"] = opts["--pilar"]
     rot = os.path.join(src, "fonte", "roteiro.json")
-    if tipo == "reel" and os.path.exists(rot):  # Reel narrado: registra a voz (padrão: Antonio)
-        novo["voz"] = json.load(open(rot, encoding="utf-8")).get("voz", "pt-BR-AntonioNeural")
+    if tipo == "reel" and os.path.exists(rot):  # Reel narrado: registra a voz (@projectatech: só a do Muse)
+        padrao = "pt-BR-AntonioNeural" if CTX.get("slug") else "falta a narração do Muse"
+        novo["voz"] = json.load(open(rot, encoding="utf-8")).get("voz", padrao)
     c.append(novo)
     cal_save(sorted(c, key=lambda e: (e["data"] or "9999", e["hora"])))
     print(f"OK: {pid} ({tipo}, {len(arquivos)} arquivo(s)) entrou no calendário como pendente.")
@@ -767,6 +769,26 @@ CMDS = {"conta": cmd_conta, "preparar": cmd_preparar, "plano": cmd_plano, "aprov
         "stories-agendar": cmd_stories_agendar,
         "teste-criar": lambda a: __import__("testes").cmd_criar(a), "teste-agendar": lambda a: __import__("testes").cmd_agendar(a),
         "testes": lambda a: __import__("testes").cmd_testes(a), "aprender": lambda a: __import__("testes").cmd_aprender(a)}
+
+def _painel_antigo_reinicia():
+    """Atualização do painel na VPS. O agendador recarrega o ig.py quando o git pull traz versão nova, mas um
+    painel.py antigo não se recarrega. Se este ig.py está sendo RECARREGADO dentro de um painel da nuvem que ainda
+    não sabe se reiniciar sozinho (sem REINICIA_SOZINHO), o processo sai entre duas publicações e o Docker
+    (restart: unless-stopped) sobe o painel com o código novo, com as mesmas variáveis (agendador ligado)."""
+    main = sys.modules.get("__main__")
+    arq = (getattr(main, "__file__", "") or "").replace("\\", "/")
+    if not (os.environ.get("PAINEL_URL_PUBLICA") and arq.endswith("scripts/painel.py")):
+        return
+    if getattr(main, "REINICIA_SOZINHO", False):
+        return
+    print("Painel: código novo no disco; reiniciando para carregar (o Docker sobe de novo).", flush=True)
+    os._exit(3)
+
+
+if "_IG_CARREGADO" in globals():  # só no importlib.reload: na primeira importação este nome ainda não existe
+    _painel_antigo_reinicia()
+_IG_CARREGADO = True
+
 
 if __name__ == "__main__":
     load_env()

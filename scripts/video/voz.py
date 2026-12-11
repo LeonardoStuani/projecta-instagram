@@ -38,6 +38,24 @@ estilo = rot.get("voz_estilo", "2.0")
 falas = rot["falas"]
 ff = imageio_ffmpeg.get_ffmpeg_exe()
 os.makedirs(os.path.join(fonte, "voz"), exist_ok=True)
+
+# @projectatech: a voz final é a narração do Muse (voz Helio, encaixada pelo voz_externa.py / trocar-voz.mjs).
+# Sem ela o vídeo sai só com legenda e música: grava silêncio do tamanho estimado de cada fala
+# (15,5 caracteres por segundo + 0,35 s de respiro), para as cenas e as legendas terem tempo. --muda força isso.
+if not str(voz).startswith("pt-BR-") or "--muda" in sys.argv:
+    if str(voz).startswith("Muse") and "--muda" not in sys.argv:
+        print("Voz: a narração do Muse já está encaixada (fonte/voz); nada a gerar.")
+        sys.exit(0)
+    CPS, PAUSA = 15.5, 0.35
+    for k, f in enumerate(falas, 1):
+        t = f["texto"] if isinstance(f, dict) else f
+        sf.write(os.path.join(fonte, "voz", f"l{k}.wav"), np.zeros(int((len(t) / CPS + PAUSA) * SR), "float32"), SR)
+    pj = os.path.join(fonte, "voz", "palavras.json")
+    if os.path.exists(pj):
+        os.remove(pj)  # tempos por palavra eram de outra voz
+    print(f"Voz: ainda sem narração ({voz}); {len(falas)} falas em silêncio do tamanho estimado. "
+          "Grave no Muse (ficha em instagram/narracoes-muse.md) e rode scripts/video/trocar-voz.mjs.")
+    sys.exit(0)
 tmp = tempfile.mkdtemp()
 
 

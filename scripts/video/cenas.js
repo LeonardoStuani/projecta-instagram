@@ -3,6 +3,9 @@
    As cenas ficam empilhadas num mundo só e a câmera desce de uma para a outra (bang-motion: nada de slides).
 
    window.CENAS = {
+     look: "papel",                     // noite (padrão) · papel · azul · bloco: fundo, transição, legenda e zoom no ritmo
+     transicao: "lateral",              // opcional: chicote · lateral · zoom · corte (troca só a transição do look)
+     legenda: "karaoke",                // opcional: caixa · karaoke · palavra
      fim: 28.0,                         // mesmo "fim" do roteiro.json
      serie: "Em construção · ep. 1",    // selo fixo no topo (opcional)
      ilustrativo: "Telas ilustrativas", // aviso no topo (opcional)
@@ -20,6 +23,16 @@
    Item de lista/mensagem como ["texto", "palavra"] aparece quando a narração diz a palavra (na fala da cena). */
 (() => {
   const C = window.CENAS, LEG = window.LEG;
+  // Looks: identidade visual do reel (fundo, transição entre cenas, estilo da legenda, zoom no ritmo).
+  // Sem "look" no cenas.json o reel sai igual ao padrão de sempre ("noite"). Escolha um por reel para variar o feed.
+  const LOOKS = {
+    noite: { trans: "chicote", leg: "caixa", fundo: "escuro", punch: false },
+    papel: { trans: "lateral", leg: "karaoke", fundo: "papel", punch: true },
+    azul: { trans: "zoom", leg: "caixa", fundo: "azul", punch: true },
+    bloco: { trans: "corte", leg: "palavra", fundo: ["laranja", "escuro", "papel"], punch: true },
+  };
+  const LOOK = LOOKS[C.look] ? C.look : "noite";
+  const L = { ...LOOKS[LOOK], ...(C.transicao ? { trans: C.transicao } : {}), ...(C.legenda ? { leg: C.legenda } : {}), ...(C.punch !== undefined ? { punch: C.punch } : {}) };
   const PONT = /[,.?!:…]+$/;
   const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(PONT, "");
   const ini = (f) => { const w = LEG.find((x) => x.fala === f); if (!w) throw new Error("fala sem palavras: " + f); return w.s; };
@@ -30,7 +43,8 @@
   palco.insertAdjacentHTML("beforeend", `<div class="mundo" id="mundo"></div>
     ${C.serie ? `<div class="selo-serie" id="serie"><i></i>${fmtTxt(C.serie)}</div>` : ""}
     ${C.ilustrativo ? `<div class="aviso-ilus" id="ilus">${fmtTxt(C.ilustrativo)}</div>` : ""}
-    <div class="leg" id="leg"></div><div class="grao"></div>`);
+    <div class="leg" id="leg"></div><div class="grao"></div><div class="flash" id="flash"></div>`);
+  palco.classList.add("look-" + LOOK, "leg-" + L.leg);
   const mundo = document.getElementById("mundo");
 
   const LUPA = `<svg width="46" height="46" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#5f6368" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="#5f6368" stroke-width="2.4" stroke-linecap="round"/></svg>`;
@@ -64,9 +78,14 @@
   // monta as cenas empilhadas
   const els = C.cenas.map((c, k) => {
     const el = document.createElement("section");
-    el.className = `cn ${c.tipo === "fim" ? "papel fim" : c.fundo || "escuro"}`;
-    el.style.top = k * 1920 + "px";
-    el.innerHTML = `<div class="grade"></div>` + html(c);
+    // fundo da cena: o do cenas.json; "escuro" segue o fundo do look (laranja continua laranja: é a cena de destaque)
+    const fundo = c.fundo && !(c.fundo === "escuro" && LOOK !== "noite") ? c.fundo : (Array.isArray(L.fundo) ? L.fundo[k % L.fundo.length] : L.fundo);
+    el.className = `cn ${c.tipo === "fim" ? "papel fim" : fundo}`;
+    el.dataset.n = String(k + 1).padStart(2, "0") + " / " + String(C.cenas.length).padStart(2, "0");
+    if (L.trans === "chicote") el.style.top = k * 1920 + "px";  // cenas empilhadas: a câmera desce
+    else if (L.trans === "lateral") el.style.left = k * 1080 + "px";  // lado a lado: a câmera anda para a direita
+    else { el.style.top = "0px"; el.style.opacity = k ? "0" : "1"; }  // uma sobre a outra: zoom ou corte seco
+    el.innerHTML = `<div class="grade"></div>` + (L.trans === "zoom" ? `<div class="in">${html(c)}</div>` : html(c));
     mundo.appendChild(el);
     return el;
   });
@@ -81,7 +100,8 @@
     const blocos = []; let b = [];
     LEG.forEach((w, i) => {
       b.push(w); const prox = LEG[i + 1];
-      if (b.length === 3 || PONT.test(w.w) || !prox || prox.fala !== w.fala) { blocos.push(b); b = []; }
+      const max = L.leg === "palavra" ? 1 : L.leg === "karaoke" ? 4 : 3;
+      if (b.length === max || PONT.test(w.w) || !prox || prox.fala !== w.fala) { blocos.push(b); b = []; }
     });
     const box = document.getElementById("leg");
     blocos.forEach((bl, k) => {
@@ -92,8 +112,9 @@
       const z = nx && nx < bl.at(-1).e + 0.5 ? nx : bl.at(-1).e + 0.25;
       tl.fromTo(el, { opacity: 0, y: 40, scale: .86 }, { opacity: 1, y: 0, scale: 1, duration: .16, ease: "back.out(2.4)" }, a).set(el, { opacity: 0 }, z);
       [...el.children].forEach((c, j) => {
-        tl.set(c, { className: "on" }, bl[j].s).set(c, { className: "" }, bl[j].e)
-          .fromTo(c, { scale: 1.12 }, { scale: 1, duration: .18, ease: "power2.out" }, bl[j].s);
+        // caixa: a palavra dita ganha o fundo laranja · karaokê: acende e continua acesa · palavra: uma por vez, grande
+        tl.set(c, { className: "on" }, bl[j].s).set(c, { className: L.leg === "karaoke" ? "dito" : "" }, bl[j].e)
+          .fromTo(c, { scale: L.leg === "palavra" ? 1.35 : 1.12 }, { scale: 1, duration: .18, ease: "power2.out" }, bl[j].s);
       });
     });
   }
@@ -112,13 +133,26 @@
     C.cenas.forEach((c, k) => {
       const el = els[k], t0 = T[k], t1 = k + 1 < T.length ? T[k + 1] : fim, q = (s) => el.querySelector(s), qa = (s) => el.querySelectorAll(s);
       // câmera: desce até a cena (chicote) e respira devagar enquanto ela dura
-      if (k > 0) {
+      const ant = els[k - 1];
+      if (k > 0 && L.trans === "chicote") {
         tl.to(mundo, { y: -k * 1920, duration: .5, ease: "expo.inOut" }, t0 - .25);
         tl.fromTo(mundo, { rotate: k % 2 ? -1.2 : 1.2 }, { rotate: 0, duration: .5, ease: "power3.out" }, t0 - .25);
+      } else if (k > 0 && L.trans === "lateral") {
+        tl.to(mundo, { x: -k * 1080, duration: .6, ease: "expo.inOut" }, t0 - .3);
+        tl.fromTo([...el.children].filter((x) => !x.classList.contains("grade")), { x: 160 }, { x: 0, duration: .8, ease: "power3.out", immediateRender: false }, t0 - .25);
+      } else if (k > 0 && L.trans === "zoom") {
+        tl.to(ant, { opacity: 0, scale: .92, filter: "blur(10px)", duration: .32, ease: "power2.in" }, t0 - .2);
+        tl.fromTo(el, { opacity: 0, scale: 1.18, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: .45, ease: "expo.out" }, t0 - .12);
+      } else if (k > 0 && L.trans === "corte") {
+        tl.set(ant, { opacity: 0 }, t0 - .04).set(el, { opacity: 1 }, t0 - .04);
+        tl.fromTo("#flash", { opacity: .8 }, { opacity: 0, duration: .22, ease: "power1.out", immediateRender: false }, t0 - .04);
+        tl.fromTo(mundo, { x: k % 2 ? -18 : 18 }, { x: 0, duration: .35, ease: "elastic.out(1, .35)", immediateRender: false }, t0 - .04);
       }
-      tl.fromTo(el, { scale: 1 }, { scale: 1.035, duration: Math.max(.5, t1 - t0), ease: "none", transformOrigin: "50% 40%" }, t0);
+      // respira devagar enquanto a cena dura (no zoom, depois que a entrada termina)
+      const resp = L.trans === "zoom" && k > 0 ? t0 + .35 : t0;
+      tl.fromTo(L.trans === "zoom" ? el.querySelector(".in") : el, { scale: 1 }, { scale: 1.035, duration: Math.max(.5, t1 - resp), ease: "none", transformOrigin: "50% 40%" }, resp);
       // legenda escura no papel
-      tl.set("#leg", { className: el.classList.contains("papel") ? "leg escuro" : "leg", "--hl": el.classList.contains("laranja") ? "#111110" : "#F04E12" }, t0);
+      tl.set("#leg", { className: el.classList.contains("papel") ? "leg escuro" : "leg", "--hl": el.classList.contains("laranja") ? "#111110" : el.classList.contains("azul") ? "#2F6BFF" : "#F04E12" }, t0);
       // selo e aviso somem no fechamento
       if (c.tipo === "fim") { tl.to(["#serie", "#ilus"].filter((s) => document.querySelector(s)), { opacity: 0, duration: .3 }, t0); }
       if (q(".ct")) tl.from(q(".ct"), { opacity: 0, y: 40, duration: .4, ease: "back.out(1.8)" }, t0 + .1);
@@ -185,6 +219,10 @@
       }
     });
     legendas(tl);
+    // zoom no ritmo: a câmera dá um soco curto na palavra-chave (CTA em maiúsculas, número)
+    if (L.punch) LEG.filter((w) => /^[A-ZÇÃÁÉÍÓÚÂÊÔ]{3,}[,.?!:]*$/.test(w.w) || /\d/.test(w.w)).forEach((w) => {
+      tl.to(palco, { scale: 1.07, duration: .1, ease: "power2.out" }, w.s).to(palco, { scale: 1, duration: .4, ease: "power3.out" }, w.s + .1);
+    });
     tl.to({}, { duration: .01 }, fim - .01);
   };
 })();

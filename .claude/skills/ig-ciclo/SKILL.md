@@ -25,6 +25,7 @@ Siga os 7 passos em ordem. Cada um tem dono. Os prompts prontos estão em `promp
 - 1 post no feed por dia, 18h, geotag Lages. Nunca 2 no mesmo dia.
 - Não mexer no que já está no calendário.
 - **Todo post é animado**: reel por cenas (`scripts/video/reel-cenas.mjs`, só `roteiro.json` + `cenas.json`) é o padrão.
+- **Feed variado**: cada reel com `"look"` (noite, papel, azul, bloco) e `"trilha"` diferentes dos vizinhos no calendário. Ver `MAPA-INSTAGRAM.md`.
   Mínimo 4 reels em 7 dias. Carrossel só quando o conteúdo pede passo a passo.
 - CTA de 1 palavra (GUIA, MESA, SITE...). 1 CTA por post. Máximo 5 hashtags. Sem preço.
 - Tudo entra `pendente`. Só o Leo aprova. Aprovou = agendado sozinho (`ig.py aprovar`).

@@ -611,6 +611,7 @@ def checar_texto(b):
 # =====================================================================
 # AGÊNCIA: clientes, portal de aprovação, pedidos, conexão do Instagram
 # =====================================================================
+REINICIA_SOZINHO = True  # o agendador reinicia o painel da nuvem quando o código muda (ver _codigo_mudou)
 NUVEM = bool(os.environ.get("PAINEL_URL_PUBLICA"))   # rodando atrás de HTTPS público (VPS/Docker)
 ETAPAS_PORTAL = ("aguardando_cliente", "ajuste", "aprovado_cliente", "aprovado", "publicado", "erro")
 TIPOS_PEDIDO = {"post": "Post no feed", "story": "Story", "reel": "Reel", "sugestao": "Sugestão de assunto", "outro": "Outro"}
@@ -1500,8 +1501,14 @@ def agendador():
     import time, importlib
     ultimo_renovar = None
     ig_mtime = os.path.getmtime(ig.__file__)
+    codigo = {f: os.path.getmtime(f) for f in (os.path.abspath(__file__), clientes.__file__)}
     while True:
         try:
+            if NUVEM and any(os.path.getmtime(f) != m for f, m in codigo.items()):
+                # painel.py ou clientes.py mudou (git pull na VPS): sai entre duas publicações e o Docker
+                # (restart: unless-stopped) sobe o painel com o código novo e as mesmas variáveis.
+                print("Agendador: código do painel mudou; reiniciando para carregar.", flush=True)
+                os._exit(3)
             if os.path.getmtime(ig.__file__) != ig_mtime:  # ig.py mudou (git pull na VPS): usa o novo sem reiniciar
                 ig_mtime = os.path.getmtime(ig.__file__)
                 importlib.reload(ig)
