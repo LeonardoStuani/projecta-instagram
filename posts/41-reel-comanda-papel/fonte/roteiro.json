@@ -1,0 +1,9 @@
+{
+ "bpm": 116, "drop": 3.5, "fim": 16.0, "corte_batida": 12.5,
+ "falas": [
+  {"t": 0.3, "texto": "Sexta à noite, casa cheia, e o pedido sumiu?"},
+  {"t": 3.8, "texto": "Comanda de papel trava a cozinha, trava o caixa e trava o cliente."},
+  {"t": 8.5, "texto": "Comenta MESA e eu te mostro como o Mesa Posta resolve isso com o cardápio da sua casa."}
+ ],
+ "sfx": [{"t": 0.25, "tipo": "clique", "g": 0.5}, {"t": 3.7, "tipo": "whoosh", "g": 0.4}, {"t": 8.4, "tipo": "whoosh", "g": 0.4}, {"t": 12.9, "tipo": "impacto", "g": 0.5}]
+}

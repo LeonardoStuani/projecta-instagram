@@ -1,0 +1,14 @@
+{
+  "titulo": "Restaurante: comanda de papel",
+  "resumo": "Story extra de domingo, junto do reel Mesa Posta. Aprovação do Leo antes de sair.",
+  "dias": [
+    {"n": 1, "data": "2026-12-13", "titulo": "Restaurante: comanda de papel", "pasta": "dia-1-comanda", "horario": "12h00", "postado": false, "auto": false,
+     "depois": "Quem votar \"Papel\" ou \"Os dois\": \"Oi, [nome]! Vi que a comanda aí ainda passa pelo papel. Qual é o ramo da casa e o que mais trava no fim da noite?\"",
+     "quadros": [
+      {"n": 1, "img": "01.png", "adesivo": "Localização: Lages, SC", "sobre": "Abertura local.", "tela": {"fundo": "dark", "kick": "Restaurante", "titulo": "Sexta à noite, *casa cheia.*"}},
+      {"n": 2, "img": "02.png", "sobre": "A pergunta.", "tela": {"kick": "Responde aí", "titulo": "Na sua casa, a comanda ainda é *de papel?*"}},
+      {"n": 3, "img": "03.png", "adesivo": "Enquete: Papel / Sistema / Os dois", "sobre": "Enquete.", "tela": {"titulo": "Como você *anota o pedido?*", "tam": "m"}},
+      {"n": 4, "img": "04.png", "adesivo": "Link: projectatech.com.br/mesa-posta", "sobre": "Link do Mesa Posta.", "tela": {"fundo": "laranja", "kick": "Mesa Posta", "titulo": "O pedido do celular vai *direto pra conta.*", "tam": "m"}}
+    ]}
+  ]
+}

@@ -568,6 +568,63 @@
     ]
   },
   {
+    "id": "40-reel-guia-google",
+    "tipo": "reel",
+    "arquivos": [
+      "40-reel-guia-google/reel-guia-google.mp4"
+    ],
+    "legenda": "media/40-reel-guia-google/legenda.txt",
+    "data": "2026-12-12",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "oferta",
+    "voz": "pt-BR-AntonioNeural",
+    "observacao": "CTA: comenta GUIA. Direct no mesmo dia com o script (sem PDF). Marcar localização Lages no app. Narração provisória (Antonio); falta a Helio do Muse."
+  },
+  {
+    "id": "story-2026-12-13-dia-1",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2026-12-13/dia-1-comanda/01.png",
+      "stories/stories-2026-12-13/dia-1-comanda/02.png"
+    ],
+    "data": "2026-12-13",
+    "hora": "12:00",
+    "status": "pendente",
+    "pilar": "oferta",
+    "observacao": "Story \"Restaurante: comanda de papel\". Pendente: só sai depois do OK do Leo. No celular: quadro 3 (Enquete: Papel / Sistema / Os dois); quadro 4 (Link: projectatech.com.br/mesa-posta).",
+    "story": {
+      "semana": "stories-2026-12-13",
+      "dia": 1,
+      "celular": [
+        "quadro 3 (Enquete: Papel / Sistema / Os dois)",
+        "quadro 4 (Link: projectatech.com.br/mesa-posta)"
+      ]
+    },
+    "historico": [
+      {
+        "quando": "2026-12-10 22:27",
+        "quem": "agência",
+        "acao": "criou",
+        "texto": "Plano de 7 dias 11 a 17/12."
+      }
+    ]
+  },
+  {
+    "id": "41-reel-comanda-papel",
+    "tipo": "reel",
+    "arquivos": [
+      "41-reel-comanda-papel/reel-comanda-papel.mp4"
+    ],
+    "legenda": "media/41-reel-comanda-papel/legenda.txt",
+    "data": "2026-12-13",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "oferta",
+    "voz": "pt-BR-AntonioNeural",
+    "observacao": "CTA: comenta MESA. Marcar localização Lages no app. Narração provisória (Antonio); falta a Helio do Muse."
+  },
+  {
     "id": "story-2026-12-11-dia-3",
     "tipo": "story",
     "arquivos": [
@@ -596,6 +653,22 @@
         "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
       }
     ]
+  },
+  {
+    "id": "42-site-nao-vende",
+    "tipo": "carrossel",
+    "arquivos": [
+      "42-site-nao-vende/slide-01.jpg",
+      "42-site-nao-vende/slide-02.jpg",
+      "42-site-nao-vende/slide-03.jpg",
+      "42-site-nao-vende/slide-04.jpg"
+    ],
+    "legenda": "media/42-site-nao-vende/legenda.txt",
+    "data": "2026-12-14",
+    "hora": "18:00",
+    "status": "pendente",
+    "pilar": "dica",
+    "observacao": "CTA: comenta SITE. Marcar localização Lages no app."
   },
   {
     "id": "story-2026-12-11-dia-4",

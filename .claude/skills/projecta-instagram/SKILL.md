@@ -86,3 +86,6 @@ legendas, plano, humanizador) criam o conteúdo; este fluxo publica.
 - O token é de usuário do sistema (Login unificado, graph.facebook.com) e não expira. `ig.py conta` testa a conexão.
 - Se trocar o token, atualize o `.env` (ou o painel) e o secret `IG_ACCESS_TOKEN` no GitHub.
 - Se um post ficar com status `erro`, leia o campo `erro` no `calendario.json`, corrija e aprove de novo.
+
+## Rotina obrigatória do calendário (@projectatech, desde 10/12/2026)
+Antes de criar ou refazer o calendário da Projecta, leia e siga `.claude/skills/ig-ciclo/SKILL.md`.

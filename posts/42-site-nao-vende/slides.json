@@ -1,0 +1,9 @@
+{
+  "pilar": "Teste de 1 minuto",
+  "slides": [
+    {"fundo": "dark", "kick": "Teste de 1 minuto", "titulo": "3 sinais que seu site *não vende*", "texto": "E o teste de 1 minuto para cada um."},
+    {"kick": "Sinal 1", "titulo": "Quem procura você no Google em Lages *acha o concorrente.*", "tam": "m", "caixa": {"rotulo": "Teste", "texto": "Busque o seu ramo + Lages no celular de outra pessoa."}},
+    {"kick": "Sinal 2", "titulo": "O site demora *mais de 3 segundos* para abrir no celular.", "tam": "m", "caixa": {"rotulo": "Teste", "texto": "Abra fora do Wi-Fi e conte."}},
+    {"fundo": "laranja", "kick": "Sinal 3", "titulo": "O cliente não acha o WhatsApp *em 1 toque.*", "tam": "m", "caixa": {"rotulo": "Teste", "texto": "Conte os toques do site até a conversa abrir."}, "texto": "Comenta SITE que eu te mando a análise gratuita."}
+  ]
+}

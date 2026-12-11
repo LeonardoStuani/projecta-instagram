@@ -11,7 +11,7 @@
        {tipo:"numero", em:2, valor:"1 min", sub:"..."},
        {tipo:"tela",   em:3, moldura:"cel"|"pc", img:"assets/x.png", titulo:"...", rolar:[0,.6], zoom:1.3, foco:"50% 0%",
                        borrar:[[x,y,w,h], ...] (em % da imagem), desfocar:true, selo:"Em construção", selo_ilus:false},
-       {tipo:"busca",  em:4, consulta:"barbearia em lages", voce:"Cadê você?"},
+       {tipo:"busca",  em:4, consulta:"barbearia em lages", voce:"Cadê você?", primeiro:"1º · Concorrente"},
        {tipo:"lista",  em:5, titulo:"...", itens:["a", ["b","palavra"]], riscar:false},
        {tipo:"chat",   em:6, nome:"Barbearia", sub:"online", msgs:[["Oi, tem horário?",0],["Tem sim!",1]]},
        {tipo:"fim",    em:7, titulo:"Seu site *no ar.*", sub:"...", wpp:"(49) 99959-2640"}
@@ -49,7 +49,7 @@
         return `${t}<div class="mold ${mol} ${c.alto ? "alto" : ""} ${c.grande ? "grande" : ""} ${c.desfocar ? "desfoca" : ""}"><img src="${c.img}" alt="">${borra}</div>${selo}`;
       }
       case "busca": return `${t}<div class="bx">${LUPA}<span class="q"></span><span class="cur"></span></div>
-        ${[0, 1, 2].map((i) => `<div class="res r${i}" style="top:${650 + i * 140}px"><b></b><i></i></div>`).join("")}
+        ${[0, 1, 2].map((i) => `<div class="res r${i}" style="top:${650 + i * 140}px">${i === 0 && c.primeiro ? `<strong style="font-size:46px;color:#B42318">${fmtTxt(c.primeiro)}</strong>` : "<b></b><i></i>"}</div>`).join("")}
         ${c.voce ? `<div class="res voce" style="top:1070px;height:100px">${fmtTxt(c.voce)}</div>` : ""}`;
       case "lista": return `${t}<div class="ls ${c.riscar ? "x" : ""}" style="top:${c.titulo ? 520 : 420}px">${c.itens.map((it, i) => `<div><b>${c.riscar ? "✕" : i + 1}</b><span>${fmtTxt(Array.isArray(it) ? it[0] : it)}</span></div>`).join("")}</div>`;
       case "chat": return `<div class="chat"><div class="hd"><i></i><div>${fmtTxt(c.nome || "WhatsApp")}<small>${fmtTxt(c.sub || "online")}</small></div></div>
@@ -103,8 +103,9 @@
 
   window.montar = (tl) => {
     posBorra();
-    const T = C.cenas.map((c, k) => (k === 0 ? 0 : (c.t ?? ini(c.em) - .22)));
     const fim = C.fim || LEG.at(-1).e + 2.5;
+    // depois: segundos após o início da fala; antes_do_fim: segundos antes do fim (acompanham a troca de voz)
+    const T = C.cenas.map((c, k) => (k === 0 ? 0 : c.t ?? (c.antes_do_fim ? fim - c.antes_do_fim : ini(c.em) - .22 + (c.depois || 0))));
     if (C.serie) tl.fromTo("#serie", { opacity: 0, y: -20 }, { opacity: 1, y: 0, duration: .4 }, .3);
     if (C.ilustrativo) tl.to("#ilus", { opacity: 1, duration: .4 }, .5);
 

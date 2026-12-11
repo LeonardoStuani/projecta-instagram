@@ -9,3 +9,5 @@ Central de conteúdo e publicação do @projectatech.
 - Nunca mostre, registre ou faça commit do token. Ele vive no `.env` (ignorado pelo git) e nos secrets do GitHub.
 - **Agência (clientes):** o painel também atende clientes da agência, cada um em `clientes/<slug>/` (fora do git). Para qualquer conteúdo de cliente use a skill `agencia` (`/agencia <cliente> ...`): ela troca a voz, o CTA e as regras pelas do cliente. Fluxo: Claude cria → Leo envia ao cliente → cliente aprova no portal → Leo agenda → painel publica. Nunca leia nem mostre `segredos/`.
 - **Algoritmo e testes:** `instagram/algoritmo.md` é o manual do algoritmo da agência. Ganchos são testados em A/B com Reels de teste (`ig.py teste-criar` / `teste-agendar` / `testes`) e o placar em `instagram/aprendizados/ganchos-que-funcionam.md` (clientes: `clientes/<slug>/aprendizados/`) é lido antes de escrever qualquer gancho.
+
+- **Calendário/plano/ciclo de posts:** siga sempre a skill `ig-ciclo` ("Claude cria, Muse executa", 7 passos, posts animados).

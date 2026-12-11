@@ -105,3 +105,6 @@ Say "write Tuesday" and I will draft it.
 Write the plan to `~/.claude/instagram/plan.md` so the other skills can read
 it. Nothing is scheduled or posted anywhere. This is a plan and the user runs
 it.
+
+## Rotina obrigatória do calendário (@projectatech, desde 10/12/2026)
+Antes de criar ou refazer o calendário da Projecta, leia e siga `.claude/skills/ig-ciclo/SKILL.md`.

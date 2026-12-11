@@ -282,3 +282,30 @@ Projecta. Sistemas sob medida, com processo, validação e aprovação final.
 
 Depois de gerar: peça "monta o vídeo do escritório com a voz". O Claude roda
 `node escritorio-projecta/filme/gravar.mjs --audio "<Downloads>\Narração escritorio-projecta.mp3"` (mede as pausas e encaixa cada cena na fala).
+
+---
+
+## 40-reel-guia-google · post 12/12 18:00 · pendente
+
+**Nome do arquivo:** `Narração 40-reel-guia-google.mp3`  
+**Tom:** Natural · **Velocidade:** 100%
+
+```
+Seu cliente procurou você no Google em Lages...
+e achou seu concorrente.
+Comenta GUIA e eu te mando no direct um script pronto
+para descobrir onde a sua empresa aparece, e o que fazer para ser encontrada.
+```
+
+---
+
+## 41-reel-comanda-papel · post 13/12 18:00 · pendente
+
+**Nome do arquivo:** `Narração 41-reel-comanda-papel.mp3`  
+**Tom:** Natural · **Velocidade:** 100%
+
+```
+Sexta à noite, casa cheia, e o pedido sumiu?
+Comanda de papel trava a cozinha, trava o caixa e trava o cliente.
+Comenta MESA e eu te mostro como o Mesa Posta resolve isso com o cardápio da sua casa.
+```

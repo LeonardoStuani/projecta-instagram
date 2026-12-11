@@ -1,0 +1,10 @@
+{
+ "ilustrativo": "Busca ilustrativa",
+ "cenas": [
+  {"tipo": "frase", "em": 1, "tam": "m", "texto": "Sua empresa *aparece* no Google quando alguém de Lages procura o que você faz?"},
+  {"tipo": "busca", "em": 2, "t": 2.4, "consulta": "o seu ramo em lages", "primeiro": "1º · Seu concorrente", "voce": "Cadê você?"},
+  {"tipo": "frase", "em": 3, "fundo": "laranja", "texto": "Comenta *GUIA*", "sub": "Eu te mando o script no direct."},
+  {"tipo": "lista", "em": 4, "titulo": "O script *mostra:*", "itens": [["Onde você aparece", "onde"], ["O que aparece antes", "aparece"], ["O que fazer", "fazer"]]},
+  {"tipo": "fim", "em": 4, "t": 13.9, "titulo": "Comenta *GUIA*", "sub": "Script grátis no direct. Leva 1 minuto.", "wpp": false, "arroba": "@projectatech · Lages, SC"}
+ ]
+}
