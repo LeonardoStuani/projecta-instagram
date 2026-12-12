@@ -10,5 +10,17 @@
    "24-reel-teste-google-B"
   ],
   "status": "agendado"
+ },
+ {
+  "grupo": "t-2026-12-14-reel-teste-google",
+  "criado": "2026-12-12",
+  "data": "2026-12-14",
+  "hora": "19:00",
+  "graduacao": "MANUAL",
+  "variantes": [
+   "24-reel-teste-google",
+   "24-reel-teste-google-B"
+  ],
+  "status": "agendado"
  }
 ]
