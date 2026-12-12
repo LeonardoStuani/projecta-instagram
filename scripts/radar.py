@@ -7,7 +7,8 @@ radar.py: radar do Instagram da Projecta (seus posts + referências do nicho), s
 Fontes:
   1. Seus posts (@projectatech): curtidas e comentários sempre. Alcance, salvamentos,
      compartilhamentos e visualizações quando o token tiver a permissão instagram_manage_insights.
-  2. Contas do nicho (instagram/radar/contas.json): posts públicos de contas profissionais, via
+  2. Contas do nicho (instagram/radar/contas.json → "contas"; "locais" = contas de Lages que entram só na
+     lista diária "comentar", sem filtro de ramo): posts públicos de contas profissionais, via
      Business Discovery da API oficial (precisa da mesma permissão). Nada de raspagem.
   3. Coleta manual (instagram/radar/manual.json): posts que você ou o Cowork anotaram pelo app.
   4. YouTube (instagram/viral/ultimo.json, do viral.py antigo): só entra se for MUITO do nicho,
@@ -172,6 +173,47 @@ def contas_nicho(uid, contas, palavras, aviso):
     return refs, resumo, ok
 
 
+def para_comentar(uid, locais, refs_ig, aviso):
+    """Lista do dia para o Leo comentar à mão (a API não comenta em post de terceiros).
+    Prioridade: posts recentes das contas de Lages (contas.json → "locais", sem filtro de ramo),
+    depois posts recentes das contas do ramo com menos seguidores (comentário aparece mais)."""
+    hoje = date.today()
+    def recente(d, dias):
+        try:
+            return (hoje - datetime.strptime(d, "%Y-%m-%d").date()).days <= dias
+        except ValueError:
+            return False
+    out = []
+    for u in locais:
+        u = u.strip().lstrip("@")
+        if not u:
+            continue
+        f = ("business_discovery.username(%s){username,followers_count,"
+             "media.limit(6){caption,like_count,comments_count,media_type,media_product_type,timestamp,permalink}}" % u)
+        r, err = api(uid, {"fields": f})
+        if err:
+            aviso.append(f"Conta local @{u}: não encontrada ou não é conta profissional.")
+            continue
+        bd = r.get("business_discovery", {})
+        for m in (bd.get("media") or {}).get("data", [])[:3]:   # o mais recente dos últimos 5 dias
+            d = (m.get("timestamp") or "")[:10]
+            if recente(d, 5):
+                out.append({"conta": bd.get("username", u), "local": True, "data": d, "tipo": tipo(m),
+                            "gancho": gancho(m.get("caption")), "link": m.get("permalink")})
+                break
+    ramo = sorted([x for x in refs_ig if recente(x.get("data", ""), 4)], key=lambda x: (x.get("seguidores") or 0))
+    vistos = {x["conta"] for x in out}
+    for x in ramo:
+        if len(out) >= 8:
+            break
+        if x["conta"] in vistos:   # no máximo 1 por conta do ramo
+            continue
+        vistos.add(x["conta"])
+        out.append({"conta": x["conta"], "local": False, "data": x["data"], "tipo": x["tipo"],
+                    "gancho": x["gancho"], "link": x.get("link")})
+    return out[:8]
+
+
 def manuais(palavras):
     if not os.path.exists(MANUAL):
         return []
@@ -265,6 +307,7 @@ def main():
         aviso.append("Seus posts: sem alcance/salvos/compartilhamentos/views (falta a permissão instagram_manage_insights). "
                      "Por enquanto o radar usa curtidas + comentários.")
     refs_ig, contas, disc_ok = contas_nicho(uid, conf.get("contas", []), palavras, aviso)
+    comentar = [] if CLIENTE else para_comentar(uid, conf.get("locais", []), refs_ig, aviso)
     refs = refs_ig + manuais(palavras) + ([] if CLIENTE else youtube(palavras))
     refs.sort(key=lambda r: -(r.get("mult") or 0))
 
@@ -293,6 +336,7 @@ def main():
         "formatos_nicho": agrupar([r for r in refs if r["fonte"] != "youtube"], "tipo", "mult"),
         "ganchos": ganchos,
         "contas": contas,
+        "comentar": comentar,
     }
     for nome in ("ultimo.json", f"{out['data']}.json"):
         json.dump(out, open(os.path.join(DIR, nome), "w", encoding="utf-8"), ensure_ascii=False, indent=2)

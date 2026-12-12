@@ -261,6 +261,18 @@ code{background:var(--stone);border-radius:6px;padding:1px 6px;font-size:13px}
 .hb .r{display:grid;grid-template-columns:minmax(90px,38%) 1fr auto;gap:10px;align-items:center;font-size:13px}
 .hb .t{background:var(--paper);border-radius:4px;height:14px;overflow:hidden}.hb .t i{display:block;height:100%;background:var(--accent);border-radius:0 4px 4px 0}
 .hb .v{font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap}
+.rot{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-direction:column;gap:8px}
+.rot>li{background:var(--paper);border-radius:10px;padding:12px 14px}
+.rot .lin{display:flex;gap:12px;align-items:flex-start}
+.rot input[type=checkbox]{width:22px;height:22px;margin:2px 0 0;accent-color:var(--ok);flex:none;cursor:pointer}
+.rot .t{font-weight:600;margin:0}
+.rot li.ok .t{text-decoration:line-through;color:var(--muted)}
+.rot small{color:var(--muted)}
+.rot details{margin-top:6px}.rot summary{cursor:pointer;font-size:13px;color:var(--muted)}
+.rot .com{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-direction:column;gap:6px}
+.rot .com a{color:inherit}
+.rot .lc{display:inline-block;font-size:11px;font-weight:700;padding:1px 6px;border-radius:6px;background:var(--okbg);color:var(--ok);margin-right:6px}
+.rbar{height:8px;border-radius:8px;background:var(--line);overflow:hidden;margin-top:10px}.rbar i{display:block;height:100%;background:var(--ok)}
 .rlist{list-style:none;padding:0;margin:12px 0 0;display:flex;flex-direction:column;gap:8px}
 .rlist li{display:grid;grid-template-columns:62px 1fr;gap:12px;align-items:start;background:var(--paper);border-radius:10px;padding:10px 12px}
 .rlist .m{font-family:"Bricolage Grotesque",sans-serif;font-size:20px;font-weight:700;color:var(--accent)}
@@ -589,6 +601,38 @@ function semanas() {
     return {ini, dias, reel: todos.some(p => p.tipo === "reel"), n: todos.length};
   });
 }
+/* ---------- ROTINA DE HOJE ---------- */
+function rotinaPedido(R) {
+  const l = (R.comentar || []).slice(0, 5);
+  return `/ig-comment para estes ${l.length} posts. Sou o Leo, da Projecta Tech (sites e sistemas, Lages-SC). Escreva 1 comentário curto e útil para cada um, em português, como pessoa e não como empresa vendendo. Nada de "ótimo post", sem link e sem oferta.\n\n` +
+    l.map((x, i) => `${i + 1}. @${x.conta}${x.local ? " (Lages)" : ""}: ${x.link}\n   Post: ${x.gancho}`).join("\n");
+}
+function rotinaCard() {
+  const R = S.rotina; if (!R || !R.itens?.length) return "";
+  const n = R.itens.filter(i => i.feito).length, tot = R.itens.length;
+  const lista = (R.comentar || []).slice(0, 5);
+  return `<div class="card" style="margin-bottom:18px" id="rotina"><div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-start">
+    <div><p class="tag">Rotina de hoje · ${R.itens.reduce((a, i) => a + (parseInt(i.tempo) || 0), 0)} min no total</p><h3>${n === tot ? "Tudo feito hoje ✓" : `${n} de ${tot} feitos`}</h3></div>
+    <p class="muted" style="margin:0;font-size:13px;max-width:340px">A máquina faz sozinha: publicar na hora, ${R.auto_radar ? "radar todo dia às 7h" : "radar (aqui no PC só pelo botão)"}, renovar o token.</p></div>
+    <div class="rbar"><i style="width:${n / tot * 100}%"></i></div>
+    <ul class="rot">${R.itens.map(i => `<li class="${i.feito ? "ok" : ""}"><div class="lin">
+      <input type="checkbox" data-rot="${esc(i.id)}" ${i.feito ? "checked" : ""} ${i.auto ? "disabled title='O painel marca sozinho'" : ""} aria-label="${esc(i.titulo)}">
+      <div style="flex:1;min-width:0"><p class="t">${esc(i.titulo)}</p><small>${esc(i.tempo || "")}${i.nota ? " · " + esc(i.nota) : ""}${i.auto ? " · marca sozinho" : ""}</small>
+      ${i.lista === "comentar" ? (lista.length ? `<ul class="com">${lista.map(x => `<li><span class="lc" style="${x.local ? "" : "background:var(--line);color:var(--ink)"}">${x.local ? "Lages" : "ramo"}</span><a href="${esc(x.link)}" target="_blank" rel="noopener">@${esc(x.conta)}</a> <small>· ${esc((x.gancho || "").slice(0, 70))}</small></li>`).join("")}</ul>
+        <div class="inline" style="margin-top:8px"><button class="btn accent sm" id="rot-copiar">Copiar pedido pro Claude</button></div>` : `<p class="muted" style="margin:6px 0 0;font-size:13px">A lista sai do radar. ${R.auto_radar ? "Ela aparece depois das 7h." : "Atualize o radar."}</p>`) : ""}
+      <details><summary>Como fazer</summary><p style="margin:6px 0 0;font-size:14px">${esc(i.como || "")}</p>${i.go ? `<button class="btn ghost sm" data-rotgo="${esc(i.go)}" style="margin-top:8px">Abrir</button>` : ""}</details>
+      </div></div></li>`).join("")}</ul></div>`;
+}
+function bindRotina() {
+  document.querySelectorAll("[data-rot]").forEach(c => c.onchange = () => run(null, () => api("/api/rotina/marcar", {id: c.dataset.rot, feito: c.checked})));
+  document.querySelectorAll("[data-rotgo]").forEach(b => b.onclick = () => go(b.dataset.rotgo));
+  $("#rot-copiar")?.addEventListener("click", async () => {
+    const t = rotinaPedido(S.rotina);
+    try { await navigator.clipboard.writeText(t); toast("Copiado. Cole no app do Claude."); }
+    catch { const a = document.createElement("textarea"); a.value = t; document.body.append(a); a.select(); document.execCommand("copy"); a.remove(); toast("Copiado. Cole no app do Claude."); }
+  });
+}
+
 function vHoje() {
   const now = agoraDate();
   const prox = S.posts.filter(p => p.data && p.status !== "publicado" && quando(p) >= now).sort((a,b) => quando(a) - quando(b))[0];
@@ -598,7 +642,7 @@ function vHoje() {
   const cont = {}; fut.forEach(p => cont[p.pilar || "sem"] = (cont[p.pilar || "sem"] || 0) + 1);
   const tot = fut.length || 1;
   const pend = S.posts.filter(p => p.status === "pendente").length, apr = S.posts.filter(p => p.status === "aprovado").length;
-  $("#view").innerHTML = `
+  $("#view").innerHTML = `${rotinaCard()}
   <div class="grid g3">
     <div class="card ink" style="grid-column:span 2">
       <p class="tag">Próximo post</p>
@@ -627,6 +671,7 @@ function vHoje() {
   $("#st-go")?.addEventListener("click", () => go("stories"));
   $("#rd-card")?.addEventListener("click", () => go("radar"));
   $("#fila-go")?.addEventListener("click", () => go("calendario"));
+  bindRotina();
   const al = alertas();
   document.querySelectorAll(".alert").forEach(b => b.onclick = () => { const a = al[b.dataset.i]; if (a.id) openPost(a.id); else if (a.go) go(a.go); });
   bindOpen();
@@ -685,7 +730,7 @@ function vRadar() {
     <div><label for="rd-pal">Palavras do ramo (separe por vírgula)</label><textarea id="rd-pal" rows="6" style="min-height:140px" placeholder="topografia, georreferenciamento, incra, drone, terreno, escritura">${esc((R.palavras_conf || []).join(", "))}</textarea></div></div>
     <p class="muted" style="font-size:13px;margin:8px 0 0">A consulta às contas do nicho usa a conexão da agência (@projectatech). Escolha empresas do mesmo ramo, de outras cidades, que postam bem.</p>
     <div class="inline"><button class="btn sm" id="rd-save">Salvar</button></div></div>` : "";
-  const salvarConf = () => $("#rd-save")?.addEventListener("click", e => run(e.currentTarget, () => api("/api/radar/contas", {contas: $("#rd-contas").value.split(/[\s,]+/), ...($("#rd-pal") ? {palavras: $("#rd-pal").value} : {})}), "Salvo. Clique em Atualizar radar."));
+  const salvarConf = () => $("#rd-save")?.addEventListener("click", e => run(e.currentTarget, () => api("/api/radar/contas", {contas: $("#rd-contas").value.split(/[\s,]+/), ...($("#rd-pal") ? {palavras: $("#rd-pal").value} : {}), ...($("#rd-locais") ? {locais: $("#rd-locais").value.split(/[\s,]+/)} : {})}), "Salvo. Clique em Atualizar radar."));
   if (!R.data) { $("#view").innerHTML = bar + confCli; salvarConf(); bindRadar(); return; }
   const P = R.permissoes || {}, meus = R.meus || [], C = R.conta || {};
   const perm = (!P.insights || !P.contas_nicho) ? `<div class="card" style="margin-top:18px;background:var(--warnbg)"><p class="tag" style="color:var(--warn)">Falta 1 permissão no token</p>
@@ -732,7 +777,8 @@ function vRadar() {
     <div class="card"><p class="tag">Contas do nicho monitoradas</p>
       <p class="muted" style="margin:6px 0 0;font-size:14px">Uma por linha, só o @. Precisam ser contas profissionais públicas (empresa ou criador). Escolha quem faz o que você faz, ou fala com o mesmo cliente.</p>
       <textarea id="rd-contas" rows="6" style="width:100%;margin-top:10px;font:inherit;padding:10px;border:1px solid var(--line);border-radius:10px">${esc((R.contas_conf || []).join("\n"))}</textarea>
-      ${CLI ? `<label for="rd-pal" style="margin-top:12px">Palavras do ramo</label><textarea id="rd-pal" rows="3" style="min-height:80px">${esc((R.palavras_conf || []).join(", "))}</textarea>` : ""}
+      ${CLI ? `<label for="rd-pal" style="margin-top:12px">Palavras do ramo</label><textarea id="rd-pal" rows="3" style="min-height:80px">${esc((R.palavras_conf || []).join(", "))}</textarea>` :`<label for="rd-locais" style="margin-top:12px">Perfis de Lages para comentar (um por linha)</label><textarea id="rd-locais" rows="5" style="min-height:110px" placeholder="cdllages&#10;padaria.exemplo">${esc((R.locais_conf || []).join("\n"))}</textarea>
+      <p class="muted" style="font-size:13px;margin:6px 0 0">Comércios, clínicas, restaurantes e associações de Lages com conta profissional. O post mais recente de cada um entra na lista "Comentar" da Rotina de hoje.</p>`}
       <div class="inline"><button class="btn sm" id="rd-save">Salvar contas</button></div>
       ${(R.contas || []).length ? `<ul class="rlist">${R.contas.map(c => `<li><span class="m low" style="font-size:14px">${c.erro ? "!" : nf(c.seguidores)}</span><div><p>@${esc(c.conta)}</p><small>${c.erro ? esc(c.erro) : `${c.posts} posts lidos · ${c.relevantes} do nicho · mediana ${nf(c.mediana)} interações`}</small></div></li>`).join("")}</ul>` : ""}</div>
     <div class="card"><p class="tag">Coleta manual (enquanto a permissão não sai)</p>

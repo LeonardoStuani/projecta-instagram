@@ -252,7 +252,7 @@ def radar_info():
     rodando = RADAR_PROC["p"] is not None and RADAR_PROC["p"].poll() is None and RADAR_PROC.get("slug") == ig.CTX.get("slug")
     conf_p = os.path.join(rd, "contas.json")
     conf = json.load(open(conf_p, encoding="utf-8")) if os.path.exists(conf_p) else {"contas": []}
-    extra = {"contas_conf": conf.get("contas", []), "palavras_conf": conf.get("palavras", [])}
+    extra = {"contas_conf": conf.get("contas", []), "palavras_conf": conf.get("palavras", []), "locais_conf": conf.get("locais", [])}
     if not os.path.exists(p):
         return {"data": None, "dias": None, "rodando": rodando, **extra}
     d = json.load(open(p, encoding="utf-8"))
@@ -287,11 +287,63 @@ def radar_contas(b):
     p = os.path.join(rd, "contas.json")
     conf = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
     conf["contas"] = contas[:40]
+    if "locais" in b:   # contas de Lages: entram só na lista diária de comentar
+        conf["locais"] = [c for c in (str(x).strip().lstrip("@").lower() for x in b["locais"]) if re.fullmatch(r"[a-z0-9._]{1,30}", c)][:30]
     if "palavras" in b:   # palavras do ramo (filtram as referências do nicho)
         bruto = b["palavras"] if isinstance(b["palavras"], str) else ",".join(b["palavras"])
         conf["palavras"] = [x.strip().lower() for x in re.split(r"[,\n]", bruto) if x.strip()][:80]
     json.dump(conf, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     return {"ok": True, "contas": conf["contas"]}
+
+
+
+# ---------------- rotina do dia (quadro "Rotina de hoje" no Hoje) ----------------
+ROTINA_CONF = os.path.join(ROOT, "instagram", "rotina-diaria.json")
+ROTINA_FEITO = os.path.join(ROOT, "instagram", "rotina-feito.json")   # fora do git: só o painel escreve
+DIAS_SEM = ["seg", "ter", "qua", "qui", "sex", "sab", "dom"]
+
+
+def _feito_load():
+    try:
+        return json.load(open(ROTINA_FEITO, encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def rotina_info(cal):
+    if not os.path.exists(ROTINA_CONF):
+        return None
+    hoje = datetime.now(ig.TZ).date()
+    dia = DIAS_SEM[hoje.weekday()]
+    feito = set(_feito_load().get(hoje.isoformat(), []))
+    lim = (hoje + timedelta(days=3)).isoformat()
+    pend = [e for e in cal if e.get("status") == "pendente" and e.get("data") and hoje.isoformat() <= e["data"] <= lim]
+    narr = [e for e in cal if e.get("status") in ("pendente", "aprovado") and "falta" in str(e.get("voz", "")).lower()]
+    itens = []
+    for it in json.load(open(ROTINA_CONF, encoding="utf-8")).get("itens", []):
+        if it.get("dias", "todo") != "todo" and dia not in it["dias"].split():
+            continue
+        it = dict(it, feito=it["id"] in feito)
+        if it.get("auto") == "pendentes":
+            it["feito"], it["nota"] = not pend, (f"{len(pend)} esperando" if pend else "nada pendente")
+        elif it.get("auto") == "narracoes":
+            it["feito"], it["nota"] = not narr, (f"faltam {len(narr)}: " + ", ".join(e["id"] for e in narr[:4]) if narr else "nenhuma faltando")
+        itens.append(it)
+    rd = radar_info()
+    lista = rd.get("comentar") or []
+    return {"data": hoje.isoformat(), "itens": itens, "comentar": lista,
+            "radar_dia": rd.get("data"), "auto_radar": NUVEM}
+
+
+def rotina_marcar(b):
+    hoje = datetime.now(ig.TZ).date().isoformat()
+    f = _feito_load()
+    f = {k: v for k, v in f.items() if k >= (datetime.now(ig.TZ).date() - timedelta(days=30)).isoformat()}
+    s = set(f.get(hoje, []))
+    (s.add if b.get("feito") else s.discard)(str(b.get("id", ""))[:40])
+    f[hoje] = sorted(s)
+    json.dump(f, open(ROTINA_FEITO, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return {"ok": True}
 
 
 def _stories_arquivos():
@@ -348,7 +400,7 @@ def estado():
         pil = None
     return {"agora": datetime.now(ig.TZ).strftime("%Y-%m-%d %H:%M"), "python": py, "pillow": pil,
             "token": token_info(), "git": git_info(), "posts": posts, "novas": pastas_novas(cal),
-            "autorizacoes": aut_load(), "pilares": PILARES, "viral": viral_info(), "radar": radar_info(), "stories": stories_info(),
+            "autorizacoes": aut_load(), "pilares": PILARES, "viral": viral_info(), "radar": radar_info(), "stories": stories_info(), "rotina": rotina_info(cal),
             "celular": {"ativo": REDE, "ip": LAN_IP, "porta": PORT},
             "workflow": os.path.exists(os.path.join(ROOT, ".github", "workflows", "publicar-agendados.yml")),
             "clientes": resumo_clientes(), "nuvem": nuvem_info()}
@@ -1497,6 +1549,21 @@ def publicar_projecta():
                 print("Agendador @projectatech: publiquei, mas não consegui enviar o calendário ao GitHub:", (p.stderr or p.stdout).strip()[-200:])
 
 
+def radar_do_dia():
+    """Na nuvem, o radar do @projectatech roda sozinho 1x por dia a partir das 7h (lista de comentar do dia)."""
+    agora = datetime.now(ig.TZ)
+    if not NUVEM or agora.hour < 7 or ig.CTX.get("slug"):
+        return
+    if (radar_info().get("data") or "") == agora.date().isoformat() or RADAR_PROC.get("tentou") == agora.date():
+        return
+    RADAR_PROC["tentou"] = agora.date()   # 1 tentativa por dia, mesmo se falhar
+    try:
+        rodar_radar()
+        print("Agendador: radar do dia iniciado.", flush=True)
+    except SystemExit:
+        pass
+
+
 def agendador():
     """Roda junto com o painel, a cada 5 min: @projectatech (na hora certa) e clientes da agência."""
     import time, importlib
@@ -1515,6 +1582,7 @@ def agendador():
                 importlib.reload(ig)
                 print("Agendador: ig.py recarregado.")
             publicar_projecta()
+            radar_do_dia()
             for c in clientes.listar():
                 if not c.get("casa"):
                     publicar_vencidos(c["slug"])
@@ -1547,7 +1615,7 @@ POST_ROUTES = {
     "/api/post/publicar": publicar, "/api/post/preparar": preparar, "/api/checar": checar_texto,
     "/api/conexao/token": salvar_token, "/api/conexao/testar": testar, "/api/conexao/renovar": renovar,
     "/api/github/conectar": conectar_github, "/api/github/enviar": enviar_github,
-    "/api/autorizacoes": autorizar, "/api/comentarios/responder": responder, "/api/viral/rodar": rodar_viral, "/api/radar/rodar": rodar_radar, "/api/radar/contas": radar_contas,
+    "/api/autorizacoes": autorizar, "/api/comentarios/responder": responder, "/api/viral/rodar": rodar_viral, "/api/radar/rodar": rodar_radar, "/api/radar/contas": radar_contas, "/api/rotina/marcar": rotina_marcar,
     "/api/stories/marcar": marcar_story,
     "/api/cliente/criar": cliente_criar, "/api/cliente/salvar": cliente_salvar, "/api/cliente/token": cliente_token,
     "/api/cliente/desconectar": cliente_desconectar, "/api/cliente/media-base": cliente_media_base,

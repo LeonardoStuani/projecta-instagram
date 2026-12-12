@@ -22,3 +22,10 @@ autosync.log
 
 # gravações brutas enviadas pelo Leo (repo público)
 posts/*/fonte/original/
+
+# rotina: o que o Leo marcou no dia (só o painel escreve)
+instagram/rotina-feito.json
+# radar: gerado todo dia pela VPS (evita conflito de git)
+instagram/radar/ultimo.json
+instagram/radar/ultimo.log
+instagram/radar/20*.json

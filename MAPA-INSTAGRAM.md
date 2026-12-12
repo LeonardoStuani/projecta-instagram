@@ -26,6 +26,7 @@ Atualizado em 11/12/2026.
 | Postar, agendar, aprovar | skill `projecta-instagram` (`ig.py aprovar`) | **só o Leo aprova** |
 | Comentários e directs | `ig-reply`, `ig-dm` (Muse rascunha no passo 7) | Leo envia à mão (ManyChat desligado) |
 | Ideias que estão funcionando | `ig-viral`, radar (`scripts/radar.py`) | Leo escolhe |
+| Rotina do dia do Leo | painel → Hoje → "Rotina de hoje" (`instagram/rotina-diaria.json`; radar diário às 7h na VPS gera a lista "comentar": `locais` + ramo em `instagram/radar/contas.json`) | Leo marca; aprovar/narrar marcam sozinhos |
 | Auditoria do que saiu | `ig-audit`, `ig-profile` | placar em `instagram/aprendizados/` |
 | Cliente da agência (não o @projectatech) | skill `agencia` | cliente aprova no portal |
 

@@ -1,0 +1,26 @@
+{
+  "_leia": "Quadro 'Rotina de hoje' do painel. dias: todo | seg ter qua qui sex sab dom. auto: o painel marca sozinho (pendentes, narracoes). go: aba do painel. O que o Leo marca fica em instagram/rotina-feito.json (fora do git).",
+  "itens": [
+    {"id": "aprovar", "dias": "todo", "tempo": "2 min", "auto": "pendentes", "go": "calendario",
+     "titulo": "Aprovar os posts dos próximos 3 dias",
+     "como": "Abra cada post, confira vídeo e legenda e clique em Aprovar. Aprovado, a VPS publica sozinha às 18h."},
+    {"id": "comentar", "dias": "todo", "tempo": "10 min", "lista": "comentar",
+     "titulo": "Comentar em 5 posts de Lages e do ramo",
+     "como": "Toque em 'Copiar pedido pro Claude', cole no app do Claude e ele escreve os 5 comentários. Abra cada post e cole o comentário pelo app do Instagram. É isso que leva o perfil para gente nova da cidade."},
+    {"id": "responder", "dias": "todo", "tempo": "5 min", "go": "comentarios",
+     "titulo": "Responder comentários e directs",
+     "como": "Responda tudo no mesmo dia, a primeira hora depois do post é a que mais conta. Quem comentou a palavra do post (SITE, MESA...) recebe o direct à mão. Peça ao Claude: /ig-reply e /ig-dm."},
+    {"id": "story", "dias": "todo", "tempo": "3 min", "go": "stories",
+     "titulo": "Postar os stories do dia",
+     "como": "Os stories prontos estão na aba Stories. Poste pelo app (a API não põe adesivo) e marque como postado. Use enquete ou caixa de pergunta: gera resposta e direct."},
+    {"id": "radar", "dias": "seg", "tempo": "5 min", "go": "radar",
+     "titulo": "Ler o radar e pedir 5 ganchos",
+     "como": "O radar atualiza sozinho todo dia às 7h. Na segunda, peça ao Claude: 'lê o radar e me dá 5 ganchos na voz da Projecta'. O plano da semana parte daí."},
+    {"id": "narrar", "dias": "qua sex", "tempo": "15 min", "auto": "narracoes", "go": "calendario",
+     "titulo": "Gravar as narrações que faltam no Muse",
+     "como": "As folhas estão em instagram/narracoes-muse.md. Salve como 'Narração <id>.mp3' em Downloads e avise o Claude: ele troca a voz e reenvia o vídeo."},
+    {"id": "contato", "dias": "sex", "tempo": "10 min",
+     "titulo": "Mandar 3 mensagens para quem interagiu",
+     "como": "Veja quem curtiu, salvou ou respondeu story na semana e é empresa de Lages. Mande um direct pessoal (peça o rascunho com /ig-dm). Sem venda na primeira mensagem: pergunte do negócio."}
+  ]
+}

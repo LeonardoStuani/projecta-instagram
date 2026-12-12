@@ -2,6 +2,11 @@
 
 Painel: dois cliques em `PLANO\Abrir Painel Projecta.bat` (ou o atalho na Área de Trabalho), aba Instagram. Nada é publicado nem respondido sem o seu OK.
 
+> **Desde 11/12/2026 a rotina mora no painel:** Hoje → quadro **"Rotina de hoje"**, com caixinhas, o "como fazer" de cada
+> item e a lista de 5 posts para comentar (Lages + ramo) com o botão **"Copiar pedido pro Claude"**. Os itens mudam por dia
+> da semana (`instagram/rotina-diaria.json`). Aprovar e narrar se marcam sozinhos. Na nuvem o radar roda sozinho às 7h.
+> Perfis de Lages para comentar: aba Radar → "Perfis de Lages para comentar".
+
 ## Todo dia · 15 minutos
 1. **Painel → Hoje.** Resolva o que estiver em vermelho: post pendente para os próximos 7 dias, erro de publicação ou conexão.
 2. **Comentários** (aba Comentários do painel, ou `ig comentarios`). Peça ao Claude: "/ig-reply nos comentários de hoje". Ele rascunha, você aprova cada resposta.
