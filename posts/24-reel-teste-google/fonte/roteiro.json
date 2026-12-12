@@ -1,32 +1,32 @@
 {
- "voz": "falta a narração do Muse",
+ "voz": "externa: narracao-muse.mp3",
  "bpm": 110,
- "drop": 6.7,
- "fim": 33.9,
- "corte_batida": 28.6,
+ "drop": 6.07,
+ "fim": 30.41,
+ "corte_batida": 25.94,
  "falas": [
   {
    "t": 0.3,
    "texto": "Pesquisa o que você faz em Lages. Se não aparecer, o cliente foi pro concorrente."
   },
   {
-   "t": 6.7,
+   "t": 6.07,
    "texto": "É uma missão de um minuto: pega o celular e pesquisa o seu serviço, mais a cidade."
   },
   {
-   "t": 13.9,
+   "t": 11.95,
    "texto": "Tipo: oficina em Lages. Não vale pesquisar o nome da sua empresa."
   },
   {
-   "t": 19.2,
+   "t": 17.3,
    "texto": "Você apareceu na primeira tela? Com site, horário e WhatsApp?"
   },
   {
-   "t": 23.9,
+   "t": 21.73,
    "texto": "Se só apareceu o concorrente, o cliente também só viu ele."
   },
   {
-   "t": 28.8,
+   "t": 25.94,
    "texto": "Comenta aqui: apareceu ou não apareceu?"
   }
  ],
@@ -37,34 +37,29 @@
    "g": 0.5
   },
   {
-   "t": 6.5,
-   "tipo": "whoosh"
+   "t": 5.97,
+   "tipo": "whoosh",
+   "g": 0.4
   },
   {
-   "t": 13.7,
-   "tipo": "whoosh"
+   "t": 11.85,
+   "tipo": "whoosh",
+   "g": 0.4
   },
   {
-   "t": 19.0,
-   "tipo": "whoosh"
+   "t": 17.2,
+   "tipo": "whoosh",
+   "g": 0.4
   },
   {
-   "t": 23.7,
-   "tipo": "whoosh"
+   "t": 21.63,
+   "tipo": "whoosh",
+   "g": 0.4
   },
   {
-   "t": 28.6,
-   "tipo": "whoosh"
-  },
-  {
-   "t": 28.6,
+   "t": 25.84,
    "tipo": "impacto",
    "g": 0.5
-  },
-  {
-   "t": 32.3,
-   "tipo": "ding",
-   "g": 0.45
   }
  ]
 }

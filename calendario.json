@@ -593,6 +593,138 @@
     "versao": "20261211182847"
   },
   {
+    "id": "24-reel-teste-google",
+    "tipo": "reel",
+    "arquivos": [
+      "24-reel-teste-google/reel-teste-google.mp4"
+    ],
+    "legenda": "media/24-reel-teste-google/legenda.txt",
+    "data": "2026-12-14",
+    "hora": "19:00",
+    "status": "aprovado",
+    "pilar": "dica",
+    "voz": "Muse (Helio)",
+    "teste": {
+      "grupo": "t-2026-12-14-reel-teste-google",
+      "variante": "A",
+      "gancho": "Pesquisa o que você faz em Lages. Se não aparecer, o cliente foi pro concorrente.",
+      "tipo_gancho": "desafio",
+      "duracao_s": 30.41
+    },
+    "historico": [
+      {
+        "quando": "2026-12-03 18:29",
+        "quem": "agência",
+        "acao": "teste",
+        "texto": "Reel de teste A do grupo t-2026-12-05-reel-teste-google"
+      },
+      {
+        "quando": "2026-12-06 10:30",
+        "quem": "agência",
+        "acao": "reagendou",
+        "texto": "Meta recusou Reel de teste (conta abaixo do mínimo de seguidores). Sai como Reel normal, aprovado pelo Leo."
+      },
+      {
+        "quando": "2026-12-06 11:41",
+        "quem": "agência",
+        "acao": "retirado",
+        "texto": "Saiu no feed por engano em 2026-12-06 10:33 (https://www.instagram.com/reel/Dgm-C5ghgbc/). Leo pediu para retirar: apagar pelo app (a API não deixa). Volta a pendente, só como Reel de teste."
+      },
+      {
+        "quando": "2026-12-12 01:38",
+        "quem": "agência",
+        "acao": "teste",
+        "texto": "Reel de teste A do grupo t-2026-12-14-reel-teste-google"
+      },
+      {
+        "quando": "2026-12-12 01:39",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2026-12-14 19:00."
+      }
+    ],
+    "trial": "MANUAL",
+    "observacao": "Só sai como Reel de teste (não vai ao feed). A Meta exige mais seguidores: aguardar a conta ficar elegível.",
+    "versao": "20261211194926",
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-12 01:39",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-12 01:39",
+      "horario_original": "2026-12-14 19:00",
+      "agendado_para": "2026-12-14 19:00",
+      "remanejado": false
+    }
+  },
+  {
+    "id": "24-reel-teste-google-B",
+    "tipo": "reel",
+    "arquivos": [
+      "24-reel-teste-google-B/reel-teste-google-B.mp4"
+    ],
+    "legenda": "media/24-reel-teste-google-B/legenda.txt",
+    "data": "2026-12-14",
+    "hora": "19:00",
+    "status": "aprovado",
+    "voz": "Muse (Helio)",
+    "teste": {
+      "grupo": "t-2026-12-14-reel-teste-google",
+      "variante": "B",
+      "gancho": "Procurei oficina em Lages no Google. Achei três. Nenhuma era a sua.",
+      "tipo_gancho": "historia",
+      "duracao_s": 29.49
+    },
+    "historico": [
+      {
+        "quando": "2026-12-03 18:29",
+        "quem": "agência",
+        "acao": "teste",
+        "texto": "Reel de teste B do grupo t-2026-12-05-reel-teste-google"
+      },
+      {
+        "quando": "2026-12-06 10:17",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Post alterado depois de enviado: voltou para pendente."
+      },
+      {
+        "quando": "2026-12-06 10:30",
+        "quem": "agência",
+        "acao": "reagendou",
+        "texto": "Sem Reel de teste (conta abaixo do mínimo). Reel normal às 18h, aprovado pelo Leo."
+      },
+      {
+        "quando": "2026-12-06 11:41",
+        "quem": "agência",
+        "acao": "voltou para pendente",
+        "texto": "Leo: teste só como Reel de teste, nunca no feed. Sem data até a conta ficar elegível."
+      },
+      {
+        "quando": "2026-12-12 01:38",
+        "quem": "agência",
+        "acao": "teste",
+        "texto": "Reel de teste B do grupo t-2026-12-14-reel-teste-google"
+      },
+      {
+        "quando": "2026-12-12 01:39",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2026-12-14 19:00."
+      }
+    ],
+    "pilar": "dica",
+    "trial": "MANUAL",
+    "observacao": "Só sai como Reel de teste (não vai ao feed). A Meta exige mais seguidores: aguardar a conta ficar elegível.",
+    "versao": "20261211200952",
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-12 01:39",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-12 01:39",
+      "horario_original": "2026-12-14 19:00",
+      "agendado_para": "2026-12-14 19:00",
+      "remanejado": false
+    }
+  },
+  {
     "id": "story-2026-12-11-dia-4",
     "tipo": "story",
     "arquivos": [
@@ -1715,98 +1847,6 @@
     "pilar": "oferta",
     "voz": "Muse (Helio)",
     "versao": "20261206180428"
-  },
-  {
-    "id": "24-reel-teste-google",
-    "tipo": "reel",
-    "arquivos": [
-      "24-reel-teste-google/reel-teste-google.mp4"
-    ],
-    "legenda": "media/24-reel-teste-google/legenda.txt",
-    "data": "",
-    "hora": "",
-    "status": "pendente",
-    "pilar": "dica",
-    "voz": "falta a narração do Muse",
-    "teste": {
-      "grupo": "t-2026-12-05-reel-teste-google",
-      "variante": "A",
-      "gancho": "Pesquisa o que você faz em Lages. Se não aparecer, o cliente foi pro concorrente.",
-      "tipo_gancho": "desafio",
-      "duracao_s": 33.9
-    },
-    "historico": [
-      {
-        "quando": "2026-12-03 18:29",
-        "quem": "agência",
-        "acao": "teste",
-        "texto": "Reel de teste A do grupo t-2026-12-05-reel-teste-google"
-      },
-      {
-        "quando": "2026-12-06 10:30",
-        "quem": "agência",
-        "acao": "reagendou",
-        "texto": "Meta recusou Reel de teste (conta abaixo do mínimo de seguidores). Sai como Reel normal, aprovado pelo Leo."
-      },
-      {
-        "quando": "2026-12-06 11:41",
-        "quem": "agência",
-        "acao": "retirado",
-        "texto": "Saiu no feed por engano em 2026-12-06 10:33 (https://www.instagram.com/reel/Dgm-C5ghgbc/). Leo pediu para retirar: apagar pelo app (a API não deixa). Volta a pendente, só como Reel de teste."
-      }
-    ],
-    "trial": "MANUAL",
-    "observacao": "Só sai como Reel de teste (não vai ao feed). A Meta exige mais seguidores: aguardar a conta ficar elegível.",
-    "versao": "20261211194926"
-  },
-  {
-    "id": "24-reel-teste-google-B",
-    "tipo": "reel",
-    "arquivos": [
-      "24-reel-teste-google-B/reel-teste-google-B.mp4"
-    ],
-    "legenda": "media/24-reel-teste-google-B/legenda.txt",
-    "data": "",
-    "hora": "",
-    "status": "pendente",
-    "voz": "falta a narração do Muse",
-    "teste": {
-      "grupo": "t-2026-12-05-reel-teste-google",
-      "variante": "B",
-      "gancho": "Procurei oficina em Lages no Google. Achei três. Nenhuma era a sua.",
-      "tipo_gancho": "historia",
-      "duracao_s": 33.9
-    },
-    "historico": [
-      {
-        "quando": "2026-12-03 18:29",
-        "quem": "agência",
-        "acao": "teste",
-        "texto": "Reel de teste B do grupo t-2026-12-05-reel-teste-google"
-      },
-      {
-        "quando": "2026-12-06 10:17",
-        "quem": "agência",
-        "acao": "editou",
-        "texto": "Post alterado depois de enviado: voltou para pendente."
-      },
-      {
-        "quando": "2026-12-06 10:30",
-        "quem": "agência",
-        "acao": "reagendou",
-        "texto": "Sem Reel de teste (conta abaixo do mínimo). Reel normal às 18h, aprovado pelo Leo."
-      },
-      {
-        "quando": "2026-12-06 11:41",
-        "quem": "agência",
-        "acao": "voltou para pendente",
-        "texto": "Leo: teste só como Reel de teste, nunca no feed. Sem data até a conta ficar elegível."
-      }
-    ],
-    "pilar": "dica",
-    "trial": "MANUAL",
-    "observacao": "Só sai como Reel de teste (não vai ao feed). A Meta exige mais seguidores: aguardar a conta ficar elegível.",
-    "versao": "20261211200952"
   },
   {
     "id": "03-case-eixo-sul",
