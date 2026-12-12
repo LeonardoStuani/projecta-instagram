@@ -498,7 +498,7 @@
     "legenda": "media/40-reel-guia-google/legenda.txt",
     "data": "2026-12-12",
     "hora": "18:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "oferta",
     "voz": "Muse (Helio)",
     "observacao": "CTA: comenta GUIA. Direct no mesmo dia com o script (sem PDF). Marcar localização Lages no app.",
@@ -518,7 +518,10 @@
         "acao": "agendou",
         "texto": "Agendado automaticamente para 2026-12-12 18:00."
       }
-    ]
+    ],
+    "media_id": "18663536710023434",
+    "link": "https://www.instagram.com/reel/Dg3OCgmPK2l/",
+    "publicado_em": "2026-12-12 18:00"
   },
   {
     "id": "story-2026-12-13-dia-1",
