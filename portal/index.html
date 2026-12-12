@@ -54,7 +54,7 @@ main{padding-top:18px}
 .av{width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--accent);display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:14px;flex:none}
 .ph-media{position:relative;background:var(--stone);aspect-ratio:4/5}
 .ph-media img,.ph-media video{width:100%;height:100%;object-fit:cover;display:block}
-.ph-media.reel{aspect-ratio:9/16;max-height:70vh}
+.ph-media.reel{aspect-ratio:9/16;max-height:70vh;background:#111110}
 .ph-media.livre{aspect-ratio:auto}.ph-media.livre img{height:auto}
 .ph-n{position:absolute;top:10px;right:10px;background:#000a;color:#fff;font-size:12px;border-radius:99px;padding:2px 9px}
 .ph-nav{all:unset;position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;background:#fffe;display:grid;place-items:center;font-size:22px;cursor:pointer;box-shadow:0 2px 8px #0002}
@@ -133,20 +133,85 @@ label{display:block;font-size:14px;font-weight:600;margin:14px 0 6px}
 .toast.on{opacity:1;transform:translate(-50%,0)}.toast.err{background:var(--err)}
 .barra{height:6px;border-radius:99px;background:var(--stone);overflow:hidden;margin-top:10px}.barra i{display:block;height:100%;background:var(--accent);width:0;transition:width .2s}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+/* ---------- visual 12/12/2026 ---------- */
+header{background:radial-gradient(120% 150% at 100% 0,#2b1a10 0,#111110 58%)}
+.quem{display:flex;gap:14px;align-items:center;margin-top:14px}
+.av-g{width:54px;height:54px;border-radius:17px;background:var(--accent);color:var(--ink);display:grid;place-items:center;font:700 26px/1 var(--display);flex:none;box-shadow:0 6px 18px -6px #F04E1299}
+.quem h1{margin:0}
+.ig{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--fog)}
+.ig i{width:8px;height:8px;border-radius:50%;background:#3CCF7E;box-shadow:0 0 0 3px #3CCF7E33}.ig.off i{background:#F97066;box-shadow:0 0 0 3px #F9706633}
+.resumo{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}
+.stat{all:unset;cursor:pointer;background:#ffffff0d;border:1px solid #ffffff17;border-radius:16px;padding:11px 12px;display:flex;flex-direction:column;gap:3px;transition:background-color .2s,transform .15s}
+.stat:hover{background:#ffffff1a}.stat:active{transform:scale(.97)}
+.stat:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.stat b{font:700 26px/1 var(--display);color:var(--paper);letter-spacing:-.03em}.stat.alerta b{color:var(--accent)}
+.resumo .stat span{font-size:12px;color:var(--fog);line-height:1.2;background:none;padding:0;border-radius:0}
+.card{border-color:#0000000f;border-radius:20px;box-shadow:0 1px 2px #0000000a,0 10px 28px -16px #00000029}
+.status::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;margin-right:6px;flex:none}
+.tab svg{width:22px;height:22px;display:block}
+.tab .n{top:0}
+.tp{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+/* miniatura: vídeo sem quadro carregado mostra um fundo escuro com ▶ (nunca um quadro vazio) */
+.tb{display:block;width:100%;height:100%;position:relative}
+.tb img,.tb video{width:100%;height:100%;object-fit:cover;display:block;position:relative}
+.tb-v{background:linear-gradient(160deg,#2a2926,#111110)}
+.tb-v::before{content:"▶";position:absolute;inset:0;display:grid;place-items:center;color:#ffffffb3;font-size:18px}
+/* fila do Aprovar */
+.fila-ap{padding:14px 16px}
+.fila-topo{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.fila-topo b{font:700 20px var(--display);letter-spacing:-.03em}
+.prog{height:6px;border-radius:99px;background:var(--stone);overflow:hidden;margin-top:10px}.prog i{display:block;height:100%;background:var(--ok);border-radius:99px;transition:width .4s}
+.fila-th{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px 2px 4px;margin:0 -2px;scrollbar-width:none}
+.fila-th::-webkit-scrollbar{display:none}
+.fila-th button{all:unset;cursor:pointer;flex:none;width:62px;display:flex;flex-direction:column;gap:5px;scroll-snap-align:start;text-align:center}
+.fila-th .th{width:62px;height:78px;border-radius:11px;overflow:hidden;background:var(--stone);display:block}
+.fila-th small{font-size:11px;font-weight:600;color:var(--muted);white-space:nowrap}
+.fila-th button:focus-visible .th{outline:2px solid var(--accent);outline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.chip{all:unset;cursor:pointer;font-size:13px;font-weight:600;border:1.5px solid var(--line);border-radius:99px;padding:7px 12px;background:#fff;transition:border-color .15s}
+.chip:hover{border-color:var(--ink)}.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* Agenda */
+.filtros{display:flex;gap:6px;overflow-x:auto;margin:0 -16px 14px;padding:2px 16px;scrollbar-width:none}
+.filtros::-webkit-scrollbar{display:none}
+.filtro{all:unset;cursor:pointer;white-space:nowrap;font-size:14px;font-weight:600;padding:8px 14px;border-radius:99px;background:#fff;border:1px solid var(--line)}
+.filtro b{margin-left:5px;font-weight:700;color:var(--muted)}
+.filtro[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}.filtro[aria-pressed=true] b{color:var(--accent)}
+.filtro:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.semana{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:20px 0 6px;display:flex;justify-content:space-between}
+.semana:first-of-type{margin-top:6px}
+.lista .item{cursor:pointer;padding:8px;margin:0 -8px;border-radius:14px;transition:background-color .15s}
+.lista .item:hover{background:var(--paper)}
+.lista .item:focus-visible{outline:2px solid var(--accent);outline-offset:0}
+.item .th{position:relative}
+.item .linha{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:6px}
+.revisar{all:unset;cursor:pointer;font-size:13px;font-weight:700;color:var(--ok);padding:4px 2px;min-height:28px;display:inline-flex;align-items:center}.revisar:hover{text-decoration:underline;text-underline-offset:3px}.revisar:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+.dlg{border:0;border-radius:20px;padding:12px;width:min(480px,94vw);max-height:92vh;background:var(--paper)}.dlg::backdrop{background:#000b}
+.dlg .fechar{padding:8px 16px;margin-bottom:4px}
+.conv .deles{background:#FFF1EA;border:1px solid #F9D5C4}
+#view:focus{outline:none}
+.conv-d{margin-top:10px}.conv-d summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--muted);min-height:28px;display:flex;align-items:center}
+@media (min-width:760px){main{padding-top:24px}}
+@media (max-width:759px){
+  .quem{margin-top:10px;gap:12px}.av-g{width:46px;height:46px;border-radius:14px;font-size:22px}
+  .resumo{margin-top:12px;gap:6px}.stat{padding:9px 10px}.stat b{font-size:22px}
+}
+@media (min-width:760px){
+  .wrap{max-width:720px}
+  .tabs{max-width:720px}
+}
 </style>
 </head>
 <body>
 <header><div class="wrap">
   <div class="marca">projecta<span>.</span>insta · portal do cliente</div>
-  <h1 id="ola">Olá</h1>
-  <p id="sub">Carregando…</p>
+  <div class="quem"><span class="av-g" id="av" aria-hidden="true"></span><div><h1 id="ola">Olá</h1><p id="sub">Carregando…</p></div></div>
   <div class="resumo" id="resumo"></div>
 </div></header>
 <nav class="tabs" aria-label="Seções do portal">
-  <button class="tab" data-v="aprovar" aria-current="page"><span class="ic" aria-hidden="true">✓</span>Aprovar<span class="n" id="n-ap" hidden></span></button>
-  <button class="tab" data-v="agenda"><span class="ic" aria-hidden="true">▦</span>Agenda</button>
-  <button class="tab" data-v="enviar"><span class="ic" aria-hidden="true">＋</span>Enviar</button>
-  <button class="tab" data-v="pedidos"><span class="ic" aria-hidden="true">✉</span>Pedidos<span class="n" id="n-pd" hidden></span></button>
+  <button class="tab" data-v="aprovar" aria-current="page"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.6L16 9.6"/></svg></span>Aprovar<span class="n" id="n-ap" hidden></span></button>
+  <button class="tab" data-v="agenda"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span>Agenda</button>
+  <button class="tab" data-v="enviar"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><path d="M12 8v8M8 12h8"/></svg></span>Enviar</button>
+  <button class="tab" data-v="pedidos"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12.5a7.5 7.5 0 0 1-11 6.6L4 20l1-4.4A7.5 7.5 0 1 1 20 12.5Z"/></svg></span>Pedidos<span class="n" id="n-pd" hidden></span></button>
 </nav>
 <main class="wrap" id="view" tabindex="-1"></main>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -164,7 +229,7 @@ const dt = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m
 const fmt = s => s ? dt(s).toLocaleDateString("pt-BR", {weekday:"long", day:"2-digit", month:"long"}) : "sem data";
 const curto = s => s ? dt(s).toLocaleDateString("pt-BR", {weekday:"short", day:"2-digit", month:"2-digit"}) : "";
 const hm = q => q ? `${q.slice(8,10)}/${q.slice(5,7)} ${q.slice(11)}` : "";
-let S = null, view = "aprovar", tipo = "post", arquivos = [];
+let S = null, view = "aprovar", tipo = "post", arquivos = [], agFiltro = "todos", aprovadosAgora = 0;
 
 async function api(path, body, raw) {
   const sep = path.includes("?") ? "&" : "?";
@@ -187,9 +252,14 @@ async function load() {
   document.title = `${c.nome} · Portal do Instagram`;
   const h = new Date().getHours();
   $("#ola").innerHTML = `${h < 12 ? "Bom dia" : h < 18 ? "Boa tarde" : "Boa noite"}, <em>${esc(c.nome)}</em>`;
-  $("#sub").textContent = `@${c.arroba || "?"} · aprove os posts e mande fotos e ideias para a agência.`;
+  $("#av").textContent = (c.nome || "?").trim().charAt(0).toUpperCase();
+  $("#sub").innerHTML = `@${esc(c.arroba || "?")} · <span class="ig${S.conexao.conectado ? "" : " off"}"><i></i>${S.conexao.conectado ? "Instagram conectado" : "Instagram não conectado"}</span>`;
   const ag = S.posts.filter(p => ["aprovado", "aprovado_cliente"].includes(p.status)).length;
-  $("#resumo").innerHTML = `<span><b>${ap}</b> para aprovar</span><span><b>${ag}</b> agendado${ag === 1 ? "" : "s"}</span><span>${S.conexao.conectado ? "Instagram conectado ✓" : "Instagram não conectado"}</span>`;
+  const pb = S.posts.filter(p => p.status === "publicado").length;
+  $("#resumo").innerHTML = `<button class="stat${ap ? " alerta" : ""}" data-ir="aprovar"><b>${ap}</b><span>para aprovar</span></button>`
+    + `<button class="stat" data-ir="agenda" data-f="agendados"><b>${ag}</b><span>agendado${ag === 1 ? "" : "s"}</span></button>`
+    + `<button class="stat" data-ir="agenda" data-f="publicados"><b>${pb}</b><span>publicado${pb === 1 ? "" : "s"}</span></button>`;
+  document.querySelectorAll("[data-ir]").forEach(b => b.onclick = () => { if (b.dataset.f) agFiltro = b.dataset.f; go(b.dataset.ir); });
   const na = $("#n-ap"); na.hidden = !ap; na.textContent = ap;
   avisarProntos();
   const np = S.pedidos.filter(x => (x.conversa || []).length && x.conversa.at(-1).quem !== "cliente" && x.status !== "concluido").length;
@@ -212,7 +282,7 @@ function conectarCard() {
 function phone(p, i, aberta) {
   const m = p.midia, cur = m[i] || "", v = /\.mp4$/i.test(cur);
   return `<div class="ph"><div class="ph-top"><span class="av">${esc((S.cliente.nome || "?").charAt(0).toUpperCase())}</span>${esc(S.cliente.arroba || "")}<span class="muted" style="font-weight:400;margin-left:auto;font-size:13px">${esc(S.cliente.cidade || "")}</span></div>
-    <div class="ph-media ${v || p.tipo === "story" ? "reel" : p.tipo === "imagem" ? "livre" : ""}">${v ? `<video src="${arq(cur)}" controls playsinline preload="metadata"></video>` : `<img src="${arq(cur)}" alt="Imagem ${i+1} de ${m.length}">`}
+    <div class="ph-media ${v || p.tipo === "story" ? "reel" : p.tipo === "imagem" ? "livre" : ""}">${v ? `<video src="${arq(cur)}#t=${p.capa_s || 0.1}" controls playsinline preload="metadata"></video>` : `<img src="${arq(cur)}" alt="Imagem ${i+1} de ${m.length}">`}
     ${m.length > 1 ? `<span class="ph-n">${i+1}/${m.length}</span>${i > 0 ? `<button class="ph-nav l" data-go="${i-1}" aria-label="Imagem anterior">‹</button>` : ""}${i < m.length-1 ? `<button class="ph-nav r" data-go="${i+1}" aria-label="Próxima imagem">›</button>` : ""}` : ""}</div>
     ${m.length > 1 ? `<div class="dots">${m.map((_, k) => `<i class="${k === i ? "on" : ""}"></i>`).join("")}</div>` : `<div style="height:8px"></div>`}
     ${p.tipo === "story" ? `<p class="muted" style="margin:0 12px 12px;font-size:13px">Story: some depois de 24 horas, sem legenda.</p>` : `<div class="ph-cap ${aberta ? "" : "fechada"}"><b>${esc(S.cliente.arroba || "")}</b> ${esc(p.texto)}</div>${aberta ? "" : `<button class="mais">ver legenda inteira</button>`}`}</div>`;
@@ -250,7 +320,11 @@ function vAprovar() {
   const ps = S.posts.filter(p => p.status === "aguardando_cliente").sort((a, b) => (a.data || "9").localeCompare(b.data || "9"));
   const andando = S.posts.filter(p => ["recebido", "encaminhado", "corrigindo"].includes(p.ajuste_etapa));
   const prontos = ps.filter(p => p.ajuste_etapa === "pronto").length;
-  $("#view").innerHTML = conectarCard() + (prontos ? `<div class="aviso-pronto" role="status">✓ ${prontos === 1 ? "Seu ajuste ficou pronto" : prontos + " ajustes ficaram prontos"}. Confira abaixo e aprove.</div>` : "")
+  const total = ps.length + aprovadosAgora;
+  const fila = ps.length > 1 ? `<div class="card fila-ap"><div class="fila-topo"><b>${ps.length} esperando você</b><span class="muted" style="font-size:13px">${aprovadosAgora ? `${aprovadosAgora} aprovado${aprovadosAgora === 1 ? "" : "s"} agora` : "toque para ir direto"}</span></div>
+    ${aprovadosAgora ? `<div class="prog" aria-hidden="true"><i style="width:${Math.round(aprovadosAgora / total * 100)}%"></i></div>` : ""}
+    <div class="fila-th">${ps.map(p => `<button type="button" data-pular="${esc(p.id)}" aria-label="${esc(tipoNome(p))} de ${esc(p.data ? fmt(p.data) : "sem data")}"><span class="th">${thumb(p)}</span><small>${p.data ? curto(p.data).replace(".", "") : "sem data"}</small></button>`).join("")}</div></div>` : "";
+  $("#view").innerHTML = conectarCard() + fila + (prontos ? `<div class="aviso-pronto" role="status">✓ ${prontos === 1 ? "Seu ajuste ficou pronto" : prontos + " ajustes ficaram prontos"}. Confira abaixo e aprove.</div>` : "")
     + andando.map(p => `<article class="card"><div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><div><p class="tag">Seu pedido de ajuste · ${tipoNome(p)}</p><h3 style="font-size:20px;margin-top:4px">${p.data ? fmt(p.data) : "sem data"}</h3></div></div>
       ${etapasHtml(p.ajuste_etapa)}<p class="muted" style="margin:10px 0 0;font-size:14px">${ETXT[p.ajuste_etapa]} Quando ficar pronto, o post aparece aqui para você aprovar.</p>
       ${pedidoAj(p) ? `<p class="pedido-aj"><b>Você pediu:</b> ${esc(pedidoAj(p))}</p>` : ""}</article>`).join("")
@@ -261,28 +335,87 @@ function vAprovar() {
     ${p.voz ? `<p class="recado">🔊 Este vídeo tem narração: ligue o som.</p>` : ""}
     <div class="phone-slot"></div>
     <div class="acoes"><button class="btn ok" data-ok="${esc(p.id)}">Aprovar</button><button class="btn ghost" data-aj="${esc(p.id)}">Pedir ajuste</button></div>
-    <div class="ajuste" id="aj-${esc(p.id)}"><label for="tx-${esc(p.id)}">O que você quer mudar?</label><textarea id="tx-${esc(p.id)}" placeholder="Ex.: trocar a foto da capa, corrigir o endereço, mudar o dia"></textarea>
+    <div class="ajuste" id="aj-${esc(p.id)}"><label for="tx-${esc(p.id)}">O que você quer mudar?</label>
+      <div class="chips" role="group" aria-label="Sugestões rápidas">${["Trocar a imagem", "Mudar o texto", "Mudar o dia ou horário", "Corrigir uma informação"].map(t => `<button type="button" class="chip" data-chip="${esc(p.id)}">${t}</button>`).join("")}</div>
+      <textarea style="margin-top:8px" id="tx-${esc(p.id)}" placeholder="Ex.: trocar a foto da capa, corrigir o endereço, mudar o dia"></textarea>
       <button class="btn accent full" style="margin-top:10px" data-env="${esc(p.id)}">Enviar pedido de ajuste</button></div></article>`).join("")
     : andando.length ? "" : `<div class="vazio"><h3>Nada para aprovar agora</h3><p style="margin:0">Quando a agência mandar um post, ele aparece aqui. Quer sugerir algo? Use <b>Enviar</b>.</p><p style="margin:14px 0 0"><button class="btn" onclick="go('enviar')">Enviar foto ou ideia</button></p></div>`);
   ps.forEach(p => montarPhone($(`#p-${CSS.escape(p.id)} .phone-slot`), p));
-  document.querySelectorAll("[data-ok]").forEach(b => b.onclick = () => run(b, () => api("/api/portal/aprovar", {id: b.dataset.ok}), "Aprovado! A agência agenda e avisa."));
+  document.querySelectorAll("[data-pular]").forEach(b => b.onclick = () => $(`#p-${CSS.escape(b.dataset.pular)}`)?.scrollIntoView({behavior: "smooth", block: "start"}));
+  document.querySelectorAll("[data-chip]").forEach(b => b.onclick = () => { const tx = $("#tx-" + CSS.escape(b.dataset.chip));
+    tx.value = (tx.value.trim() ? tx.value.trim() + "\n" : "") + b.textContent + ": "; tx.focus(); tx.setSelectionRange(tx.value.length, tx.value.length); });
+  document.querySelectorAll("[data-ok]").forEach(b => b.onclick = async () => {
+    const resta = ps.length - 1;
+    if (await run(b, () => api("/api/portal/aprovar", {id: b.dataset.ok}), resta ? `Aprovado! Faltam ${resta}.` : "Pronto, tudo aprovado! A agência agenda e avisa.")) {
+      aprovadosAgora++; if (view === "aprovar") { vAprovar(); window.scrollTo({top: 0, behavior: "smooth"}); }
+    }
+  });
   document.querySelectorAll("[data-aj]").forEach(b => b.onclick = () => { const el = $("#aj-" + CSS.escape(b.dataset.aj)); el.classList.toggle("on"); el.querySelector("textarea").focus(); });
   document.querySelectorAll("[data-env]").forEach(b => b.onclick = () => { pedirAviso(); run(b, () => api("/api/portal/ajuste", {id: b.dataset.env, texto: $("#tx-" + CSS.escape(b.dataset.env)).value}), "Pedido de ajuste enviado. Você acompanha o andamento aqui."); });
 }
 
 function thumb(p) {
   const m = p.midia[0] || "";
-  return /\.mp4$/i.test(m) ? `<video src="${arq(m)}#t=${p.capa_s || 0.5}" muted playsinline preload="metadata"></video>` : m ? `<img src="${arq(m)}" alt="" loading="lazy">` : "";
+  return /\.mp4$/i.test(m) ? `<span class="tb tb-v"><video src="${arq(m)}#t=${p.capa_s || 0.5}" muted playsinline preload="metadata" tabindex="-1"></video></span>`
+    : m ? `<span class="tb"><img src="${arq(m)}" alt="" loading="lazy"></span>` : `<span class="tb tb-v"></span>`;
+}
+/* abre o post inteiro (prévia do Instagram) numa janela por cima */
+function abrirPost(p) {
+  const box = document.createElement("dialog"); box.className = "dlg";
+  box.innerHTML = `<button class="btn ghost fechar">Fechar</button><div class="slot"></div>`;
+  document.body.append(box); montarPhone(box.querySelector(".slot"), p);
+  box.querySelector(".fechar").onclick = () => box.close();
+  box.onclick = e => { if (e.target === box) box.close(); };
+  box.onclose = () => box.remove(); box.showModal();
+}
+const semanaDe = s => { const d = dt(s); d.setDate(d.getDate() - ((d.getDay() + 6) % 7)); return d; };
+function rotuloSemana(s) {
+  if (!s) return "Sem data";
+  const seg = semanaDe(s), esta = semanaDe(new Date().toLocaleDateString("sv")), dif = Math.round((seg - esta) / 864e5 / 7);
+  if (dif === 0) return "Esta semana";
+  if (dif === 1) return "Semana que vem";
+  if (dif === -1) return "Semana passada";
+  return "Semana de " + seg.toLocaleDateString("pt-BR", {day: "2-digit", month: "short"}).replace(".", "");
 }
 function vAgenda() {
-  const fut = S.posts.filter(p => p.status !== "publicado").sort((a, b) => (a.data || "9").localeCompare(b.data || "9"));
-  const pub = S.posts.filter(p => p.status === "publicado").sort((a, b) => (b.data || "").localeCompare(a.data || "")).slice(0, 12);
-  const item = p => `<li class="item"><div class="th">${thumb(p)}</div><div><p style="font-weight:600">${p.data ? curto(p.data) + (p.hora ? " · " + esc(p.hora) : "") : "sem data"}</p>
-    <p class="muted" style="font-size:14px;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical">${esc(p.texto.split("\n")[0])}</p>
-    <p style="margin-top:4px"><span class="status ${p.ajuste_etapa === "pronto" ? "pronto" : p.status}">${p.ajuste_etapa ? (ETAPAS.find(x => x[0] === p.ajuste_etapa)?.[1] || ST[p.status]) : ST[p.status]}</span>${p.link ? ` <a href="${esc(p.link)}" target="_blank" rel="noopener" style="font-size:13px;color:var(--ink);font-weight:600">ver no Instagram ↗</a>` : ""}</p></div></li>`;
-  $("#view").innerHTML = `<div class="card"><p class="tag">Próximos posts</p><ul class="lista" style="list-style:none;padding:0;margin:12px 0 0">${fut.map(item).join("") || `<li class="muted">Nada agendado ainda.</li>`}</ul></div>
-    ${pub.length ? `<div class="card"><p class="tag">Já publicados</p><ul class="lista" style="list-style:none;padding:0;margin:12px 0 0">${pub.map(item).join("")}</ul></div>` : ""}
-    <p class="muted" style="font-size:13px;text-align:center">Posts "Aprovado por você" ainda vão ser agendados pela agência. "Agendado" sai sozinho no horário.</p>`;
+  const fut = S.posts.filter(p => p.status !== "publicado").sort((a, b) => ((a.data || "9") + (a.hora || "")).localeCompare((b.data || "9") + (b.hora || "")));
+  const pub = S.posts.filter(p => p.status === "publicado").sort((a, b) => ((b.data || "") + (b.hora || "")).localeCompare((a.data || "") + (a.hora || "")));
+  const FILTROS = {
+    todos: ["Próximos", fut],
+    voce: ["Esperando você", fut.filter(p => p.status === "aguardando_cliente")],
+    agendados: ["Agendados", fut.filter(p => ["aprovado", "aprovado_cliente"].includes(p.status))],
+    publicados: ["Publicados", pub],
+  };
+  if (!FILTROS[agFiltro]) agFiltro = "todos";
+  const lista = FILTROS[agFiltro][1];
+  const item = p => `<li class="item" tabindex="0" data-abrir="${esc(p.id)}"><div class="th">${thumb(p)}</div><div style="min-width:0">
+    <p class="tp">${tipoNome(p)}</p>
+    <p style="font-weight:600">${p.data ? curto(p.data) + (p.hora ? " · " + esc(p.hora) : "") : "sem data"}</p>
+    <p class="muted" style="font-size:14px;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical">${esc((p.texto || (p.tipo === "story" ? "Story" : "")).split("\n")[0])}</p>
+    <div class="linha"><span class="status ${p.ajuste_etapa === "pronto" ? "pronto" : p.status}">${p.ajuste_etapa ? (ETAPAS.find(x => x[0] === p.ajuste_etapa)?.[1] || ST[p.status]) : ST[p.status]}</span>
+    ${p.status === "aguardando_cliente" ? `<button type="button" class="revisar" data-revisar="${esc(p.id)}">Revisar →</button>` : ""}
+    ${p.link ? `<a href="${esc(p.link)}" target="_blank" rel="noopener" style="font-size:13px;color:var(--ink);font-weight:600">ver no Instagram ↗</a>` : ""}</div></div></li>`;
+  // agrupa por semana (publicados: só os 24 mais recentes)
+  const mostrar = agFiltro === "publicados" ? lista.slice(0, 24) : lista;
+  let html = "", grupo = null;
+  for (const p of mostrar) {
+    const g = rotuloSemana(p.data);
+    if (g !== grupo) { if (grupo !== null) html += "</ul>"; const n = mostrar.filter(x => rotuloSemana(x.data) === g).length;
+      html += `<p class="semana"><span>${g}</span><span>${n} post${n === 1 ? "" : "s"}</span></p><ul class="lista" style="list-style:none;padding:0;margin:0">`; grupo = g; }
+    html += item(p);
+  }
+  if (grupo !== null) html += "</ul>";
+  const vazio = {todos: "Nada agendado ainda.", voce: "Nenhum post esperando você. Tudo em dia!", agendados: "Nenhum post agendado agora.", publicados: "Nada publicado ainda."}[agFiltro];
+  $("#view").innerHTML = `<div class="filtros" role="group" aria-label="Filtrar posts">${Object.entries(FILTROS).map(([k, [nome, l]]) => `<button type="button" class="filtro" data-filtro="${k}" aria-pressed="${k === agFiltro}">${nome}<b>${l.length}</b></button>`).join("")}</div>
+    <div class="card">${html || `<p class="muted" style="margin:0">${vazio}</p>`}</div>
+    <p class="muted" style="font-size:13px;text-align:center">Toque num post para ver inteiro. "Aprovado por você" ainda vai ser agendado pela agência; "Agendado" sai sozinho no horário.</p>`;
+  document.querySelectorAll("[data-filtro]").forEach(b => b.onclick = () => { agFiltro = b.dataset.filtro; render(); });
+  document.querySelectorAll("[data-abrir]").forEach(li => {
+    const abre = e => { if (e.target.closest("a,button")) return; const p = S.posts.find(x => x.id === li.dataset.abrir); if (p) abrirPost(p); };
+    li.onclick = abre; li.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); abre(e); } };
+  });
+  document.querySelectorAll("[data-revisar]").forEach(b => b.onclick = () => { const id = b.dataset.revisar; go("aprovar");
+    setTimeout(() => $(`#p-${CSS.escape(id)}`)?.scrollIntoView({behavior: "smooth", block: "start"}), 60); });
 }
 
 function vEnviar() {
@@ -321,12 +454,13 @@ function vEnviar() {
 }
 
 function vPedidos() {
-  const ps = S.pedidos;
+  const fechado = x => x.status === "concluido" || x.status === "recusado";
+  const ps = [...S.pedidos].sort((a, b) => (fechado(a) - fechado(b)) || (b.criado_em || "").localeCompare(a.criado_em || ""));
   $("#view").innerHTML = ps.length ? ps.map(x => `<div class="card"><div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start">
       <p class="tag">${esc(S.tipos_pedido[x.tipo] || x.tipo)} · ${hm(x.criado_em)}${x.data_desejada ? ` · para ${curto(x.data_desejada)}` : ""}</p><span class="status ${x.status}">${PST[x.status]}</span></div>
     <p style="margin:8px 0 0;white-space:pre-line">${esc(x.texto) || `<span class="muted">(só anexos)</span>`}</p>
     ${x.arquivos.length ? `<div class="anexos">${x.arquivos.map(a => /\.(jpe?g|png|webp)$/i.test(a) ? `<img src="${arq(a)}" alt="" loading="lazy">` : `<span class="status erro">${esc(a.split(".").pop().toUpperCase())}</span>`).join("")}</div>` : ""}
-    ${(x.conversa || []).length ? `<div class="conv">${x.conversa.map(m => `<p class="${m.quem === "cliente" ? "meu" : "deles"}">${m.quem === "cliente" ? "" : "<b>Agência</b> "}${esc(m.texto)}<small>${hm(m.quando)}</small></p>`).join("")}</div>` : ""}
+    ${(x.conversa || []).length ? ((c) => fechado(x) ? `<details class="conv-d"><summary>Ver conversa (${x.conversa.length} mensage${x.conversa.length === 1 ? "m" : "ns"})</summary>${c}</details>` : c)(`<div class="conv">${x.conversa.map(m => `<p class="${m.quem === "cliente" ? "meu" : "deles"}">${m.quem === "cliente" ? "" : "<b>Agência</b> "}${esc(m.texto)}<small>${hm(m.quando)}</small></p>`).join("")}</div>`) : ""}
     ${x.status !== "concluido" && x.status !== "recusado" ? `<div style="display:flex;gap:8px;margin-top:12px"><label class="sr" for="m-${esc(x.id)}">Mensagem</label><input type="text" id="m-${esc(x.id)}" placeholder="Escrever para a agência"><button class="btn" data-msg="${esc(x.id)}" style="flex:none">Enviar</button></div>` : ""}
   </div>`).join("") : `<div class="vazio"><h3>Nenhum pedido ainda</h3><p style="margin:0">Mande uma foto ou ideia e acompanhe por aqui.</p><p style="margin:14px 0 0"><button class="btn" onclick="go('enviar')">Enviar foto ou ideia</button></p></div>`;
   document.querySelectorAll("[data-msg]").forEach(b => b.onclick = () => run(b, () => api("/api/portal/mensagem", {id: b.dataset.msg, texto: $("#m-" + CSS.escape(b.dataset.msg)).value}), "Mensagem enviada."));
