@@ -326,3 +326,21 @@ Você apareceu na primeira tela? Com site, horário e WhatsApp?
 Se só apareceu o concorrente, o cliente também só viu ele.
 Comenta aqui: apareceu ou não apareceu?
 ```
+
+## Vídeo para a EixoSul · portal atualizado (12/12/2026) · não é post, vai pelo WhatsApp
+
+Vídeo base: `Downloads/WhatsApp Video 2026-12-12 at 14.20.09.mp4` (gravação da tela, 1min20). Grave com a voz **Helio**, Tom Natural, Velocidade 100%, com uma pausa curta entre as linhas. Cada bloco cai num trecho do vídeo.
+
+**Nome do arquivo:** `Narração portal-eixosul.mp3`
+
+```
+Oi, pessoal da EixoSul! O portal de vocês ganhou uma versão nova. Vou mostrar rapidinho como ficou.
+Na aba Aprovar ficam os posts esperando por vocês. Toca no post, confere a arte e a legenda, e aprova. Quer mudar alguma coisa? Toca em Pedir ajuste.
+Na Agenda dá pra ver tudo por semana: o que espera vocês, o que já está agendado e o que já foi publicado. E ainda mostra como o perfil vai ficar.
+A novidade é a aba Stories. A gente prepara as imagens e o roteiro de cada dia. Vocês baixam, postam no horário indicado e usam o adesivo que está escrito ali. No fim tem dicas pra o story render mais.
+Em Enviar vocês mandam fotos, vídeos e ideias pra gente. E em Pedidos acompanham cada conversa.
+Uma dica: deixa o portal como app no celular. No iPhone, abre o link no Safari, toca em Compartilhar e depois em Adicionar à Tela de Início. Pronto: o ícone da EixoSul fica junto dos outros apps.
+No Android, abre no Chrome, toca nos três pontinhos e em Instalar app.
+```
+
+Onde cada linha cai no vídeo: 1) 0:00 topo · 2) 0:04 Aprovar · 3) 0:16 Agenda e prévia do feed · 4) 0:32 Stories · 5) 0:56 Enviar e Pedidos · 6) 1:04 Safari → Tela de Início · 7) final (cartela com o passo do Android).
