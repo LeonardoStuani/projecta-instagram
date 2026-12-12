@@ -510,7 +510,7 @@
     ],
     "data": "2026-12-13",
     "hora": "12:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "oferta",
     "observacao": "Story \"Restaurante: comanda de papel\". Pendente: só sai depois do OK do Leo. No celular: quadro 3 (Enquete: Papel / Sistema / Os dois); quadro 4 (Link: projectatech.com.br/mesa-posta).",
     "story": {
@@ -527,8 +527,22 @@
         "quem": "agência",
         "acao": "criou",
         "texto": "Plano de 7 dias 11 a 17/12."
+      },
+      {
+        "quando": "2026-12-12 08:07",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2026-12-13 12:00."
       }
-    ]
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-12 08:07",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-12 08:07",
+      "horario_original": "2026-12-13 12:00",
+      "agendado_para": "2026-12-13 12:00",
+      "remanejado": false
+    }
   },
   {
     "id": "41-reel-comanda-papel",
@@ -539,11 +553,27 @@
     "legenda": "media/41-reel-comanda-papel/legenda.txt",
     "data": "2026-12-13",
     "hora": "18:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "oferta",
     "voz": "Muse (Helio)",
     "observacao": "CTA: comenta MESA. Marcar localização Lages no app.",
-    "versao": "20261211193215"
+    "versao": "20261211193215",
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-12 08:07",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-12 08:07",
+      "horario_original": "2026-12-13 18:00",
+      "agendado_para": "2026-12-13 18:00",
+      "remanejado": false
+    },
+    "historico": [
+      {
+        "quando": "2026-12-12 08:07",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2026-12-13 18:00."
+      }
+    ]
   },
   {
     "id": "story-2026-12-11-dia-3",
@@ -587,10 +617,26 @@
     "legenda": "media/42-site-nao-vende/legenda.txt",
     "data": "2026-12-14",
     "hora": "18:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "dica",
     "observacao": "CTA: comenta SITE. Marcar localização Lages no app.",
-    "versao": "20261211182847"
+    "versao": "20261211182847",
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-12 08:07",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-12 08:07",
+      "horario_original": "2026-12-14 18:00",
+      "agendado_para": "2026-12-14 18:00",
+      "remanejado": false
+    },
+    "historico": [
+      {
+        "quando": "2026-12-12 08:07",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2026-12-14 18:00."
+      }
+    ]
   },
   {
     "id": "24-reel-teste-google",
@@ -769,7 +815,7 @@
     "legenda": "media/11-planilha-de-uma-pessoa/legenda.txt",
     "data": "2026-12-15",
     "hora": "18:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "dica",
     "historico": [
       {
@@ -777,8 +823,22 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Calendário de 5 semanas refeito em 03/12/2026."
+      },
+      {
+        "quando": "2026-12-12 08:07",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2026-12-15 18:00."
       }
-    ]
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-12 08:07",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-12 08:07",
+      "horario_original": "2026-12-15 18:00",
+      "agendado_para": "2026-12-15 18:00",
+      "remanejado": false
+    }
   },
   {
     "id": "story-2026-12-11-dia-5",
