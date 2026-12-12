@@ -495,11 +495,27 @@
     "legenda": "media/40-reel-guia-google/legenda.txt",
     "data": "2026-12-12",
     "hora": "18:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "oferta",
     "voz": "Muse (Helio)",
     "observacao": "CTA: comenta GUIA. Direct no mesmo dia com o script (sem PDF). Marcar localização Lages no app.",
-    "versao": "20261211075711"
+    "versao": "20261211075711",
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-12 08:55",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-12 08:55",
+      "horario_original": "2026-12-12 18:00",
+      "agendado_para": "2026-12-12 18:00",
+      "remanejado": false
+    },
+    "historico": [
+      {
+        "quando": "2026-12-12 08:55",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2026-12-12 18:00."
+      }
+    ]
   },
   {
     "id": "story-2026-12-13-dia-1",
@@ -879,10 +895,26 @@
     "legenda": "media/25-reel-instagram-nao-e-site/legenda.txt",
     "data": "2026-12-16",
     "hora": "18:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "dica",
     "voz": "Muse (Helio)",
-    "versao": "20261206180427"
+    "versao": "20261206180427",
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-12 08:55",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-12 08:55",
+      "horario_original": "2026-12-16 18:00",
+      "agendado_para": "2026-12-16 18:00",
+      "remanejado": false
+    },
+    "historico": [
+      {
+        "quando": "2026-12-12 08:55",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2026-12-16 18:00."
+      }
+    ]
   },
   {
     "id": "story-2026-12-11-dia-6",
@@ -929,7 +961,7 @@
     "legenda": "media/12-case-organizacao/legenda.txt",
     "data": "2026-12-17",
     "hora": "18:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "prova",
     "historico": [
       {
@@ -937,8 +969,22 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Calendário de 5 semanas refeito em 03/12/2026."
+      },
+      {
+        "quando": "2026-12-12 08:55",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2026-12-17 18:00."
       }
-    ]
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-12 08:55",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-12 08:55",
+      "horario_original": "2026-12-17 18:00",
+      "agendado_para": "2026-12-17 18:00",
+      "remanejado": false
+    }
   },
   {
     "id": "story-especiais-fim-de-ano-dia-1",
