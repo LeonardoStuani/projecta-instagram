@@ -389,6 +389,30 @@ def feed_foto(im, larg_max=1440):
     return im
 
 
+def sincronizar_clientes_agora():
+    """Cliente, no PC: manda o que o preparar mudou para o GitHub na hora (autosync-clientes.bat, em segundo plano).
+    A VPS puxa a cada 2 min e atualiza o portal. Sem isso, esperava até 10 min pela tarefa agendada.
+    Na VPS (Linux) não faz nada: lá o ciclo.sh já sincroniza."""
+    if os.name != "nt" or not CTX.get("slug"):
+        return False
+    import subprocess
+    bat = os.path.join(ROOT, "scripts", "autosync-clientes.bat")
+    if not (os.path.exists(bat) and os.path.isdir(os.path.join(ROOT, "clientes", ".git"))):
+        return False
+    # sem janela + grupo próprio + fora do job de quem chamou (senão o terminal do Claude mata o envio ao terminar)
+    for flags in (0x08000000 | 0x00000200 | 0x01000000, 0x08000000 | 0x00000200):
+        try:
+            subprocess.Popen(["cmd", "/c", bat], cwd=ROOT, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL,
+                             stderr=subprocess.DEVNULL, creationflags=flags)
+            break
+        except OSError:  # o job não deixa sair: tenta sem o 0x01000000
+            continue
+    else:
+        return False
+    print("Sincronizando com a VPS agora: aparece no portal em uns 2 a 3 minutos (log em autosync.log).")
+    return True
+
+
 def cmd_preparar(a):
     from PIL import Image  # pip install pillow
     manter = "--manter" in a
@@ -466,6 +490,7 @@ def cmd_preparar(a):
         cal_save(c)
         print(f"OK: {pid} ({tipo}, {len(arquivos)} arquivo(s)) atualizado; data, status e histórico mantidos.")
         imprimir_checklist(leg)
+        sincronizar_clientes_agora()
         return
     c = [e for e in cal_load() if e["id"] != pid]
     novo = {"id": pid, "tipo": tipo, "arquivos": arquivos, "legenda": leg_rel,
@@ -480,7 +505,8 @@ def cmd_preparar(a):
     cal_save(sorted(c, key=lambda e: (e["data"] or "9999", e["hora"])))
     print(f"OK: {pid} ({tipo}, {len(arquivos)} arquivo(s)) entrou no calendário como pendente.")
     imprimir_checklist(leg)
-    print("Faça commit e push para as imagens ficarem públicas antes de aprovar.")
+    if not sincronizar_clientes_agora():
+        print("Faça commit e push para as imagens ficarem públicas antes de aprovar.")
 
 
 def cmd_plano(a):

@@ -20,7 +20,11 @@ Criado em 12/12/2026.
 - [ ] Não cita outro cliente nem a Projecta?
 - [ ] Reel: trilha e look diferentes dos dois reels vizinhos da mesma conta?
 - [ ] Story semanal: o link do adesivo é o WhatsApp do cliente? (quem posta é o cliente, à mão)
-- [ ] O painel mostra o post sem "!" (checagem da legenda sem erro)?
+- [ ] O painel mostra o post sem "!" (checagem da legenda sem erro)? Rode depois do preparar, sempre no contexto do
+      cliente (sem ele, valem as regras da Projecta): `ig.CTX.update(slug/root de clientes.contexto(slug))` e
+      `painel.checar(painel.legenda_de(e), e)` para cada post novo. O checklist "benchmark" que o preparar imprime é o
+      da Projecta (rodapé projectatech, "Comenta PALAVRA") e não vale para cliente. Lição de 13/12: os posts do cupom
+      da Zara saíram sem o CTA do cliente porque essa conferência foi pulada.
 
 ## Números
 - [ ] Nenhum número, depoimento ou resultado inventado? O que faltou está entre [colchetes]?

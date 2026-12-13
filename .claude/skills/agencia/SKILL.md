@@ -82,6 +82,8 @@ Use as skills de sempre, com a voz do cliente:
 - Legenda: `legenda.md` na pasta do post, entre ``` ```, passando por /ig-human.
 - Depois: `python scripts/ig.py --cliente <slug> preparar clientes/<slug>/posts/<pasta> --data AAAA-MM-DD --hora 18:00`
   (ou o Leo clica em Preparar no Calendário). Mostre o print ao Leo.
+  No PC, o preparar de cliente já dispara o `autosync-clientes.bat` na hora (desde 13/12/2026): em 2 a 3 min aparece
+  no portal. Mudou o calendário sem o preparar (ex.: `capa_s`, `pilar`)? Rode `cmd /c scripts\autosync-clientes.bat`.
 
 ## Diagnóstico e plano de crescimento orgânico (todo cliente novo, e toda segunda)
 Modelo pronto, feito para o @projectatech em 20/11/2026: `PLANO/documentos/plano-crescimento-instagram-projecta.md`.
