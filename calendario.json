@@ -532,7 +532,7 @@
     ],
     "data": "2026-12-13",
     "hora": "12:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "oferta",
     "observacao": "Story \"Restaurante: comanda de papel\". Pendente: só sai depois do OK do Leo. No celular: quadro 3 (Enquete: Papel / Sistema / Os dois); quadro 4 (Link: projectatech.com.br/mesa-posta).",
     "story": {
@@ -564,7 +564,10 @@
       "horario_original": "2026-12-13 12:00",
       "agendado_para": "2026-12-13 12:00",
       "remanejado": false
-    }
+    },
+    "media_id": "18002498789829951",
+    "link": "",
+    "publicado_em": "2026-12-13 12:04"
   },
   {
     "id": "41-reel-comanda-papel",
