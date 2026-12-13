@@ -38,6 +38,8 @@ Arquivo das regras: `instagram/voice.md`. A checagem automática fica em `script
 - Sem preço. Máximo 5 hashtags, com #Lages #LagesSC #SerraCatarinense.
 - Cliente só com autorização (`instagram/autorizacoes.json`). Tensini: fora até 2027.
 - 1 post no feed por dia, às 18h. Todo post é animado. Tudo entra como `pendente`.
+- Cliente: aprovou = agendado sozinho. Sem aprovação até o horário, a VPS passa o post para o próximo dia livre; o portal avisa 5 h antes (12/12/2026).
+- Conferência final de cada tarefa: `CHECAGEM.md` da skill (`ig-ciclo` ou `agencia`).
 
 ## Vídeo: voz, legenda e trilha
 

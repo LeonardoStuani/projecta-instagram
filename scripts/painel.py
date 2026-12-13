@@ -1467,6 +1467,13 @@ def publicar_vencidos(slug):
         if feitos:
             ig.cal_save(cal)
             print(f"[{slug}] agendado automaticamente: {', '.join(feitos)}")
+        movidos = ig.remanejar_sem_aprovacao(cal)   # regra 12/12: sem aprovação na hora → próximo dia livre
+        if movidos:
+            ig.cal_save(cal)
+            for pid, de, para in movidos:
+                print(f"[{slug}] sem aprovação: {pid} {de} → {para}")
+            _avisar_leo(f"{ctx.get('nome') or slug}: post sem aprovação remanejado",
+                        "; ".join(f"{pid} → {para}" for pid, _, para in movidos)[:180])
         if not ctx.get("IG_ACCESS_TOKEN"):
             return
         agora_ = datetime.now(ig.TZ)

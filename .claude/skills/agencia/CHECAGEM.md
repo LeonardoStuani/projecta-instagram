@@ -1,0 +1,32 @@
+# Checagem final · conteúdo e calendário de cliente da agência
+
+Regra fixa: antes de entregar qualquer coisa de cliente ao Leo, confira item por item.
+Se algum falhar, corrija e confira de novo. Só entregue quando tudo passar, mostrando a lista com ✓ ou ✗ em cada item.
+Criado em 12/12/2026.
+
+## Calendário
+- [ ] Fiz `git pull` em `clientes/` antes de mexer (o calendário da VPS pode estar mais novo)?
+- [ ] O post está no calendário do cliente certo (`--cliente <slug>`), com data, hora e formato certos?
+- [ ] Post novo entrou como `pendente`? (exceção: cliente com `"auto_aprovar": true`, hoje só a @spitzzaroca, entra `aprovado`)
+- [ ] Nenhum post de feed duplicado no mesmo dia e hora, fora as 2 variantes de um teste de gancho?
+- [ ] Não mudei status, data ou hora de post que já estava no calendário sem o Leo pedir?
+- [ ] Se usei o `preparar` num post que já existia, usei `--manter` (para não apagar o histórico)?
+
+## Post
+- [ ] Usa a marca do cliente (`clientes/<slug>/marca/`), sem "PROJECTA TECH" e sem logo inventado?
+- [ ] Voz, CTA e hashtags fixas são os do `cliente.json`, não os da Projecta?
+- [ ] 1 CTA só, no máximo 5 hashtags, sem preço?
+- [ ] Só fotos que o cliente mandou ou autorizou por escrito? Pessoa na foto tem autorização?
+- [ ] Não cita outro cliente nem a Projecta?
+- [ ] Reel: trilha e look diferentes dos dois reels vizinhos da mesma conta?
+- [ ] Story semanal: o link do adesivo é o WhatsApp do cliente? (quem posta é o cliente, à mão)
+- [ ] O painel mostra o post sem "!" (checagem da legenda sem erro)?
+
+## Números
+- [ ] Nenhum número, depoimento ou resultado inventado? O que faltou está entre [colchetes]?
+- [ ] Todo número de desempenho cita a data e a hora da leitura? Nada de somar períodos diferentes?
+- [ ] Nada de `segredos/`, token ou chave do portal em arquivo, log ou mensagem?
+
+## Anúncio (só se o post for impulsionado)
+- [ ] O post NÃO tem "Comenta PALAVRA"?
+- [ ] CTA "Chama no direct", sem pedir comentar, curtir, compartilhar, seguir, marcar ou salvar, sem promessa de resultado?

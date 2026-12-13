@@ -32,9 +32,20 @@ segredos/<slug>.env token do cliente e chave do portal (nunca ler em voz alta, i
 4. `python scripts/ig.py --cliente <slug> plano` mostra o calendário dele.
 
 ## Regras que não mudam (valem para todo cliente)
-- **Fluxo de aprovação: agência cria → envia ao cliente → cliente aprova ou pede ajuste no portal → o Leo agenda → o painel publica.**
-  Você (Claude) só cria e coloca no calendário como pendente. Não envia ao cliente, não agenda,
-  não publica: isso é clique do Leo no painel (ou um "sim" dele para aquele post específico).
+- **Fluxo de aprovação: agência cria → Leo envia ao cliente → cliente aprova ou pede ajuste no portal → aprovou = agendado sozinho → a VPS publica.**
+  Você (Claude) só cria e coloca no calendário como pendente. Não envia ao cliente e não publica:
+  isso é clique do Leo no painel (ou um "sim" dele para aquele post específico).
+- **Aprovou = agendado (regra de 09/12/2026, `ig.agendar_aprovado`).** Aprovação depois do horário: próximo horário
+  livre do mesmo dia; sem horário livre, mesmo horário do dia seguinte. O rastro fica em `agendamento_auto`.
+- **Sem aprovação até o horário (regra de 12/12/2026, `ig.remanejar_sem_aprovacao`).** O portal avisa o cliente
+  5 h antes. Se a hora chegar com o post em `aguardando_cliente` ou `ajuste`, a VPS passa o post para o próximo dia
+  **sem nenhum post do mesmo tipo**, no mesmo horário, e registra em `remanejos` e no histórico. O status não muda.
+- **Situações do post:** `pendente` (esperando o Leo) · `aguardando_cliente` (no portal) · `ajuste` (cliente pediu
+  mudança; trava a publicação até ele aprovar de novo) · `aprovado_cliente` (passagem de segundos, vira `aprovado`)
+  · `aprovado` (agendado, sai sozinho) · `publicado` · `erro`. Só `aprovado` é publicado.
+- **Horário:** nenhum dia ou horário é proibido. Escolha pelos melhores horários medidos da conta e vá aprendendo
+  (ainda não existe placar de horários: até existir, mantenha os horários que a conta já usa e diga isso ao Leo).
+- **Antes de entregar qualquer coisa de cliente, confira contra `CHECAGEM.md` (nesta pasta)**, item por item, e mostre o resultado.
 - Sem preços, máx. 5 hashtags, um CTA só, nunca número/depoimento/resultado inventado.
 - Só usar fotos que o cliente mandou (pedidos/) ou que ele autorizou por escrito. Pessoas na foto: precisa de autorização.
 - Não citar outros clientes da agência nem a Projecta no conteúdo do cliente (a menos que ele peça).
@@ -60,6 +71,8 @@ Use as skills de sempre, com a voz do cliente:
   dias → quadros com `tela`, `img`, `adesivo`, `link`, `sobre`; quadro "gravar" = foto/vídeo do cliente) e rode
   `node scripts/stories/renderizar.mjs clientes/<slug>/posts/stories-AAAA-MM-DD` (usa `marca/story.html` do cliente).
   Aparecem na aba Stories do painel com a conta do cliente selecionada. Link do adesivo = WhatsApp do cliente, nunca o da Projecta.
+  **Quem posta os stories da semana é o cliente** (EixoSul, confirmado pelo Leo em 12/12/2026): ele baixa no portal
+  e posta à mão no horário indicado. A agência não publica stories semanais pela API.
   O quadro 1 em vídeo animado (scripts/video/stories.mjs) ainda é só da Projecta.
 - Legenda: `legenda.md` na pasta do post, entre ``` ```, passando por /ig-human.
 - Depois: `python scripts/ig.py --cliente <slug> preparar clientes/<slug>/posts/<pasta> --data AAAA-MM-DD --hora 18:00`

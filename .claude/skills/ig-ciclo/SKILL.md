@@ -38,5 +38,15 @@ Siga os 7 passos em ordem. Cada um tem dono. Os prompts prontos estão em `promp
 
 ## Conferência final
 
-Liste o calendário do período e confirme: 1 post de feed por dia, sem data/hora repetida, antigos intactos,
-novos como `pendente`. Se algum dia ficar com 2 posts no feed, pare e avise antes de salvar.
+Antes de entregar, confira item por item contra `CHECAGEM.md` (nesta pasta) e mostre ao Leo a lista com o resultado.
+Se algum dia ficar com 2 posts no feed, pare e avise antes de salvar.
+
+## Horários
+
+Nenhum dia ou horário é proibido. O padrão hoje é 18h no feed. A regra do Leo (12/12/2026) é usar os melhores
+horários medidos e ir aprendendo. **Em aberto:** ainda não existe placar de horários; até existir, mantenha 18h e diga isso.
+
+## Errou? Corrija na fonte
+
+Erro de instrução se corrige aqui (SKILL.md ou CHECAGEM.md), não só no chat: ache a regra que permitiu o erro,
+mostre o antes/depois ao Leo, e se o erro não estava coberto, crie a regra e um item novo no CHECAGEM.md.

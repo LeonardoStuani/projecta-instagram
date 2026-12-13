@@ -562,6 +562,44 @@ def agendar_aprovados_pendentes(cal, agora=None):
     return feitos
 
 
+# ---------- Regra de 12/12/2026: cliente não aprovou até o horário → próximo dia livre ----------
+# O portal avisa o cliente 5 h antes (portal/index.html, prazoHtml). Se a hora chegar e o post ainda estiver
+# esperando o cliente (aguardando_cliente) ou em ajuste, ele vai para o próximo dia SEM NADA do mesmo tipo
+# (feed disputa com feed, story com story), no mesmo horário. O status não muda: continua esperando o cliente.
+STATUS_SEM_APROVACAO = ("aguardando_cliente", "ajuste")
+
+
+def proximo_dia_livre(cal, e, agora):
+    story = e.get("tipo") == "story"
+    base = max(datetime.strptime(e["data"], "%Y-%m-%d").date(), agora.date())
+    for n in range(1, 61):
+        d = (base + timedelta(days=n)).isoformat()
+        if not any(x is not e and x.get("data") == d and (x.get("tipo") == "story") == story
+                   and x.get("status") in STATUS_OCUPA for x in cal):
+            return d
+    return (base + timedelta(days=1)).isoformat()
+
+
+def remanejar_sem_aprovacao(cal, agora=None):
+    """Move os posts de cliente cujo horário passou sem aprovação. Devolve [(id, de, para)]."""
+    agora = agora or datetime.now(TZ)
+    feitos = []
+    for e in cal:
+        if e.get("status") not in STATUS_SEM_APROVACAO or not e.get("data"):
+            continue
+        h = e.get("hora") or "18:00"
+        if _dt(e["data"], h) > agora:
+            continue
+        de, d = f"{e['data']} {h}", proximo_dia_livre(cal, e, agora)
+        e.update(data=d, hora=h)
+        e.setdefault("remanejos", []).append({"quando": agora.strftime("%Y-%m-%d %H:%M"), "de": de, "para": f"{d} {h}",
+                                              "motivo": "sem aprovação do cliente até o horário"})
+        e.setdefault("historico", []).append({"quando": agora.strftime("%Y-%m-%d %H:%M"), "quem": "agência", "acao": "remanejou",
+                                              "texto": f"Sem aprovação até {de}: passou para {d} {h}, o próximo dia livre."})
+        feitos.append((e["id"], de, f"{d} {h}"))
+    return feitos
+
+
 def cmd_aprovar(a):
     c = cal_load(); e = find(c, a[0])
     if not e["data"]:

@@ -78,6 +78,7 @@ main{padding-top:18px}
 .pedido-aj{background:var(--paper);border-radius:12px;padding:10px 12px;font-size:14px;margin-top:12px;white-space:pre-line}
 .status.pronto{background:var(--okbg);color:var(--ok)}
 .aviso-pronto{background:var(--okbg);color:var(--ok);border-radius:var(--r);padding:14px 16px;margin-bottom:16px;font-weight:600}
+.aviso-prazo{background:var(--warnbg);color:var(--warn);border-radius:12px;padding:12px 14px;margin:12px 0 0;font-weight:600;font-size:15px}
 .ajuste.on{display:block}
 textarea,input[type=text],input[type=date]{width:100%;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:12px 14px;font-size:16px}
 textarea{min-height:110px;resize:vertical;line-height:1.5}
@@ -320,6 +321,17 @@ function avisarProntos() {
   localStorage.setItem(VISTOS, JSON.stringify([...vistos, ...novos.map(chave)].slice(-50)));
 }
 const recado = p => [...(p.historico || [])].reverse().find(h => h.acao === "enviou" && h.quem === "agência")?.texto;
+// Regra de 12/12/2026: faltando 5 h ou menos para o horário, o portal avisa. Sem aprovação até lá, a agência
+// (agendador da VPS, ig.remanejar_sem_aprovacao) passa o post para o próximo dia livre da agenda.
+const PRAZO_AVISO_H = 5;
+const horasAte = p => p.data ? (new Date(`${p.data}T${p.hora || "18:00"}:00-03:00`) - Date.now()) / 36e5 : Infinity;
+const prazoHtml = p => {
+  const h = horasAte(p);
+  if (h > PRAZO_AVISO_H) return "";
+  if (h <= 0) return `<p class="aviso-prazo" role="status">⏰ O horário deste post passou sem aprovação. Ele vai para o próximo dia livre da agenda; você ainda pode aprovar ou pedir ajuste.</p>`;
+  const falta = h < 1 ? `${Math.max(1, Math.round(h * 60))} min` : `${Math.floor(h)} h${Math.round((h % 1) * 60) ? " " + Math.round((h % 1) * 60) + " min" : ""}`;
+  return `<p class="aviso-prazo" role="status">⏰ Faltam ${falta} para este post ir ao ar (${esc(p.hora || "18:00")}). Aprove até lá; se não, ele passa para o próximo dia livre da agenda.</p>`;
+};
 
 function vAprovar() {
   const ps = S.posts.filter(p => p.status === "aguardando_cliente").sort((a, b) => (a.data || "9").localeCompare(b.data || "9"));
@@ -329,12 +341,16 @@ function vAprovar() {
   const fila = ps.length > 1 ? `<div class="card fila-ap"><div class="fila-topo"><b>${ps.length} esperando você</b><span class="muted" style="font-size:13px">${aprovadosAgora ? `${aprovadosAgora} aprovado${aprovadosAgora === 1 ? "" : "s"} agora` : "toque para ir direto"}</span></div>
     ${aprovadosAgora ? `<div class="prog" aria-hidden="true"><i style="width:${Math.round(aprovadosAgora / total * 100)}%"></i></div>` : ""}
     <div class="fila-th">${ps.map(p => `<button type="button" data-pular="${esc(p.id)}" aria-label="${esc(tipoNome(p))} de ${esc(p.data ? fmt(p.data) : "sem data")}"><span class="th">${thumb(p)}</span><small>${p.data ? curto(p.data).replace(".", "") : "sem data"}</small></button>`).join("")}</div></div>` : "";
-  $("#view").innerHTML = conectarCard() + fila + (prontos ? `<div class="aviso-pronto" role="status">✓ ${prontos === 1 ? "Seu ajuste ficou pronto" : prontos + " ajustes ficaram prontos"}. Confira abaixo e aprove.</div>` : "")
+  const urgentes = ps.filter(p => horasAte(p) <= PRAZO_AVISO_H).length;
+  $("#view").innerHTML = conectarCard() + fila
+    + (urgentes ? `<div class="aviso-prazo" role="status" style="margin:0 0 16px">⏰ ${urgentes === 1 ? "1 post vai" : urgentes + " posts vão"} ao ar em menos de ${PRAZO_AVISO_H} horas e ainda ${urgentes === 1 ? "espera" : "esperam"} a sua aprovação.</div>` : "")
+    + (prontos ? `<div class="aviso-pronto" role="status">✓ ${prontos === 1 ? "Seu ajuste ficou pronto" : prontos + " ajustes ficaram prontos"}. Confira abaixo e aprove.</div>` : "")
     + andando.map(p => `<article class="card"><div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><div><p class="tag">Seu pedido de ajuste · ${tipoNome(p)}</p><h3 style="font-size:20px;margin-top:4px">${p.data ? fmt(p.data) : "sem data"}</h3></div></div>
       ${etapasHtml(p.ajuste_etapa)}<p class="muted" style="margin:10px 0 0;font-size:14px">${ETXT[p.ajuste_etapa]} Quando ficar pronto, o post aparece aqui para você aprovar.</p>
       ${pedidoAj(p) ? `<p class="pedido-aj"><b>Você pediu:</b> ${esc(pedidoAj(p))}</p>` : ""}</article>`).join("")
     + (ps.length ? ps.map(p => `<article class="card" id="p-${esc(p.id)}">
     <div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><div><p class="tag">${p.tipo === "reel" ? "Reel" : p.tipo === "carrossel" ? "Carrossel" : p.tipo === "story" ? "Story" : "Post"} · sugerido para</p><h3 style="font-size:22px;margin-top:4px">${fmt(p.data)}${p.hora ? `, ${esc(p.hora)}` : ""}</h3></div>${p.ajuste_etapa === "pronto" ? `<span class="status pronto">Ajuste pronto</span>` : `<span class="status aguardando_cliente">Esperando você</span>`}</div>
+    ${prazoHtml(p)}
     ${p.ajuste_etapa === "pronto" ? etapasHtml("pronto") : ""}
     ${recado(p) && recado(p) !== "Enviado para aprovação." ? `<p class="recado"><b>Recado da agência:</b> ${esc(recado(p))}</p>` : ""}
     ${p.voz ? `<p class="recado">🔊 Este vídeo tem narração: ligue o som.</p>` : ""}
