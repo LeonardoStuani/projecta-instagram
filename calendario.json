@@ -578,7 +578,7 @@
     "legenda": "media/41-reel-comanda-papel/legenda.txt",
     "data": "2026-12-13",
     "hora": "18:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "oferta",
     "voz": "Muse (Helio)",
     "observacao": "CTA: comenta MESA. Marcar localização Lages no app.",
@@ -598,7 +598,10 @@
         "acao": "agendou",
         "texto": "Agendado automaticamente para 2026-12-13 18:00."
       }
-    ]
+    ],
+    "media_id": "18204823876388086",
+    "link": "https://www.instagram.com/reel/Dg5zWyuTFKI/",
+    "publicado_em": "2026-12-13 18:05"
   },
   {
     "id": "story-2026-12-11-dia-3",
