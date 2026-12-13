@@ -67,6 +67,11 @@ Use as skills de sempre, com a voz do cliente:
   `python scripts/video/montagem.py clientes/<slug>/posts/<pasta>`. Textos usam `marca/rotulo.html` do cliente; trilha
   original do trilha.py (sem música de terceiros) + som original dos vídeos. Exemplo: `clientes/spitzzaroca/posts/01-reel-voltei`.
   Depois do preparar, ponha `capa_s` no calendário (segundo da capa do Reel).
+  Narração na montagem (13/12/2026): `"falas": [{"t", "texto"}]` + `"voz"` (padrão Antonio) no montagem.json; o montagem.py
+  roda o voz.py, a trilha abaixa sob a voz e o som dos vídeos também. Zara: voz feminina `pt-BR-FranciscaNeural`, ela fala em 1ª pessoa. Escreva a fala como se lê ("Spitz Zara", não "SPITZZARA").
+  Antes de escolher o trecho (`ini`), olhe os quadros do vídeo (1 por segundo): o cliente/pet precisa aparecer no trecho.
+- Carrossel da Zara: além de creme/coral/mel, `"fundo": "noite"` (escuro) e `"ticket": {loja, codigo, desconto}` (cupom).
+  Varie o fundo entre posts para o feed não ficar igual.
 - Stories da semana: `clientes/<slug>/posts/stories-AAAA-MM-DD/stories.json` (mesmo formato do @projectatech:
   dias → quadros com `tela`, `img`, `adesivo`, `link`, `sobre`; quadro "gravar" = foto/vídeo do cliente) e rode
   `node scripts/stories/renderizar.mjs clientes/<slug>/posts/stories-AAAA-MM-DD` (usa `marca/story.html` do cliente).

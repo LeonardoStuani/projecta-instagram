@@ -182,7 +182,15 @@ rot = {"bpm": M.get("bpm", 104), "fim": total, "drop": M.get("drop", 0.0), "fala
        "corte_batida": round(cortes[-1], 2) if M.get("fim") else None}
 if M.get("trilha"):
     rot["trilha"] = M["trilha"]
+# narração opcional (13/12/2026): "falas": [{"t": seg, "texto": "..."}] e "voz" (padrão Antonio). Sem falas = igual antes.
+if M.get("falas"):
+    rot["falas"] = M["falas"]
+    rot["voz"] = M.get("voz", "pt-BR-AntonioNeural")
 json.dump(rot, open(os.path.join(fonte, "roteiro.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+if M.get("falas"):
+    rv = subprocess.run([sys.executable, os.path.join(AQUI, "voz.py"), pasta], capture_output=True, text=True, errors="ignore")
+    if rv.returncode:
+        sys.exit("voz.py falhou: " + rv.stderr[-800:])
 r = subprocess.run([sys.executable, os.path.join(AQUI, "trilha.py"), pasta], capture_output=True, text=True, errors="ignore")
 if r.returncode:
     sys.exit("trilha.py falhou: " + r.stderr[-800:])
@@ -191,7 +199,13 @@ orig = np.concatenate(auds)
 N = min(len(orig), len(mus))
 o = orig[:N]
 o = o / (np.abs(o).max() + 1e-9) if np.abs(o).max() > 0 else o
-mix = o * M.get("som_original", 0.7) + mus[:N, None] * M.get("musica", 0.5)
+g_orig = M.get("som_original", 0.7)
+if M.get("falas"):  # com narração: o som dos vídeos abaixa enquanto a voz fala (o mix.wav já traz voz + trilha)
+    sv, _ = sf.read(os.path.join(fonte, "audio", "so-voz.wav"), dtype="float32")
+    env = np.convolve(np.abs(sv[:N]), np.ones(2400, "float32") / 2400, "same")
+    env = np.pad(env, (0, max(0, N - len(env))))[:N]
+    g_orig = g_orig * (1 - 0.75 * np.clip(env / 0.05, 0, 1))[:, None]
+mix = o * g_orig + mus[:N, None] * M.get("musica", 0.5)
 mix = mix / (np.abs(mix).max() + 1e-9) * 0.95
 final_wav = os.path.join(fonte, "audio", "final.wav")
 sf.write(final_wav, mix, SR)
