@@ -199,6 +199,11 @@ header{background:radial-gradient(120% 150% at 100% 0,#2b1a10 0,#111110 58%)}
   .wrap{max-width:720px}
   .tabs{max-width:720px}
 }
+/* iPad e telas de toque grandes: menu embaixo, como no celular (12/12/2026) */
+@media (min-width:760px) and (pointer:coarse){
+  body{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
+  .tabs{position:fixed;left:50%;right:auto;bottom:calc(12px + env(safe-area-inset-bottom));transform:translateX(-50%);width:calc(100% - 32px);max-width:720px;margin:0;padding:6px;z-index:10;background:#fffffff2;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+}
 </style>
 </head>
 <body>
