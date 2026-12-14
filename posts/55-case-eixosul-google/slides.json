@@ -1,0 +1,13 @@
+{
+ "pilar": "Prova",
+ "slides": [
+  {"fundo": "dark", "kick": "Case EixoSul Engenharia · Lages", "palavra": "Do zero", "gancho": "à *1ª página do Google* em 4 semanas."},
+  {"kick": "O ponto de partida", "titulo": "30 anos de mercado. *Nenhum site.*", "tam": "m", "texto": "Quem procurava topografia em Lages no Google achava diretórios e concorrentes. Não achava a EixoSul."},
+  {"num": "1", "titulo": "Site *próprio.*", "tam": "m", "texto": "eixosul.com: fotos reais de campo e WhatsApp em cada serviço.", "foto": "site.png", "foto_pos": "50% 0%"},
+  {"num": "2", "titulo": "Medição *desde o 1º dia.*", "tam": "m", "texto": "Google Analytics e Search Console instalados. A gente mede o que funciona, não chuta."},
+  {"num": "3", "titulo": "Instagram que *leva ao site.*", "tam": "m", "texto": "Posts toda semana e links da bio direto para o WhatsApp e para o site."},
+  {"fundo": "dark", "kick": "O resultado", "titulo": "Em 4 semanas *no Google:*", "tam": "m", "numeros": [{"n": "427", "r": "vezes que o site apareceu"}, {"n": "33", "r": "cliques para o site"}, {"n": "1ª", "r": "página em \"topografia em Lages\""}], "nota": "Google Search Console, 17/11 a 12/12/2026. Posição varia por local de busca."},
+  {"kick": "Resumo para salvar", "titulo": "Os 3 *ligados ao WhatsApp:*", "tam": "m", "lista": ["Site próprio, rápido e com fotos reais", "Medição com Analytics e Search Console", "Instagram que leva ao site"]},
+  {"fundo": "laranja", "kick": "E a sua empresa?", "titulo": "Onde ela aparece *no Google hoje?*", "texto": "Comenta GOOGLE e a gente faz a análise gratuita."}
+ ]
+}
