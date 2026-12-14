@@ -648,7 +648,7 @@
     "legenda": "media/42-site-nao-vende/legenda.txt",
     "data": "2026-12-14",
     "hora": "18:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "dica",
     "observacao": "CTA: comenta SITE. Marcar localização Lages no app.",
     "versao": "20261211182847",
@@ -667,7 +667,10 @@
         "acao": "agendou",
         "texto": "Agendado automaticamente para 2026-12-14 18:00."
       }
-    ]
+    ],
+    "media_id": "18109478393374037",
+    "link": "https://www.instagram.com/p/Dg8YODxEk24/",
+    "publicado_em": "2026-12-14 18:05"
   },
   {
     "id": "24-reel-teste-google",
