@@ -134,6 +134,22 @@ nos comentários da 1ª hora. Nada de comentário, DM ou follow automático.
 "Produzir os pedidos novos" = para cada pedido com status `novo`: ler o texto, olhar as fotos em
 `clientes/<slug>/pedidos/<id>/`, criar o material com elas e avisar o Leo para mudar a situação para
 "Em produção" e responder o cliente pelo painel. Não escreva no pedidos.json sem o Leo pedir.
+**Etapas do pedido no portal (Leo, 14/12/2026): o cliente sempre sabe em que pé está e quanto falta.**
+Enviado → A agência viu (`visto_em`) → Em produção (`em_producao_em` + previsão) → Pronto para você aprovar (`concluido`).
+Previsão padrão (portal/index.html, `PREV_MIN`): story 30 min · post com foto e legenda 1 h · carrossel (3+ fotos) 2 h ·
+reel 3 h · sugestão/outro 1 h. Abrir a aba Pedidos (painel da VPS ou da Vercel) marca `visto_em`; "Copiar prompt"
+marca `em_producao`. Pedido feito à mão no Claude Code (autorizado pelo Leo, 14/12/2026), sempre nesta sequência:
+1. **Ao começar:** `git pull` em `clientes/`; no pedidos.json, se ainda `novo`: `status: "em_producao"`,
+   `em_producao_em` (agora, "AAAA-MM-DD HH:MM" de Lages) e `visto_em` se faltar. Rode o autosync (abaixo).
+2. **Produza** e rode o preparar (pendente). Mostre a CHECAGEM ao Leo.
+3. **Enviou ao cliente** (`aguardando_cliente`, pelo Leo ou com o "sim" dele)? Feche na hora: `status: "concluido"`,
+   `concluido_em`, recado "Pronto! ... está na aba Aprovar" na `conversa`, `producao: {estado: "enviado", post}`;
+   no calendario.json, `"pedido": "<id>"` na entrada do post.
+4. **Sincronize e confira:** `cmd /c scripts\autosync-clientes.bat` e depois
+   `node ../../dashboard-projecta/scripts/conferir-portal.mjs <slug> --pedido <id> --post <post> --esperar 6`.
+   Diga ao Leo "chegou ao portal em X min" ou o que faltou. Caminho: PC → GitHub → VPS (a cada 2 min) → portal;
+   leva ~2 a 3 min (medido em 14/12/2026: 2,5 min). Passou de 10 min: avise o Leo, não espere calado.
+Sem Python no PC: edite os JSON com `node -e` (lê, muda, grava com `JSON.stringify(x, null, 2)`), nunca à mão no meio de um sync.
 
 **O campo `tipo` do pedido manda no formato. Produza só aquele formato, uma peça só, nada a mais**
 (sem "bônus" de carrossel, reel ou stories extras):

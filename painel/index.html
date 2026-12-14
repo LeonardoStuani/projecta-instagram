@@ -1221,6 +1221,8 @@ function vPedidos() {
   document.querySelectorAll("[data-cp]").forEach(b => b.onclick = () => copiar(b.dataset.cp, "Copiado. Cole no Claude."));
   document.querySelectorAll("[data-prod]").forEach(b => b.onclick = () => run(b, () => api("/api/pedido/produzir", {id: b.dataset.prod}),
     "Produzindo. O cliente já foi avisado; quando ficar pronto a prévia vai para aprovação e você recebe um aviso."));
+  // abriu a aba = a agência viu: o portal do cliente passa de "A agência ainda não viu" para "Agência viu"
+  ps.filter(x => x.status === "novo" && !x.visto_em).forEach(x => api("/api/pedido/atualizar", {id: x.id, visto: true}).catch(() => {}));
 }
 const AUTO = ["post", "story", "reel"];
 function prodLinha(x) {

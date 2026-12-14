@@ -302,8 +302,30 @@ function montarPhone(el, p) {
 }
 const tipoNome = p => p.tipo === "reel" ? "Reel" : p.tipo === "carrossel" ? "Carrossel" : p.tipo === "story" ? "Story" : "Post";
 const pedidoAj = p => [...(p.historico || [])].reverse().find(h => h.acao === "pediu ajuste")?.texto;
-const ETAPAS_PED = [["novo", "Pedido recebido"], ["em_producao", "Em produção"], ["pronto", "Pronto para você aprovar"]];
-const ETXT_PED = {novo:"A agência recebeu o seu pedido.", em_producao:"A agência está produzindo o seu post agora."};
+/* Etapas do pedido (14/12/2026): o cliente vê em que pé está e quanto falta.
+   Enviado (a caminho da agência, até ~3 min) → A agência viu (visto_em) → Em produção (em_producao_em + previsão) → Pronto.
+   Previsão padrão de produção por tipo, contada do início da produção. Mude aqui se o ritmo mudar. */
+const PREV_MIN = {story: 30, post: 60, carrossel: 120, reel: 180, sugestao: 60, outro: 60};
+const NOME_PREV = {story: "Um story", post: "Um post com foto e legenda", carrossel: "Um carrossel", reel: "Um reel", sugestao: "A resposta", outro: "A resposta"};
+const ETAPAS_PED = [["enviado", "Enviado"], ["visto", "A agência viu"], ["em_producao", "Em produção"], ["pronto", "Pronto para você aprovar"]];
+const tipoPrev = x => x.tipo === "post" && (x.arquivos || []).filter(a => /\.(jpe?g|png|webp|heic)$/i.test(a)).length >= 3 ? "carrossel" : x.tipo;
+const durTxt = m => m < 60 ? `${m} min` : `${m / 60} h`;
+const deQ = q => new Date(q.replace(" ", "T") + ":00-03:00");   // "AAAA-MM-DD HH:MM" de Lages
+const horaTxt = d => { const hoje = new Date().toDateString() === d.toDateString();
+  return (hoje ? "hoje às " : d.toLocaleDateString("pt-BR", {day: "2-digit", month: "2-digit"}) + " às ") + d.toLocaleTimeString("pt-BR", {hour: "2-digit", minute: "2-digit"}); };
+function etapaPed(x) {   // [etapa atual, texto para o cliente]
+  const t = tipoPrev(x), m = PREV_MIN[t] || 60, leva = `${NOME_PREV[t] || "O pedido"} leva cerca de ${durTxt(m)} para ficar pronto.`;
+  if (x.na_fila) return ["enviado", "Seu pedido está a caminho da agência. Chega em até 3 minutos."];
+  if (x.status === "em_producao") {
+    const ini = x.em_producao_em ? deQ(x.em_producao_em) : null, fim = ini && new Date(ini.getTime() + m * 60000);
+    if (!fim) return ["em_producao", `A agência está produzindo o seu pedido. ${leva}`];
+    return ["em_producao", fim > new Date() ? `Em produção desde ${horaTxt(ini)}. Previsão: pronto ${horaTxt(fim)}.`
+      : `Em produção desde ${horaTxt(ini)}. Está levando um pouco mais que o previsto (${durTxt(m)}); assim que ficar pronto, aparece aqui.`];
+  }
+  if (x.visto_em) return ["em_producao", `A agência viu o seu pedido ${horaTxt(deQ(x.visto_em))}. A produção começa em seguida. ${leva}`];
+  return ["visto", "A agência recebeu o seu pedido, mas ainda não abriu. Assim que abrir, você vê aqui."];
+}
+const rotPed = x => x.na_fila ? "Enviando" : x.status === "novo" ? (x.visto_em ? "A agência viu" : "Recebido") : PST[x.status];
 function etapasHtml(et, lista = ETAPAS, rotulo = "Andamento do ajuste") {
   const i = lista.findIndex(x => x[0] === et);
   return `<ol class="etapas" style="grid-template-columns:repeat(${lista.length},1fr)" aria-label="${rotulo}">${lista.map(([k, n], j) => `<li class="${j < i || et === "pronto" ? "feito" : j === i ? "agora" : ""}"${j === i ? ' aria-current="step"' : ""}>${n}</li>`).join("")}</ol>`;
@@ -352,7 +374,7 @@ function vAprovar() {
       ${etapasHtml(p.ajuste_etapa)}<p class="muted" style="margin:10px 0 0;font-size:14px">${ETXT[p.ajuste_etapa]} Quando ficar pronto, o post aparece aqui para você aprovar.</p>
       ${pedidoAj(p) ? `<p class="pedido-aj"><b>Você pediu:</b> ${esc(pedidoAj(p))}</p>` : ""}</article>`).join("")
     + pedAbertos.map(x => `<article class="card"><div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><div><p class="tag">Seu pedido · ${esc(S.tipos_pedido[x.tipo] || x.tipo)}</p><h3 style="font-size:20px;margin-top:4px">Enviado em ${esc(hm(x.criado_em))}</h3></div></div>
-      ${etapasHtml(x.status, ETAPAS_PED, "Andamento do pedido")}<p class="muted" style="margin:10px 0 0;font-size:14px">${ETXT_PED[x.status]} Quando ficar pronto, o post aparece aqui para você aprovar.</p>
+      ${((e) => `${etapasHtml(e[0], ETAPAS_PED, "Andamento do pedido")}<p class="muted" style="margin:10px 0 0;font-size:14px">${esc(e[1])} Quando ficar pronto, o post aparece aqui para você aprovar.</p>`)(etapaPed(x))}
       ${x.texto ? `<p class="pedido-aj" style="white-space:pre-line;max-height:7.5em;overflow:hidden"><b>Você pediu:</b> ${esc(x.texto)}</p>` : ""}
       <p style="margin:10px 0 0"><button type="button" class="btn ghost" onclick="go('pedidos')">Ver o pedido e a conversa</button></p></article>`).join("")
     + (ps.length ? ps.map(p => `<article class="card" id="p-${esc(p.id)}">
@@ -485,7 +507,8 @@ function vPedidos() {
   const fechado = x => x.status === "concluido" || x.status === "recusado";
   const ps = [...S.pedidos].sort((a, b) => (fechado(a) - fechado(b)) || (b.criado_em || "").localeCompare(a.criado_em || ""));
   $("#view").innerHTML = ps.length ? ps.map(x => `<div class="card"><div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start">
-      <p class="tag">${esc(S.tipos_pedido[x.tipo] || x.tipo)} · ${hm(x.criado_em)}${x.data_desejada ? ` · para ${curto(x.data_desejada)}` : ""}</p><span class="status ${x.status}">${PST[x.status]}</span></div>
+      <p class="tag">${esc(S.tipos_pedido[x.tipo] || x.tipo)} · ${hm(x.criado_em)}${x.data_desejada ? ` · para ${curto(x.data_desejada)}` : ""}</p><span class="status ${x.status}">${rotPed(x)}</span></div>
+    ${fechado(x) ? "" : `<p class="muted" style="margin:8px 0 0;font-size:14px">${esc(etapaPed(x)[1])}</p>`}
     <p style="margin:8px 0 0;white-space:pre-line">${esc(x.texto) || `<span class="muted">(só anexos)</span>`}</p>
     ${x.arquivos.length ? `<div class="anexos">${x.arquivos.map(a => /\.(jpe?g|png|webp)$/i.test(a) ? `<img src="${arq(a)}" alt="" loading="lazy">` : `<span class="status erro">${esc(a.split(".").pop().toUpperCase())}</span>`).join("")}</div>` : ""}
     ${(x.conversa || []).length ? ((c) => fechado(x) ? `<details class="conv-d"><summary>Ver conversa (${x.conversa.length} mensage${x.conversa.length === 1 ? "m" : "ns"})</summary>${c}</details>` : c)(`<div class="conv">${x.conversa.map(m => `<p class="${m.quem === "cliente" ? "meu" : "deles"}">${m.quem === "cliente" ? "" : "<b>Agência</b> "}${esc(m.texto)}<small>${hm(m.quando)}</small></p>`).join("")}</div>`) : ""}
@@ -500,7 +523,8 @@ if (["aprovar", "agenda", "enviar", "pedidos"].includes(h0)) view = h0;
 load().catch(e => { $("#view").innerHTML = `<div class="vazio"><h3>Não foi possível abrir</h3><p style="margin:0">${esc(e.message)}</p></div>`; });
 let tique = 0;
 setInterval(() => { tique++;
-  const andando = S?.posts?.some(p => ["recebido", "encaminhado", "corrigindo"].includes(p.ajuste_etapa));
+  const andando = S?.posts?.some(p => ["recebido", "encaminhado", "corrigindo"].includes(p.ajuste_etapa))
+    || S?.pedidos?.some(x => x.status === "novo" || x.status === "em_producao");   // pedido andando: confere a cada 15 s
   if ((andando || tique % 6 === 0) && view !== "enviar" && !document.querySelector(".ajuste.on")) load().catch(() => {}); }, 15000);
 </script>
 </body>

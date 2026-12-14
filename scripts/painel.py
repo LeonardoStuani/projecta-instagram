@@ -849,14 +849,31 @@ def enviar_cliente(b):
     return {"ok": True}
 
 
+def marcar_pedido(p, status=None):
+    """Rastro das etapas do pedido (14/12/2026), para o portal mostrar ao cliente onde está e quanto falta:
+    visto_em (a agência abriu ou mexeu) → em_producao_em → concluido_em. Mesmo rastro no skill agencia."""
+    a = agora()
+    p.setdefault("visto_em", a)
+    if status and status != p.get("status"):
+        p["status"] = status
+        if status == "em_producao":
+            p["em_producao_em"] = a
+        elif status in ("concluido", "recusado"):
+            p["concluido_em"] = a
+        elif status == "novo":
+            p.pop("em_producao_em", None)
+
+
 def pedido_atualizar(b):
+    """Muda a situação, responde o cliente ou só marca "a agência viu" (b.visto, ao abrir a aba Pedidos)."""
     slug = _so_cliente()
     lista = clientes.pedidos(slug)
     p = next((x for x in lista if x["id"] == b.get("id")), None)
     if not p:
         raise SystemExit("Pedido não encontrado.")
-    if b.get("status") in ("novo", "em_producao", "concluido", "recusado"):
-        p["status"] = b["status"]
+    if b.get("visto") and p.get("visto_em"):
+        return {"ok": True}
+    marcar_pedido(p, b.get("status") if b.get("status") in ("novo", "em_producao", "concluido", "recusado") else None)
     if (b.get("resposta") or "").strip():
         p.setdefault("conversa", []).append({"quando": agora(), "quem": "agência", "texto": b["resposta"].strip()[:1500]})
     clientes.pedidos_salvar(slug, lista)
@@ -983,14 +1000,14 @@ def _concluir_producao(slug, pid, job):
             return
         if res.get("erro") or job.get("erro") or not res.get("post"):
             job.update(estado="erro", erro=res.get("erro") or job.get("erro") or "Sem peça produzida.")
-            p["status"] = "novo"   # volta para a fila; a mensagem de "recebemos" fica
+            marcar_pedido(p, "novo")   # volta para a fila; a mensagem de "recebemos" fica
             _avisar_leo(f"Pedido de {nome} não saiu", job["erro"][:180])
         else:
             cal = ig.cal_load()
             e = next((x for x in cal if x["id"] == res["post"]), None)
             if e is None:
                 job.update(estado="erro", erro=f"'{res['post']}' não entrou no calendário. Rode o preparar.")
-                p["status"] = "novo"
+                marcar_pedido(p, "novo")
                 _avisar_leo(f"Pedido de {nome} não saiu", job["erro"])
             else:
                 job["post"] = e["id"]
@@ -1000,7 +1017,7 @@ def _concluir_producao(slug, pid, job):
                     e["pedido"] = pid
                     historico(e, "agência", "enviou", (res.get("recado") or "").strip() or "Prévia do seu pedido.")
                     ig.cal_save(cal)
-                    p["status"] = "concluido"
+                    marcar_pedido(p, "concluido")
                     p.setdefault("conversa", []).append({"quando": agora(), "quem": "agência",
                         "texto": "Pronto! A prévia está na aba Aprovar: confira e aprove ou peça ajuste."})
                     job.update(estado="enviado", resumo=res.get("resumo", ""))
@@ -1097,7 +1114,7 @@ def pedido_produzir(b):
            "--permission-mode", "dontAsk", "--allowedTools", *permitir, "--disallowedTools", *negar]
     env = {**os.environ, "PYTHONUTF8": "1"}
     PRODUCAO[(slug, p["id"])] = {"estado": "rodando", "inicio": agora(), "passo": "Abrindo o Claude…", "modelo": modelo}
-    p["status"] = "em_producao"
+    marcar_pedido(p, "em_producao")
     p["producao"] = {"estado": "rodando", "inicio": agora(), "modelo": modelo}
     if not any(m.get("texto", "").startswith("Recebemos") for m in p.get("conversa", [])):
         p.setdefault("conversa", []).append({"quando": agora(), "quem": "agência",

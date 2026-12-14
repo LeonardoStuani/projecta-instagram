@@ -34,3 +34,8 @@ Criado em 12/12/2026.
 ## Anúncio (só se o post for impulsionado)
 - [ ] O post NÃO tem "Comenta PALAVRA"?
 - [ ] CTA "Chama no direct", sem pedir comentar, curtir, compartilhar, seguir, marcar ou salvar, sem promessa de resultado?
+
+## Pedido do portal (14/12/2026)
+- [ ] O pedido passou pelas etapas no pedidos.json (`visto_em`, `em_producao_em`, `concluido` + `concluido_em`)?
+- [ ] O post enviado tem `"pedido": "<id>"` no calendário e o pedido tem o recado "Pronto!" na conversa?
+- [ ] Rodei o autosync e o `conferir-portal.mjs` deu "CHEGOU"? Disse ao Leo quanto tempo levou?
