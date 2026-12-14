@@ -681,7 +681,7 @@
     "legenda": "media/24-reel-teste-google/legenda.txt",
     "data": "2026-12-14",
     "hora": "19:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "dica",
     "voz": "Muse (Helio)",
     "teste": {
@@ -733,7 +733,10 @@
       "horario_original": "2026-12-14 19:00",
       "agendado_para": "2026-12-14 19:00",
       "remanejado": false
-    }
+    },
+    "media_id": "18108279602570762",
+    "link": "https://www.instagram.com/reel/Dg8euEez8i9/",
+    "publicado_em": "2026-12-14 19:02"
   },
   {
     "id": "24-reel-teste-google-B",
@@ -744,7 +747,7 @@
     "legenda": "media/24-reel-teste-google-B/legenda.txt",
     "data": "2026-12-14",
     "hora": "19:00",
-    "status": "aprovado",
+    "status": "publicado",
     "voz": "Muse (Helio)",
     "teste": {
       "grupo": "t-2026-12-14-reel-teste-google",
@@ -802,7 +805,10 @@
       "horario_original": "2026-12-14 19:00",
       "agendado_para": "2026-12-14 19:00",
       "remanejado": false
-    }
+    },
+    "media_id": "18134839627858339",
+    "link": "https://www.instagram.com/reel/Dg8eyK9ve0I/",
+    "publicado_em": "2026-12-14 19:03"
   },
   {
     "id": "story-2026-12-11-dia-4",
