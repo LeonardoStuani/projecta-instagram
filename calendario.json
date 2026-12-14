@@ -613,7 +613,7 @@
     ],
     "data": "2026-12-14",
     "hora": "12:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "",
     "observacao": "Stories automáticos: Do pedido ao site no ar. Depois, no celular: quadro 4 (modelo para responder a caixinha); quadro 5 (Link: Falar no WhatsApp).",
     "story": {
@@ -631,7 +631,10 @@
         "acao": "agendou",
         "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
       }
-    ]
+    ],
+    "media_id": "18128102743912222",
+    "link": "",
+    "publicado_em": "2026-12-14 12:02"
   },
   {
     "id": "42-site-nao-vende",
