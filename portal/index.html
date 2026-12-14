@@ -302,9 +302,11 @@ function montarPhone(el, p) {
 }
 const tipoNome = p => p.tipo === "reel" ? "Reel" : p.tipo === "carrossel" ? "Carrossel" : p.tipo === "story" ? "Story" : "Post";
 const pedidoAj = p => [...(p.historico || [])].reverse().find(h => h.acao === "pediu ajuste")?.texto;
-function etapasHtml(et) {
-  const i = ETAPAS.findIndex(x => x[0] === et);
-  return `<ol class="etapas" aria-label="Andamento do ajuste">${ETAPAS.map(([k, n], j) => `<li class="${j < i || et === "pronto" ? "feito" : j === i ? "agora" : ""}"${j === i ? ' aria-current="step"' : ""}>${n}</li>`).join("")}</ol>`;
+const ETAPAS_PED = [["novo", "Pedido recebido"], ["em_producao", "Em produção"], ["pronto", "Pronto para você aprovar"]];
+const ETXT_PED = {novo:"A agência recebeu o seu pedido.", em_producao:"A agência está produzindo o seu post agora."};
+function etapasHtml(et, lista = ETAPAS, rotulo = "Andamento do ajuste") {
+  const i = lista.findIndex(x => x[0] === et);
+  return `<ol class="etapas" style="grid-template-columns:repeat(${lista.length},1fr)" aria-label="${rotulo}">${lista.map(([k, n], j) => `<li class="${j < i || et === "pronto" ? "feito" : j === i ? "agora" : ""}"${j === i ? ' aria-current="step"' : ""}>${n}</li>`).join("")}</ol>`;
 }
 /* aviso de ajuste pronto: notificação do navegador (se o cliente deixou) + destaque na tela */
 const VISTOS = "aj-pronto-" + SLUG;
@@ -337,6 +339,7 @@ function vAprovar() {
   const ps = S.posts.filter(p => p.status === "aguardando_cliente").sort((a, b) => (a.data || "9").localeCompare(b.data || "9"));
   const andando = S.posts.filter(p => ["recebido", "encaminhado", "corrigindo"].includes(p.ajuste_etapa));
   const prontos = ps.filter(p => p.ajuste_etapa === "pronto").length;
+  const pedAbertos = S.pedidos.filter(x => x.status === "novo" || x.status === "em_producao").sort((a, b) => (a.criado_em || "").localeCompare(b.criado_em || ""));
   const total = ps.length + aprovadosAgora;
   const fila = ps.length > 1 ? `<div class="card fila-ap"><div class="fila-topo"><b>${ps.length} esperando você</b><span class="muted" style="font-size:13px">${aprovadosAgora ? `${aprovadosAgora} aprovado${aprovadosAgora === 1 ? "" : "s"} agora` : "toque para ir direto"}</span></div>
     ${aprovadosAgora ? `<div class="prog" aria-hidden="true"><i style="width:${Math.round(aprovadosAgora / total * 100)}%"></i></div>` : ""}
@@ -348,6 +351,10 @@ function vAprovar() {
     + andando.map(p => `<article class="card"><div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><div><p class="tag">Seu pedido de ajuste · ${tipoNome(p)}</p><h3 style="font-size:20px;margin-top:4px">${p.data ? fmt(p.data) : "sem data"}</h3></div></div>
       ${etapasHtml(p.ajuste_etapa)}<p class="muted" style="margin:10px 0 0;font-size:14px">${ETXT[p.ajuste_etapa]} Quando ficar pronto, o post aparece aqui para você aprovar.</p>
       ${pedidoAj(p) ? `<p class="pedido-aj"><b>Você pediu:</b> ${esc(pedidoAj(p))}</p>` : ""}</article>`).join("")
+    + pedAbertos.map(x => `<article class="card"><div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><div><p class="tag">Seu pedido · ${esc(S.tipos_pedido[x.tipo] || x.tipo)}</p><h3 style="font-size:20px;margin-top:4px">Enviado em ${esc(hm(x.criado_em))}</h3></div></div>
+      ${etapasHtml(x.status, ETAPAS_PED, "Andamento do pedido")}<p class="muted" style="margin:10px 0 0;font-size:14px">${ETXT_PED[x.status]} Quando ficar pronto, o post aparece aqui para você aprovar.</p>
+      ${x.texto ? `<p class="pedido-aj" style="white-space:pre-line;max-height:7.5em;overflow:hidden"><b>Você pediu:</b> ${esc(x.texto)}</p>` : ""}
+      <p style="margin:10px 0 0"><button type="button" class="btn ghost" onclick="go('pedidos')">Ver o pedido e a conversa</button></p></article>`).join("")
     + (ps.length ? ps.map(p => `<article class="card" id="p-${esc(p.id)}">
     <div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><div><p class="tag">${p.tipo === "reel" ? "Reel" : p.tipo === "carrossel" ? "Carrossel" : p.tipo === "story" ? "Story" : "Post"} · sugerido para</p><h3 style="font-size:22px;margin-top:4px">${fmt(p.data)}${p.hora ? `, ${esc(p.hora)}` : ""}</h3></div>${p.ajuste_etapa === "pronto" ? `<span class="status pronto">Ajuste pronto</span>` : `<span class="status aguardando_cliente">Esperando você</span>`}</div>
     ${prazoHtml(p)}
@@ -360,7 +367,7 @@ function vAprovar() {
       <div class="chips" role="group" aria-label="Sugestões rápidas">${["Trocar a imagem", "Mudar o texto", "Mudar o dia ou horário", "Corrigir uma informação"].map(t => `<button type="button" class="chip" data-chip="${esc(p.id)}">${t}</button>`).join("")}</div>
       <textarea style="margin-top:8px" id="tx-${esc(p.id)}" placeholder="Ex.: trocar a foto da capa, corrigir o endereço, mudar o dia"></textarea>
       <button class="btn accent full" style="margin-top:10px" data-env="${esc(p.id)}">Enviar pedido de ajuste</button></div></article>`).join("")
-    : andando.length ? "" : `<div class="vazio"><h3>Nada para aprovar agora</h3><p style="margin:0">Quando a agência mandar um post, ele aparece aqui. Quer sugerir algo? Use <b>Enviar</b>.</p><p style="margin:14px 0 0"><button class="btn" onclick="go('enviar')">Enviar foto ou ideia</button></p></div>`);
+    : andando.length || pedAbertos.length ? "" : `<div class="vazio"><h3>Nada para aprovar agora</h3><p style="margin:0">Quando a agência mandar um post, ele aparece aqui. Quer sugerir algo? Use <b>Enviar</b>.</p><p style="margin:14px 0 0"><button class="btn" onclick="go('enviar')">Enviar foto ou ideia</button></p></div>`);
   ps.forEach(p => montarPhone($(`#p-${CSS.escape(p.id)} .phone-slot`), p));
   document.querySelectorAll("[data-pular]").forEach(b => b.onclick = () => $(`#p-${CSS.escape(b.dataset.pular)}`)?.scrollIntoView({behavior: "smooth", block: "start"}));
   document.querySelectorAll("[data-chip]").forEach(b => b.onclick = () => { const tx = $("#tx-" + CSS.escape(b.dataset.chip));
