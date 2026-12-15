@@ -20,6 +20,8 @@ Criado em 12/12/2026.
 - [ ] Não cita outro cliente nem a Projecta?
 - [ ] Reel: trilha e look diferentes dos dois reels vizinhos da mesma conta?
 - [ ] Story semanal: o link do adesivo é o WhatsApp do cliente? (quem posta é o cliente, à mão)
+- [ ] Story no calendário sai pela API sem adesivo: nenhum quadro diz "toca aqui", aponta link ou depende de enquete (link só "na bio").
+- [ ] Marca parceira do cliente (cupom, publi) está em `"parceiros"` do `cliente.json`.
 - [ ] O painel mostra o post sem "!" (checagem da legenda sem erro)? Rode depois do preparar, sempre no contexto do
       cliente (sem ele, valem as regras da Projecta): `ig.CTX.update(slug/root de clientes.contexto(slug))` e
       `painel.checar(painel.legenda_de(e), e)` para cada post novo. O checklist "benchmark" que o preparar imprime é o
@@ -39,3 +41,6 @@ Criado em 12/12/2026.
 - [ ] O pedido passou pelas etapas no pedidos.json (`visto_em`, `em_producao_em`, `concluido` + `concluido_em`)?
 - [ ] O post enviado tem `"pedido": "<id>"` no calendário e o pedido tem o recado "Pronto!" na conversa?
 - [ ] Rodei o autosync e o `conferir-portal.mjs` deu "CHEGOU"? Disse ao Leo quanto tempo levou?
+
+## Revisor externo (14/12/2026)
+- [ ] Rodei o agente `revisor-conteudo` (D:\PLANO\.claude\agents, abrir o Claude na pasta PLANO) nos posts novos e ele deu APROVADO?

@@ -37,3 +37,7 @@ Juntou em 12/12/2026 a conferência da `ig-ciclo`, o checklist da `projecta-inst
 
 ## Subir
 - [ ] Fiz `git pull --rebase` e depois `git push` (a VPS só vê o que está no GitHub)?
+
+## Revisor externo (14/12/2026)
+- [ ] Antes do push, rodei o agente `revisor-conteudo` (D:\PLANO\.claude\agents) nos posts novos e ele deu APROVADO?
+- [ ] O `git push` espera a liberação do Leo na Mesa do CEO (Escritório 3D) ou no VS Code.
