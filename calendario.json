@@ -858,7 +858,7 @@
     "legenda": "media/11-planilha-de-uma-pessoa/legenda.txt",
     "data": "2026-12-15",
     "hora": "18:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "dica",
     "historico": [
       {
@@ -881,7 +881,10 @@
       "horario_original": "2026-12-15 18:00",
       "agendado_para": "2026-12-15 18:00",
       "remanejado": false
-    }
+    },
+    "media_id": "18101155823148531",
+    "link": "https://www.instagram.com/p/Dg-8m9ODl1C/",
+    "publicado_em": "2026-12-15 18:02"
   },
   {
     "id": "story-2026-12-11-dia-5",
