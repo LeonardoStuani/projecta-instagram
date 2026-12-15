@@ -820,7 +820,7 @@
     ],
     "data": "2026-12-15",
     "hora": "12:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "",
     "observacao": "Stories automáticos: As perguntas que se repetem. Depois, no celular: quadro 4 (Enquete: Todo dia / Às vezes / Quase nunca); quadro 5 (Link: projectatech.com.br/analise-gratuita).",
     "story": {
@@ -838,7 +838,10 @@
         "acao": "agendou",
         "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
       }
-    ]
+    ],
+    "media_id": "17971163550224560",
+    "link": "",
+    "publicado_em": "2026-12-15 12:05"
   },
   {
     "id": "11-planilha-de-uma-pessoa",
