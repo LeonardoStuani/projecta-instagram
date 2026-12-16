@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Reel site: 3 perguntas · Projecta</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500&display=block" rel="stylesheet">
+<link rel="stylesheet" href="../../../scripts/video/base.css">
+<style>
+  .fundo{position:absolute;inset:0;background:#F3F1EA}
+  .marca{left:120px;top:140px;color:var(--ink)}.ilus{right:120px;top:148px;color:#6f6a60}
+  .cena{position:absolute;left:0;right:0;top:80px;bottom:-80px}
+  .tit{position:absolute;left:120px;right:120px;text-align:center;font-family:var(--display);font-weight:700;font-size:108px;line-height:1.02;letter-spacing:-.05em;color:var(--ink)}
+  .tit em{font-size:1.06em;letter-spacing:-.02em}
+  .ln{overflow:hidden;padding:0 0 .14em}.ln>span{display:block;will-change:transform}
+  .sub{position:absolute;left:120px;right:120px;text-align:center;font-size:46px;line-height:1.3;color:var(--ink)}
+  .card{position:absolute;left:120px;width:840px;height:120px;border-radius:24px;background:#fffefb;border:3px solid #111110;box-shadow:0 12px 24px rgba(17,17,16,.12);
+    display:flex;align-items:center;gap:28px;padding:0 36px;font:600 46px var(--sans);color:var(--ink)}
+  .card .cx{position:relative;flex:none;width:58px;height:58px;border-radius:50%;border:5px dashed #6f6a60}
+  .card .ck{position:absolute;left:8px;top:-22px;font:700 70px/1 var(--sans);color:var(--accent)}
+  .busca{position:absolute;left:120px;top:300px;width:840px}
+  .barra{height:104px;border-radius:52px;background:#fffefb;border:3px solid #111110;display:flex;align-items:center;padding:0 40px;font:500 40px var(--sans);color:var(--ink)}
+  .res{margin-top:26px;border-radius:24px;border:3px solid #111110;background:#fffefb;padding:26px 34px}
+  .res b{display:block;font:600 24px "JetBrains Mono",monospace;color:#6f6a60;margin-bottom:8px}
+  .res span{display:block;font:600 40px var(--sans);color:var(--ink)}
+  .res.alvo{background:#111110}.res.alvo b{color:#b8b2a4}.res.alvo span{color:var(--paper)}
+  .it{position:absolute;left:120px;width:840px;height:120px;border-radius:24px;background:#fffefb;border:3px solid #111110;display:flex;align-items:center;gap:28px;padding:0 36px;font:600 44px var(--sans);color:var(--ink)}
+  .it .cx{position:relative;flex:none;width:58px;height:58px;border-radius:13px;border:5px solid #111110}
+  .it .ck{position:absolute;left:4px;top:-24px;font:700 70px/1 var(--sans);color:var(--accent)}
+  .rodape{bottom:auto;top:1560px;color:#6f6a60}.rodape b{color:var(--ink);font-weight:600}
+</style>
+</head>
+<body>
+<div class="palco" id="palco">
+  <div class="fundo"></div>
+  <div class="marca">projecta<i>.</i>tech</div><div class="ilus">Ilustrativo · Lages</div>
+
+  <div class="cena" id="c1">
+    <div class="tit" id="t1" style="top:300px"><div class="ln"><span>O seu site responde</span></div><div class="ln"><span><em>3 perguntas?</em></span></div></div>
+    <div class="card" id="q1" style="top:640px"><div class="cx"><div class="ck" id="k1">✓</div></div>Onde fica?</div>
+    <div class="card" id="q2" style="top:800px"><div class="cx"><div class="ck" id="k2">✓</div></div>Que horas abre?</div>
+    <div class="card" id="q3" style="top:960px"><div class="cx"><div class="ck" id="k3">✓</div></div>Como eu chamo?</div>
+  </div>
+
+  <div class="cena" id="c2">
+    <div class="busca"><div class="barra">sua empresa em lages</div>
+      <div class="res alvo" id="rs1"><b>1º · CONCORRENTE</b><span>Endereço, horário e botão de WhatsApp</span></div>
+      <div class="res" id="rs2"><b>2º · SUA EMPRESA</b><span>Cadê o endereço? Cadê o horário?</span></div>
+    </div>
+    <div class="tit" id="t2" style="top:900px"><div class="ln"><span>Quem não acha,</span></div><div class="ln"><span><em>volta pro Google.</em></span></div></div>
+  </div>
+
+  <div class="cena" id="c3">
+    <div class="tit" id="t3" style="top:300px;font-size:92px"><div class="ln"><span>Comece por aqui:</span></div></div>
+    <div class="it" id="i1" style="top:470px"><div class="cx"><div class="ck" id="j1">✓</div></div>Endereço no topo</div>
+    <div class="it" id="i2" style="top:630px"><div class="cx"><div class="ck" id="j2">✓</div></div>Horário à vista</div>
+    <div class="it" id="i3" style="top:790px"><div class="cx"><div class="ck" id="j3">✓</div></div>Botão do WhatsApp</div>
+  </div>
+
+  <div class="cena" id="c4">
+    <div class="tit" id="t4" style="top:560px;font-size:120px"><div class="ln"><span>Quer ver o seu</span></div><div class="ln"><span>com outros olhos?</span></div></div>
+    <div class="sub" id="cta" style="top:1000px;font-size:56px">Comenta <em style="font-size:1.1em">SITE</em></div>
+    <div class="sub" id="sub" style="top:1140px">Eu olho com você, no direct.</div>
+  </div>
+  <div class="rodape" id="rodape"><b>projectatech.com.br</b> · Lages-SC</div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="../../../scripts/video/kit.js"></script>
+<script>
+window.montar = (tl) => {
+  const E = "expo.out";
+  const mask = (s, at, d = 0.7) => tl.fromTo(s + " .ln>span", { yPercent: 115 }, { yPercent: 0, duration: d, ease: E, stagger: 0.08 }, at);
+  const unmask = (s, at) => tl.to(s + " .ln>span", { yPercent: -115, duration: 0.3, ease: "power3.in", stagger: 0.04 }, at);
+  const pop = (s, at) => tl.fromTo(s, { autoAlpha: 0, y: 40, scale: 0.94 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(1.6)" }, at);
+  const tick = (k, at) => tl.fromTo(k, { autoAlpha: 0, scale: 0.3, rotation: -25 }, { autoAlpha: 1, scale: 1, rotation: 0, duration: 0.4, ease: "back.out(2.4)", transformOrigin: "50% 60%" }, at);
+  gsap.set(["#c2", "#c3", "#c4", "#cta", "#sub", "#rodape", "#k1", "#k2", "#k3", "#j1", "#j2", "#j3", "#rs1", "#rs2"], { autoAlpha: 0 });
+  gsap.set("#t2 .ln>span, #t3 .ln>span, #t4 .ln>span", { yPercent: 115 });
+  // BEAT 1 (0–3.4): gancho no quadro 0, as 3 perguntas
+  tl.fromTo("#c1", { scale: 1 }, { scale: 1.04, duration: 3.4, ease: "none", transformOrigin: "50% 30%" }, 0);
+  tick("#k1", 1.2); tick("#k2", 1.9); // a terceira fica sem marca: é a pergunta do vídeo
+  tl.to("#c1", { autoAlpha: 0, duration: 0.01 }, 3.4);
+  // BEAT 2 (3.4–6.4): quem não acha, volta pro Google
+  tl.set("#c2", { autoAlpha: 1 }, 3.4);
+  tl.fromTo("#c2", { scale: 1.07 }, { scale: 1, duration: 0.5, ease: E }, 3.4);
+  pop("#rs1", 3.7); pop("#rs2", 4.4); mask("#t2", 4.9);
+  tl.to("#c2", { autoAlpha: 0, duration: 0.01 }, 6.6);
+  // BEAT 3 (6.6–9.2): comece por aqui
+  tl.set("#c3", { autoAlpha: 1 }, 6.6);
+  tl.fromTo("#c3", { scale: 1.07 }, { scale: 1, duration: 0.5, ease: E }, 6.6);
+  mask("#t3", 6.7);
+  [["#i1", "#j1", 7.2], ["#i2", "#j2", 7.8], ["#i3", "#j3", 8.4]].forEach(([i, j, a]) => { pop(i, a); tick(j, a + 0.35); });
+  tl.to("#c3", { autoAlpha: 0, duration: 0.01 }, 9.4);
+  // BEAT 4 (9.4–12): CTA
+  tl.set("#c4", { autoAlpha: 1 }, 9.4);
+  mask("#t4", 9.5, 0.8);
+  tl.fromTo("#cta", { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 0.6, ease: E }, 10.2);
+  tl.fromTo("#sub", { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 0.6, ease: E }, 10.7);
+  tl.fromTo("#rodape", { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.5 }, 10.5);
+  tl.to({}, { duration: 0.01 }, 12);
+};
+</script>
+</body>
+</html>

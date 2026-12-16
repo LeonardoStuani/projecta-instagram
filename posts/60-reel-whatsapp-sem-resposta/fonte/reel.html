@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Reel WhatsApp sem resposta · Projecta</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500&display=block" rel="stylesheet">
+<link rel="stylesheet" href="../../../scripts/video/base.css">
+<style>
+  .fundo{position:absolute;inset:0;background:#111110}
+  .marca{left:120px;top:140px}.ilus{right:120px;top:148px;color:#b8b2a4}
+  .cena{position:absolute;left:0;right:0;top:50px;bottom:-50px}
+  .tit{position:absolute;left:120px;right:120px;text-align:center;font-family:var(--display);font-weight:700;font-size:108px;line-height:1.02;letter-spacing:-.05em;color:var(--paper)}
+  .tit em{font-size:1.06em;letter-spacing:-.02em}
+  .ln{overflow:hidden;padding:0 0 .14em}.ln>span{display:block;will-change:transform}
+  .sub{position:absolute;left:120px;right:120px;text-align:center;font-size:46px;line-height:1.3;color:#d8d3c6}
+  .chat{position:absolute;left:120px;top:300px;width:840px;height:620px;border-radius:28px;background:#1f1d1a;border:2px solid #34302a;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+  .chat>b{position:absolute;left:0;right:0;top:0;height:84px;background:#2a2723;border-bottom:2px solid #34302a;font:600 32px var(--sans);color:var(--paper);display:flex;align-items:center;padding-left:34px;gap:16px}
+  .chat>b i{width:14px;height:14px;border-radius:50%;background:#35c27a}
+  .msg{position:absolute;max-width:640px;padding:22px 30px;border-radius:26px;font-size:36px;font-weight:600;line-height:1.25}
+  .msg small{display:block;margin-top:8px;font:500 20px "JetBrains Mono",monospace;opacity:.75}
+  .de{left:30px;background:var(--paper);color:var(--ink);border-bottom-left-radius:8px}
+  .eu{right:30px;background:var(--accent);color:#fff;border-bottom-right-radius:8px}
+  .hora{position:absolute;left:50%;top:-40px;transform:translateX(-50%);font:500 30px "JetBrains Mono",monospace;color:var(--paper);background:#2a2723;border:2px solid #34302a;border-radius:999px;padding:10px 26px;white-space:nowrap}
+  .rodape{bottom:auto;top:1560px;color:#b8b2a4}.rodape b{color:var(--paper);font-weight:600}
+</style>
+</head>
+<body>
+<div class="palco" id="palco">
+  <div class="fundo"></div>
+  <div class="marca">projecta<i>.</i>tech</div><div class="ilus">Ilustrativo</div>
+
+  <div class="cena" id="c1">
+    <div class="chat" id="chat"><b><i></i>Cliente · online</b>
+      <div class="msg de" id="m1" style="top:130px">Oi, vocês atendem hoje?<small id="h1">11:02 · visto</small></div>
+      <div class="msg de" id="m2" style="top:290px">Alguém aí?<small>13:40</small></div>
+      <div class="msg de" id="m3" style="top:450px">Obrigado, já resolvi com outra empresa.<small>14:07</small></div>
+    </div>
+    <div class="hora" id="hr" style="top:228px">11:02</div>
+    <div class="tit" id="t1" style="top:1010px"><div class="ln"><span>Cliente chamou</span></div><div class="ln"><span>no WhatsApp.</span></div><div class="ln"><span><em>Ninguém respondeu.</em></span></div></div>
+    <div class="tit" id="t2" style="top:1010px"><div class="ln"><span>Três horas depois,</span></div><div class="ln"><span>ele já <em>fechou</em></span></div><div class="ln"><span>com outro.</span></div></div>
+  </div>
+
+  <div class="cena" id="c2">
+    <div class="chat" id="chat2"><b><i></i>Sua empresa</b>
+      <div class="msg de" style="top:130px">Oi, vocês atendem hoje?<small>11:02</small></div>
+      <div class="msg eu" id="r1" style="top:270px;max-width:700px">Olá! Atendemos de seg a sáb, 8h às 18h.<small>11:02 · resposta automática</small></div>
+      <div class="msg eu" id="r2" style="top:440px;max-width:700px">Endereço e mapa aqui embaixo. Já já um atendente te chama.<small>11:02</small></div>
+    </div>
+    <div class="tit" id="t3" style="top:1010px"><div class="ln"><span>Uma resposta automática</span></div><div class="ln"><span><em>segura o cliente.</em></span></div></div>
+  </div>
+
+  <div class="cena" id="c3">
+    <div class="tit" id="t4" style="top:620px;font-size:120px"><div class="ln"><span>Quer o modelo</span></div><div class="ln"><span>de resposta?</span></div></div>
+    <div class="sub" id="cta" style="top:1060px;font-size:56px;color:var(--paper)">Comenta <em style="font-size:1.1em">RESPOSTA</em></div>
+    <div class="sub" id="sub" style="top:1200px">Eu te mando no direct.</div>
+  </div>
+  <div class="rodape" id="rodape"><b>projectatech.com.br</b> · Lages-SC</div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="../../../scripts/video/kit.js"></script>
+<script>
+window.montar = (tl) => {
+  const E = "expo.out";
+  const mask = (s, at, d = 0.7) => tl.fromTo(s + " .ln>span", { yPercent: 115 }, { yPercent: 0, duration: d, ease: E, stagger: 0.08 }, at);
+  const unmask = (s, at) => tl.to(s + " .ln>span", { yPercent: -115, duration: 0.3, ease: "power3.in", stagger: 0.04 }, at);
+  const pop = (s, at) => tl.fromTo(s, { autoAlpha: 0, y: 40, scale: 0.94 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(1.6)" }, at);
+  gsap.set(["#c2", "#c3", "#m2", "#m3", "#r1", "#r2", "#cta", "#sub", "#rodape"], { autoAlpha: 0 });
+  gsap.set("#t2 .ln>span, #t3 .ln>span, #t4 .ln>span", { yPercent: 115 });
+  // BEAT 1 (0–3.0): gancho no quadro 0; relógio avança e as mensagens ficam sem resposta
+  tl.fromTo("#c1", { scale: 1 }, { scale: 1.05, duration: 3, ease: "none", transformOrigin: "50% 30%" }, 0);
+  const rel = { v: 0 }; const hs = ["11:02", "12:15", "13:40", "14:07"];
+  tl.to(rel, { v: 3, duration: 1.8, ease: "none", onUpdate: () => { document.getElementById("hr").textContent = hs[Math.min(3, Math.round(rel.v))]; } }, 0.5);
+  pop("#m2", 1.0); pop("#m3", 1.9);
+  unmask("#t1", 2.55); mask("#t2", 2.8, 0.6);
+  tl.to("#c1", { autoAlpha: 0, duration: 0.01 }, 5.4);
+  // BEAT 2 (5.4–8.4): a resposta automática
+  tl.set("#c2", { autoAlpha: 1 }, 5.4);
+  tl.fromTo("#c2", { scale: 1.07 }, { scale: 1, duration: 0.5, ease: E }, 5.4);
+  mask("#t3", 5.6);
+  pop("#r1", 6.2); pop("#r2", 7.0);
+  tl.to("#c2", { autoAlpha: 0, duration: 0.01 }, 8.4);
+  // BEAT 3 (8.4–12): CTA
+  tl.set("#c3", { autoAlpha: 1 }, 8.4);
+  mask("#t4", 8.5, 0.8);
+  tl.fromTo("#cta", { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 0.6, ease: E }, 9.3);
+  tl.fromTo("#sub", { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 0.6, ease: E }, 9.8);
+  tl.fromTo("#rodape", { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.5 }, 9.8);
+  tl.to({}, { duration: 0.01 }, 12);
+};
+</script>
+</body>
+</html>
