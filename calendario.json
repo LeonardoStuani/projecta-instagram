@@ -896,7 +896,7 @@
     ],
     "data": "2026-12-16",
     "hora": "12:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "",
     "observacao": "Stories automáticos: Instagram ou site?. Depois, no celular: quadro 4 (Enquete: Precisa dos dois / Só Instagram basta); quadro 5 (Link: Falar no WhatsApp).",
     "story": {
@@ -914,7 +914,10 @@
         "acao": "agendou",
         "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
       }
-    ]
+    ],
+    "media_id": "17985355620134489",
+    "link": "",
+    "publicado_em": "2026-12-16 12:04"
   },
   {
     "id": "25-reel-instagram-nao-e-site",
