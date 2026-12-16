@@ -7,7 +7,7 @@ Enquanto você descansa com a família, tem cliente em Lages procurando horário
 
 Feliz Natal, Lages. Que a mesa esteja cheia e o WhatsApp, calmo.
 
-Comenta ABERTO se a sua empresa também precisa de um site que trabalha no feriado.
+Sua empresa abre no feriado? Comenta ABERTO.
 
 (Cena ilustrativa: dados e conversa de exemplo.)
 
