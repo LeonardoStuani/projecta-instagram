@@ -928,7 +928,7 @@
     "legenda": "media/25-reel-instagram-nao-e-site/legenda.txt",
     "data": "2026-12-16",
     "hora": "18:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "dica",
     "voz": "Muse (Helio)",
     "versao": "20261206180427",
@@ -947,7 +947,10 @@
         "acao": "agendou",
         "texto": "Agendado automaticamente para 2026-12-16 18:00."
       }
-    ]
+    ],
+    "media_id": "18028100405989076",
+    "link": "https://www.instagram.com/reel/DhBhP18vFq1/",
+    "publicado_em": "2026-12-16 18:00"
   },
   {
     "id": "story-2026-12-11-dia-6",
