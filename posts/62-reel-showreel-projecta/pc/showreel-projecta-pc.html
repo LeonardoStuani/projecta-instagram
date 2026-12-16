@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Showreel Projecta Tech — PC 1920×1080</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@500;600;700&display=block" rel="stylesheet">
+<style>
+  :root { --ink:#0b0b0a; --paper:#F3F1EA; --acc:#F04E12; --acc2:#ff8a4c; --mute:rgba(243,241,234,.6); }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { height:100%; background:#000; overflow:hidden; }
+  body { font-family:"Instrument Sans",Arial,sans-serif; color:var(--paper); }
+  #stage { position:absolute; left:50%; top:50%; width:1920px; height:1080px; transform-origin:center; background:var(--ink); overflow:hidden; }
+  .bg { position:absolute; inset:0; background:
+      radial-gradient(900px 640px at var(--gx,80%) var(--gy,15%), rgba(240,78,18,.28), transparent 62%),
+      radial-gradient(800px 700px at 8% 100%, rgba(240,78,18,.12), transparent 64%), var(--ink); }
+  .grain { position:absolute; inset:0; opacity:.06; pointer-events:none; z-index:60;
+    background-image:radial-gradient(rgba(255,255,255,.8) 1px, transparent 1px); background-size:4px 4px; }
+  .scene { position:absolute; inset:0; visibility:hidden; overflow:hidden; }
+  #label { position:absolute; top:56px; left:120px; z-index:55; font:700 20px/1 "Instrument Sans"; letter-spacing:.3em; color:rgba(243,241,234,.7); visibility:hidden; }
+  #label i { font-style:normal; color:var(--acc); }
+
+  .word { font-family:"Bricolage Grotesque",sans-serif; font-weight:800; font-size:300px; line-height:.84; letter-spacing:-.055em; text-transform:uppercase; }
+  .word .c { display:inline-block; } .dot { color:var(--acc); }
+  .mask { display:block; overflow:hidden; padding-bottom:.05em; }
+  .wordwrap { position:absolute; left:140px; right:140px; top:0; bottom:0; display:flex; flex-direction:column; justify-content:center; }
+  .sub { margin-top:44px; font-size:52px; font-weight:600; line-height:1.15; }
+  .sub b { color:var(--acc2); font-weight:700; }
+
+  /* abertura */
+  #room { position:absolute; inset:0; background:radial-gradient(1200px 500px at 50% 96%, rgba(240,78,18,.16), transparent 70%), radial-gradient(1500px 900px at 50% 40%, #17120f, #050404 70%); }
+  #world { position:absolute; inset:0; transform-origin:960px 480px; }
+  .desk { position:absolute; left:-300px; right:-300px; top:780px; bottom:-200px; background:linear-gradient(180deg,#1a1410,#0a0807 40%); border-top:2px solid rgba(255,160,110,.12); }
+  .monitor { position:absolute; left:610px; top:280px; width:700px; height:400px; border-radius:18px; background:#0e0e0e;
+    box-shadow:0 0 0 2px #262321, 0 40px 120px rgba(0,0,0,.8), 0 0 180px rgba(240,78,18,.18); }
+  .stand { position:absolute; left:920px; top:678px; width:80px; height:90px; background:linear-gradient(90deg,#1d1a18,#2b2724,#1d1a18); }
+  .foot { position:absolute; left:840px; top:762px; width:240px; height:24px; border-radius:8px; background:#24201d; }
+  .keyboard { position:absolute; left:640px; top:850px; width:640px; height:150px; border-radius:16px; background:#141210;
+    transform:perspective(700px) rotateX(50deg); transform-origin:50% 0; padding:14px; display:grid; grid-template-columns:repeat(16,1fr); gap:6px;
+    box-shadow:0 0 70px rgba(240,78,18,.45), inset 0 0 0 2px rgba(255,140,80,.25); }
+  .keyboard span { border-radius:4px; background:#221d19; box-shadow:0 0 10px rgba(240,78,18,.55), inset 0 -2px 0 rgba(240,78,18,.7); }
+  #screen { position:absolute; left:640px; top:300px; width:640px; height:360px; overflow:hidden; background:var(--ink); }
+  #screen-in { position:absolute; left:0; top:0; width:1920px; height:1080px; transform:scale(.33333); transform-origin:0 0; }
+
+  /* carregador */
+  .line { position:absolute; left:0; right:0; top:760px; height:4px; background:rgba(243,241,234,.14); }
+  .line .fill { position:absolute; inset:0; transform-origin:0 50%; background:linear-gradient(90deg,#b83306,var(--acc) 70%,var(--acc2)); box-shadow:0 0 24px rgba(240,78,18,.8); }
+  .ld-r { position:absolute; right:120px; top:800px; text-align:right; }
+  .ld-r small { display:block; font-size:22px; font-weight:700; letter-spacing:.3em; color:var(--mute); }
+  .ld-r b { display:block; font-family:"Bricolage Grotesque"; font-size:120px; font-weight:800; letter-spacing:-.05em; line-height:1; margin-top:8px; }
+  .ld-l { position:absolute; left:120px; top:808px; }
+  .mascot { position:absolute; width:180px; height:240px; margin-left:-90px; }
+  .mascot svg { width:100%; height:100%; overflow:visible; }
+
+  /* logo (site-projecta-tech/src/components/Logo.tsx) */
+  .logo { display:inline-flex; align-items:center; gap:.3em; font-family:"Bricolage Grotesque"; font-weight:700; letter-spacing:-.04em; white-space:nowrap; color:var(--paper); }
+  .logo svg { height:1.18em; width:auto; } .logo .dt { color:var(--acc); }
+  .center { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; }
+  .halo { position:absolute; left:50%; top:50%; width:1300px; height:1300px; margin:-650px 0 0 -650px; border-radius:50%;
+    background:radial-gradient(circle, rgba(240,78,18,.40), rgba(240,78,18,.07) 45%, transparent 68%); }
+
+  /* janelas */
+  .win { position:absolute; background:#fbfaf6; color:#151412; border-radius:26px; overflow:hidden; box-shadow:0 60px 160px rgba(0,0,0,.6); }
+  .win.dark { background:#151412; color:var(--paper); border:2px solid rgba(243,241,234,.1); }
+  .bar3 { height:64px; display:flex; align-items:center; gap:12px; padding:0 26px; background:#ece7dc; }
+  .win.dark .bar3 { background:#1f1d1a; }
+  .bar3 i { width:14px; height:14px; border-radius:50%; background:#cfc8ba; } .win.dark .bar3 i { background:#3a3632; }
+  .url { margin-left:20px; flex:1; height:40px; border-radius:20px; background:#fff; display:flex; align-items:center; padding:0 22px; font-size:22px; font-weight:600; color:#5a554c; }
+  .win.dark .url { background:#2a2724; color:var(--mute); }
+  .hero-maju { position:relative; height:100%; padding:60px 64px; background:linear-gradient(120deg,#fff6ef,#fde3d6); }
+  .hero-maju h3 { font-family:"Bricolage Grotesque"; font-size:84px; letter-spacing:-.04em; line-height:.95; color:#3b1d14; }
+  .hero-maju p { margin-top:18px; font-size:30px; color:#6b4a3e; max-width:560px; }
+  .btn { display:inline-flex; align-items:center; gap:12px; margin-top:34px; background:#1fa855; color:#fff; border-radius:99px; padding:18px 30px; font-size:26px; font-weight:700; }
+  .cake { position:absolute; right:60px; top:70px; width:360px; height:360px; border-radius:50%; background:radial-gradient(circle at 40% 35%, #fff, #f7c6b3 45%, #e48f76 80%); box-shadow:0 40px 80px rgba(160,70,40,.25); }
+  .cake::after { content:""; position:absolute; left:110px; top:-60px; width:140px; height:140px; border-radius:50%; background:radial-gradient(circle at 40% 35%, #ffe9e0, #f2a58c 70%); }
+  .hero-eixo { height:100%; padding:44px 46px; background:linear-gradient(160deg,#10243a,#1b3c5e); color:#fff; }
+  .hero-eixo h3 { font-family:"Bricolage Grotesque"; font-size:52px; letter-spacing:-.03em; line-height:1; }
+  .hero-eixo p { margin-top:14px; font-size:24px; color:#bcd0e4; }
+  .hero-eixo .blk { margin-top:30px; height:150px; border-radius:16px; background:repeating-linear-gradient(90deg, rgba(255,255,255,.08) 0 60px, rgba(255,255,255,.03) 60px 62px); }
+
+  /* pop-ups de crescimento */
+  .pop { position:absolute; z-index:50; display:flex; align-items:center; gap:20px; padding:20px 30px 20px 20px; border-radius:24px;
+    background:rgba(250,249,245,.97); color:#151412; box-shadow:0 30px 80px rgba(0,0,0,.5), 0 0 0 3px rgba(240,78,18,.0); opacity:0; white-space:nowrap; }
+  .pop .ic { width:64px; height:64px; border-radius:18px; display:grid; place-items:center; font:700 32px "Segoe UI Symbol","Segoe UI Emoji",Arial; color:#fff; background:var(--acc); flex:none; }
+  .pop .ic.g { background:#1fa855; } .pop .ic.d { background:#151412; }
+  .pop b { display:block; font-family:"Bricolage Grotesque"; font-size:34px; letter-spacing:-.02em; }
+  .pop small { display:block; font-size:21px; color:#6a645a; font-weight:600; margin-top:2px; }
+  .pop .plus { font-family:"Bricolage Grotesque"; font-weight:800; font-size:44px; color:var(--acc); margin-left:10px; }
+  #pflash { position:absolute; inset:0; z-index:49; pointer-events:none; opacity:0; background:radial-gradient(circle at var(--fx,50%) var(--fy,50%), rgba(255,200,170,.35), transparent 40%); }
+
+  /* kanban Mesa Posta */
+  .cols { position:absolute; left:120px; right:120px; top:200px; bottom:150px; display:grid; grid-template-columns:repeat(3,1fr); gap:34px; }
+  .col { background:#151412; border:2px solid rgba(243,241,234,.08); border-radius:30px; padding:30px; }
+  .col h4 { font-size:26px; letter-spacing:.2em; text-transform:uppercase; color:var(--mute); margin-bottom:22px; display:flex; justify-content:space-between; }
+  .col h4 i { font-style:normal; width:14px; height:14px; border-radius:50%; margin-top:6px; }
+  .tk { position:absolute; width:500px; background:#fbfaf6; color:#151412; border-radius:22px; padding:26px 30px; box-shadow:0 20px 50px rgba(0,0,0,.4); }
+  .tk b { font-family:"Bricolage Grotesque"; font-size:42px; letter-spacing:-.03em; display:block; }
+  .tk span { font-size:24px; color:#6a645a; font-weight:600; }
+  .mp-title { position:absolute; left:120px; top:110px; font-family:"Bricolage Grotesque"; font-size:56px; letter-spacing:-.03em; font-weight:800; }
+  .mp-title span { font-family:"Instrument Sans"; font-size:26px; color:var(--mute); font-weight:600; margin-left:18px; letter-spacing:0; }
+
+  /* sistemas */
+  .task { display:flex; align-items:center; gap:20px; font-size:32px; font-weight:600; padding:16px 0; }
+  .ck { width:46px; height:46px; border-radius:14px; border:4px solid rgba(243,241,234,.3); position:relative; flex:none; }
+  .ck .f { position:absolute; inset:-4px; border-radius:14px; background:var(--acc); transform:scale(0); display:grid; place-items:center; }
+  .ck svg { width:26px; height:26px; }
+  .bars { display:flex; align-items:flex-end; gap:18px; height:230px; margin:20px 0; }
+  .bars i { flex:1; border-radius:12px 12px 4px 4px; background:linear-gradient(180deg,var(--acc2),var(--acc)); transform-origin:bottom; }
+  .bars i.d { background:rgba(243,241,234,.14); }
+  .stt { display:flex; gap:18px; } .stt div { flex:1; background:#1f1d1a; border-radius:20px; padding:22px; font-size:26px; font-weight:700; color:var(--mute); }
+  .pl { position:relative; height:50px; margin-top:12px; } .pl span { position:absolute; left:0; top:0; border-radius:99px; padding:8px 20px; font-size:24px; font-weight:700; }
+  .pp { background:rgba(243,241,234,.1); color:var(--paper); } .po { background:rgba(240,78,18,.2); color:var(--acc2); }
+
+  /* rede */
+  .net { position:absolute; inset:0; }
+  .net svg.lines { position:absolute; inset:0; width:1920px; height:1080px; }
+  .node { position:absolute; transform:translate(-50%,-50%); background:#1a1816; border:2px solid rgba(243,241,234,.14); border-radius:24px; padding:20px 28px; white-space:nowrap; text-align:left; }
+  .node b { display:block; font-family:"Bricolage Grotesque"; font-size:34px; letter-spacing:-.02em; }
+  .node small { display:block; margin-top:4px; font-size:20px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--acc2); }
+  .gain { position:absolute; transform:translate(-50%,-50%); background:var(--acc); color:#fff; border-radius:99px; padding:16px 30px; font-family:"Bricolage Grotesque"; font-weight:800; font-size:34px; letter-spacing:-.02em; white-space:nowrap; box-shadow:0 20px 60px rgba(240,78,18,.45); }
+
+  #flash { position:absolute; inset:0; background:var(--paper); opacity:0; z-index:58; pointer-events:none; }
+  #controls { position:fixed; right:18px; bottom:18px; z-index:10; display:flex; gap:10px; }
+  #controls button { font:700 15px Arial; padding:12px 18px; border-radius:999px; border:1px solid #444; background:#111; color:#fff; cursor:pointer; }
+  body.capture #controls { display:none; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+  <symbol id="mark" viewBox="0 0 40 48"><path d="M2 14 L20 2 L38 14 V26 L14 40 V46 H2 Z M14 20 V31 L26 23 V18 L20 14 Z" fill="currentColor" fill-rule="evenodd"/><path d="M16 36 L38 24 V36 L27 46 Z" fill="#F04E12"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></symbol>
+  <!-- mascote da Projecta: corpo laranja, capacete papel, visor escuro, marca no peito -->
+  <symbol id="bot" viewBox="0 0 120 160">
+    <ellipse cx="60" cy="156" rx="34" ry="5" fill="rgba(0,0,0,.45)"/>
+    <g class="legB"><rect x="62" y="108" width="16" height="44" rx="8" fill="#2a2522"/></g>
+    <g class="armB"><rect x="84" y="66" width="13" height="38" rx="6.5" fill="#c23c0a"/></g>
+    <g class="bodyG">
+      <rect x="30" y="58" width="60" height="58" rx="18" fill="#F04E12"/>
+      <g transform="translate(50 74) scale(.5)"><use href="#mark" width="40" height="48" style="color:#F3F1EA"/></g>
+      <rect x="22" y="6" width="76" height="58" rx="24" fill="#F3F1EA"/>
+      <rect x="32" y="20" width="56" height="30" rx="13" fill="#141210"/>
+      <rect class="eye" x="66" y="28" width="12" height="12" rx="4" fill="#F04E12"/>
+      <rect x="22" y="40" width="76" height="4" fill="rgba(0,0,0,.06)"/>
+    </g>
+    <g class="legA"><rect x="42" y="108" width="16" height="44" rx="8" fill="#3a3330"/></g>
+    <g class="armA"><rect x="22" y="66" width="13" height="38" rx="6.5" fill="#ff6a2a"/></g>
+  </symbol>
+</defs></svg>
+
+<main id="stage" aria-label="Showreel Projecta Tech">
+  <div id="label">PROJECTA TECH <i>·</i> SHOWREEL</div>
+
+  <!-- 0–5,0 abertura + carregador com mascote -->
+  <section class="scene" id="s-open">
+    <div id="room"></div>
+    <div id="world">
+      <div class="desk"></div><div class="stand"></div><div class="foot"></div><div class="monitor"></div>
+      <div id="screen"><div id="screen-in">
+        <div class="bg" style="--gx:60%;--gy:70%"></div>
+        <div class="line"><div class="fill" id="fill"></div></div>
+        <div class="mascot" id="m1" style="top:524px"><svg viewBox="0 0 120 160"><use href="#bot"/></svg></div>
+        <div class="ld-l logo" style="font-size:40px"><svg viewBox="0 0 40 48"><use href="#mark"/></svg><span>projecta<span class="dt">.</span>tech</span></div>
+        <div class="ld-r"><small>CARREGANDO</small><b><span id="pct">0</span>%</b></div>
+      </div></div>
+      <div class="keyboard" id="kb"></div>
+    </div>
+  </section>
+
+  <!-- 5,0–6,5 marca -->
+  <section class="scene" id="s-b1"><div class="bg" style="--gx:50%;--gy:50%"></div><div class="halo"></div>
+    <div class="center"><div class="logo" id="lg1" style="font-size:190px"><svg viewBox="0 0 40 48"><use href="#mark"/></svg><span>projecta<span class="dt">.</span>tech</span></div></div></section>
+
+  <!-- 6,5–8,5 APAREÇA -->
+  <section class="scene" id="s-w1"><div class="bg"></div><div class="wordwrap">
+    <h1 class="word"><span class="mask"><span class="ln">Apareça<span class="dot">.</span></span></span></h1>
+    <p class="sub">Mais clientes <b>te encontrando.</b></p></div></section>
+
+  <!-- 8,5–12,0 sites: Doceria da Maju + EixoSul -->
+  <section class="scene" id="s-ui1"><div class="bg" style="--gx:20%;--gy:20%"></div>
+    <div class="win" id="wMaju" style="left:120px;top:150px;width:1120px;height:700px">
+      <div class="bar3"><i></i><i></i><i></i><div class="url" id="u1"></div></div>
+      <div class="hero-maju"><div class="cake"></div><h3>Doceria<br>da Maju</h3><p>Doces finos e bolos sob encomenda em Lages/SC</p>
+        <span class="btn"><svg width="30" height="30"><use href="#wa"/></svg>Pedir no WhatsApp</span></div>
+    </div>
+    <div class="win" id="wEixo" style="left:1300px;top:260px;width:500px;height:520px">
+      <div class="bar3"><i></i><i></i><i></i><div class="url">eixosul.com</div></div>
+      <div class="hero-eixo"><h3>EixoSul<br>Engenharia</h3><p>site no ar</p><div class="blk"></div></div>
+    </div>
+  </section>
+
+  <!-- 12,0–14,0 VENDA MAIS -->
+  <section class="scene" id="s-w2"><div class="bg" style="--gx:12%;--gy:12%"></div><div class="wordwrap">
+    <h1 class="word" id="w2" style="font-size:270px"></h1>
+    <p class="sub">Pedido entrando <b>sem fila e sem papel.</b></p></div></section>
+
+  <!-- 14,0–17,5 Mesa Posta -->
+  <section class="scene" id="s-ui2"><div class="bg" style="--gx:85%;--gy:85%"></div>
+    <div class="mp-title">Mesa Posta<span>comandas</span></div>
+    <div class="cols"><div class="col"><h4>Novo<i style="background:#cfc8ba"></i></h4></div><div class="col"><h4>Na cozinha<i style="background:var(--acc)"></i></h4></div><div class="col"><h4>Pronto<i style="background:#1fa855"></i></h4></div></div>
+    <div class="tk" id="k1"><b>Mesa 04</b><span>2 pastéis · 1 suco</span></div>
+    <div class="tk" id="k2"><b>Balcão</b><span>pedido entrou direto</span></div>
+    <div class="tk" id="k3"><b>Mesa 07</b><span>1 porção · 2 refris</span></div>
+    <div class="tk" id="k4"><b>Mesa 12</b><span>conta fechada sem papel</span></div>
+  </section>
+
+  <!-- 17,5–19,5 ORGANIZE -->
+  <section class="scene" id="s-w3"><div class="bg" style="--gx:80%;--gy:10%"></div><div class="wordwrap">
+    <h1 class="word" id="w3" style="font-size:280px"><span class="c">Organize<span class="dot">.</span></span></h1>
+    <p class="sub">Da planilha <b>para o sistema.</b></p></div></section>
+
+  <!-- 19,5–23,0 sistemas: Projecta Gestão + EixoSul sistema -->
+  <section class="scene" id="s-ui3"><div class="bg" style="--gx:50%;--gy:90%"></div>
+    <div class="win dark" id="wG" style="left:120px;top:150px;width:800px;height:720px">
+      <div class="bar3"><i></i><i></i><i></i><div class="url">Projecta Gestão</div></div>
+      <div style="padding:34px 44px">
+        <div style="font:700 26px 'Instrument Sans';color:var(--mute);letter-spacing:.18em">TAREFAS DE HOJE</div>
+        <div class="task"><span class="ck"><span class="f"><svg><use href="#ok"/></svg></span></span>Cliente cadastrado</div>
+        <div class="task"><span class="ck"><span class="f"><svg><use href="#ok"/></svg></span></span>Orçamento enviado</div>
+        <div class="task"><span class="ck"><span class="f"><svg><use href="#ok"/></svg></span></span>Cobrança no dia certo</div>
+        <div class="task"><span class="ck"><span class="f"><svg><use href="#ok"/></svg></span></span>Equipe avisada</div>
+      </div>
+    </div>
+    <div class="win dark" id="wS" style="left:980px;top:150px;width:820px;height:720px">
+      <div class="bar3"><i></i><i></i><i></i><div class="url">EixoSul · sistema</div></div>
+      <div style="padding:30px 44px">
+        <div class="bars"><i class="d" style="height:30%"></i><i style="height:44%"></i><i class="d" style="height:38%"></i><i style="height:60%"></i><i class="d" style="height:52%"></i><i style="height:78%"></i><i style="height:100%"></i></div>
+        <div class="stt"><div>Vistoria<div class="pl"><span class="pp">pendente</span><span class="po">pronto</span></div></div>
+          <div>Relatório<div class="pl"><span class="pp">pendente</span><span class="po">pronto</span></div></div>
+          <div>Projeto<div class="pl"><span class="pp">pendente</span><span class="po">pronto</span></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 23,0–25,0 CONECTE -->
+  <section class="scene" id="s-w4"><div class="bg" style="--gx:50%;--gy:5%"></div><div class="wordwrap">
+    <h1 class="word" id="w4" style="font-size:290px"></h1>
+    <p class="sub">Site, sistema e atendimento <b>falando a mesma língua.</b></p></div></section>
+
+  <!-- 25,0–28,5 rede de cases + ganhos -->
+  <section class="scene" id="s-net"><div class="bg" style="--gx:50%;--gy:50%"></div><div class="halo" style="width:900px;height:900px;margin:-450px 0 0 -450px"></div>
+    <div class="net">
+      <svg class="lines" viewBox="0 0 1920 1080" id="lines"></svg>
+      <svg viewBox="0 0 40 48" id="hub" style="position:absolute;left:900px;top:468px;width:120px;height:144px;color:#F3F1EA"><use href="#mark"/></svg>
+    </div>
+  </section>
+
+  <!-- 28,5–31,5 CRESÇA: mascote subindo a linha -->
+  <section class="scene" id="s-grow"><div class="bg" style="--gx:85%;--gy:10%"></div>
+    <div style="position:absolute;left:140px;top:150px"><h1 class="word" style="font-size:240px"><span class="mask"><span class="ln">Cresça<span class="dot">.</span></span></span></h1></div>
+    <svg viewBox="0 0 1920 1080" style="position:absolute;inset:0">
+      <path id="gp" d="M60 930 C 420 930, 560 880, 760 800 S 1100 640, 1300 560 S 1640 330, 1860 250" fill="none" stroke="#F04E12" stroke-width="8" stroke-linecap="round" style="filter:drop-shadow(0 0 14px rgba(240,78,18,.7))"/>
+    </svg>
+    <div class="mascot" id="m2" style="width:150px;height:200px;margin-left:-75px"><svg viewBox="0 0 120 160"><use href="#bot"/></svg></div>
+  </section>
+
+  <!-- 31,5–34,0 marca -->
+  <section class="scene" id="s-b2"><div class="bg" style="--gx:50%;--gy:45%"></div><div class="halo"></div>
+    <div class="center"><div class="logo" id="lg2" style="font-size:160px"><svg viewBox="0 0 40 48"><use href="#mark"/></svg><span>projecta<span class="dt">.</span>tech</span></div>
+      <p class="sub" id="b2s" style="font-size:46px;margin-top:56px">Sites e sistemas para empresas de Lages e da Serra</p>
+      <p id="b2u" style="margin-top:26px;font-size:40px;font-weight:700;color:var(--acc2)">projectatech.com.br</p></div></section>
+
+  <!-- 34,0–36,5 final -->
+  <section class="scene" id="s-end"><div class="bg" style="--gx:80%;--gy:30%"></div>
+    <div class="wordwrap"><div class="logo" style="font-size:44px;margin-bottom:60px"><svg viewBox="0 0 40 48"><use href="#mark"/></svg><span>projecta<span class="dt">.</span>tech</span></div>
+      <h1 class="word" style="font-size:190px"><span class="mask"><span class="ln">Sua empresa</span></span><span class="mask"><span class="ln">é a próxima<span class="dot">.</span></span></span></h1>
+      <p class="sub" id="ends">Fale com a gente: <b>projectatech.com.br</b></p></div>
+    <div class="mascot" id="m3" style="left:1640px;top:640px;width:210px;height:280px;margin-left:-105px"><svg viewBox="0 0 120 160"><use href="#bot"/></svg></div>
+  </section>
+
+  <div id="pops"></div>
+  <div id="pflash"></div>
+  <div id="flash"></div>
+  <div class="grain"></div>
+</main>
+<nav id="controls"><button id="play" type="button">Pausar</button><button id="replay" type="button">Repetir</button></nav>
+
+<script src="../fonte/gsap.min.js"></script>
+<script>
+  const stage = document.getElementById('stage');
+  function fit() { const s = Math.min(innerWidth / 1920, innerHeight / 1080); stage.style.transform = 'translate(-50%,-50%) scale(' + s + ')'; }
+  addEventListener('resize', fit); fit();
+  const qs = new URLSearchParams(location.search);
+  if (qs.has('capture')) document.body.classList.add('capture');
+  const kb = document.getElementById('kb'); for (let i = 0; i < 64; i++) kb.appendChild(document.createElement('span'));
+  function letters(el, t) { el.innerHTML = t.split('').map(ch => ch === '.' ? '<span class="c dot">.</span>' : ch === ' ' ? '<span class="c">&nbsp;</span>' : '<span class="c">' + ch + '</span>').join(''); }
+  letters(document.getElementById('w2'), 'Venda mais.'); letters(document.getElementById('w4'), 'Conecte.');
+
+  // mascote: pose de caminhada por fase (determinística, funciona com seek)
+  function pose(el, ph, walk) {
+    const s = Math.sin(ph), a = walk ? s * 26 : 0, bob = walk ? Math.abs(Math.cos(ph)) * -5 : 0;
+    const svg = el.querySelector('svg use'); // o símbolo é clonado em shadow; usamos transform no wrapper
+    el.style.setProperty('--a', a);
+    el.querySelector('svg').style.transform = 'translateY(' + bob + 'px)';
+    el._legs.forEach((g, i) => g.setAttribute('transform', 'rotate(' + (i ? -a : a) + ' ' + (i ? 70 : 50) + ' 112)'));
+    el._arms.forEach((g, i) => g.setAttribute('transform', 'rotate(' + (i ? a * .8 : -a * .8) + ' ' + (i ? 90 : 28) + ' 70)'));
+  }
+  // <use> não deixa animar partes; então cada mascote recebe uma cópia real do símbolo
+  document.querySelectorAll('.mascot').forEach(m => {
+    const src = document.getElementById('bot');
+    m.querySelector('svg').innerHTML = src.innerHTML;
+    m._legs = [m.querySelector('.legA'), m.querySelector('.legB')];
+    m._arms = [m.querySelector('.armA'), m.querySelector('.armB')];
+  });
+  const m1 = document.getElementById('m1'), m2 = document.getElementById('m2'), m3 = document.getElementById('m3');
+
+  const DURATION = 36.5;
+  const tl = gsap.timeline({ paused: true, defaults: { ease: 'power3.out' } });
+  function cut(sel, a, b) { tl.set(sel, { visibility: 'visible' }, a).set(sel, { visibility: 'hidden' }, b); }
+  function flash(at, o) { tl.fromTo('#flash', { opacity: o }, { opacity: 0, duration: .22, ease: 'power2.out', immediateRender: false }, at); }
+
+  // pop-up rápido: entra com estalo, segura ~0,7 s e some
+  const pops = document.getElementById('pops');
+  window.POPS = [];
+  function pop(t, x, y, ic, cls, title, sub, plus) {
+    const d = document.createElement('div'); d.className = 'pop';
+    d.style.left = x + 'px'; d.style.top = y + 'px';
+    d.innerHTML = '<span class="ic ' + (cls || '') + '">' + ic + '</span><span><b>' + title + '</b><small>' + sub + '</small></span>' + (plus ? '<span class="plus">' + plus + '</span>' : '');
+    pops.appendChild(d); window.POPS.push(t);
+    tl.fromTo(d, { opacity: 0, scale: .6, y: 26, rotate: -2 }, { opacity: 1, scale: 1, y: 0, rotate: 0, duration: .2, ease: 'back.out(2.6)', immediateRender: false }, t)
+      .to(d, { opacity: 0, scale: .92, y: -16, duration: .16, ease: 'power2.in' }, t + .78);
+    tl.fromTo('#pflash', { opacity: .9, '--fx': (x + 150) / 19.2 + '%', '--fy': (y + 50) / 10.8 + '%' }, { opacity: 0, duration: .25, immediateRender: false }, t);
+  }
+
+  tl.set('#label', { visibility: 'visible' }, 0);
+
+  /* 0–1,5 câmera entra no monitor */
+  cut('#s-open', 0, 5.0);
+  tl.fromTo('#world', { scale: 1, y: 0 }, { scale: 3, y: 60, duration: 1.5, ease: 'power3.inOut' }, 0)
+    .fromTo('#room', { opacity: 1 }, { opacity: 0, duration: .5, ease: 'none' }, 1.0)
+    .fromTo('#kb span', { opacity: .3 }, { opacity: 1, duration: .3, stagger: { each: .005, from: 'center' } }, 0);
+
+  /* 0,2–5,0 carregador: mascote andando na barra */
+  const ld = { v: 0 }, pct = document.getElementById('pct'), fill = document.getElementById('fill');
+  tl.to(ld, { v: 99, duration: 4.6, ease: 'none', onUpdate() {
+      const v = ld.v; pct.textContent = Math.floor(v);
+      fill.style.transform = 'scaleX(' + v / 100 + ')';
+      m1.style.left = (v / 100 * 1920) + 'px';
+      pose(m1, v * .62, true);
+    } }, .3);
+  tl.call(() => pose(m1, 0, true), null, 0);
+
+  /* 5,0–6,5 marca */
+  cut('#s-b1', 5.0, 6.5); flash(5.0, .9);
+  tl.fromTo('#lg1', { scale: 1.35, filter: 'blur(16px)' }, { scale: 1, filter: 'blur(0px)', duration: .6, ease: 'expo.out' }, 5.0)
+    .fromTo('#s-b1 .halo', { scale: .6, opacity: 0 }, { scale: 1.1, opacity: 1, duration: 1.4 }, 5.0);
+
+  /* 6,5–8,5 APAREÇA */
+  cut('#s-w1', 6.5, 8.5);
+  tl.fromTo('#s-w1 .ln', { yPercent: 105 }, { yPercent: 0, duration: .5, ease: 'expo.out' }, 6.5)
+    .fromTo('#s-w1 .sub', { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: .4 }, 7.0);
+
+  /* 8,5–12,0 sites + pop-ups */
+  cut('#s-ui1', 8.5, 12.0);
+  const u = 'doceriadamaju.com.br', ut = { n: 0 }, u1 = document.getElementById('u1');
+  tl.fromTo('#wMaju', { y: 220, rotateX: 14, transformPerspective: 1800 }, { y: 0, rotateX: 0, duration: .55, ease: 'expo.out' }, 8.5)
+    .fromTo('#wEixo', { x: 600, rotate: 4 }, { x: 0, rotate: 0, duration: .55, ease: 'expo.out' }, 8.75)
+    .to(ut, { n: u.length, duration: .6, ease: 'none', onUpdate() { u1.textContent = u.slice(0, Math.round(ut.n)); } }, 8.6)
+    .fromTo('#s-ui1 .cake', { scale: .5, opacity: 0 }, { scale: 1, opacity: 1, duration: .5, ease: 'back.out(1.8)' }, 8.9)
+    .to('#s-ui1 .btn', { scale: 1.06, duration: .2, yoyo: true, repeat: 5, ease: 'sine.inOut' }, 10.0);
+  pop(9.5, 700, 140, '↗', '', 'Nova visita', 'achou o site no Google', '+1');
+  pop(10.0, 640, 700, '<svg width="34" height="34"><use href="#wa"/></svg>', 'g', 'Clique no WhatsApp', 'doceriadamaju.com.br', '+1');
+  pop(10.5, 1240, 120, '✉', 'd', 'Novo contato', 'eixosul.com', '+1');
+  pop(11.0, 260, 560, '🎂', '', 'Pedido de bolo', 'chegou pelo site', '+1');
+
+  /* 12,0–14,0 VENDA MAIS */
+  cut('#s-w2', 12.0, 14.0); flash(12.0, .3);
+  tl.fromTo('#w2 .c', { yPercent: 80, opacity: 0, rotate: 10 }, { yPercent: 0, opacity: 1, rotate: 0, duration: .42, stagger: .03, ease: 'back.out(1.8)' }, 12.0)
+    .fromTo('#s-w2 .sub', { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: .4 }, 12.5);
+
+  /* 14,0–17,5 Mesa Posta: comandas andando entre colunas */
+  cut('#s-ui2', 14.0, 17.5);
+  const colX = [150, 712, 1274], rowY = [300, 450, 600];
+  tl.fromTo('#s-ui2 .col', { y: 80, opacity: 0 }, { y: 0, opacity: 1, duration: .4, stagger: .08 }, 14.0);
+  tl.set('#k1', { left: colX[0], top: rowY[0] }, 14.0).set('#k2', { left: colX[0], top: rowY[1] }, 14.0)
+    .set('#k3', { left: colX[1], top: rowY[0] }, 14.0).set('#k4', { left: colX[2], top: rowY[0] }, 14.0)
+    .fromTo('#k1, #k2, #k3, #k4', { scale: .7, opacity: 0 }, { scale: 1, opacity: 1, duration: .3, stagger: .1, ease: 'back.out(2)' }, 14.2)
+    .to('#k3', { left: colX[2], top: rowY[1], duration: .45, ease: 'power3.inOut' }, 15.0)
+    .to('#k1', { left: colX[1], top: rowY[0], duration: .45, ease: 'power3.inOut' }, 15.5)
+    .to('#k2', { top: rowY[0], duration: .3 }, 15.8)
+    .to('#k1', { left: colX[2], top: rowY[2], duration: .45, ease: 'power3.inOut' }, 16.4);
+  pop(14.6, 1160, 900, '+', '', 'Pedido novo', 'Mesa 04 · direto da mesa', '+1');
+  pop(15.3, 300, 880, '✓', 'g', 'Pedido pronto', 'Mesa 07', '');
+  pop(16.0, 1250, 110, '◎', 'd', 'Conta fechada', 'sem papel, sem fila no caixa', '');
+  pop(16.7, 620, 880, '+', '', 'Pedido no balcão', 'entrou direto na cozinha', '+1');
+
+  /* 17,5–19,5 ORGANIZE */
+  cut('#s-w3', 17.5, 19.5); flash(17.5, .35);
+  tl.fromTo('#w3 .c', { scale: 1.8, opacity: 0, transformOrigin: '0% 60%' }, { scale: 1, opacity: 1, duration: .45, ease: 'expo.out' }, 17.5)
+    .fromTo('#s-w3 .sub', { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: .4 }, 18.0);
+
+  /* 19,5–23,0 Projecta Gestão + EixoSul sistema */
+  cut('#s-ui3', 19.5, 23.0);
+  tl.fromTo('#wG', { x: -500 }, { x: 0, duration: .5, ease: 'expo.out' }, 19.5)
+    .fromTo('#wS', { x: 600 }, { x: 0, duration: .5, ease: 'expo.out' }, 19.6)
+    .fromTo('#wS .bars i', { scaleY: 0 }, { scaleY: 1, duration: .55, stagger: .05, ease: 'back.out(1.5)' }, 19.9);
+  gsap.utils.toArray('#wG .f').forEach((f, i) => tl.fromTo(f, { scale: 0 }, { scale: 1, duration: .25, ease: 'back.out(3)' }, 20.3 + i * .4));
+  gsap.utils.toArray('#wS .pl').forEach((p, i) => {
+    const t = 20.6 + i * .5;
+    tl.set(p.children[1], { opacity: 0, y: 24 }, 19.5).to(p.children[0], { opacity: 0, y: -24, duration: .2 }, t).to(p.children[1], { opacity: 1, y: 0, duration: .28, ease: 'back.out(2)' }, t + .1);
+  });
+  pop(20.4, 560, 900, '✓', 'g', 'Orçamento aprovado', 'Projecta Gestão', '');
+  pop(21.1, 1300, 900, '✓', '', 'Relatório pronto', 'EixoSul · sistema', '');
+  pop(21.8, 820, 70, '↑', 'd', 'Nada perdido na planilha', 'tudo num painel só', '');
+
+  /* 23,0–25,0 CONECTE */
+  cut('#s-w4', 23.0, 25.0);
+  gsap.utils.toArray('#w4 .c').forEach((c, i) => tl.fromTo(c, { x: i % 2 ? 160 : -160, opacity: 0 }, { x: 0, opacity: 1, duration: .4, ease: 'expo.out' }, 23.0 + i * .025));
+  tl.fromTo('#s-w4 .sub', { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: .4 }, 23.4);
+
+  /* 25,0–28,5 rede: cases ligados ao centro + ganhos piscando */
+  cut('#s-net', 25.0, 28.5); flash(25.0, .3);
+  const nodes = [
+    ['Doceria da Maju', 'site', 420, 250], ['EixoSul Engenharia', 'site', 960, 170], ['EixoSul Engenharia', 'sistema', 1500, 250],
+    ['Projecta Gestão', 'sistema', 1560, 760], ['Mesa Posta', 'atendimento', 960, 880], ['Sites de cliente', 'sites feitos', 360, 760]];
+  const net = document.querySelector('#s-net .net'), lines = document.getElementById('lines');
+  nodes.forEach((n, i) => {
+    const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    p.setAttribute('d', 'M960 540 L' + n[2] + ' ' + n[3]); p.setAttribute('stroke', '#F04E12'); p.setAttribute('stroke-width', '4'); p.setAttribute('fill', 'none');
+    lines.appendChild(p);
+    const len = Math.hypot(n[2] - 960, n[3] - 540);
+    tl.fromTo(p, { strokeDasharray: len, strokeDashoffset: len }, { strokeDashoffset: 0, duration: .35, ease: 'power2.out' }, 25.2 + i * .1);
+    const d = document.createElement('div'); d.className = 'node'; d.style.left = n[2] + 'px'; d.style.top = n[3] + 'px';
+    d.innerHTML = '<b>' + n[0] + '</b><small>' + n[1] + '</small>'; net.appendChild(d);
+    tl.fromTo(d, { scale: .6, opacity: 0 }, { scale: 1, opacity: 1, duration: .3, ease: 'back.out(2.2)' }, 25.35 + i * .1);
+  });
+  tl.fromTo('#hub', { scale: .6 }, { scale: 1, duration: .4, ease: 'back.out(2.5)' }, 25.0);
+  [['Visibilidade ↑', 640, 470, 26.4], ['Mais vendas ↑', 1290, 520, 26.9], ['Mais clientes te encontrando ↑', 960, 680, 27.4]].forEach(g => {
+    const d = document.createElement('div'); d.className = 'gain'; d.innerHTML = g[0].replace(" ↑", " <svg width=\"26\" height=\"30\" viewBox=\"0 0 26 30\" style=\"vertical-align:-3px\"><path d=\"M13 28V4M3 13l10-10 10 10\" stroke=\"#fff\" stroke-width=\"4.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"); d.style.left = g[1] + 'px'; d.style.top = g[2] + 'px'; net.appendChild(d);
+    window.POPS.push(g[3]);
+    tl.fromTo(d, { scale: .5, opacity: 0 }, { scale: 1, opacity: 1, duration: .22, ease: 'back.out(2.8)', immediateRender: false }, g[3])
+      .fromTo('#pflash', { opacity: .9, '--fx': g[1] / 19.2 + '%', '--fy': g[2] / 10.8 + '%' }, { opacity: 0, duration: .25, immediateRender: false }, g[3]);
+  });
+
+  /* 28,5–31,5 CRESÇA: mascote sobe a curva */
+  cut('#s-grow', 28.5, 31.5); flash(28.5, .35);
+  const gp = document.getElementById('gp'), gl = gp.getTotalLength(), gw = { p: 0 };
+  tl.fromTo('#s-grow .ln', { yPercent: 105 }, { yPercent: 0, duration: .45, ease: 'expo.out' }, 28.5)
+    .fromTo(gp, { strokeDasharray: gl, strokeDashoffset: gl }, { strokeDashoffset: 0, duration: 2.6, ease: 'power1.inOut' }, 28.5)
+    .to(gw, { p: 1, duration: 2.6, ease: 'power1.inOut', onUpdate() {
+        const pt = gp.getPointAtLength(gw.p * gl), pt2 = gp.getPointAtLength(Math.min(gl, gw.p * gl + 4));
+        m2.style.left = pt.x + 'px'; m2.style.top = (pt.y - 196) + 'px';
+        m2.style.transform = 'rotate(' + Math.atan2(pt2.y - pt.y, pt2.x - pt.x) * 57.3 * .35 + 'deg)';
+        pose(m2, gw.p * 40, true);
+      } }, 28.5);
+  pop(29.2, 1000, 900, '↑', '', 'Mais visitas no site', 'gente da Serra te achando', '');
+  pop(29.9, 1380, 820, '+', 'g', 'Mais pedidos', 'pelo WhatsApp e pela mesa', '');
+  pop(30.6, 1520, 640, '★', 'd', 'Mais clientes', 'chegando até você', '');
+
+  /* 31,5–34,0 marca */
+  cut('#s-b2', 31.5, 34.0); flash(31.5, .8);
+  tl.fromTo('#lg2', { scale: 1.3, filter: 'blur(14px)' }, { scale: 1, filter: 'blur(0px)', duration: .6, ease: 'expo.out' }, 31.5)
+    .fromTo('#b2s', { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: .45 }, 32.1)
+    .fromTo('#b2u', { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: .45 }, 32.5);
+
+  /* 34,0–36,5 final com o mascote acenando */
+  cut('#s-end', 34.0, 99);
+  tl.fromTo('#s-end .logo', { opacity: 0 }, { opacity: 1, duration: .3 }, 34.0)
+    .fromTo('#s-end .ln', { yPercent: 105 }, { yPercent: 0, duration: .45, stagger: .14, ease: 'expo.out' }, 34.05)
+    .fromTo('#ends', { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: .4 }, 34.6)
+    .fromTo('#m3', { y: 400 }, { y: 0, duration: .5, ease: 'back.out(1.6)' }, 34.3);
+  const wv = { t: 0 };
+  tl.to(wv, { t: 1, duration: 1.6, ease: 'none', onUpdate() {
+      pose(m3, 0, false);
+      m3._arms[1].setAttribute('transform', 'rotate(' + (-150 + Math.sin(wv.t * 18) * 22) + ' 90 70)');
+    } }, 34.8).set({}, {}, DURATION);
+
+  window.duration = DURATION;
+  window.seek = function (s) { tl.pause(); tl.seek(Math.max(0, Math.min(DURATION, s)), false); };
+  const playBtn = document.getElementById('play');
+  playBtn.onclick = function () { if (tl.paused()) { tl.play(); playBtn.textContent = 'Pausar'; } else { tl.pause(); playBtn.textContent = 'Tocar'; } };
+  document.getElementById('replay').onclick = function () { tl.play(0); playBtn.textContent = 'Pausar'; };
+  stage.onclick = function () { playBtn.onclick(); };
+  const startAt = parseFloat(qs.get('t') || '0');
+  pose(m1, 0, true); pose(m2, 0, true); pose(m3, 0, false);
+  window.ready = document.fonts.ready.then(() => { if (startAt > 0 || qs.has('capture')) window.seek(startAt); else tl.play(0); });
+</script>
+</body>
+</html>
