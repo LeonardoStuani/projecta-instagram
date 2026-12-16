@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Ano Novo · a lista de 2027 · Projecta</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500&display=block" rel="stylesheet">
+<link rel="stylesheet" href="../../../scripts/video/base.css">
+<style>
+  /* look papel (claro), diferente do Natal e do reel 49 */
+  .fundo{position:absolute;inset:0;background:radial-gradient(120% 70% at 50% 30%,#f8f6ef 0%,#F3F1EA 60%,#e9e5d9 100%)}
+  .marca{color:var(--ink)} .ilus{color:#8C877C}
+  .confete{position:absolute;inset:0;pointer-events:none}
+  .confete i{position:absolute;left:0;top:0;width:14px;height:14px;border-radius:2px}
+  .cal{z-index:2;position:absolute;left:150px;top:300px;width:780px;height:860px}
+  .pag{position:absolute;inset:0;border-radius:30px;background:#fff;border:3px solid #111110;box-shadow:0 30px 70px rgba(17,17,16,.18);
+    overflow:hidden;text-align:center}
+  .pag .topo{height:150px;background:var(--accent);color:#fff;font:700 64px var(--display);letter-spacing:-.02em;
+    display:flex;align-items:center;justify-content:center}
+  .pag .dia{font:700 400px/1 var(--display);letter-spacing:-.07em;color:var(--ink);margin-top:50px}
+  .pag .ano{font:500 54px "JetBrains Mono",monospace;color:#8C877C}
+  .pag.sob{transform-origin:50% 0}
+  .bloco{position:absolute;left:90px;top:290px;width:900px;height:810px;border-radius:30px;background:#fffefb;border:3px solid #111110;
+    box-shadow:0 30px 70px rgba(17,17,16,.18);overflow:hidden}
+  .bloco .cab{font:500 28px "JetBrains Mono",monospace;letter-spacing:.06em;color:#8C877C;position:absolute;left:56px;top:46px}
+  .it{position:absolute;left:56px;right:56px;height:150px;border-bottom:3px solid #e3dfd2;display:flex;align-items:center;gap:30px}
+  .cx{position:relative;flex:none;width:62px;height:62px;border-radius:14px;border:5px solid #111110}
+  .cx::after{content:"✓";position:absolute;left:6px;top:-24px;font:700 76px/1 var(--sans);color:var(--accent);opacity:var(--on,0);
+    transform:scale(var(--es,0.3)) rotate(var(--rt,-20deg));transform-origin:50% 60%}
+  .tx{font:600 44px/1.15 var(--sans);color:var(--ink);white-space:nowrap}
+  .cur{position:absolute;width:6px;height:64px;background:var(--accent);border-radius:3px}
+  .titulo{position:absolute;left:60px;right:60px;text-align:center;font-family:var(--display);font-weight:700;
+    font-size:116px;line-height:.98;letter-spacing:-.05em;color:var(--ink)}
+  .titulo em{font-size:1.06em;letter-spacing:-.02em}
+  .sub{position:absolute;left:110px;right:110px;text-align:center;font-size:46px;line-height:1.3;color:var(--ink)}
+  .rodape{color:#6f6a60}.rodape b{color:var(--ink);font-weight:600}
+</style>
+</head>
+<body>
+<div class="palco" id="palco">
+  <div class="fundo"></div>
+  <div class="confete" id="confete"></div>
+  <div class="marca" id="marca">projecta<i>.</i>tech</div>
+  <div class="ilus" id="tag">Lages · 2027</div>
+
+  <div class="cal" id="cal">
+    <div class="pag" id="pagNova"><div class="topo">JANEIRO</div><div class="dia">01</div><div class="ano">2027</div></div>
+    <div class="pag sob" id="pagVelha"><div class="topo" style="background:#111110">DEZEMBRO</div><div class="dia">31</div><div class="ano">2026</div></div>
+  </div>
+  <div class="titulo" id="ta" style="top:1260px">1º de janeiro.<br><em>Página em branco.</em></div>
+
+  <div class="bloco" id="bloco"><div class="cab">MINHA EMPRESA EM 2027</div>
+    <div class="it" style="top:120px"><div class="cx" id="c1"></div><div class="tx" id="x1">Ser achado no Google em Lages</div></div>
+    <div class="it" style="top:270px"><div class="cx" id="c2"></div><div class="tx" id="x2">WhatsApp sem perder ninguém</div></div>
+    <div class="it" style="top:420px"><div class="cx" id="c3"></div><div class="tx" id="x3">Largar a planilha</div></div>
+    <div class="it" style="top:570px;border-bottom-color:transparent"><div class="cx" id="c4" style="border-style:dashed;border-color:#8C877C"></div><div class="tx" id="x4" style="color:#8C877C">_______________</div><div class="cur" id="cur" style="left:140px;top:44px"></div></div>
+  </div>
+  <div class="titulo" id="tb" style="top:1260px">A lista de 2027<br><em>já começou.</em></div>
+  <div class="titulo" id="tc" style="top:1250px">Qual é o <em>primeiro</em>?</div>
+  <div class="sub" id="cta" style="top:1480px">Comenta <em style="font-size:1.1em">PRIMEIRO</em></div>
+  <div class="rodape" id="rodape"><b>projectatech.com.br</b> · Lages-SC</div>
+</div>
+<script>
+(() => {
+  const DUR = 12;
+  const $ = (id) => document.getElementById(id);
+  const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+  const ease = (x) => 1 - Math.pow(1 - clamp(x), 3);
+  const back = (x) => { x = clamp(x); const c = 1.5; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+  const seg = (t, a, b) => clamp((t - a) / (b - a));
+  let sem = 5; const rnd = () => (sem = (sem * 16807) % 2147483647) / 2147483647;
+  const cores = ["#F04E12", "#111110", "#FFB37A", "#1F7A4D"];
+  const conf = [];
+  for (let i = 0; i < 46; i++) {
+    const el = document.createElement("i"); $("confete").appendChild(el);
+    el.style.background = cores[i % 4];
+    conf.push({ el, x: 540 + (rnd() - .5) * 120, vx: (rnd() - .5) * 900, vy: -(500 + rnd() * 700), r: rnd() * 360, vr: (rnd() - .5) * 900 });
+  }
+  const fade = (el, t, a, b, c, d) => { const v = ease(seg(t, a, b)) * (1 - ease(seg(t, c, d))); el.style.opacity = v; return v; };
+  const tick = (id, t, a) => { const e = $(id), p = back(seg(t, a, a + 0.35));
+    e.style.setProperty("--on", clamp(seg(t, a, a + 0.08))); e.style.setProperty("--es", p); e.style.setProperty("--rt", (1 - p) * -30 + "deg"); };
+  const digita = (id, t, a, b) => { $(id).style.clipPath = `inset(-10px ${100 - 100 * ease(seg(t, a, b))}% -10px 0)`; };
+  window.DUR = DUR;
+  window.render = (t) => {
+    $("marca").style.opacity = ease(seg(t, 0.2, 0.9));
+    $("tag").style.opacity = ease(seg(t, 0.4, 1.1));
+
+    // CENA 1 · folha de 31/12 sai, aparece 01/01/2027 (1,9 a 2,7 s)
+    const cin = back(seg(t, 0.4, 1.2));
+    const q = seg(t, 1.9, 2.7), cai = q * q;
+    const velha = $("pagVelha");
+    velha.style.transform = `translate(${-80 * cai}px,${1700 * cai}px) rotate(${-26 * cai}deg)`;
+    velha.style.opacity = q >= 1 ? 0 : 1;
+    // o calendário sobe e some quando o bloco entra (4,0 a 4,8 s)
+    const sai = ease(seg(t, 3.9, 4.7));
+    $("cal").style.opacity = ease(seg(t, 0.4, 0.7)) * (1 - sai);
+    $("cal").style.transform = `translateY(${(1 - cin) * 160 - sai * 160}px) scale(${0.94 + 0.06 * cin - 0.06 * sai}) rotate(${Math.sin(t * 1.6) * 0.4}deg)`;
+    conf.forEach((c) => {
+      const s = Math.max(0, t - 2.55);
+      const on = t > 2.55 && s < 2.2;
+      c.el.style.opacity = on ? 1 - seg(s, 1.4, 2.2) : 0;
+      c.el.style.transform = `translate(${c.x + c.vx * s}px,${900 + c.vy * s + 1100 * s * s}px) rotate(${c.r + c.vr * s}deg)`;
+    });
+    fade($("ta"), t, 0.9, 1.5, 3.8, 4.2);
+    $("ta").style.transform = `translateY(${(1 - back(seg(t, 0.9, 1.6))) * 60}px)`;
+
+    // CENA 2 · a lista (digita, marca)
+    const b = back(seg(t, 4.0, 4.9));
+    $("bloco").style.opacity = ease(seg(t, 4.0, 4.4));
+    $("bloco").style.transform = `translateY(${(1 - b) * 260}px)`;
+    digita("x1", t, 4.9, 5.7); digita("x2", t, 6.1, 7.0); digita("x3", t, 7.4, 8.0);
+    tick("c1", t, 5.9); tick("c2", t, 7.2); tick("c3", t, 8.3);
+    const novo = ease(seg(t, 8.5, 9.0));
+    $("c4").style.opacity = novo; $("x4").style.opacity = novo;
+    $("cur").style.opacity = novo * (Math.floor(t * 2.4) % 2 ? 0.2 : 1);
+    fade($("tb"), t, 4.5, 5.1, 8.6, 9.0);
+    $("tb").style.transform = `translateY(${(1 - back(seg(t, 4.5, 5.2))) * 60}px)`;
+
+    // CENA 3 · a pergunta
+    [["tc", 9.0], ["cta", 9.7]].forEach(([id, a]) => {
+      const p = back(seg(t, a, a + 0.7));
+      $(id).style.opacity = clamp(seg(t, a, a + 0.3));
+      $(id).style.transform = `translateY(${(1 - p) * 60}px)`;
+    });
+    $("rodape").style.opacity = ease(seg(t, 10.0, 10.6));
+    $("palco").style.opacity = 1 - ease(seg(t, DUR - 0.5, DUR));
+  };
+  document.fonts.ready.then(() => { window.render(0); window.READY = true; });
+})();
+</script>
+</body>
+</html>

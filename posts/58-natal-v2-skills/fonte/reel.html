@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Natal v2 (GSAP + Motion Skills + Impeccable) · Projecta</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500&display=block" rel="stylesheet">
+<link rel="stylesheet" href="../../../scripts/video/base.css">
+<style>
+  /* Direção de movimento (motion-art-direction): calmo-sharp, personalidade Playful só no sino da placa.
+     Easing único expo.out, unidade 0.4 s, cortes irregulares 2.4/2.6/2.6/1.8 s, revelação por máscara de linha. */
+  .fundo{position:absolute;inset:0;background:#111110}
+  .neve{position:absolute;inset:0}
+  .neve i{position:absolute;width:6px;height:6px;background:var(--paper);border-radius:1px}
+  .marca{left:120px;top:140px}
+  .ilus{right:120px;top:148px;color:#b8b2a4}
+  .cena{position:absolute;left:0;right:0;top:50px;bottom:-50px}
+  .placa{position:absolute;left:220px;top:330px;width:640px;transform-origin:50% 0}
+  .placa .fio{position:absolute;left:50%;top:-190px;width:4px;height:190px;background:#6b655b;margin-left:-2px}
+  .placa .cara{height:260px;border-radius:24px;background:var(--accent);display:flex;align-items:center;justify-content:center;
+    font-family:var(--display);font-weight:700;font-size:124px;letter-spacing:-.04em;color:#fff;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+  .tit{position:absolute;left:120px;right:120px;text-align:center;font-family:var(--display);font-weight:700;font-size:112px;
+    line-height:1.02;letter-spacing:-.05em;color:var(--paper)}
+  .tit em{font-size:1.06em;letter-spacing:-.02em}
+  .ln{overflow:hidden;padding:0 0 .14em}
+  .ln>span{display:block;will-change:transform}
+  .sub{position:absolute;left:120px;right:120px;text-align:center;font-size:44px;line-height:1.3;color:#d8d3c6}
+  .jan{position:absolute;left:120px;top:300px;width:840px;height:560px;border-radius:18px;background:#1f1d1a;border:2px solid #34302a;
+    overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+  .jan>b{position:absolute;left:0;right:0;top:0;height:46px;background:#2a2723;border-bottom:2px solid #34302a;
+    font:500 22px "JetBrains Mono",monospace;color:#b8b2a4;line-height:44px;padding-left:96px}
+  .jan>b::before{content:"";position:absolute;left:18px;top:16px;width:12px;height:12px;border-radius:50%;background:#6b655b;box-shadow:22px 0 #6b655b,44px 0 #6b655b}
+  .noar{position:absolute;left:40px;top:76px;font:500 26px "JetBrains Mono",monospace;color:#8fe0b4;display:flex;align-items:center;gap:12px}
+  .noar i{width:16px;height:16px;border-radius:50%;background:#35c27a}
+  .linha{position:absolute;left:40px;right:40px;height:80px;border-radius:14px;background:#2a2723;display:flex;align-items:center;
+    justify-content:space-between;padding:0 26px;font-size:34px;font-weight:600;color:var(--paper)}
+  .linha span{color:#c9c3b5;font-weight:500}
+  .botao{position:absolute;left:40px;right:40px;top:436px;height:80px;border-radius:16px;background:var(--accent);
+    display:flex;align-items:center;justify-content:center;font-size:35px;font-weight:700;color:#fff}
+  .balao{position:absolute;left:120px;width:700px;height:92px;border-radius:26px 26px 26px 8px;background:var(--paper);color:var(--ink);
+    font-size:37px;font-weight:600;display:flex;align-items:center;padding:0 32px}
+  .balao small{margin-left:auto;font:500 20px "JetBrains Mono",monospace;color:#6f6a60}
+  .rodape{bottom:auto;top:1560px;color:#b8b2a4}.rodape b{color:var(--paper);font-weight:600}
+</style>
+</head>
+<body>
+<div class="palco" id="palco">
+  <div class="fundo"></div><div class="neve" id="neve"></div>
+  <div class="marca">projecta<i>.</i>tech</div>
+  <div class="ilus">Ilustrativo · Natal 2026</div>
+
+  <div class="cena" id="c1">
+    <div class="placa" id="placa"><div class="fio"></div><div class="cara" id="cara">FECHADO</div></div>
+    <div class="tit" id="t1" style="top:780px"><div class="ln"><span>No Natal,</span></div><div class="ln"><span>a loja <em>fecha.</em></span></div></div>
+  </div>
+
+  <div class="cena" id="c2">
+    <div class="jan" id="jan"><b>seusite.com.br</b>
+      <div class="noar"><i></i>no ar · 24 horas</div>
+      <div class="linha" style="top:136px">Natal · 25/12 <span>fechado</span></div>
+      <div class="linha" style="top:236px">Reabrimos · 26/12 <span>8h</span></div>
+      <div class="linha" style="top:336px">Endereço <span>Lages-SC</span></div>
+      <div class="botao" id="botao">Chamar no WhatsApp</div>
+    </div>
+    <div class="tit" id="t2" style="top:920px"><div class="ln"><span>O seu site <em>não.</em></span></div></div>
+    <div class="tit" id="t2b" style="top:920px"><div class="ln"><span>Tudo no ar,</span></div><div class="ln"><span><em>sem plantão.</em></span></div></div>
+    <div class="balao" id="b1" style="top:1230px">Vocês abrem amanhã?<small>23:48</small></div>
+    <div class="balao" id="b2" style="top:1340px;left:200px">Qual o horário de Natal?<small>00:12</small></div>
+    <div class="balao" id="b3" style="top:1450px">Tem endereço certinho?<small>07:30</small></div>
+  </div>
+
+  <div class="cena" id="c3">
+    <div class="tit" id="t3" style="top:780px;font-size:128px"><div class="ln"><span>Feliz Natal,</span></div><div class="ln"><span><em>Lages.</em></span></div></div>
+    <div class="sub" id="sub" style="top:1130px">Que o seu site trabalhe<br>e você descanse.</div>
+    <div class="sub" id="cta" style="top:1330px;font-size:48px;color:var(--paper)">Comenta <em style="font-size:1.1em">ABERTO</em></div>
+  </div>
+  <div class="rodape" id="rodape"><b>projectatech.com.br</b> · Lages-SC</div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="../../../scripts/video/kit.js"></script>
+<script>
+window.montar = (tl) => {
+  const E = "expo.out", $ = (s) => document.querySelector(s);
+  // neve de pixels (determinística)
+  let sem = 11; const rnd = () => (sem = (sem * 16807) % 2147483647) / 2147483647;
+  const neve = $("#neve");
+  for (let i = 0; i < 60; i++) {
+    const el = document.createElement("i"); neve.appendChild(el);
+    const x = rnd() * 1080, v = 70 + rnd() * 90, f = rnd() * 1920, o = 0.15 + rnd() * 0.4, s = 0.5 + rnd();
+    gsap.set(el, { x, y: f, scale: s, opacity: o });
+    tl.to(el, { y: f + v * 12, duration: 12, ease: "none" }, 0);
+  }
+  const mask = (sel, at, d = 0.7) => tl.fromTo(sel + " .ln>span", { yPercent: 115 }, { yPercent: 0, duration: d, ease: E, stagger: 0.08 }, at);
+  const unmask = (sel, at) => tl.to(sel + " .ln>span", { yPercent: -115, duration: 0.3, ease: "power3.in", stagger: 0.04 }, at);
+  gsap.set(["#c2", "#c3", "#t2b", "#jan", ".balao", "#sub", "#cta", "#rodape"], { autoAlpha: 0 });
+
+  // BEAT 1 (0–2.4): o gancho já está na tela no quadro 0; só a placa balança e a câmera aproxima
+  tl.fromTo("#c1", { scale: 1 }, { scale: 1.06, duration: 2.4, ease: "none", transformOrigin: "50% 40%" }, 0);
+  tl.fromTo("#placa", { rotation: 5 }, { rotation: 0, duration: 1.6, ease: "elastic.out(1,0.3)" }, 0);
+  // corte 1 em 2.4
+  tl.to("#c1", { autoAlpha: 0, duration: 0.01 }, 2.4);
+
+  // BEAT 2 (2.4–5.0): o site fica aberto
+  tl.set("#c2", { autoAlpha: 1 }, 2.4);
+  tl.fromTo("#c2", { scale: 1.07 }, { scale: 1, duration: 0.5, ease: E }, 2.4);
+  tl.fromTo("#jan", { autoAlpha: 0, y: 120 }, { autoAlpha: 1, y: 0, duration: 0.6, ease: E }, 2.4);
+  tl.set("#t2", { autoAlpha: 1 }, 2.4); mask("#t2", 2.7);
+  // BEAT 3 (5.0–7.6): mensagens chegam de madrugada
+  [["#b1", 5.0], ["#b2", 5.5], ["#b3", 6.0]].forEach(([s, a]) =>
+    tl.fromTo(s, { autoAlpha: 0, y: 50, scale: 0.94 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(1.6)" }, a));
+  unmask("#t2", 7.1);
+  // corte interno em 7.4: o texto muda, o botão pulsa
+  tl.set("#t2b", { autoAlpha: 1 }, 7.4); mask("#t2b", 7.4, 0.6);
+  tl.to("#botao", { scale: 1.04, duration: 0.25, yoyo: true, repeat: 3, ease: "sine.inOut" }, 7.5);
+  // corte 3 em 9.2
+  tl.to(["#c2"], { autoAlpha: 0, duration: 0.01 }, 9.2);
+
+  // BEAT 4 (9.2–12): Feliz Natal (mesma composição do quadro 0, para o loop)
+  tl.set("#c3", { autoAlpha: 1 }, 9.2);
+  mask("#t3", 9.3, 0.8);
+  tl.fromTo("#sub", { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 0.6, ease: E }, 9.8);
+  tl.fromTo("#cta", { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 0.6, ease: E }, 10.3);
+  tl.fromTo("#rodape", { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.5 }, 9.9);
+  tl.to({}, { duration: 0.01 }, 12);
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Ano Novo v2 (GSAP + Motion Skills + Impeccable) · Projecta</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500&display=block" rel="stylesheet">
+<link rel="stylesheet" href="../../../scripts/video/base.css">
+<style>
+  /* Direção: calmo-sharp, easing único expo.out, cortes irregulares 1.4 / 3.4 / 8.6 s, máscara de linha nos títulos. Look papel. */
+  .fundo{position:absolute;inset:0;background:#F3F1EA}
+  .marca{left:120px;top:140px;color:var(--ink)} .ilus{right:120px;top:148px;color:#6f6a60}
+  .cena{position:absolute;left:0;right:0;top:100px;bottom:-100px}
+  .conf{position:absolute;inset:0;pointer-events:none}
+  .conf i{position:absolute;left:0;top:0;width:14px;height:14px;border-radius:2px}
+  .cal{position:absolute;left:150px;top:300px;width:780px;height:760px}
+  .pag{position:absolute;inset:0;border-radius:28px;background:#fff;border:3px solid #111110;box-shadow:0 20px 40px rgba(17,17,16,.14);overflow:hidden;text-align:center}
+  .pag .topo{height:130px;background:var(--accent);color:#fff;font:700 58px var(--display);letter-spacing:-.02em;display:flex;align-items:center;justify-content:center}
+  .pag .dia{font:700 360px/1 var(--display);letter-spacing:-.07em;color:var(--ink);margin-top:40px}
+  .pag .ano{font:500 50px "JetBrains Mono",monospace;color:#6f6a60}
+  .pag.sob{transform-origin:50% 0;z-index:2}
+  .tit{position:absolute;left:120px;right:120px;text-align:center;font-family:var(--display);font-weight:700;font-size:112px;line-height:1.02;letter-spacing:-.05em;color:var(--ink)}
+  .tit em{font-size:1.06em;letter-spacing:-.02em}
+  .ln{overflow:hidden;padding:0 0 .14em}.ln>span{display:block;will-change:transform}
+  .bloco{position:absolute;left:120px;top:300px;width:840px;height:780px;border-radius:28px;background:#fffefb;border:3px solid #111110;box-shadow:0 20px 40px rgba(17,17,16,.14);overflow:hidden}
+  .bloco .cab{font:500 26px "JetBrains Mono",monospace;letter-spacing:.06em;color:#6f6a60;position:absolute;left:52px;top:44px}
+  .it{position:absolute;left:52px;right:52px;height:144px;border-bottom:3px solid #e3dfd2;display:flex;align-items:center;gap:26px}
+  .cx{position:relative;flex:none;width:58px;height:58px;border-radius:13px;border:5px solid #111110}
+  .ck{position:absolute;left:4px;top:-26px;font:700 74px/1 var(--sans);color:var(--accent)}
+  .tx{font:600 40px/1.15 var(--sans);color:var(--ink);white-space:nowrap}
+  .cur{position:absolute;left:112px;top:40px;width:6px;height:62px;background:var(--accent);border-radius:3px}
+  .sub{position:absolute;left:120px;right:120px;text-align:center;font-size:48px;line-height:1.3;color:var(--ink)}
+  .rodape{bottom:auto;top:1560px;color:#6f6a60}.rodape b{color:var(--ink);font-weight:600}
+</style>
+</head>
+<body>
+<div class="palco" id="palco">
+  <div class="fundo"></div>
+  <div class="marca">projecta<i>.</i>tech</div><div class="ilus">Lages · 2027</div>
+  <div class="conf" id="conf"></div>
+
+  <div class="cena" id="c1">
+    <div class="cal" id="cal">
+      <div class="pag" id="pNova"><div class="topo">JANEIRO</div><div class="dia">01</div><div class="ano">2027</div></div>
+      <div class="pag sob" id="pVelha"><div class="topo" style="background:#111110">DEZEMBRO</div><div class="dia">31</div><div class="ano">2026</div></div>
+    </div>
+    <div class="tit" id="ta" style="top:1130px"><div class="ln"><span>1º de janeiro.</span></div><div class="ln"><span><em>Página em branco.</em></span></div></div>
+  </div>
+
+  <div class="cena" id="c2">
+    <div class="bloco" id="bloco"><div class="cab">MINHA EMPRESA EM 2027</div>
+      <div class="it" style="top:110px"><div class="cx"><div class="ck" id="k1">✓</div></div><div class="tx" id="x1">Ser achado no Google em Lages</div></div>
+      <div class="it" style="top:254px"><div class="cx"><div class="ck" id="k2">✓</div></div><div class="tx" id="x2">WhatsApp sem perder ninguém</div></div>
+      <div class="it" style="top:398px"><div class="cx"><div class="ck" id="k3">✓</div></div><div class="tx" id="x3">Largar a planilha</div></div>
+      <div class="it" id="r4" style="top:542px;border-bottom-color:transparent"><div class="cx" style="border-style:dashed;border-color:#6f6a60"></div><div class="tx" style="color:#6f6a60">_______________</div><div class="cur" id="cur"></div></div>
+    </div>
+    <div class="tit" id="tb" style="top:1150px"><div class="ln"><span>A lista de 2027</span></div><div class="ln"><span><em>já começou.</em></span></div></div>
+    <div class="tit" id="tc" style="top:1150px"><div class="ln"><span>Qual é o <em>primeiro</em>?</span></div></div>
+    <div class="sub" id="cta" style="top:1340px">Comenta <em style="font-size:1.1em">PRIMEIRO</em></div>
+  </div>
+  <div class="rodape" id="rodape"><b>projectatech.com.br</b> · Lages-SC</div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="../../../scripts/video/kit.js"></script>
+<script>
+window.montar = (tl) => {
+  const E = "expo.out";
+  const mask = (sel, at, d = 0.7) => tl.fromTo(sel + " .ln>span", { yPercent: 115 }, { yPercent: 0, duration: d, ease: E, stagger: 0.08 }, at);
+  const unmask = (sel, at) => tl.to(sel + " .ln>span", { yPercent: -115, duration: 0.3, ease: "power3.in", stagger: 0.04 }, at);
+  gsap.set(["#c2", "#cta", "#rodape"], { autoAlpha: 0 });
+  gsap.set("#bloco", { autoAlpha: 0 });
+  gsap.set(["#k1", "#k2", "#k3"], { autoAlpha: 0, scale: 0.3, rotation: -25, transformOrigin: "50% 60%" });
+  gsap.set(["#x1", "#x2", "#x3"], { clipPath: "inset(-10px 100% -10px 0)" });
+  gsap.set("#r4", { autoAlpha: 0 });
+  gsap.set("#tb .ln>span, #tc .ln>span", { yPercent: 115 });
+
+  // BEAT 1 (0–3.4): o gancho e o calendário já estão no quadro 0; aos 1.4 s a folha rasga
+  tl.fromTo("#cal", { scale: 1 }, { scale: 1.05, duration: 3.4, ease: "none" }, 0);
+  tl.to("#pVelha", { x: -90, y: 1500, rotation: -24, duration: 0.7, ease: "power3.in" }, 1.4);
+  tl.set("#pVelha", { autoAlpha: 0 }, 2.1);
+  // confete (determinístico)
+  let sem = 5; const rnd = () => (sem = (sem * 16807) % 2147483647) / 2147483647;
+  const cores = ["#F04E12", "#111110", "#FFB37A", "#1F7A4D"];
+  for (let i = 0; i < 40; i++) {
+    const el = document.createElement("i"); el.style.background = cores[i % 4]; document.getElementById("conf").appendChild(el);
+    gsap.set(el, { x: 540 + (rnd() - 0.5) * 100, y: 760, autoAlpha: 0 });
+    tl.set(el, { autoAlpha: 1 }, 2.05);
+    tl.to(el, { x: "+=" + (rnd() - 0.5) * 900, y: "-=" + (200 + rnd() * 380), rotation: rnd() * 540, duration: 0.55, ease: "power2.out" }, 2.05);
+    tl.to(el, { y: "+=" + (900 + rnd() * 300), autoAlpha: 0, duration: 1.1, ease: "power2.in" }, 2.6);
+  }
+  unmask("#ta", 3.0);
+  tl.to("#c1", { autoAlpha: 0, duration: 0.01 }, 3.4);
+
+  // BEAT 2 (3.4–8.6): a lista
+  tl.set("#c2", { autoAlpha: 1 }, 3.4);
+  tl.fromTo("#c2", { scale: 1.06 }, { scale: 1, duration: 0.5, ease: E }, 3.4);
+  tl.fromTo("#bloco", { autoAlpha: 0, y: 140 }, { autoAlpha: 1, y: 0, duration: 0.6, ease: E }, 3.4);
+  mask("#tb", 3.7);
+  [["#x1", "#k1", 4.3, 5.0], ["#x2", "#k2", 5.6, 6.5], ["#x3", "#k3", 6.9, 7.6]].forEach(([x, k, a, tk]) => {
+    tl.to(x, { clipPath: "inset(-10px 0% -10px 0)", duration: 0.7, ease: "steps(14)" }, a);
+    tl.to(k, { autoAlpha: 1, scale: 1, rotation: 0, duration: 0.4, ease: "back.out(2.4)" }, tk + 0.3);
+  });
+  tl.fromTo("#r4", { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.4 }, 8.0);
+  tl.to("#cur", { autoAlpha: 0.15, duration: 0.4, yoyo: true, repeat: 7, ease: "steps(1)" }, 8.0);
+
+  // BEAT 3 (8.6–12): a pergunta
+  unmask("#tb", 8.3);
+  mask("#tc", 8.7, 0.8);
+  tl.fromTo("#cta", { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 0.6, ease: E }, 9.4);
+  tl.fromTo("#rodape", { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.5 }, 9.8);
+  tl.to({}, { duration: 0.01 }, 12);
+};
+</script>
+</body>
+</html>

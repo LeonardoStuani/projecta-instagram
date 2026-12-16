@@ -1,0 +1,16 @@
+{
+ "fim": 12,
+ "drop": 0.8,
+ "corte_batida": 9.4,
+ "falas": [],
+ "sfx": [
+  {"t": 1.6, "tipo": "clique"},
+  {"t": 2.9, "tipo": "whoosh"},
+  {"t": 5.6, "tipo": "ding", "g": 0.35},
+  {"t": 6.4, "tipo": "ding", "g": 0.35},
+  {"t": 7.2, "tipo": "ding", "g": 0.35},
+  {"t": 9.5, "tipo": "subida"}
+ ],
+ "trilha": "lofi",
+ "voz": "sem voz (só trilha)"
+}
