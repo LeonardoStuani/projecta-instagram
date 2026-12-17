@@ -996,8 +996,8 @@
     ],
     "legenda": "media/12-case-organizacao/legenda.txt",
     "data": "2026-12-17",
-    "hora": "18:00",
-    "status": "aprovado",
+    "hora": "12:30",
+    "status": "pendente",
     "pilar": "prova",
     "historico": [
       {
@@ -1011,6 +1011,12 @@
         "quem": "agência",
         "acao": "agendou",
         "texto": "Agendado automaticamente para 2026-12-17 18:00."
+      },
+      {
+        "quando": "2026-12-17 11:56",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Post alterado depois de enviado: voltou para pendente."
       }
     ],
     "agendamento_auto": {
