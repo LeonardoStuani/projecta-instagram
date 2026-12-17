@@ -1000,7 +1000,7 @@
     "legenda": "media/12-case-organizacao/legenda.txt",
     "data": "2026-12-17",
     "hora": "12:30",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "prova",
     "historico": [
       {
@@ -1035,7 +1035,10 @@
       "horario_original": "2026-12-17 12:30",
       "agendado_para": "2026-12-17 12:30",
       "remanejado": false
-    }
+    },
+    "media_id": "18139361393504709",
+    "link": "https://www.instagram.com/p/DhDgTyijlrv/",
+    "publicado_em": "2026-12-17 12:31"
   },
   {
     "id": "story-especiais-fim-de-ano-dia-1",
