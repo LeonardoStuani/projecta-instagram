@@ -997,7 +997,7 @@
     "legenda": "media/12-case-organizacao/legenda.txt",
     "data": "2026-12-17",
     "hora": "12:30",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "prova",
     "historico": [
       {
@@ -1017,14 +1017,20 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Post alterado depois de enviado: voltou para pendente."
+      },
+      {
+        "quando": "2026-12-17 12:03",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2026-12-17 12:30."
       }
     ],
     "agendamento_auto": {
-      "aprovado_em": "2026-12-12 08:55",
+      "aprovado_em": "2026-12-17 12:03",
       "aprovado_por": "agência",
-      "agendado_em": "2026-12-12 08:55",
-      "horario_original": "2026-12-17 18:00",
-      "agendado_para": "2026-12-17 18:00",
+      "agendado_em": "2026-12-17 12:03",
+      "horario_original": "2026-12-17 12:30",
+      "agendado_para": "2026-12-17 12:30",
       "remanejado": false
     }
   },
