@@ -962,7 +962,7 @@
     ],
     "data": "2026-12-17",
     "hora": "12:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "",
     "observacao": "Stories automáticos: Case EixoSul: do Excel ao sistema. Depois, no celular: quadro 4 (Enquete: Planilha / Sistema / Caderno); quadro 5 (Link: Falar no WhatsApp).",
     "story": {
@@ -980,7 +980,10 @@
         "acao": "agendou",
         "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
       }
-    ]
+    ],
+    "media_id": "18089112149354530",
+    "link": "",
+    "publicado_em": "2026-12-17 12:09"
   },
   {
     "id": "12-case-organizacao",
