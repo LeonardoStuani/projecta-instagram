@@ -1050,7 +1050,7 @@
     ],
     "data": "2026-12-18",
     "hora": "12:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "",
     "observacao": "Stories especiais de fim de ano: Natal: seu horário no Google. Depois, no celular: quadro 3 (Enquete: Já avisei / Esqueci).",
     "story": {
@@ -1081,7 +1081,10 @@
       "horario_original": "2026-12-18 12:00",
       "agendado_para": "2026-12-18 12:00",
       "remanejado": false
-    }
+    },
+    "media_id": "18121856174015009",
+    "link": "",
+    "publicado_em": "2026-12-18 12:04"
   },
   {
     "id": "50-reel-horario-natal-google",
