@@ -1129,7 +1129,7 @@
     ],
     "data": "2026-12-19",
     "hora": "10:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "",
     "observacao": "Stories automáticos: Sábado leve: pergunta o que quiser. Depois, no celular: quadro 4 (Caixinha de perguntas: \"O que você quer saber sobre site ou sistema?\").",
     "story": {
@@ -1146,7 +1146,10 @@
         "acao": "agendou",
         "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
       }
-    ]
+    ],
+    "media_id": "18120296423035142",
+    "link": "",
+    "publicado_em": "2026-12-19 10:03"
   },
   {
     "id": "44-especial-site-24h",
