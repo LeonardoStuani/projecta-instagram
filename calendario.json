@@ -1160,7 +1160,7 @@
     "legenda": "media/44-especial-site-24h/legenda.txt",
     "data": "2026-12-19",
     "hora": "15:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "oferta",
     "voz": "sem voz (só trilha)",
     "agendamento_auto": {
@@ -1178,7 +1178,10 @@
         "acao": "agendou",
         "texto": "Agendado automaticamente para 2026-12-19 15:00."
       }
-    ]
+    ],
+    "media_id": "17942843001128540",
+    "link": "https://www.instagram.com/reel/DhI7bvGvS6Y/",
+    "publicado_em": "2026-12-19 15:04"
   },
   {
     "id": "story-especiais-fim-de-ano-dia-2",
