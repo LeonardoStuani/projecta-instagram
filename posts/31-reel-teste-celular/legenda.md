@@ -7,9 +7,7 @@ Abre agora, fora do Wi-Fi, e conta os segundos. Passou de três? Tem cliente que
 
 Depois tenta achar o WhatsApp sem dar zoom. Achou rápido, ótimo. Não achou? O seu site está espantando cliente.
 
-Comenta quantos segundos deu o seu.
-
-Quer uma análise do seu site? Peça sua análise gratuita: link na bio.
+Comenta TESTE e quantos segundos deu o seu.
 
 #Lages #LagesSC #SerraCatarinense #SiteRapido #CriacaoDeSites
 ```

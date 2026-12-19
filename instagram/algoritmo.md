@@ -62,7 +62,7 @@ dados contradizem a prática, **os dados vencem**.
 ## 6. Frequência, horário e consistência
 - Constância vence volume: 3–5 posts de feed por semana mais Stories diários. Nunca "sumir" 2 semanas. [prática]
 - O horário certo é o **nosso dado**: o painel (Instagram → Melhor horário) e o `ig.py desempenho` mostram.
-  Até haver dado, use 18h em dia útil e 10h no sábado. [dados]
+  Até haver dado, use 19h (teste no @projectatech de 21/12/2026 a 17/01/2027). [prática]
 - Não apague post fraco. Arquive, se for preciso. Apagar não melhora a conta. [prática]
 
 ## 7. Stories e relacionamento

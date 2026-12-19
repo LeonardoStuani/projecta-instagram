@@ -37,7 +37,7 @@ Arquivo das regras: `instagram/voice.md`. A checagem automática fica em `script
 - **CTA no fim:** "Comenta PALAVRA" (1 palavra em maiúsculas: SITE, MESA, GUIA...). Também valem "Manda PALAVRA no WhatsApp" e o antigo "link na bio". Um CTA por post.
 - Sem preço. Máximo 5 hashtags, com #Lages #LagesSC #SerraCatarinense.
 - Cliente só com autorização (`instagram/autorizacoes.json`). Tensini: fora até 2027.
-- 1 post no feed por dia, às 18h. Todo post é animado. Tudo entra como `pendente`.
+- 4 posts no feed por semana, às 19h, nunca 2 no mesmo dia. Todo post é animado. Tudo entra como `pendente`.
 - Cliente: aprovou = agendado sozinho. Sem aprovação até o horário, a VPS passa o post para o próximo dia livre; o portal avisa 5 h antes (12/12/2026).
 - Conferência final de cada tarefa: `CHECAGEM.md` da skill (`ig-ciclo` ou `agencia`).
 
@@ -53,7 +53,7 @@ Arquivo das regras: `instagram/voice.md`. A checagem automática fica em `script
 
 ## Antes de subir (conferência)
 
-1. Calendário: 1 post de feed por dia, sem data/hora repetida, novos como `pendente`.
+1. Calendário: 4 posts de feed por semana, sem data/hora repetida, novos como `pendente`.
 2. Painel sem "!" nos posts da fila.
 3. Reel: voz do Muse, legenda junto com a voz, trilha e look diferentes dos do vizinho.
 4. `git pull --rebase` e depois `git push` (a VPS só vê o que está no GitHub).

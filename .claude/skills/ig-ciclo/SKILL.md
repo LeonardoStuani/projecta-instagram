@@ -13,7 +13,7 @@ Siga os 7 passos em ordem. Cada um tem dono. Os prompts prontos estão em `promp
 | # | Dono | Passo | Sai daqui |
 |---|---|---|---|
 | 1 | Muse | Ler os números | resumo de 10 linhas |
-| 2 | Claude | Planejar a semana | 1 post por dia às 18h, sem buraco |
+| 2 | Claude | Planejar a semana | 4 posts por semana às 19h, espalhados na semana |
 | 3 | Claude | Criar os posts animados | roteiro, cenas, slides, legenda |
 | 4 | Muse | Criticar os ganchos | 1 melhoria por post |
 | 5 | Muse | Narrar com a voz Helio | mp3 `Narração <id>.mp3` em Downloads |
@@ -22,11 +22,11 @@ Siga os 7 passos em ordem. Cada um tem dono. Os prompts prontos estão em `promp
 
 ## Regras do ciclo
 
-- 1 post no feed por dia, 18h, geotag Lages. Nunca 2 no mesmo dia.
+- 4 posts no feed por semana, 19h, geotag Lages. Nunca 2 no mesmo dia. (Leo, 19/12/2026: 1 por dia era demais.)
 - Não mexer no que já está no calendário.
 - **Todo post é animado**: reel por cenas (`scripts/video/reel-cenas.mjs`, só `roteiro.json` + `cenas.json`) é o padrão.
 - **Feed variado**: cada reel com `"look"` (noite, papel, azul, bloco) e `"trilha"` diferentes dos vizinhos no calendário. Ver `MAPA-INSTAGRAM.md`.
-  Mínimo 4 reels em 7 dias. Carrossel só quando o conteúdo pede passo a passo.
+  Mínimo 3 reels entre os 4 posts da semana. Carrossel só quando o conteúdo pede passo a passo.
 - CTA de 1 palavra (GUIA, MESA, SITE...). 1 CTA por post. Máximo 5 hashtags. Sem preço.
 - Tudo entra `pendente`. Só o Leo aprova. Aprovou = agendado sozinho (`ig.py aprovar`).
 - Story novo entra `pendente`: use `"auto": false` no `stories.json` (o `stories-agendar` aprovaria sozinho).
@@ -43,8 +43,9 @@ Se algum dia ficar com 2 posts no feed, pare e avise antes de salvar.
 
 ## Horários
 
-Nenhum dia ou horário é proibido. O padrão hoje é 18h no feed. A regra do Leo (12/12/2026) é usar os melhores
-horários medidos e ir aprendendo. **Em aberto:** ainda não existe placar de horários; até existir, mantenha 18h e diga isso.
+Nenhum dia ou horário é proibido. O padrão hoje é 19h no feed (teste de 4 semanas a partir de 21/12/2026). A regra do Leo (12/12/2026) é usar os melhores
+horários medidos e ir aprendendo. **Em aberto:** ainda não existe placar de horários; até existir, mantenha 19h e diga isso.
+Reavaliar com cerca de 8 reels às 19h com mais de 48 h no ar. Não contar post com anúncio na comparação.
 
 ## Errou? Corrija na fonte
 

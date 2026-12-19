@@ -57,10 +57,10 @@
     },
     {
       "n": 2,
-      "data": "2026-12-20",
+      "data": "2026-12-28",
       "titulo": "2026 em 4 telas",
       "pasta": "dia-2-retrospectiva",
-      "horario": "12h00",
+      "horario": "17h00",
       "postado": false,
       "auto": false,
       "depois": "Quem responder a caixinha: \"Boa! Me conta mais do seu negócio que eu te digo por onde começar.\"",
@@ -245,11 +245,6 @@
       "depois": "Responder as ideias da caixinha e oferecer uma conversa sem compromisso.",
       "quadros": [
         {
-          "n": 1,
-          "video": "posts/49-especial-feliz-2027/especial-feliz-2027.mp4",
-          "sobre": "O especial animado de Ano Novo."
-        },
-        {
           "n": 2,
           "img": "02.png",
           "sobre": "Mensagem.",
@@ -306,11 +301,11 @@
         {
           "n": 3,
           "img": "03.png",
-          "sobre": "Chama para o reel.",
+          "sobre": "Convite para o direct.",
           "tela": {
             "fundo": "laranja",
-            "kick": "Reel de hoje",
-            "titulo": "Comenta *SISTEMA* no reel.",
+            "kick": "Quer sair da planilha?",
+            "titulo": "Me chama *no direct.*",
             "tam": "m"
           }
         }
@@ -393,11 +388,11 @@
         {
           "n": 3,
           "img": "03.png",
-          "sobre": "Chama para o reel.",
+          "sobre": "Convite para o direct.",
           "tela": {
             "fundo": "laranja",
-            "kick": "Reel de hoje",
-            "titulo": "Comenta *SISTEMA* no reel.",
+            "kick": "Esse tempo dá pra cortar",
+            "titulo": "Me chama *no direct.*",
             "tam": "m"
           }
         }

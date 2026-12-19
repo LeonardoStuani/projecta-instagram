@@ -9,9 +9,7 @@ E quando a conversa abre, a mensagem já vem pronta? Ou ele precisa pensar no qu
 
 No nosso link da bio é um toque só: projectatech.com.br/links.
 
-Comenta quantos toques deu o seu.
-
-Peça sua análise gratuita: link na bio.
+Comenta TOQUES e quantos deu o seu.
 
 #Lages #LagesSC #SerraCatarinense #WhatsAppBusiness #CriacaoDeSites
 ```

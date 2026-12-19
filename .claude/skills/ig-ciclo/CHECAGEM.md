@@ -6,12 +6,12 @@ Juntou em 12/12/2026 a conferência da `ig-ciclo`, o checklist da `projecta-inst
 
 ## Calendário
 - [ ] Rodei `python scripts/ig.py plano` depois de mexer e li o resultado?
-- [ ] Cada dia tem no máximo 1 post de feed, às 18h? (exceção: as 2 variantes de um teste de gancho no mesmo horário)
+- [ ] A semana tem 4 posts de feed, às 19h, e nenhum dia tem mais de 1? (exceção: as 2 variantes de um teste de gancho no mesmo horário)
 - [ ] Nenhuma data/hora repetida no feed fora de teste A/B?
 - [ ] Os posts que já estavam no calendário ficaram intactos (data, hora, status, legenda)?
 - [ ] Todo post novo entrou como `pendente`, e nenhum foi aprovado sem o OK do Leo para aquele post?
 - [ ] Story novo entrou com `"auto": false` no `stories.json`?
-- [ ] Pelo menos 4 reels em 7 dias?
+- [ ] Pelo menos 3 reels entre os 4 posts da semana?
 
 ## Post
 - [ ] O reel tem `"look"` e `"trilha"` diferentes dos dois reels vizinhos?

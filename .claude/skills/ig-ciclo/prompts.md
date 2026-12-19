@@ -9,7 +9,7 @@ Não invente número. O que não estiver na base, escreva "sem dado".
 
 ## 2. Claude · planejar a semana
 /ig-ciclo Monte o plano de [data] a [data] com estes números: [colar passo 1]. Não mexa no que já existe.
-Mostre os buracos e proponha 1 post para cada, com formato, gancho e CTA de 1 palavra. Espere meu OK.
+Complete até 4 posts por semana (19h, espalhados na semana) e proponha 1 post para cada vaga, com formato, gancho e CTA de 1 palavra. Espere meu OK.
 
 ## 3. Claude · criar
 Crie os posts aprovados do plano, animados, com legenda, e mostre as prévias.
