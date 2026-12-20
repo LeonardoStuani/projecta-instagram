@@ -1222,7 +1222,7 @@
     "legenda": "media/27-reel-clinica/legenda.txt",
     "data": "2026-12-21",
     "hora": "19:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "oferta",
     "voz": "Muse (Helio)",
     "versao": "20261206180427",
@@ -1232,8 +1232,22 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Cadência de 4 posts por semana: de 2026-12-21 15:00 para 2026-12-21 19:00."
+      },
+      {
+        "quando": "2026-12-19 22:05",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2026-12-21 19:00."
       }
-    ]
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-19 22:05",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-19 22:05",
+      "horario_original": "2026-12-21 19:00",
+      "agendado_para": "2026-12-21 19:00",
+      "remanejado": false
+    }
   },
   {
     "id": "story-2026-12-18-dia-4",
@@ -1275,7 +1289,7 @@
     ],
     "data": "2026-12-23",
     "hora": "12:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "",
     "observacao": "Stories especiais de fim de ano: 3 avisos antes do Natal. Depois, no celular: quadro 4 (Enquete: Tudo certo / Falta).",
     "story": {
@@ -1291,8 +1305,22 @@
         "quem": "agência",
         "acao": "criou",
         "texto": "Especial de fim de ano (ciclo Claude + Muse). Aguarda o OK do Leo."
+      },
+      {
+        "quando": "2026-12-19 22:05",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2026-12-23 12:00."
       }
-    ]
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-19 22:05",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-19 22:05",
+      "horario_original": "2026-12-23 12:00",
+      "agendado_para": "2026-12-23 12:00",
+      "remanejado": false
+    }
   },
   {
     "id": "51-reel-avisos-antes-natal",
