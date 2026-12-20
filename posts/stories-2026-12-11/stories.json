@@ -8,7 +8,7 @@
       "titulo": "A planilha de uma pessoa só",
       "pasta": "dia-1-planilha",
       "horario": "12h00",
-      "postado": false,
+      "postado": true,
       "depois": "Quem votar \"Ia ligar pra ela\": \"Oi, [nome]! Isso é mais comum do que parece. Quer que eu te mostre como fica o mesmo controle num sistema simples?\"",
       "quadros": [
         {
