@@ -1983,8 +1983,11 @@ def main():
     print(f"Painel do Instagram rodando em {url}  (Ctrl+C para fechar)")
     # PC: traz o que a VPS mudou (publicados, ações do portal), sem travar a abertura. Na VPS (NUVEM) quem faz pull é o
     # container sync (deploy/ciclo.sh): os dois ao mesmo tempo deram "Cannot rebase onto multiple branches" (03/12/2026).
-    if not NUVEM and os.path.isdir(os.path.join(CLIENTES_DIR, ".git")) and git("remote", cwd=CLIENTES_DIR).stdout.strip():
+    if not NUVEM and os.environ.get("PAINEL_SYNC_GITHUB", "1") != "0" and \
+            os.path.isdir(os.path.join(CLIENTES_DIR, ".git")) and git("remote", cwd=CLIENTES_DIR).stdout.strip():
         threading.Thread(target=lambda: git("pull", "--rebase", "--autostash", "origin", "main", cwd=CLIENTES_DIR), daemon=True).start()
+    elif not NUVEM and os.environ.get("PAINEL_SYNC_GITHUB") == "0":
+        print("Modo local: sincronização automática com o GitHub desativada.")
     # Quem publica é a VPS (NUVEM). No PC o agendador fica desligado por padrão: um painel aberto à mão, sem o
     # PAINEL_AGENDADOR=0 do atalho, republicou 2 posts da Eixo Sul com o calendário atrasado (11/12/2026).
     if os.environ.get("PAINEL_AGENDADOR", "1" if NUVEM else "0") != "0":

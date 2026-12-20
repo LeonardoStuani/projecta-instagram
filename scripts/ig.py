@@ -393,6 +393,8 @@ def sincronizar_clientes_agora():
     """Cliente, no PC: manda o que o preparar mudou para o GitHub na hora (autosync-clientes.bat, em segundo plano).
     A VPS puxa a cada 2 min e atualiza o portal. Sem isso, esperava até 10 min pela tarefa agendada.
     Na VPS (Linux) não faz nada: lá o ciclo.sh já sincroniza."""
+    if os.environ.get("PAINEL_SYNC_GITHUB") == "0":
+        return False
     if os.name != "nt" or not CTX.get("slug"):
         return False
     import subprocess
@@ -506,7 +508,10 @@ def cmd_preparar(a):
     print(f"OK: {pid} ({tipo}, {len(arquivos)} arquivo(s)) entrou no calendário como pendente.")
     imprimir_checklist(leg)
     if not sincronizar_clientes_agora():
-        print("Faça commit e push para as imagens ficarem públicas antes de aprovar.")
+        if os.environ.get("PAINEL_SYNC_GITHUB") == "0":
+            print("Modo local: alterações gravadas neste PC; sincronização com o GitHub está desligada.")
+        else:
+            print("Faça commit e push para as imagens ficarem públicas antes de aprovar.")
 
 
 def cmd_plano(a):
