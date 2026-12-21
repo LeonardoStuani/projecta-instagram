@@ -1193,7 +1193,7 @@
     ],
     "data": "2026-12-21",
     "hora": "12:00",
-    "status": "aprovado",
+    "status": "erro",
     "pilar": "",
     "observacao": "Stories automáticos: Clínica: a paciente acha a sua no Google?. Depois, no celular: quadro 4 (Enquete: Tem site / Só Instagram); quadro 5 (Link: projectatech.com.br/analise-gratuita).",
     "story": {
@@ -1211,7 +1211,8 @@
         "acao": "agendou",
         "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
       }
-    ]
+    ],
+    "erro": "Erro da API (400) em 17841478285323581/media_publish: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"Não foi possível encontrar a mídia com 17.908.109.706.609.511.\",\"error_user_title\":\"Mídia não encontrada\",\"fbtrace_id\":\"AVQAkPf50yLlvQSm2E6HRmf\"}}"
   },
   {
     "id": "27-reel-clinica",
