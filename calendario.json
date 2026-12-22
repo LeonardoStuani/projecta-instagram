@@ -1263,7 +1263,7 @@
     ],
     "data": "2026-12-22",
     "hora": "12:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "",
     "observacao": "Stories automáticos: O link da bio que confunde. Depois, no celular: quadro 4 (Enquete: 1 ou 2 botões / 5 ou mais); quadro 5 (Link: Falar no WhatsApp).",
     "story": {
@@ -1281,7 +1281,10 @@
         "acao": "agendou",
         "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
       }
-    ]
+    ],
+    "media_id": "17910407142355918",
+    "link": "",
+    "publicado_em": "2026-12-22 12:05"
   },
   {
     "id": "story-especiais-fim-de-ano-dia-3",
