@@ -1450,16 +1450,29 @@
         "quem": "agência",
         "acao": "agendou",
         "texto": "Agendado automaticamente para 2026-12-25 11:00."
+      },
+      {
+        "quando": "2026-12-23 20:48",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Refeito no visual novo, com peças reais. O Leo pediu na conversa de 23/12/2026 para trocar e aprovar toda a fila."
+      },
+      {
+        "quando": "2026-12-23 20:48",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2026-12-25 11:00."
       }
     ],
     "agendamento_auto": {
-      "aprovado_em": "2026-12-19 22:07",
+      "aprovado_em": "2026-12-23 20:48",
       "aprovado_por": "agência",
-      "agendado_em": "2026-12-19 22:07",
+      "agendado_em": "2026-12-23 20:48",
       "horario_original": "2026-12-25 11:00",
       "agendado_para": "2026-12-25 11:00",
       "remanejado": false
-    }
+    },
+    "versao": "20261223204840"
   },
   {
     "id": "63-natal-araucaria",
