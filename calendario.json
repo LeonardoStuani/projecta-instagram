@@ -1546,9 +1546,15 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Vídeo refeito no estúdio 3D. Data, legenda e status iguais."
+      },
+      {
+        "quando": "2026-12-23 11:45",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Vídeo refeito com peças reais (sorvete se abre em 4 metas). Data, legenda e status iguais."
       }
     ],
-    "versao": "20261222213619"
+    "versao": "20261223114511"
   },
   {
     "id": "story-2026-12-26-dia-2",

@@ -1,9 +1,11 @@
 {
- "fim": 12,
+ "fim": 15,
  "drop": 0.8,
  "corte_batida": 9.4,
  "falas": [],
  "sfx": [],
- "trilha": "clean",
- "voz": "sem voz (só trilha)"
+ "trilha": "sorvete",
+ "voz": "sem voz (só trilha)",
+ "look": "pecas-reais",
+ "fonte": "D:/PLANO/prints/posts-semana-20261223/fonte (render.mjs 47)"
 }
