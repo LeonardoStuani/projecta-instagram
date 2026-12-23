@@ -1544,8 +1544,29 @@
         "quem": "agência",
         "acao": "agendou",
         "texto": "Stories automáticos (regra do Leo, 06/12/2026)."
+      },
+      {
+        "quando": "2026-12-23 20:58",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Refeito no visual novo, com peças reais. O Leo pediu na conversa de 23/12/2026 para trocar e aprovar toda a fila."
+      },
+      {
+        "quando": "2026-12-23 20:58",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2026-12-26 11:00."
       }
-    ]
+    ],
+    "versao": "20261223205831",
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-23 20:58",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-23 20:58",
+      "horario_original": "2026-12-26 11:00",
+      "agendado_para": "2026-12-26 11:00",
+      "remanejado": false
+    }
   },
   {
     "id": "story-especiais-fim-de-ano-dia-5",
