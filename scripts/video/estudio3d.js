@@ -33,8 +33,7 @@ export const forma = (l, a, r) => {
   return s;
 };
 
-export function criar({ canvas, amostras = 16, abertura = 0.16, fone = true, brilho = 0, luzSuave = 5.5 }) {
-  const W = 1080, H = 1920;
+export function criar({ canvas, amostras = 16, abertura = 0.16, fone = true, brilho = 0, luzSuave = 5.5, W = 1080, H = 1920 }) {
   const r = new THREE.WebGLRenderer({ canvas, preserveDrawingBuffer: true, powerPreference: "high-performance" });
   r.setPixelRatio(1); r.setSize(W, H, false);
   r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFShadowMap;
