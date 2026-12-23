@@ -1,0 +1,111 @@
+{
+ "voz": "externa: narracao-muse.mp3",
+ "bpm": 110,
+ "drop": 4.9,
+ "fim": 25.13,
+ "corte_batida": 21.13,
+ "falas": [
+  {
+   "t": 0.3,
+   "texto": "Teste de um minuto, parte dois. Abre o site da sua empresa no celular. Agora."
+  },
+  {
+   "t": 5.89,
+   "texto": "Conta quantos segundos ele leva pra aparecer."
+  },
+  {
+   "t": 8.84,
+   "texto": "Passou de três segundos? Tem cliente que já fechou a aba."
+  },
+  {
+   "t": 12.69,
+   "texto": "Agora tenta achar o WhatsApp sem dar zoom."
+  },
+  {
+   "t": 15.68,
+   "texto": "Achou rápido? Ótimo. Não achou? Seu site tá espantando cliente."
+  },
+  {
+   "t": 21.13,
+   "texto": "Comenta quantos segundos deu o seu."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 2.35,
+   "tipo": "whoosh",
+   "g": 0.45
+  },
+  {
+   "t": 4.9,
+   "tipo": "clique",
+   "g": 0.7
+  },
+  {
+   "t": 5.9,
+   "tipo": "clique",
+   "g": 0.6
+  },
+  {
+   "t": 6.9,
+   "tipo": "clique",
+   "g": 0.6
+  },
+  {
+   "t": 7.9,
+   "tipo": "clique",
+   "g": 0.6
+  },
+  {
+   "t": 8.9,
+   "tipo": "impacto",
+   "g": 0.6
+  },
+  {
+   "t": 9.9,
+   "tipo": "clique",
+   "g": 0.6
+  },
+  {
+   "t": 10.9,
+   "tipo": "clique",
+   "g": 0.6
+  },
+  {
+   "t": 11.5,
+   "tipo": "whoosh",
+   "g": 0.6
+  },
+  {
+   "t": 14.3,
+   "tipo": "whoosh",
+   "g": 0.3
+  },
+  {
+   "t": 15.7,
+   "tipo": "whoosh",
+   "g": 0.45
+  },
+  {
+   "t": 16.72,
+   "tipo": "ding",
+   "g": 0.45
+  },
+  {
+   "t": 17.65,
+   "tipo": "whoosh",
+   "g": 0.45
+  },
+  {
+   "t": 20.28,
+   "tipo": "impacto",
+   "g": 0.85
+  },
+  {
+   "t": 23.5,
+   "tipo": "clique",
+   "g": 0.6
+  }
+ ],
+ "trilha": "lofi"
+}

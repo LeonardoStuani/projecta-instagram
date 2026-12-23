@@ -55,11 +55,24 @@ if (opt("--preview")) {
 
 const FR = mkdtempSync(join(tmpdir(), "video-"));
 const n = Math.round(DUR * FPS);
-for (let i = 0; i < n; i++) {
-  await page.evaluate((x) => window.render(x), i / FPS);
-  await page.screenshot({ path: join(FR, `${String(i).padStart(4, "0")}.jpg`), type: "jpeg", quality: 92 });
-  if (i % 150 === 0) console.log(`quadro ${i}/${n}`);
+// --abas N: divide os quadros entre N abas (vídeos 3D pesados). --qualidade: JPEG de cada quadro.
+const abas = [page];
+for (let k = 1; k < Number(opt("--abas") || 1); k++) {
+  const p = await browser.newPage({ viewport: { width: LARG, height: ALT }, deviceScaleFactor: 1 });
+  await p.goto(url, { waitUntil: "load" });
+  await p.waitForFunction(() => window.READY === true, null, { timeout: 60000 });
+  await p.waitForTimeout(300);
+  abas.push(p);
 }
+let prox = 0;
+await Promise.all(abas.map(async (p) => {
+  while (prox < n) {
+    const i = prox++;
+    await p.evaluate((x) => window.render(x), i / FPS);
+    await p.screenshot({ path: join(FR, `${String(i).padStart(4, "0")}.jpg`), type: "jpeg", quality: Number(opt("--qualidade") || 92) });
+    if (i % 150 === 0) console.log(`quadro ${i}/${n}`);
+  }
+}));
 await browser.close();
 
 const ffmpeg = execFileSync(join(FERR, "python/python.exe"), ["-c", "import imageio_ffmpeg as f; print(f.get_ffmpeg_exe())"]).toString().trim();
