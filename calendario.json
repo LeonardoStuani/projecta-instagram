@@ -1702,7 +1702,7 @@
     "legenda": "media/45-especial-2026-em-4-telas/legenda.txt",
     "data": "2026-12-28",
     "hora": "19:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "prova",
     "voz": "sem voz (só trilha)",
     "historico": [
@@ -1717,9 +1717,30 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Vídeo refeito no estúdio 3D. Data, legenda e status iguais."
+      },
+      {
+        "quando": "2026-12-23 20:55",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Refeito no visual novo, com peças reais. O Leo pediu na conversa de 23/12/2026 para trocar e aprovar toda a fila."
+      },
+      {
+        "quando": "2026-12-23 20:55",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2026-12-28 19:00."
       }
     ],
-    "versao": "20261222213619"
+    "versao": "20261223205522",
+    "capa_s": 0.2,
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-23 20:55",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-23 20:55",
+      "horario_original": "2026-12-28 19:00",
+      "agendado_para": "2026-12-28 19:00",
+      "remanejado": false
+    }
   },
   {
     "id": "story-2026-12-26-dia-3",

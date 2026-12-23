@@ -4,6 +4,8 @@
  "corte_batida": 10.4,
  "falas": [],
  "sfx": [],
- "trilha": "piano",
- "voz": "sem voz (só trilha)"
+ "trilha": "própria, sintetizada (audio_r.py 45)",
+ "voz": "sem voz (só trilha)",
+ "look": "pecas-reais",
+ "fonte": "D:/PLANO/prints/fila-visual-novo-20261223/fonte (render.mjs 45)"
 }
