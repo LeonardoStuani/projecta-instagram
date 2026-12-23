@@ -1296,7 +1296,7 @@
     ],
     "data": "2026-12-23",
     "hora": "12:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "",
     "observacao": "Stories especiais de fim de ano: 3 avisos antes do Natal. Depois, no celular: quadro 4 (Enquete: Tudo certo / Falta).",
     "story": {
@@ -1327,7 +1327,10 @@
       "horario_original": "2026-12-23 12:00",
       "agendado_para": "2026-12-23 12:00",
       "remanejado": false
-    }
+    },
+    "media_id": "18132453844926644",
+    "link": "",
+    "publicado_em": "2026-12-23 12:05"
   },
   {
     "id": "51-reel-avisos-antes-natal",
