@@ -3,7 +3,9 @@
    O reel define cena(t) (posições), tela(ctx, t) (o que aparece no celular) e chama estudio.quadro(t). Tudo é função de t. */
 import * as THREE from "three";
 import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
-export { THREE };
+import { TTFLoader } from "three/addons/loaders/TTFLoader.js";
+import { Font } from "three/addons/loaders/FontLoader.js";
+export { THREE, RoundedBoxGeometry };
 
 export const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 export const lerp = (a, b, k) => a + (b - a) * k;
@@ -22,7 +24,7 @@ export const trilho = (ks) => (t) => {
 export const FONE = { L: 7.15, A: 14.9, P: 0.8, borda: 0.27 };
 export const TELA = { L: 1080, A: 2347, S: 2 };
 
-const forma = (l, a, r) => {
+export const forma = (l, a, r) => {
   const s = new THREE.Shape(), x = -l / 2, y = -a / 2;
   s.moveTo(x + r, y); s.lineTo(x + l - r, y); s.absarc(x + l - r, y + r, r, -Math.PI / 2, 0);
   s.lineTo(x + l, y + a - r); s.absarc(x + l - r, y + a - r, r, 0, Math.PI / 2);
@@ -31,7 +33,7 @@ const forma = (l, a, r) => {
   return s;
 };
 
-export function criar({ canvas, amostras = 16, abertura = 0.16 }) {
+export function criar({ canvas, amostras = 16, abertura = 0.16, fone = true, brilho = 0, luzSuave = 5.5 }) {
   const W = 1080, H = 1920;
   const r = new THREE.WebGLRenderer({ canvas, preserveDrawingBuffer: true, powerPreference: "high-performance" });
   r.setPixelRatio(1); r.setSize(W, H, false);
@@ -62,7 +64,7 @@ export function criar({ canvas, amostras = 16, abertura = 0.16 }) {
   const fundo = new THREE.Mesh(gf, new THREE.MeshStandardMaterial({ color: 0xf3f1ea, roughness: 1, side: THREE.DoubleSide })); fundo.receiveShadow = true; cena.add(fundo);
 
   // celular: raiz (lugar) > tomba (queda, na quina de baixo) > gira (centro)
-  const raiz = new THREE.Group(), tomba = new THREE.Group(), gira = new THREE.Group(); raiz.add(tomba); tomba.add(gira); gira.position.y = FONE.A / 2; cena.add(raiz);
+  const raiz = new THREE.Group(), tomba = new THREE.Group(), gira = new THREE.Group(); raiz.add(tomba); tomba.add(gira); gira.position.y = FONE.A / 2; if (fone) cena.add(raiz);
   const metal = new THREE.MeshStandardMaterial({ color: 0x2b2b2e, metalness: 1, roughness: 0.28 });
   const { L, A, P, borda } = FONE, bis = 0.12;
   const g = new THREE.ExtrudeGeometry(forma(L - bis * 2, A - bis * 2, 1.08), { depth: P - bis * 2, bevelThickness: bis, bevelSize: bis, bevelSegments: 8, curveSegments: 40 });
@@ -98,27 +100,46 @@ export function criar({ canvas, amostras = 16, abertura = 0.16 }) {
     cena.add(gr); return gr;
   };
 
+  /* letra 3D de verdade (Bricolage 800, com chanfro). Centro na origem; alt = altura das maiúsculas */
+  let fonte = null;
+  const carregarFonte = async (url) => { fonte = new Font(await new TTFLoader().loadAsync(url)); };
+  const texto3d = (txt, alt, { prof = 1.2, chanfro = 0.12, mat, aperto = -0.02, esquerda = false } = {}) => {
+    const gr = new THREE.Group(), tam = alt / 0.7; let x = 0;
+    for (const ch of txt) {
+      if (ch === " ") { x += tam * 0.22; continue; }
+      const ge = new THREE.ExtrudeGeometry(fonte.generateShapes(ch, tam), { depth: prof, curveSegments: 24, bevelEnabled: chanfro > 0, bevelThickness: chanfro, bevelSize: chanfro * 0.7, bevelSegments: 6 });
+      ge.computeBoundingBox(); const b = ge.boundingBox, l = b.max.x - b.min.x; ge.translate(-b.min.x, 0, -prof / 2);
+      const m = new THREE.Mesh(ge, mat); m.castShadow = m.receiveShadow = true; m.position.x = x; gr.add(m); x += l + tam * (0.055 + aperto);
+    }
+    const larg = x - tam * (0.055 + aperto); gr.children.forEach((m) => { m.position.x -= esquerda ? 0 : larg / 2; m.position.y = -alt / 2; }); gr.userData.larg = larg; return gr;
+  };
+
   // soma das amostras
   r.getContext().getExtension("EXT_float_blend");
   const rs = new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType, samples: 4 }), ra = new THREE.WebGLRenderTarget(W, H, { type: THREE.FloatType, depthBuffer: false });
   const q2 = new THREE.PlaneGeometry(2, 2), co = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1), vs = "varying vec2 v; void main(){ v = uv; gl_Position = vec4(position.xy, 0., 1.); }";
   const mSoma = new THREE.ShaderMaterial({ uniforms: { m: { value: rs.texture }, k: { value: 1 } }, vertexShader: vs, fragmentShader: "uniform sampler2D m; uniform float k; varying vec2 v; void main(){ gl_FragColor = vec4(min(texture2D(m, v).rgb, vec3(6.)) * k, 1.); }", blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneFactor, depthTest: false, depthWrite: false, toneMapped: false });
-  const mFim = new THREE.ShaderMaterial({ uniforms: { m: { value: ra.texture }, s: { value: 0 } }, vertexShader: vs, depthTest: false,
-    fragmentShader: `uniform sampler2D m; uniform float s; varying vec2 v;
+  const mFim = new THREE.ShaderMaterial({ uniforms: { m: { value: ra.texture }, b: { value: null }, bk: { value: brilho }, s: { value: 0 } }, vertexShader: vs, depthTest: false,
+    fragmentShader: `uniform sampler2D m, b; uniform float s, bk; varying vec2 v;
     float h(vec2 p){ vec3 a = fract(vec3(p.xyx) * .1031); a += dot(a, a.yzx + 33.33); return fract((a.x + a.y) * a.z); }
-    void main(){ vec2 d = v - .5; vec3 c = texture2D(m, v).rgb * (1. - .22 * dot(d, d)); gl_FragColor = vec4(c, 1.);
+    void main(){ vec2 d = v - .5; vec3 c = texture2D(m, v).rgb; if (bk > 0.) c += texture2D(b, v).rgb * bk; c *= 1. - .22 * dot(d, d); gl_FragColor = vec4(c, 1.);
       #include <tonemapping_fragment>
       #include <colorspace_fragment>
       gl_FragColor.rgb += (h(gl_FragCoord.xy + s * 61.7) - .5) * .014; }` });
   const cs = new THREE.Scene(), cf = new THREE.Scene(); cs.add(new THREE.Mesh(q2, mSoma)); cf.add(new THREE.Mesh(q2, mFim)); cs.children[0].frustumCulled = cf.children[0].frustumCulled = false;
+  // brilho: só as partes claras, em 1/6 do tamanho, borradas em 3 passadas
+  const bl = [0, 1].map(() => new THREE.WebGLRenderTarget(W / 6, H / 6, { type: THREE.HalfFloatType, depthBuffer: false }));
+  const mBl = new THREE.ShaderMaterial({ uniforms: { m: { value: null }, d: { value: new THREE.Vector2() }, corte: { value: 0 } }, vertexShader: vs, depthTest: false, toneMapped: false, fragmentShader: "uniform sampler2D m; uniform vec2 d; uniform float corte; varying vec2 v; void main(){ vec3 c = vec3(0.); float w = 0.; for (float i = -8.; i <= 8.; i++) { float g = exp(-i * i / 22.); c += max(texture2D(m, v + d * i).rgb - corte, 0.) * g; w += g; } gl_FragColor = vec4(c / w, 1.); }" });
+  const cb = new THREE.Scene(); cb.add(new THREE.Mesh(q2, mBl)); cb.children[0].frustumCulled = false;
+  const borrar = () => { let de = ra.texture, k = 0; [1, 2.6, 6].forEach((e, j) => [[e / W * 3, 0], [0, e / H * 3]].forEach(([x, y], i) => { mBl.uniforms.m.value = de; mBl.uniforms.d.value.set(x, y); mBl.uniforms.corte.value = j + i ? 0 : 0.55; r.setRenderTarget(bl[k]); r.render(cb, co); de = bl[k].texture; k ^= 1; })); mFim.uniforms.b.value = de; };
   const halton = (i, b) => { let f = 1, x = 0; while (i > 0) { f /= b; x += f * (i % b); i = Math.floor(i / b); } return x; };
 
-  const api = { r, cena, cam, luz, fundo, raiz, tomba, gira, matTela, logo: lo, letreiro, amostras,
+  const api = { r, cena, cam, luz, fundo, raiz, tomba, gira, matTela, logo: lo, letreiro, texto3d, carregarFonte, amostras, luzPos: LUZ, amb: cena,
     /* mundo de um ponto (x,y) do desenho da tela, com o celular parado de frente */
     ponto: (x, y) => [(x / TELA.L - 0.5) * sl, A / 2 + (0.5 - y / TELA.A) * sa],
     camera: { alvo: [0, 6, 0], dist: 73, alto: 5, lado: 0, giro: 0 },
     quadro(t, cenaFn, telaFn) {
-      ctx.setTransform(TELA.S, 0, 0, TELA.S, 0, 0); telaFn(ctx, t); tex.needsUpdate = true;
+      if (telaFn) { ctx.setTransform(TELA.S, 0, 0, TELA.S, 0, 0); telaFn(ctx, t); tex.needsUpdate = true; }
       const n = api.amostras, al = new THREE.Vector3(), dir = new THREE.Vector3(), u = new THREE.Vector3(), v = new THREE.Vector3();
       r.setRenderTarget(ra); r.setClearColor(0, 0); r.clear();
       for (let i = 0; i < n; i++) {
@@ -129,10 +150,11 @@ export function criar({ canvas, amostras = 16, abertura = 0.16 }) {
         cam.up.set(Math.sin(c.giro), Math.cos(c.giro), 0); cam.lookAt(al); cam.updateMatrixWorld(); u.setFromMatrixColumn(cam.matrixWorld, 0); v.setFromMatrixColumn(cam.matrixWorld, 1);
         cam.position.addScaledVector(u, Math.cos(an) * ra1 * c.dist / 73).addScaledVector(v, Math.sin(an) * ra1 * c.dist / 73); cam.lookAt(al);
         cam.setViewOffset(W, H, halton(i + 1, 5) - 0.5, halton(i + 1, 7) - 0.5, W, H);
-        const rl = Math.sqrt(halton(i + 1, 5)) * 5.5, a2 = halton(i + 1, 2) * 6.2832; luz.position.copy(LUZ); luz.position.x += Math.cos(a2) * rl; luz.position.y += Math.sin(a2) * rl;
+        const rl = Math.sqrt(halton(i + 1, 5)) * luzSuave, a2 = halton(i + 1, 2) * 6.2832; luz.position.copy(LUZ); luz.position.x += Math.cos(a2) * rl; luz.position.y += Math.sin(a2) * rl;
         r.setRenderTarget(rs); r.setClearColor(0, 1); r.clear(); r.render(cena, cam);
         mSoma.uniforms.k.value = 1 / n; r.autoClear = false; r.setRenderTarget(ra); r.render(cs, co); r.autoClear = true;
       }
+      if (brilho) borrar();
       mFim.uniforms.s.value = (t * 30) % 97; r.setRenderTarget(null); r.render(cf, co);
     } };
   return api;

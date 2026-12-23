@@ -1435,39 +1435,34 @@
     }
   },
   {
-    "id": "58-natal-v2-skills",
+    "id": "63-natal-araucaria",
     "tipo": "reel",
     "arquivos": [
-      "58-natal-v2-skills/natal-v2.mp4"
+      "63-natal-araucaria/natal-araucaria.mp4"
     ],
-    "legenda": "media/58-natal-v2-skills/legenda.txt",
+    "legenda": "media/63-natal-araucaria/legenda.txt",
     "data": "2026-12-25",
     "hora": "19:00",
     "status": "aprovado",
     "pilar": "bastidores",
     "voz": "sem voz (só trilha)",
+    "capa_s": 8,
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-22 21:36",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-22 21:36",
+      "horario_original": "2026-12-25 19:00",
+      "agendado_para": "2026-12-25 19:00",
+      "remanejado": false
+    },
     "historico": [
       {
-        "quando": "2026-12-19 16:00",
-        "quem": "agência",
-        "acao": "editou",
-        "texto": "Cadência de 4 posts por semana: de 2026-12-25 15:00 para 2026-12-25 19:00."
-      },
-      {
-        "quando": "2026-12-19 22:06",
+        "quando": "2026-12-22 21:36",
         "quem": "agência",
         "acao": "agendou",
         "texto": "Agendado automaticamente para 2026-12-25 19:00."
       }
-    ],
-    "agendamento_auto": {
-      "aprovado_em": "2026-12-19 22:06",
-      "aprovado_por": "agência",
-      "agendado_em": "2026-12-19 22:06",
-      "horario_original": "2026-12-25 19:00",
-      "agendado_para": "2026-12-25 19:00",
-      "remanejado": false
-    }
+    ]
   },
   {
     "id": "story-2026-12-26-dia-1",
@@ -1545,8 +1540,15 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Cadência de 4 posts por semana: de 2026-12-27 15:00 para 2026-12-27 19:00."
+      },
+      {
+        "quando": "2026-12-22 21:36",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Vídeo refeito no estúdio 3D. Data, legenda e status iguais."
       }
-    ]
+    ],
+    "versao": "20261222213619"
   },
   {
     "id": "story-2026-12-26-dia-2",
@@ -1630,8 +1632,15 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Cadência de 4 posts por semana: de 2026-12-20 15:00 para 2026-12-28 19:00."
+      },
+      {
+        "quando": "2026-12-22 21:36",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Vídeo refeito no estúdio 3D. Data, legenda e status iguais."
       }
-    ]
+    ],
+    "versao": "20261222213619"
   },
   {
     "id": "story-2026-12-26-dia-3",
@@ -1705,13 +1714,19 @@
     "status": "pendente",
     "pilar": "dica",
     "voz": "Muse (Helio)",
-    "versao": "20261206180428",
+    "versao": "20261222213620",
     "historico": [
       {
         "quando": "2026-12-19 16:00",
         "quem": "agência",
         "acao": "editou",
         "texto": "Cadência de 4 posts por semana: de 2026-12-28 15:00 para 2026-12-30 19:00."
+      },
+      {
+        "quando": "2026-12-22 21:36",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Vídeo refeito no estúdio 3D. Data, legenda e status iguais."
       }
     ]
   },
@@ -1793,8 +1808,16 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Cadência de 4 posts por semana: de 2027-01-01 15:00 para 2027-01-01 19:00."
+      },
+      {
+        "quando": "2026-12-22 21:36",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Vídeo refeito no estúdio 3D. Data, legenda e status iguais."
       }
-    ]
+    ],
+    "versao": "20261222213620",
+    "capa_s": 5
   },
   {
     "id": "story-2027-01-02-dia-1",
@@ -1878,8 +1901,15 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Cadência de 4 posts por semana: de 2027-01-03 15:00 para 2027-01-03 19:00."
+      },
+      {
+        "quando": "2026-12-22 21:36",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Vídeo refeito no estúdio 3D. Data, legenda e status iguais."
       }
-    ]
+    ],
+    "versao": "20261222214351"
   },
   {
     "id": "story-especiais-fim-de-ano-dia-8",
@@ -2468,5 +2498,39 @@
     "status": "pendente",
     "pilar": "prova",
     "autorizacao": "EixoSul autorizou o uso como case (17/11/2026)"
+  },
+  {
+    "id": "58-natal-v2-skills",
+    "tipo": "reel",
+    "arquivos": [
+      "58-natal-v2-skills/natal-v2.mp4"
+    ],
+    "legenda": "media/58-natal-v2-skills/legenda.txt",
+    "data": "",
+    "hora": "19:00",
+    "status": "pendente",
+    "pilar": "bastidores",
+    "voz": "sem voz (só trilha)",
+    "historico": [
+      {
+        "quando": "2026-12-19 16:00",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Cadência de 4 posts por semana: de 2026-12-25 15:00 para 2026-12-25 19:00."
+      },
+      {
+        "quando": "2026-12-19 22:06",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2026-12-25 19:00."
+      },
+      {
+        "quando": "2026-12-22 21:36",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Guardado sem data: o Leo pediu um Reel novo de Natal (63) para 25/12 19:00."
+      }
+    ],
+    "observacao": "GUARDADO, sem data: trocado pelo 63-natal-araucaria em 25/12."
   }
 ]

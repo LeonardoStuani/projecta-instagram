@@ -1,0 +1,9 @@
+/* Textos por cima dos Reels do estúdio 3D (área segura do Instagram: 200 a 1500 px) */
+canvas#c{position:absolute;inset:0;width:1080px;height:1920px}
+.topo{position:absolute;left:72px;right:150px;top:206px;display:flex;justify-content:space-between;font:600 26px var(--sans)}
+.h{position:absolute;left:72px;width:920px;font:800 112px/.98 var(--display);letter-spacing:-.045em;text-wrap:balance}
+.h em{letter-spacing:-.03em;font-size:1.08em}
+.s{position:absolute;left:72px;width:830px;font:500 44px/1.28 var(--sans)}
+.logo{position:absolute;left:72px;display:flex;align-items:center;gap:16px;font:700 42px var(--display);letter-spacing:-.04em}
+.logo i{color:var(--accent);font-style:normal}.logo small{font:600 30px var(--sans);letter-spacing:0;opacity:.65;margin-left:14px}
+.escuro{color:#F3F1EA}.tinta{color:#111110}.h.lar em{color:#111110}

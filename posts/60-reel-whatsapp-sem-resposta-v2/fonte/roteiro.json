@@ -1,0 +1,51 @@
+{
+ "fim": 15.8,
+ "drop": 2.3,
+ "corte_batida": 13,
+ "trilha": "marimba",
+ "sfx": [
+  {
+   "t": 0.05,
+   "tipo": "ding",
+   "g": 0.45
+  },
+  {
+   "t": 3,
+   "tipo": "ding",
+   "g": 0.4
+  },
+  {
+   "t": 5.15,
+   "tipo": "ding",
+   "g": 0.4
+  },
+  {
+   "t": 5.3,
+   "tipo": "impacto",
+   "g": 0.35
+  },
+  {
+   "t": 8.7,
+   "tipo": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 9.9,
+   "tipo": "ding",
+   "g": 0.45
+  },
+  {
+   "t": 11.15,
+   "tipo": "ding",
+   "g": 0.35
+  },
+  {
+   "t": 12.75,
+   "tipo": "whoosh",
+   "g": 0.35
+  }
+ ],
+ "falas": [],
+ "voz": "sem voz (só trilha)",
+ "look": "estudio3d"
+}

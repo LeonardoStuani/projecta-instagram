@@ -1,0 +1,41 @@
+{
+ "fim": 12.8,
+ "drop": 1.7,
+ "corte_batida": 9.6,
+ "trilha": "ambiente",
+ "sfx": [
+  {
+   "t": 1.65,
+   "tipo": "subida",
+   "g": 0.6
+  },
+  {
+   "t": 1.7,
+   "tipo": "impacto",
+   "g": 1
+  },
+  {
+   "t": 1.75,
+   "tipo": "ding",
+   "g": 0.4
+  },
+  {
+   "t": 1.95,
+   "tipo": "whoosh",
+   "g": 0.5
+  },
+  {
+   "t": 7.9,
+   "tipo": "whoosh",
+   "g": 0.35
+  },
+  {
+   "t": 10.9,
+   "tipo": "whoosh",
+   "g": 0.3
+  }
+ ],
+ "falas": [],
+ "voz": "sem voz (só trilha)",
+ "look": "estudio3d"
+}
