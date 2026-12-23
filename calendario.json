@@ -1454,9 +1454,9 @@
     "voz": "sem voz (só trilha)",
     "capa_s": 8,
     "agendamento_auto": {
-      "aprovado_em": "2026-12-22 21:36",
+      "aprovado_em": "2026-12-23 20:33",
       "aprovado_por": "agência",
-      "agendado_em": "2026-12-22 21:36",
+      "agendado_em": "2026-12-23 20:33",
       "horario_original": "2026-12-25 19:00",
       "agendado_para": "2026-12-25 19:00",
       "remanejado": false
@@ -1467,8 +1467,21 @@
         "quem": "agência",
         "acao": "agendou",
         "texto": "Agendado automaticamente para 2026-12-25 19:00."
+      },
+      {
+        "quando": "2026-12-23 20:33",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Refeito no visual novo, com peças reais. O Leo pediu na conversa de 23/12/2026 para trocar e aprovar toda a fila."
+      },
+      {
+        "quando": "2026-12-23 20:33",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2026-12-25 19:00."
       }
-    ]
+    ],
+    "versao": "20261223203331"
   },
   {
     "id": "story-2026-12-26-dia-1",
@@ -1537,7 +1550,7 @@
     "legenda": "media/47-especial-o-que-muda-2027/legenda.txt",
     "data": "2026-12-27",
     "hora": "19:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "dica",
     "voz": "sem voz (só trilha)",
     "historico": [
@@ -1558,9 +1571,29 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Vídeo refeito com peças reais (sorvete se abre em 4 metas). Data, legenda e status iguais."
+      },
+      {
+        "quando": "2026-12-23 20:33",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Refeito no visual novo, com peças reais. O Leo pediu na conversa de 23/12/2026 para trocar e aprovar toda a fila."
+      },
+      {
+        "quando": "2026-12-23 20:33",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2026-12-27 19:00."
       }
     ],
-    "versao": "20261223114511"
+    "versao": "20261223203331",
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-23 20:33",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-23 20:33",
+      "horario_original": "2026-12-27 19:00",
+      "agendado_para": "2026-12-27 19:00",
+      "remanejado": false
+    }
   },
   {
     "id": "story-2026-12-26-dia-2",
