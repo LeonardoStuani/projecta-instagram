@@ -1381,7 +1381,7 @@
     ],
     "data": "2026-12-24",
     "hora": "10:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "",
     "observacao": "Stories automáticos: Véspera de Natal.",
     "story": {
@@ -1417,7 +1417,10 @@
       "horario_original": "2026-12-24 10:00",
       "agendado_para": "2026-12-24 10:00",
       "remanejado": false
-    }
+    },
+    "media_id": "18143065993710699",
+    "link": "",
+    "publicado_em": "2026-12-24 10:02"
   },
   {
     "id": "story-especiais-fim-de-ano-dia-4",
