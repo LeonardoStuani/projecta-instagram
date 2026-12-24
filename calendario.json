@@ -3052,5 +3052,81 @@
       }
     ],
     "observacao": "GUARDADO, sem data: trocado pelo 63-natal-araucaria em 25/12."
+  },
+  {
+    "id": "66-reel-site-doceria-maju",
+    "tipo": "reel",
+    "arquivos": [
+      "66-reel-site-doceria-maju/reel-site-doceria-maju.mp4"
+    ],
+    "legenda": "media/66-reel-site-doceria-maju/legenda.txt",
+    "data": "2027-01-09",
+    "hora": "19:00",
+    "status": "aprovado",
+    "pilar": "prova",
+    "voz": "sem voz (só trilha)",
+    "colaboradores": [
+      "doceriadamajusc"
+    ],
+    "observacao": "Colab com @doceriadamajusc: a Maju aceita o convite no app.",
+    "capa_s": 1.5,
+    "versao": "20261223224451",
+    "historico": [
+      {
+        "quando": "2026-12-23 22:44",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Leo aprovou na conversa de 23/12/2026 e confirmou que a Maju autorizou."
+      },
+      {
+        "quando": "2026-12-23 22:44",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-09 19:00."
+      }
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-23 22:44",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-23 22:44",
+      "horario_original": "2027-01-09 19:00",
+      "agendado_para": "2027-01-09 19:00",
+      "remanejado": false
+    }
+  },
+  {
+    "id": "story-2027-01-09-site-maju",
+    "tipo": "story",
+    "arquivos": [
+      "stories/especial-2027-01-09-site-maju/01.mp4"
+    ],
+    "data": "2027-01-09",
+    "hora": "20:00",
+    "status": "aprovado",
+    "pilar": "prova",
+    "observacao": "Story do site da Doceria da Maju, sai sozinho 1 h depois do Reel.",
+    "versao": "20261223224451",
+    "historico": [
+      {
+        "quando": "2026-12-23 22:44",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Leo aprovou na conversa de 23/12/2026 e confirmou que a Maju autorizou."
+      },
+      {
+        "quando": "2026-12-23 22:44",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-09 20:00."
+      }
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-23 22:44",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-23 22:44",
+      "horario_original": "2027-01-09 20:00",
+      "agendado_para": "2027-01-09 20:00",
+      "remanejado": false
+    }
   }
 ]
