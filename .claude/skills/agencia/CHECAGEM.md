@@ -18,6 +18,7 @@ Criado em 12/12/2026.
 - [ ] 1 CTA só, no máximo 5 hashtags, sem preço?
 - [ ] Só fotos que o cliente mandou ou autorizou por escrito? Pessoa na foto tem autorização?
 - [ ] Não cita outro cliente nem a Projecta?
+- [ ] O tema e a foto combinam com a estação da data (geada, frio e neve só no inverno)?
 - [ ] Reel: trilha e look diferentes dos dois reels vizinhos da mesma conta?
 - [ ] Story semanal: o link do adesivo é o WhatsApp do cliente? (quem posta é o cliente, à mão)
 - [ ] Story no calendário sai pela API sem adesivo: nenhum quadro diz "toca aqui", aponta link ou depende de enquete (link só "na bio").
