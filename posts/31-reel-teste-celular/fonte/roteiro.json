@@ -30,37 +30,8 @@
    "texto": "Comenta quantos segundos deu o seu."
   }
  ],
- "sfx": [
-  {
-   "t": 0.25,
-   "tipo": "clique",
-   "g": 0.5
-  },
-  {
-   "t": 5.79,
-   "tipo": "whoosh",
-   "g": 0.4
-  },
-  {
-   "t": 8.74,
-   "tipo": "whoosh",
-   "g": 0.4
-  },
-  {
-   "t": 12.59,
-   "tipo": "whoosh",
-   "g": 0.4
-  },
-  {
-   "t": 15.58,
-   "tipo": "whoosh",
-   "g": 0.4
-  },
-  {
-   "t": 21.03,
-   "tipo": "impacto",
-   "g": 0.5
-  }
- ],
- "trilha": "lofi"
+ "sfx": [],
+ "trilha": "própria, sintetizada (audio_r.py 31)",
+ "look": "pecas-reais",
+ "fonte": "D:/PLANO/prints/fila-visual-novo-20261223/fonte (render.mjs 31)"
 }

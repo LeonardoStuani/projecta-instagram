@@ -1,1 +1,11 @@
-{"fim":12,"drop":0.8,"corte_batida":8.4,"falas":[],"sfx":[{"t":1.0,"tipo":"ding","g":0.35},{"t":1.9,"tipo":"ding","g":0.35},{"t":2.8,"tipo":"whoosh"},{"t":5.4,"tipo":"whoosh"},{"t":6.2,"tipo":"ding","g":0.35},{"t":7.0,"tipo":"ding","g":0.35},{"t":8.4,"tipo":"subida"}],"trilha":"marimba","look":"noite","voz":"sem voz (só trilha)"}
+{
+ "fim": 12,
+ "drop": 0.8,
+ "corte_batida": 8.4,
+ "falas": [],
+ "sfx": [],
+ "trilha": "própria, sintetizada (audio_r.py 60)",
+ "look": "pecas-reais",
+ "voz": "sem voz (só trilha)",
+ "fonte": "D:/PLANO/prints/fila-visual-novo-20261223/fonte (render.mjs 60)"
+}

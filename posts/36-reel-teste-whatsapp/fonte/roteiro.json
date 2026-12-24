@@ -30,37 +30,8 @@
    "texto": "Comenta o seu número de toques."
   }
  ],
- "sfx": [
-  {
-   "t": 0.25,
-   "tipo": "clique",
-   "g": 0.5
-  },
-  {
-   "t": 5.21,
-   "tipo": "whoosh",
-   "g": 0.4
-  },
-  {
-   "t": 8.86,
-   "tipo": "whoosh",
-   "g": 0.4
-  },
-  {
-   "t": 13.81,
-   "tipo": "whoosh",
-   "g": 0.4
-  },
-  {
-   "t": 19.01,
-   "tipo": "whoosh",
-   "g": 0.4
-  },
-  {
-   "t": 23.12,
-   "tipo": "impacto",
-   "g": 0.5
-  }
- ],
- "trilha": "marimba"
+ "sfx": [],
+ "trilha": "própria, sintetizada (audio_r.py 36)",
+ "look": "pecas-reais",
+ "fonte": "D:/PLANO/prints/fila-visual-novo-20261223/fonte (render.mjs 36)"
 }
