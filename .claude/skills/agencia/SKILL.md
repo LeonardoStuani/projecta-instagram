@@ -59,6 +59,7 @@ Use as skills de sempre, com a voz do cliente:
 - Carrossel: escreva `clientes/<slug>/posts/<nn>-<nome>/slides.json` e rode
   `node scripts/carrossel/renderizar.mjs clientes/<slug>/posts/<nn>-<nome>`. O renderizador usa sozinho
   `clientes/<slug>/marca/modelo.html` quando existe: nunca saia com "PROJECTA TECH" no slide de cliente.
+- **EixoSul: nunca usar o voz.py (Antonio). Só Muse: mandar o texto ao Leo (`narracoes-muse.md`); até o mp3 chegar, vídeo só com legenda.**
 - Reel narrado: copie `marca/reel.html` para `posts/<pasta>/fonte/`, escreva `fonte/roteiro.json` (falas) e
   `fonte/cenas.js` (uma cena por fala; `fala` conta do 0) e rode `scripts/video/voz.py` (voz Antonio) →
   `scripts/video/trilha.py` → `scripts/video/renderizar.mjs fonte/reel.html fonte/mudo.mp4` → ffmpeg com `fonte/audio/mix.wav`.
