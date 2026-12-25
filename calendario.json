@@ -1431,7 +1431,7 @@
     "legenda": "media/63-natal-araucaria/legenda.txt",
     "data": "2026-12-25",
     "hora": "09:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "bastidores",
     "voz": "sem voz (só trilha)",
     "capa_s": 8,
@@ -1475,7 +1475,10 @@
         "texto": "Agendado automaticamente para 2026-12-25 09:00."
       }
     ],
-    "versao": "20261223203331"
+    "versao": "20261223203331",
+    "media_id": "18411631597205816",
+    "link": "https://www.instagram.com/reel/DhXu-5GvWOF/",
+    "publicado_em": "2026-12-25 09:04"
   },
   {
     "id": "story-especiais-fim-de-ano-dia-4",
