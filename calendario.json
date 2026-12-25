@@ -1489,7 +1489,7 @@
     ],
     "data": "2026-12-25",
     "hora": "11:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "",
     "observacao": "Stories especiais de fim de ano: Feliz Natal. Depois, no celular: quadro 3 (Caixinha de perguntas: Manda um abraço).",
     "story": {
@@ -1533,7 +1533,10 @@
       "agendado_para": "2026-12-25 11:00",
       "remanejado": false
     },
-    "versao": "20261223204840"
+    "versao": "20261223204840",
+    "media_id": "18101560139404731",
+    "link": "",
+    "publicado_em": "2026-12-25 11:06"
   },
   {
     "id": "story-2026-12-26-dia-1",
