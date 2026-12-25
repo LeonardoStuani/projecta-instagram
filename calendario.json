@@ -1423,6 +1423,61 @@
     "publicado_em": "2026-12-24 10:02"
   },
   {
+    "id": "63-natal-araucaria",
+    "tipo": "reel",
+    "arquivos": [
+      "63-natal-araucaria/natal-araucaria.mp4"
+    ],
+    "legenda": "media/63-natal-araucaria/legenda.txt",
+    "data": "2026-12-25",
+    "hora": "09:00",
+    "status": "aprovado",
+    "pilar": "bastidores",
+    "voz": "sem voz (só trilha)",
+    "capa_s": 8,
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-25 07:27",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-25 07:27",
+      "horario_original": "2026-12-25 09:00",
+      "agendado_para": "2026-12-25 09:00",
+      "remanejado": false
+    },
+    "historico": [
+      {
+        "quando": "2026-12-22 21:36",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2026-12-25 19:00."
+      },
+      {
+        "quando": "2026-12-23 20:33",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Refeito no visual novo, com peças reais. O Leo pediu na conversa de 23/12/2026 para trocar e aprovar toda a fila."
+      },
+      {
+        "quando": "2026-12-23 20:33",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2026-12-25 19:00."
+      },
+      {
+        "quando": "2026-12-25 07:27",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Post alterado depois de enviado: voltou para pendente."
+      },
+      {
+        "quando": "2026-12-25 07:27",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2026-12-25 09:00."
+      }
+    ],
+    "versao": "20261223203331"
+  },
+  {
     "id": "story-especiais-fim-de-ano-dia-4",
     "tipo": "story",
     "arquivos": [
@@ -1476,49 +1531,6 @@
       "remanejado": false
     },
     "versao": "20261223204840"
-  },
-  {
-    "id": "63-natal-araucaria",
-    "tipo": "reel",
-    "arquivos": [
-      "63-natal-araucaria/natal-araucaria.mp4"
-    ],
-    "legenda": "media/63-natal-araucaria/legenda.txt",
-    "data": "2026-12-25",
-    "hora": "19:00",
-    "status": "aprovado",
-    "pilar": "bastidores",
-    "voz": "sem voz (só trilha)",
-    "capa_s": 8,
-    "agendamento_auto": {
-      "aprovado_em": "2026-12-23 20:33",
-      "aprovado_por": "agência",
-      "agendado_em": "2026-12-23 20:33",
-      "horario_original": "2026-12-25 19:00",
-      "agendado_para": "2026-12-25 19:00",
-      "remanejado": false
-    },
-    "historico": [
-      {
-        "quando": "2026-12-22 21:36",
-        "quem": "agência",
-        "acao": "agendou",
-        "texto": "Agendado automaticamente para 2026-12-25 19:00."
-      },
-      {
-        "quando": "2026-12-23 20:33",
-        "quem": "agência",
-        "acao": "editou",
-        "texto": "Refeito no visual novo, com peças reais. O Leo pediu na conversa de 23/12/2026 para trocar e aprovar toda a fila."
-      },
-      {
-        "quando": "2026-12-23 20:33",
-        "quem": "agência",
-        "acao": "agendou",
-        "texto": "Agendado automaticamente para 2026-12-25 19:00."
-      }
-    ],
-    "versao": "20261223203331"
   },
   {
     "id": "story-2026-12-26-dia-1",
@@ -2630,6 +2642,82 @@
     }
   },
   {
+    "id": "66-reel-site-doceria-maju",
+    "tipo": "reel",
+    "arquivos": [
+      "66-reel-site-doceria-maju/reel-site-doceria-maju.mp4"
+    ],
+    "legenda": "media/66-reel-site-doceria-maju/legenda.txt",
+    "data": "2027-01-09",
+    "hora": "19:00",
+    "status": "aprovado",
+    "pilar": "prova",
+    "voz": "sem voz (só trilha)",
+    "colaboradores": [
+      "doceriadamajusc"
+    ],
+    "observacao": "Colab com @doceriadamajusc: a Maju aceita o convite no app.",
+    "capa_s": 1.5,
+    "versao": "20261223224451",
+    "historico": [
+      {
+        "quando": "2026-12-23 22:44",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Leo aprovou na conversa de 23/12/2026 e confirmou que a Maju autorizou."
+      },
+      {
+        "quando": "2026-12-23 22:44",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-09 19:00."
+      }
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-23 22:44",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-23 22:44",
+      "horario_original": "2027-01-09 19:00",
+      "agendado_para": "2027-01-09 19:00",
+      "remanejado": false
+    }
+  },
+  {
+    "id": "story-2027-01-09-site-maju",
+    "tipo": "story",
+    "arquivos": [
+      "stories/especial-2027-01-09-site-maju/01.mp4"
+    ],
+    "data": "2027-01-09",
+    "hora": "20:00",
+    "status": "aprovado",
+    "pilar": "prova",
+    "observacao": "Story do site da Doceria da Maju, sai sozinho 1 h depois do Reel.",
+    "versao": "20261223224451",
+    "historico": [
+      {
+        "quando": "2026-12-23 22:44",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Leo aprovou na conversa de 23/12/2026 e confirmou que a Maju autorizou."
+      },
+      {
+        "quando": "2026-12-23 22:44",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-09 20:00."
+      }
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-23 22:44",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-23 22:44",
+      "horario_original": "2027-01-09 20:00",
+      "agendado_para": "2027-01-09 20:00",
+      "remanejado": false
+    }
+  },
+  {
     "id": "30-checklist-2027",
     "tipo": "carrossel",
     "arquivos": [
@@ -3055,81 +3143,5 @@
       }
     ],
     "observacao": "GUARDADO, sem data: trocado pelo 63-natal-araucaria em 25/12."
-  },
-  {
-    "id": "66-reel-site-doceria-maju",
-    "tipo": "reel",
-    "arquivos": [
-      "66-reel-site-doceria-maju/reel-site-doceria-maju.mp4"
-    ],
-    "legenda": "media/66-reel-site-doceria-maju/legenda.txt",
-    "data": "2027-01-09",
-    "hora": "19:00",
-    "status": "aprovado",
-    "pilar": "prova",
-    "voz": "sem voz (só trilha)",
-    "colaboradores": [
-      "doceriadamajusc"
-    ],
-    "observacao": "Colab com @doceriadamajusc: a Maju aceita o convite no app.",
-    "capa_s": 1.5,
-    "versao": "20261223224451",
-    "historico": [
-      {
-        "quando": "2026-12-23 22:44",
-        "quem": "agência",
-        "acao": "editou",
-        "texto": "Leo aprovou na conversa de 23/12/2026 e confirmou que a Maju autorizou."
-      },
-      {
-        "quando": "2026-12-23 22:44",
-        "quem": "agência",
-        "acao": "agendou",
-        "texto": "Agendado automaticamente para 2027-01-09 19:00."
-      }
-    ],
-    "agendamento_auto": {
-      "aprovado_em": "2026-12-23 22:44",
-      "aprovado_por": "agência",
-      "agendado_em": "2026-12-23 22:44",
-      "horario_original": "2027-01-09 19:00",
-      "agendado_para": "2027-01-09 19:00",
-      "remanejado": false
-    }
-  },
-  {
-    "id": "story-2027-01-09-site-maju",
-    "tipo": "story",
-    "arquivos": [
-      "stories/especial-2027-01-09-site-maju/01.mp4"
-    ],
-    "data": "2027-01-09",
-    "hora": "20:00",
-    "status": "aprovado",
-    "pilar": "prova",
-    "observacao": "Story do site da Doceria da Maju, sai sozinho 1 h depois do Reel.",
-    "versao": "20261223224451",
-    "historico": [
-      {
-        "quando": "2026-12-23 22:44",
-        "quem": "agência",
-        "acao": "editou",
-        "texto": "Leo aprovou na conversa de 23/12/2026 e confirmou que a Maju autorizou."
-      },
-      {
-        "quando": "2026-12-23 22:44",
-        "quem": "agência",
-        "acao": "agendou",
-        "texto": "Agendado automaticamente para 2027-01-09 20:00."
-      }
-    ],
-    "agendamento_auto": {
-      "aprovado_em": "2026-12-23 22:44",
-      "aprovado_por": "agência",
-      "agendado_em": "2026-12-23 22:44",
-      "horario_original": "2027-01-09 20:00",
-      "agendado_para": "2027-01-09 20:00",
-      "remanejado": false
-    }
   }
 ]
