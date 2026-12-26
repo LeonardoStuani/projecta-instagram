@@ -9,6 +9,8 @@ set "LOG=%AG%\autosync.log"
 cd /d "%AG%\clientes" || exit /b 1
 if not exist ".git" exit /b 0
 echo --- %date% %time% >> "%LOG%"
+rem 25/12/2026: previas leves do portal do cliente, antes do push (so refaz o que mudou; se falhar, o portal usa o original)
+"S:\Node\node.exe" "D:\PLANO\dashboard-projecta\scripts\previas-portal.mjs" --max=12 >> "%LOG%" 2>&1
 "%GIT%" add -A >> "%LOG%" 2>&1
 "%GIT%" diff --cached --quiet || "%GIT%" commit -q -m "PC: alteracoes dos clientes" >> "%LOG%" 2>&1
 call :rede pull --rebase --autostash -q origin main
