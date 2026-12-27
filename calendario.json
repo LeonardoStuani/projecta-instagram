@@ -1903,6 +1903,42 @@
     }
   },
   {
+    "id": "67-reel-sistema-era-eu",
+    "tipo": "reel",
+    "arquivos": [
+      "67-reel-sistema-era-eu/reel-sistema-era-eu.mp4"
+    ],
+    "legenda": "media/67-reel-sistema-era-eu/legenda.txt",
+    "data": "2026-12-29",
+    "hora": "19:00",
+    "status": "aprovado",
+    "pilar": "bastidores",
+    "voz": "Muse (Helio)",
+    "capa_s": 3.0,
+    "historico": [
+      {
+        "quando": "2026-12-27 18:56",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "O Leo aprovou na conversa de 27/12/2026, com esta legenda. Sem 'Comenta PALAVRA' a pedido dele."
+      },
+      {
+        "quando": "2026-12-27 18:56",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2026-12-29 19:00."
+      }
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-27 18:56",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-27 18:56",
+      "horario_original": "2026-12-29 19:00",
+      "agendado_para": "2026-12-29 19:00",
+      "remanejado": false
+    }
+  },
+  {
     "id": "story-2026-12-26-dia-4",
     "tipo": "story",
     "arquivos": [
