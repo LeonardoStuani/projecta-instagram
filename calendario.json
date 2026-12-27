@@ -1651,7 +1651,7 @@
     "legenda": "media/47-especial-o-que-muda-2027/legenda.txt",
     "data": "2026-12-27",
     "hora": "19:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "dica",
     "voz": "sem voz (só trilha)",
     "historico": [
@@ -1694,7 +1694,10 @@
       "horario_original": "2026-12-27 19:00",
       "agendado_para": "2026-12-27 19:00",
       "remanejado": false
-    }
+    },
+    "media_id": "18189905965433927",
+    "link": "https://www.instagram.com/reel/Dhd9WOSzjeh/",
+    "publicado_em": "2026-12-27 19:05"
   },
   {
     "id": "story-2026-12-26-dia-2",
