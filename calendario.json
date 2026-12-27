@@ -1601,7 +1601,7 @@
     ],
     "data": "2026-12-27",
     "hora": "12:00",
-    "status": "aprovado",
+    "status": "erro",
     "pilar": "",
     "observacao": "Stories especiais de fim de ano: Uma meta só para 2027. Depois, no celular: quadro 2 (Enquete: Google / Sistema / Site / Orçamento).",
     "story": {
@@ -1639,7 +1639,8 @@
       "horario_original": "2026-12-27 12:00",
       "agendado_para": "2026-12-27 12:00",
       "remanejado": false
-    }
+    },
+    "erro": "Erro da API (400) em 17841478285323581/media_publish: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"Não foi possível encontrar a mídia com 17.909.473.356.609.511.\",\"error_user_title\":\"Mídia não encontrada\",\"fbtrace_id\":\"AQX2GLzLgAz8UBa8BLOPoBu\"}}"
   },
   {
     "id": "47-especial-o-que-muda-2027",
