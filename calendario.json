@@ -2803,6 +2803,42 @@
     }
   },
   {
+    "id": "69-reel-barbearia-tesoura",
+    "tipo": "reel",
+    "arquivos": [
+      "69-reel-barbearia-tesoura/reel-barbearia-tesoura.mp4"
+    ],
+    "legenda": "media/69-reel-barbearia-tesoura/legenda.txt",
+    "data": "2027-01-15",
+    "hora": "19:00",
+    "status": "aprovado",
+    "pilar": "oferta",
+    "voz": "Muse (Helio)",
+    "capa_s": 24.4,
+    "historico": [
+      {
+        "quando": "2026-12-27 22:44",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "O Leo aprovou na conversa de 27/12/2026: vídeo, capa 2, data e hora. Sem 'Comenta PALAVRA' a pedido dele."
+      },
+      {
+        "quando": "2026-12-27 22:44",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-15 19:00."
+      }
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-27 22:44",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-27 22:44",
+      "horario_original": "2027-01-15 19:00",
+      "agendado_para": "2027-01-15 19:00",
+      "remanejado": false
+    }
+  },
+  {
     "id": "30-checklist-2027",
     "tipo": "carrossel",
     "arquivos": [
