@@ -1709,7 +1709,7 @@
     ],
     "data": "2026-12-28",
     "hora": "12:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "",
     "observacao": "Stories automáticos: Teste de 1 minuto: o site no celular. Depois, no celular: quadro 4 (Enquete: Até 3 segundos / Mais de 3); quadro 5 (Link: projectatech.com.br/analise-gratuita).",
     "story": {
@@ -1748,7 +1748,10 @@
       "horario_original": "2026-12-28 12:00",
       "agendado_para": "2026-12-28 12:00",
       "remanejado": false
-    }
+    },
+    "media_id": "18105998933435121",
+    "link": "",
+    "publicado_em": "2026-12-28 12:01"
   },
   {
     "id": "story-especiais-fim-de-ano-dia-2",
