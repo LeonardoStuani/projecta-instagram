@@ -1,5 +1,6 @@
 {
  "voz": "Muse (Helio)",
+ "versao": 2,
  "falas": [
   "Perdi um cliente hoje. Com a tesoura na mão.",
   "Eu fiz um site, e funcionou. O pessoal começou a me achar.",
@@ -11,11 +12,11 @@
   "Olha no que deu.",
   "O site trazia gente. E o meu WhatsApp mandava embora.",
   "Aí a Projecta fez um sistema pra minha barbearia.",
-  "O cliente manda um oi, e a resposta vai na hora. Com o barbeiro, o dia e os horários livres.",
-  "Ele escolhe, confirma, e já cai na minha agenda.",
+  "O cliente escolhe o barbeiro, o dia e o horário livre.",
+  "Confirma, e já cai na minha agenda.",
   "E eu? Nem larguei a tesoura.",
   "O cartão fidelidade marca sozinho. E no fim do dia, eu sei quanto entrou.",
-  "Ontem, onze da noite, o Caio mandou um oi. Eu tava dormindo. Acordei com o horário dele marcado.",
+  "O Caio escolheu o horário sozinho, sem me acordar.",
   "E o seu cliente: quem responde, enquanto você trabalha?"
  ]
 }

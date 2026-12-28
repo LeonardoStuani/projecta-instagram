@@ -2806,7 +2806,7 @@
     "id": "69-reel-barbearia-tesoura",
     "tipo": "reel",
     "arquivos": [
-      "69-reel-barbearia-tesoura/reel-barbearia-tesoura.mp4"
+      "69-reel-barbearia-tesoura/reel-barbearia-tesoura-v2.mp4"
     ],
     "legenda": "media/69-reel-barbearia-tesoura/legenda.txt",
     "data": "2027-01-15",
@@ -2814,7 +2814,7 @@
     "status": "aprovado",
     "pilar": "oferta",
     "voz": "Muse (Helio)",
-    "capa_s": 24.4,
+    "capa_s": 26.4,
     "historico": [
       {
         "quando": "2026-12-27 22:44",
@@ -2827,6 +2827,12 @@
         "quem": "agência",
         "acao": "agendou",
         "texto": "Agendado automaticamente para 2027-01-15 19:00."
+      },
+      {
+        "quando": "2026-12-28 06:37",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Trocado pela versão 2 (vídeo, capa e legenda) com OK do Leo em 28/12/2026. Data e hora mantidas."
       }
     ],
     "agendamento_auto": {
