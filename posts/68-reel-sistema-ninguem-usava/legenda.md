@@ -11,7 +11,7 @@ Depois, cada pessoa recebe só a tela que precisa.
 
 E na sua empresa: o pessoal usa o sistema, ou foge dele?
 
-Projecta Tech · sistemas sob medida
+Projecta Tech · sistemas sob medida: link na bio.
 
 #SistemaSobMedida #GestaoEmpresarial #Lages #LagesSC #SerraCatarinense
 ```
