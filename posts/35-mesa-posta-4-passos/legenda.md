@@ -16,9 +16,9 @@ No Mesa Posta, o sistema de comandas da Projecta, são 4 passos: o garçom lanç
 
 Feito aqui em Lages, pra pastelaria, lanchonete, food truck, bar e restaurante.
 
-Qual dos 4 passos mais trava na sua casa? Comenta o número.
+Qual dos 4 passos mais trava na sua casa?
 
-Manda MESA no WhatsApp: link na bio.
+Mesa Posta, da Projecta Tech: link na bio.
 
 #Lages #LagesSC #SerraCatarinense #Restaurante #MesaPosta
 ```

@@ -7,9 +7,9 @@ Se essa pessoa sai de férias, ninguém sabe o que está em aberto. Aí aparece 
 
 Um sistema simples resolve: cada um vê o que é seu, e o dono vê tudo. Não precisa ser gigante. Precisa ser do jeito que a sua empresa trabalha.
 
-Na sua empresa, quem é "a pessoa da planilha"? Comenta aqui (pode marcar).
+Na sua empresa, quem é "a pessoa da planilha"?
 
-Chama no WhatsApp: link na bio.
+Projecta Tech · sistemas sob medida: link na bio.
 
 #Lages #LagesSC #SerraCatarinense #SistemaDeGestao #PequenaEmpresa
 ```

@@ -2586,15 +2586,13 @@
       "30-checklist-2027/slide-05.jpg",
       "30-checklist-2027/slide-06.jpg",
       "30-checklist-2027/slide-07.jpg",
-      "30-checklist-2027/slide-08.jpg",
-      "30-checklist-2027/slide-09.jpg"
+      "30-checklist-2027/slide-08.jpg"
     ],
     "legenda": "media/30-checklist-2027/legenda.txt",
     "data": "2027-01-06",
     "hora": "19:00",
     "status": "pendente",
     "pilar": "dica",
-    "observacao": "Visual antigo: atualizar antes de aprovar.",
     "historico": [
       {
         "quando": "2026-12-19 16:00",
@@ -2607,8 +2605,15 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Ganhou data: 2027-01-06 19:00 (organização pedida pelo Leo em 28/12/2026). Segue pendente até o OK dele."
+      },
+      {
+        "quando": "2026-12-28 08:15",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Refeito no visual novo, final em pergunta. Espera o OK do Leo."
       }
-    ]
+    ],
+    "versao": "20261228081528"
   },
   {
     "id": "story-especiais-fim-de-ano-dia-9",
@@ -2845,15 +2850,13 @@
       "28-link-da-bio-do-seu-site/slide-04.jpg",
       "28-link-da-bio-do-seu-site/slide-05.jpg",
       "28-link-da-bio-do-seu-site/slide-06.jpg",
-      "28-link-da-bio-do-seu-site/slide-07.jpg",
-      "28-link-da-bio-do-seu-site/slide-08.jpg"
+      "28-link-da-bio-do-seu-site/slide-07.jpg"
     ],
     "legenda": "media/28-link-da-bio-do-seu-site/legenda.txt",
     "data": "2027-01-11",
     "hora": "19:00",
     "status": "pendente",
     "pilar": "oferta",
-    "observacao": "Visual antigo: atualizar antes de aprovar. O Reel novo do link da bio, se aprovado, entra no lugar deste.",
     "historico": [
       {
         "quando": "2026-12-19 16:00",
@@ -2866,6 +2869,39 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Ganhou data: 2027-01-11 19:00 (organização pedida pelo Leo em 28/12/2026). Segue pendente até o OK dele."
+      },
+      {
+        "quando": "2026-12-28 08:15",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Refeito no visual novo, final em pergunta. Espera o OK do Leo."
+      }
+    ],
+    "versao": "20261228081528"
+  },
+  {
+    "id": "story-2027-01-11",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2027-01-10/d11/01.mp4",
+      "stories/stories-2027-01-10/d11/02.png",
+      "stories/stories-2027-01-10/d11/03.png"
+    ],
+    "data": "2027-01-11",
+    "hora": "20:00",
+    "status": "pendente",
+    "pilar": "",
+    "observacao": "Story: link da bio. Sai 1 h depois do post do dia.",
+    "versao": "20261228081528",
+    "reel_origem": [
+      "28-link-da-bio-do-seu-site"
+    ],
+    "historico": [
+      {
+        "quando": "2026-12-28 08:15",
+        "quem": "agência",
+        "acao": "criou",
+        "texto": "Stories de janeiro. Espera o OK do Leo."
       }
     ]
   },
@@ -2904,6 +2940,32 @@
       "agendado_para": "2027-01-13 19:00",
       "remanejado": false
     }
+  },
+  {
+    "id": "story-2027-01-13",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2027-01-10/d13/01.mp4",
+      "stories/stories-2027-01-10/d13/02.png",
+      "stories/stories-2027-01-10/d13/03.png"
+    ],
+    "data": "2027-01-13",
+    "hora": "20:00",
+    "status": "pendente",
+    "pilar": "",
+    "observacao": "Story: sistema que ninguém usa. Sai 1 h depois do post do dia.",
+    "versao": "20261228081528",
+    "reel_origem": [
+      "68-reel-sistema-ninguem-usava"
+    ],
+    "historico": [
+      {
+        "quando": "2026-12-28 08:15",
+        "quem": "agência",
+        "acao": "criou",
+        "texto": "Stories de janeiro. Espera o OK do Leo."
+      }
+    ]
   },
   {
     "id": "69-reel-barbearia-tesoura",
@@ -2948,6 +3010,32 @@
     }
   },
   {
+    "id": "story-2027-01-15",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2027-01-10/d15/01.mp4",
+      "stories/stories-2027-01-10/d15/02.png",
+      "stories/stories-2027-01-10/d15/03.png"
+    ],
+    "data": "2027-01-15",
+    "hora": "20:00",
+    "status": "pendente",
+    "pilar": "",
+    "observacao": "Story: barbearia. Sai 1 h depois do post do dia.",
+    "versao": "20261228081528",
+    "reel_origem": [
+      "69-reel-barbearia-tesoura"
+    ],
+    "historico": [
+      {
+        "quando": "2026-12-28 08:15",
+        "quem": "agência",
+        "acao": "criou",
+        "texto": "Stories de janeiro. Espera o OK do Leo."
+      }
+    ]
+  },
+  {
     "id": "19-mesa-posta-fechar-mesa",
     "tipo": "carrossel",
     "arquivos": [
@@ -2976,9 +3064,41 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Ganhou data: 2027-01-17 19:00 (organização pedida pelo Leo em 28/12/2026). Segue pendente até o OK dele."
+      },
+      {
+        "quando": "2026-12-28 08:15",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Refeito no visual novo, final em pergunta. Espera o OK do Leo."
       }
     ],
-    "observacao": "Visual antigo: atualizar antes de aprovar."
+    "versao": "20261228081528"
+  },
+  {
+    "id": "story-2027-01-17",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2027-01-10/d17/01.mp4",
+      "stories/stories-2027-01-10/d17/02.png",
+      "stories/stories-2027-01-10/d17/03.png"
+    ],
+    "data": "2027-01-17",
+    "hora": "20:00",
+    "status": "pendente",
+    "pilar": "",
+    "observacao": "Story: fila no caixa. Sai 1 h depois do post do dia.",
+    "versao": "20261228081528",
+    "reel_origem": [
+      "19-mesa-posta-fechar-mesa"
+    ],
+    "historico": [
+      {
+        "quando": "2026-12-28 08:15",
+        "quem": "agência",
+        "acao": "criou",
+        "texto": "Stories de janeiro. Espera o OK do Leo."
+      }
+    ]
   },
   {
     "id": "52-reel-sair-da-planilha",
@@ -2992,8 +3112,7 @@
     "status": "pendente",
     "pilar": "oferta",
     "voz": "Muse (Helio)",
-    "versao": "20261211195720",
-    "observacao": "Visual antigo: atualizar antes de aprovar.",
+    "versao": "20261228081528",
     "historico": [
       {
         "quando": "2026-12-19 16:00",
@@ -3006,6 +3125,39 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Ganhou data: 2027-01-18 19:00 (organização pedida pelo Leo em 28/12/2026). Segue pendente até o OK dele."
+      },
+      {
+        "quando": "2026-12-28 08:15",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Refeito no visual novo, final em pergunta. Espera o OK do Leo."
+      }
+    ],
+    "capa_s": 2.6
+  },
+  {
+    "id": "story-2027-01-18",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2027-01-10/d18/01.mp4",
+      "stories/stories-2027-01-10/d18/02.png",
+      "stories/stories-2027-01-10/d18/03.png"
+    ],
+    "data": "2027-01-18",
+    "hora": "20:00",
+    "status": "pendente",
+    "pilar": "",
+    "observacao": "Story: planilha. Sai 1 h depois do post do dia.",
+    "versao": "20261228081528",
+    "reel_origem": [
+      "52-reel-sair-da-planilha"
+    ],
+    "historico": [
+      {
+        "quando": "2026-12-28 08:15",
+        "quem": "agência",
+        "acao": "criou",
+        "texto": "Stories de janeiro. Espera o OK do Leo."
       }
     ]
   },
@@ -3021,7 +3173,6 @@
     "status": "pendente",
     "pilar": "dica",
     "voz": "sem voz (só trilha)",
-    "observacao": "Visual antigo: atualizar antes de aprovar.",
     "historico": [
       {
         "quando": "2026-12-19 16:00",
@@ -3034,6 +3185,40 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Ganhou data: 2027-01-20 19:00 (organização pedida pelo Leo em 28/12/2026). Segue pendente até o OK dele."
+      },
+      {
+        "quando": "2026-12-28 08:15",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Refeito no visual novo, final em pergunta. Espera o OK do Leo."
+      }
+    ],
+    "capa_s": 4.9,
+    "versao": "20261228081528"
+  },
+  {
+    "id": "story-2027-01-20",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2027-01-10/d20/01.mp4",
+      "stories/stories-2027-01-10/d20/02.png",
+      "stories/stories-2027-01-10/d20/03.png"
+    ],
+    "data": "2027-01-20",
+    "hora": "20:00",
+    "status": "pendente",
+    "pilar": "",
+    "observacao": "Story: 3 perguntas. Sai 1 h depois do post do dia.",
+    "versao": "20261228081528",
+    "reel_origem": [
+      "61-reel-site-3-perguntas"
+    ],
+    "historico": [
+      {
+        "quando": "2026-12-28 08:15",
+        "quem": "agência",
+        "acao": "criou",
+        "texto": "Stories de janeiro. Espera o OK do Leo."
       }
     ]
   },
@@ -3054,7 +3239,6 @@
     "hora": "19:00",
     "status": "pendente",
     "pilar": "oferta",
-    "observacao": "Visual antigo: atualizar antes de aprovar.",
     "historico": [
       {
         "quando": "2026-12-19 16:00",
@@ -3067,6 +3251,39 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Ganhou data: 2027-01-22 19:00 (organização pedida pelo Leo em 28/12/2026). Segue pendente até o OK dele."
+      },
+      {
+        "quando": "2026-12-28 08:15",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Refeito no visual novo, final em pergunta. Espera o OK do Leo."
+      }
+    ],
+    "versao": "20261228081528"
+  },
+  {
+    "id": "story-2027-01-22",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2027-01-10/d22/01.mp4",
+      "stories/stories-2027-01-10/d22/02.png",
+      "stories/stories-2027-01-10/d22/03.png"
+    ],
+    "data": "2027-01-22",
+    "hora": "20:00",
+    "status": "pendente",
+    "pilar": "",
+    "observacao": "Story: pronto ou sob medida. Sai 1 h depois do post do dia.",
+    "versao": "20261228081528",
+    "reel_origem": [
+      "33-pronto-ou-sob-medida"
+    ],
+    "historico": [
+      {
+        "quando": "2026-12-28 08:15",
+        "quem": "agência",
+        "acao": "criou",
+        "texto": "Stories de janeiro. Espera o OK do Leo."
       }
     ]
   },
@@ -3082,8 +3299,7 @@
     "status": "pendente",
     "pilar": "oferta",
     "voz": "Muse (Helio)",
-    "versao": "20261206180428",
-    "observacao": "Visual antigo: atualizar antes de aprovar.",
+    "versao": "20261228081528",
     "historico": [
       {
         "quando": "2026-12-19 16:00",
@@ -3096,6 +3312,39 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Ganhou data: 2027-01-24 19:00 (organização pedida pelo Leo em 28/12/2026). Segue pendente até o OK dele."
+      },
+      {
+        "quando": "2026-12-28 08:15",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Refeito no visual novo, final em pergunta. Espera o OK do Leo."
+      }
+    ],
+    "capa_s": 9.2
+  },
+  {
+    "id": "story-2027-01-24",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2027-01-10/d24/01.mp4",
+      "stories/stories-2027-01-10/d24/02.png",
+      "stories/stories-2027-01-10/d24/03.png"
+    ],
+    "data": "2027-01-24",
+    "hora": "20:00",
+    "status": "pendente",
+    "pilar": "",
+    "observacao": "Story: oficina. Sai 1 h depois do post do dia.",
+    "versao": "20261228081528",
+    "reel_origem": [
+      "38-reel-oficina"
+    ],
+    "historico": [
+      {
+        "quando": "2026-12-28 08:15",
+        "quem": "agência",
+        "acao": "criou",
+        "texto": "Stories de janeiro. Espera o OK do Leo."
       }
     ]
   },
@@ -3111,8 +3360,7 @@
     "status": "pendente",
     "pilar": "dica",
     "voz": "Muse (Helio)",
-    "versao": "20261211201151",
-    "observacao": "Visual antigo: atualizar antes de aprovar.",
+    "versao": "20261228081528",
     "historico": [
       {
         "quando": "2026-12-19 16:00",
@@ -3125,6 +3373,39 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Ganhou data: 2027-01-25 19:00 (organização pedida pelo Leo em 28/12/2026). Segue pendente até o OK dele."
+      },
+      {
+        "quando": "2026-12-28 08:15",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Refeito no visual novo, final em pergunta. Espera o OK do Leo."
+      }
+    ],
+    "capa_s": 2.4
+  },
+  {
+    "id": "story-2027-01-25",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2027-01-10/d25/01.mp4",
+      "stories/stories-2027-01-10/d25/02.png",
+      "stories/stories-2027-01-10/d25/03.png"
+    ],
+    "data": "2027-01-25",
+    "hora": "20:00",
+    "status": "pendente",
+    "pilar": "",
+    "observacao": "Story: copiar e colar. Sai 1 h depois do post do dia.",
+    "versao": "20261228081528",
+    "reel_origem": [
+      "54-reel-copiar-dados"
+    ],
+    "historico": [
+      {
+        "quando": "2026-12-28 08:15",
+        "quem": "agência",
+        "acao": "criou",
+        "texto": "Stories de janeiro. Espera o OK do Leo."
       }
     ]
   },
@@ -3145,13 +3426,45 @@
     "hora": "19:00",
     "status": "pendente",
     "pilar": "Mesa Posta",
-    "observacao": "Visual antigo: atualizar antes de aprovar.",
     "historico": [
       {
         "quando": "2026-12-28 07:41",
         "quem": "agência",
         "acao": "editou",
         "texto": "Ganhou data: 2027-01-27 19:00 (organização pedida pelo Leo em 28/12/2026). Segue pendente até o OK dele."
+      },
+      {
+        "quando": "2026-12-28 08:15",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Refeito no visual novo, final em pergunta. Espera o OK do Leo."
+      }
+    ],
+    "versao": "20261228081528"
+  },
+  {
+    "id": "story-2027-01-27",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2027-01-10/d27/01.mp4",
+      "stories/stories-2027-01-10/d27/02.png",
+      "stories/stories-2027-01-10/d27/03.png"
+    ],
+    "data": "2027-01-27",
+    "hora": "20:00",
+    "status": "pendente",
+    "pilar": "",
+    "observacao": "Story: Mesa Posta. Sai 1 h depois do post do dia.",
+    "versao": "20261228081528",
+    "reel_origem": [
+      "35-mesa-posta-4-passos"
+    ],
+    "historico": [
+      {
+        "quando": "2026-12-28 08:15",
+        "quem": "agência",
+        "acao": "criou",
+        "texto": "Stories de janeiro. Espera o OK do Leo."
       }
     ]
   },
@@ -3167,8 +3480,7 @@
     "status": "pendente",
     "pilar": "dica",
     "voz": "Muse (Helio)",
-    "versao": "20261206180428",
-    "observacao": "Visual antigo: atualizar antes de aprovar.",
+    "versao": "20261228081528",
     "historico": [
       {
         "quando": "2026-12-19 16:00",
@@ -3181,34 +3493,62 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Ganhou data: 2027-01-29 19:00 (organização pedida pelo Leo em 28/12/2026). Segue pendente até o OK dele."
+      },
+      {
+        "quando": "2026-12-28 08:15",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Refeito no visual novo, final em pergunta. Espera o OK do Leo."
+      }
+    ],
+    "capa_s": 3
+  },
+  {
+    "id": "story-2027-01-29",
+    "tipo": "story",
+    "arquivos": [
+      "stories/stories-2027-01-10/d29/01.mp4",
+      "stories/stories-2027-01-10/d29/02.png",
+      "stories/stories-2027-01-10/d29/03.png"
+    ],
+    "data": "2027-01-29",
+    "hora": "20:00",
+    "status": "pendente",
+    "pilar": "",
+    "observacao": "Story: férias e planilha. Sai 1 h depois do post do dia.",
+    "versao": "20261228081528",
+    "reel_origem": [
+      "32-reel-meta-2027"
+    ],
+    "historico": [
+      {
+        "quando": "2026-12-28 08:15",
+        "quem": "agência",
+        "acao": "criou",
+        "texto": "Stories de janeiro. Espera o OK do Leo."
       }
     ]
   },
   {
-    "id": "03-case-eixo-sul",
-    "tipo": "carrossel",
+    "id": "story-2027-01-31",
+    "tipo": "story",
     "arquivos": [
-      "03-case-eixo-sul/slide-01.jpg",
-      "03-case-eixo-sul/slide-02.jpg",
-      "03-case-eixo-sul/slide-03.jpg",
-      "03-case-eixo-sul/slide-04.jpg",
-      "03-case-eixo-sul/slide-05.jpg",
-      "03-case-eixo-sul/slide-06.jpg",
-      "03-case-eixo-sul/slide-07.jpg"
+      "stories/stories-2027-01-10/d31/01.mp4",
+      "stories/stories-2027-01-10/d31/02.png",
+      "stories/stories-2027-01-10/d31/03.png"
     ],
-    "legenda": "media/03-case-eixo-sul/legenda.txt",
     "data": "2027-01-31",
-    "hora": "19:00",
+    "hora": "12:00",
     "status": "pendente",
-    "pilar": "prova",
-    "autorizacao": "EixoSul autorizou o uso como case (17/11/2026)",
-    "observacao": "NÃO APROVAR como está: as telas dizem 500+ projetos e 10+ anos, a legenda diz mais de 1000 e 30 anos. O case já saiu em 17/12 (post 12).",
+    "pilar": "",
+    "observacao": "Story: fechamento de janeiro.",
+    "versao": "20261228081528",
     "historico": [
       {
-        "quando": "2026-12-28 07:41",
+        "quando": "2026-12-28 08:15",
         "quem": "agência",
-        "acao": "editou",
-        "texto": "Ganhou data: 2027-01-31 19:00 (organização pedida pelo Leo em 28/12/2026). Segue pendente até o OK dele."
+        "acao": "criou",
+        "texto": "Stories de janeiro. Espera o OK do Leo."
       }
     ]
   }
