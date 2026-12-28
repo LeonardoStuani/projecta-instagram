@@ -2767,6 +2767,42 @@
     }
   },
   {
+    "id": "68-reel-sistema-ninguem-usava",
+    "tipo": "reel",
+    "arquivos": [
+      "68-reel-sistema-ninguem-usava/reel-sistema-ninguem-usava.mp4"
+    ],
+    "legenda": "media/68-reel-sistema-ninguem-usava/legenda.txt",
+    "data": "2027-01-13",
+    "hora": "19:00",
+    "status": "aprovado",
+    "pilar": "bastidores",
+    "voz": "Muse (Helio)",
+    "capa_s": 2.9,
+    "historico": [
+      {
+        "quando": "2026-12-27 21:35",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "O Leo mandou agendar na conversa de 27/12/2026. Data escolhida pelo Claude. Sem 'Comenta PALAVRA' a pedido dele."
+      },
+      {
+        "quando": "2026-12-27 21:35",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-13 19:00."
+      }
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-27 21:35",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-27 21:35",
+      "horario_original": "2027-01-13 19:00",
+      "agendado_para": "2027-01-13 19:00",
+      "remanejado": false
+    }
+  },
+  {
     "id": "30-checklist-2027",
     "tipo": "carrossel",
     "arquivos": [
