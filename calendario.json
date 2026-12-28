@@ -1820,7 +1820,7 @@
     "legenda": "media/45-especial-2026-em-4-telas/legenda.txt",
     "data": "2026-12-28",
     "hora": "19:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "prova",
     "voz": "sem voz (só trilha)",
     "historico": [
@@ -1858,7 +1858,10 @@
       "horario_original": "2026-12-28 19:00",
       "agendado_para": "2026-12-28 19:00",
       "remanejado": false
-    }
+    },
+    "media_id": "17944013280407722",
+    "link": "https://www.instagram.com/reel/Dhgh8ecPAWE/",
+    "publicado_em": "2026-12-28 19:03"
   },
   {
     "id": "story-2026-12-26-dia-3",
