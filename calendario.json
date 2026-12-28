@@ -1762,7 +1762,7 @@
     ],
     "data": "2026-12-28",
     "hora": "17:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "",
     "observacao": "Stories especiais de fim de ano: 2026 em 4 telas. Depois, no celular: quadro 3 (Caixinha de perguntas: Qual tela você quer em 2027?).",
     "story": {
@@ -1806,7 +1806,10 @@
       "horario_original": "2026-12-28 17:00",
       "agendado_para": "2026-12-28 17:00",
       "remanejado": false
-    }
+    },
+    "media_id": "18129451984911021",
+    "link": "",
+    "publicado_em": "2026-12-28 17:02"
   },
   {
     "id": "45-especial-2026-em-4-telas",
