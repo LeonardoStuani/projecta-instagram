@@ -2869,7 +2869,7 @@
     "legenda": "media/28-link-da-bio-do-seu-site/legenda.txt",
     "data": "2027-01-11",
     "hora": "19:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "oferta",
     "historico": [
       {
@@ -2889,9 +2889,29 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Refeito no visual novo, final em pergunta. Espera o OK do Leo."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "aprovou",
+        "texto": "Leo, 28/12/2026: \"Pode aprovar todos\"."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-11 19:00."
       }
     ],
-    "versao": "20261228081528"
+    "versao": "20261228081528",
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-28 08:45",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-28 08:45",
+      "horario_original": "2027-01-11 19:00",
+      "agendado_para": "2027-01-11 19:00",
+      "remanejado": false
+    }
   },
   {
     "id": "story-2027-01-11",
@@ -2903,7 +2923,7 @@
     ],
     "data": "2027-01-11",
     "hora": "20:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "",
     "observacao": "Story: link da bio. Sai 1 h depois do post do dia.",
     "versao": "20261228081528",
@@ -2916,8 +2936,28 @@
         "quem": "agência",
         "acao": "criou",
         "texto": "Stories de janeiro. Espera o OK do Leo."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "aprovou",
+        "texto": "Leo, 28/12/2026: \"Pode aprovar todos\"."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-11 20:00."
       }
-    ]
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-28 08:45",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-28 08:45",
+      "horario_original": "2027-01-11 20:00",
+      "agendado_para": "2027-01-11 20:00",
+      "remanejado": false
+    }
   },
   {
     "id": "68-reel-sistema-ninguem-usava",
@@ -2965,7 +3005,7 @@
     ],
     "data": "2027-01-13",
     "hora": "20:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "",
     "observacao": "Story: sistema que ninguém usa. Sai 1 h depois do post do dia.",
     "versao": "20261228081528",
@@ -2978,8 +3018,28 @@
         "quem": "agência",
         "acao": "criou",
         "texto": "Stories de janeiro. Espera o OK do Leo."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "aprovou",
+        "texto": "Leo, 28/12/2026: \"Pode aprovar todos\"."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-13 20:00."
       }
-    ]
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-28 08:45",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-28 08:45",
+      "horario_original": "2027-01-13 20:00",
+      "agendado_para": "2027-01-13 20:00",
+      "remanejado": false
+    }
   },
   {
     "id": "69-reel-barbearia-tesoura",
@@ -3033,7 +3093,7 @@
     ],
     "data": "2027-01-15",
     "hora": "20:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "",
     "observacao": "Story: barbearia. Sai 1 h depois do post do dia.",
     "versao": "20261228081528",
@@ -3046,8 +3106,28 @@
         "quem": "agência",
         "acao": "criou",
         "texto": "Stories de janeiro. Espera o OK do Leo."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "aprovou",
+        "texto": "Leo, 28/12/2026: \"Pode aprovar todos\"."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-15 20:00."
       }
-    ]
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-28 08:45",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-28 08:45",
+      "horario_original": "2027-01-15 20:00",
+      "agendado_para": "2027-01-15 20:00",
+      "remanejado": false
+    }
   },
   {
     "id": "19-mesa-posta-fechar-mesa",
@@ -3064,7 +3144,7 @@
     "legenda": "media/19-mesa-posta-fechar-mesa/legenda.txt",
     "data": "2027-01-17",
     "hora": "19:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "Mesa Posta",
     "historico": [
       {
@@ -3084,9 +3164,29 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Refeito no visual novo, final em pergunta. Espera o OK do Leo."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "aprovou",
+        "texto": "Leo, 28/12/2026: \"Pode aprovar todos\"."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-17 19:00."
       }
     ],
-    "versao": "20261228081528"
+    "versao": "20261228081528",
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-28 08:45",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-28 08:45",
+      "horario_original": "2027-01-17 19:00",
+      "agendado_para": "2027-01-17 19:00",
+      "remanejado": false
+    }
   },
   {
     "id": "story-2027-01-17",
@@ -3098,7 +3198,7 @@
     ],
     "data": "2027-01-17",
     "hora": "20:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "",
     "observacao": "Story: fila no caixa. Sai 1 h depois do post do dia.",
     "versao": "20261228081528",
@@ -3111,8 +3211,28 @@
         "quem": "agência",
         "acao": "criou",
         "texto": "Stories de janeiro. Espera o OK do Leo."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "aprovou",
+        "texto": "Leo, 28/12/2026: \"Pode aprovar todos\"."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-17 20:00."
       }
-    ]
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-28 08:45",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-28 08:45",
+      "horario_original": "2027-01-17 20:00",
+      "agendado_para": "2027-01-17 20:00",
+      "remanejado": false
+    }
   },
   {
     "id": "52-reel-sair-da-planilha",
@@ -3123,7 +3243,7 @@
     "legenda": "media/52-reel-sair-da-planilha/legenda.txt",
     "data": "2027-01-18",
     "hora": "19:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "oferta",
     "voz": "Muse (Helio)",
     "versao": "20261228081528",
@@ -3145,9 +3265,29 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Refeito no visual novo, final em pergunta. Espera o OK do Leo."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "aprovou",
+        "texto": "Leo, 28/12/2026: \"Pode aprovar todos\"."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-18 19:00."
       }
     ],
-    "capa_s": 2.6
+    "capa_s": 2.6,
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-28 08:45",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-28 08:45",
+      "horario_original": "2027-01-18 19:00",
+      "agendado_para": "2027-01-18 19:00",
+      "remanejado": false
+    }
   },
   {
     "id": "story-2027-01-18",
@@ -3159,7 +3299,7 @@
     ],
     "data": "2027-01-18",
     "hora": "20:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "",
     "observacao": "Story: planilha. Sai 1 h depois do post do dia.",
     "versao": "20261228081528",
@@ -3172,8 +3312,28 @@
         "quem": "agência",
         "acao": "criou",
         "texto": "Stories de janeiro. Espera o OK do Leo."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "aprovou",
+        "texto": "Leo, 28/12/2026: \"Pode aprovar todos\"."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-18 20:00."
       }
-    ]
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-28 08:45",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-28 08:45",
+      "horario_original": "2027-01-18 20:00",
+      "agendado_para": "2027-01-18 20:00",
+      "remanejado": false
+    }
   },
   {
     "id": "61-reel-site-3-perguntas",
@@ -3184,7 +3344,7 @@
     "legenda": "media/61-reel-site-3-perguntas/legenda.txt",
     "data": "2027-01-20",
     "hora": "19:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "dica",
     "voz": "sem voz (só trilha)",
     "historico": [
@@ -3205,10 +3365,30 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Refeito no visual novo, final em pergunta. Espera o OK do Leo."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "aprovou",
+        "texto": "Leo, 28/12/2026: \"Pode aprovar todos\"."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-20 19:00."
       }
     ],
     "capa_s": 4.9,
-    "versao": "20261228081528"
+    "versao": "20261228081528",
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-28 08:45",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-28 08:45",
+      "horario_original": "2027-01-20 19:00",
+      "agendado_para": "2027-01-20 19:00",
+      "remanejado": false
+    }
   },
   {
     "id": "story-2027-01-20",
@@ -3220,7 +3400,7 @@
     ],
     "data": "2027-01-20",
     "hora": "20:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "",
     "observacao": "Story: 3 perguntas. Sai 1 h depois do post do dia.",
     "versao": "20261228081528",
@@ -3233,8 +3413,28 @@
         "quem": "agência",
         "acao": "criou",
         "texto": "Stories de janeiro. Espera o OK do Leo."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "aprovou",
+        "texto": "Leo, 28/12/2026: \"Pode aprovar todos\"."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-20 20:00."
       }
-    ]
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-28 08:45",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-28 08:45",
+      "horario_original": "2027-01-20 20:00",
+      "agendado_para": "2027-01-20 20:00",
+      "remanejado": false
+    }
   },
   {
     "id": "33-pronto-ou-sob-medida",
@@ -3251,7 +3451,7 @@
     "legenda": "media/33-pronto-ou-sob-medida/legenda.txt",
     "data": "2027-01-22",
     "hora": "19:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "oferta",
     "historico": [
       {
@@ -3271,9 +3471,29 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Refeito no visual novo, final em pergunta. Espera o OK do Leo."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "aprovou",
+        "texto": "Leo, 28/12/2026: \"Pode aprovar todos\"."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-22 19:00."
       }
     ],
-    "versao": "20261228081528"
+    "versao": "20261228081528",
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-28 08:45",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-28 08:45",
+      "horario_original": "2027-01-22 19:00",
+      "agendado_para": "2027-01-22 19:00",
+      "remanejado": false
+    }
   },
   {
     "id": "story-2027-01-22",
@@ -3285,7 +3505,7 @@
     ],
     "data": "2027-01-22",
     "hora": "20:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "",
     "observacao": "Story: pronto ou sob medida. Sai 1 h depois do post do dia.",
     "versao": "20261228081528",
@@ -3298,8 +3518,28 @@
         "quem": "agência",
         "acao": "criou",
         "texto": "Stories de janeiro. Espera o OK do Leo."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "aprovou",
+        "texto": "Leo, 28/12/2026: \"Pode aprovar todos\"."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-22 20:00."
       }
-    ]
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-28 08:45",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-28 08:45",
+      "horario_original": "2027-01-22 20:00",
+      "agendado_para": "2027-01-22 20:00",
+      "remanejado": false
+    }
   },
   {
     "id": "38-reel-oficina",
@@ -3310,7 +3550,7 @@
     "legenda": "media/38-reel-oficina/legenda.txt",
     "data": "2027-01-24",
     "hora": "19:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "oferta",
     "voz": "Muse (Helio)",
     "versao": "20261228081528",
@@ -3332,9 +3572,29 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Refeito no visual novo, final em pergunta. Espera o OK do Leo."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "aprovou",
+        "texto": "Leo, 28/12/2026: \"Pode aprovar todos\"."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-24 19:00."
       }
     ],
-    "capa_s": 9.2
+    "capa_s": 9.2,
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-28 08:45",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-28 08:45",
+      "horario_original": "2027-01-24 19:00",
+      "agendado_para": "2027-01-24 19:00",
+      "remanejado": false
+    }
   },
   {
     "id": "story-2027-01-24",
@@ -3346,7 +3606,7 @@
     ],
     "data": "2027-01-24",
     "hora": "20:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "",
     "observacao": "Story: oficina. Sai 1 h depois do post do dia.",
     "versao": "20261228081528",
@@ -3359,8 +3619,28 @@
         "quem": "agência",
         "acao": "criou",
         "texto": "Stories de janeiro. Espera o OK do Leo."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "aprovou",
+        "texto": "Leo, 28/12/2026: \"Pode aprovar todos\"."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-24 20:00."
       }
-    ]
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-28 08:45",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-28 08:45",
+      "horario_original": "2027-01-24 20:00",
+      "agendado_para": "2027-01-24 20:00",
+      "remanejado": false
+    }
   },
   {
     "id": "54-reel-copiar-dados",
@@ -3371,7 +3651,7 @@
     "legenda": "media/54-reel-copiar-dados/legenda.txt",
     "data": "2027-01-25",
     "hora": "19:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "dica",
     "voz": "Muse (Helio)",
     "versao": "20261228081528",
@@ -3393,9 +3673,29 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Refeito no visual novo, final em pergunta. Espera o OK do Leo."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "aprovou",
+        "texto": "Leo, 28/12/2026: \"Pode aprovar todos\"."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-25 19:00."
       }
     ],
-    "capa_s": 2.4
+    "capa_s": 2.4,
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-28 08:45",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-28 08:45",
+      "horario_original": "2027-01-25 19:00",
+      "agendado_para": "2027-01-25 19:00",
+      "remanejado": false
+    }
   },
   {
     "id": "story-2027-01-25",
@@ -3407,7 +3707,7 @@
     ],
     "data": "2027-01-25",
     "hora": "20:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "",
     "observacao": "Story: copiar e colar. Sai 1 h depois do post do dia.",
     "versao": "20261228081528",
@@ -3420,8 +3720,28 @@
         "quem": "agência",
         "acao": "criou",
         "texto": "Stories de janeiro. Espera o OK do Leo."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "aprovou",
+        "texto": "Leo, 28/12/2026: \"Pode aprovar todos\"."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-25 20:00."
       }
-    ]
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-28 08:45",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-28 08:45",
+      "horario_original": "2027-01-25 20:00",
+      "agendado_para": "2027-01-25 20:00",
+      "remanejado": false
+    }
   },
   {
     "id": "35-mesa-posta-4-passos",
@@ -3438,7 +3758,7 @@
     "legenda": "media/35-mesa-posta-4-passos/legenda.txt",
     "data": "2027-01-27",
     "hora": "19:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "Mesa Posta",
     "historico": [
       {
@@ -3452,9 +3772,29 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Refeito no visual novo, final em pergunta. Espera o OK do Leo."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "aprovou",
+        "texto": "Leo, 28/12/2026: \"Pode aprovar todos\"."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-27 19:00."
       }
     ],
-    "versao": "20261228081528"
+    "versao": "20261228081528",
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-28 08:45",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-28 08:45",
+      "horario_original": "2027-01-27 19:00",
+      "agendado_para": "2027-01-27 19:00",
+      "remanejado": false
+    }
   },
   {
     "id": "story-2027-01-27",
@@ -3466,7 +3806,7 @@
     ],
     "data": "2027-01-27",
     "hora": "20:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "",
     "observacao": "Story: Mesa Posta. Sai 1 h depois do post do dia.",
     "versao": "20261228081528",
@@ -3479,8 +3819,28 @@
         "quem": "agência",
         "acao": "criou",
         "texto": "Stories de janeiro. Espera o OK do Leo."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "aprovou",
+        "texto": "Leo, 28/12/2026: \"Pode aprovar todos\"."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-27 20:00."
       }
-    ]
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-28 08:45",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-28 08:45",
+      "horario_original": "2027-01-27 20:00",
+      "agendado_para": "2027-01-27 20:00",
+      "remanejado": false
+    }
   },
   {
     "id": "32-reel-meta-2027",
@@ -3491,7 +3851,7 @@
     "legenda": "media/32-reel-meta-2027/legenda.txt",
     "data": "2027-01-29",
     "hora": "19:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "dica",
     "voz": "Muse (Helio)",
     "versao": "20261228081528",
@@ -3513,9 +3873,29 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Refeito no visual novo, final em pergunta. Espera o OK do Leo."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "aprovou",
+        "texto": "Leo, 28/12/2026: \"Pode aprovar todos\"."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-29 19:00."
       }
     ],
-    "capa_s": 3
+    "capa_s": 3,
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-28 08:45",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-28 08:45",
+      "horario_original": "2027-01-29 19:00",
+      "agendado_para": "2027-01-29 19:00",
+      "remanejado": false
+    }
   },
   {
     "id": "story-2027-01-29",
@@ -3527,7 +3907,7 @@
     ],
     "data": "2027-01-29",
     "hora": "20:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "",
     "observacao": "Story: férias e planilha. Sai 1 h depois do post do dia.",
     "versao": "20261228081528",
@@ -3540,8 +3920,28 @@
         "quem": "agência",
         "acao": "criou",
         "texto": "Stories de janeiro. Espera o OK do Leo."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "aprovou",
+        "texto": "Leo, 28/12/2026: \"Pode aprovar todos\"."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-29 20:00."
       }
-    ]
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-28 08:45",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-28 08:45",
+      "horario_original": "2027-01-29 20:00",
+      "agendado_para": "2027-01-29 20:00",
+      "remanejado": false
+    }
   },
   {
     "id": "story-2027-01-31",
@@ -3553,7 +3953,7 @@
     ],
     "data": "2027-01-31",
     "hora": "12:00",
-    "status": "pendente",
+    "status": "aprovado",
     "pilar": "",
     "observacao": "Story: fechamento de janeiro.",
     "versao": "20261228081528",
@@ -3563,7 +3963,27 @@
         "quem": "agência",
         "acao": "criou",
         "texto": "Stories de janeiro. Espera o OK do Leo."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "aprovou",
+        "texto": "Leo, 28/12/2026: \"Pode aprovar todos\"."
+      },
+      {
+        "quando": "2026-12-28 08:45",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-31 12:00."
       }
-    ]
+    ],
+    "agendamento_auto": {
+      "aprovado_em": "2026-12-28 08:45",
+      "aprovado_por": "agência",
+      "agendado_em": "2026-12-28 08:45",
+      "horario_original": "2027-01-31 12:00",
+      "agendado_para": "2027-01-31 12:00",
+      "remanejado": false
+    }
   }
 ]
