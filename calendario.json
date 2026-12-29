@@ -1926,7 +1926,7 @@
     "legenda": "media/67-reel-sistema-era-eu/legenda.txt",
     "data": "2026-12-29",
     "hora": "19:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "bastidores",
     "voz": "Muse (Helio)",
     "capa_s": 3.0,
@@ -1951,7 +1951,10 @@
       "horario_original": "2026-12-29 19:00",
       "agendado_para": "2026-12-29 19:00",
       "remanejado": false
-    }
+    },
+    "media_id": "17918456679480635",
+    "link": "https://www.instagram.com/reel/DhjHPY-CAEt/",
+    "publicado_em": "2026-12-29 19:08"
   },
   {
     "id": "story-2026-12-26-dia-4",
