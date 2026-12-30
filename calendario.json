@@ -2019,7 +2019,7 @@
     "legenda": "media/31-reel-teste-celular/legenda.txt",
     "data": "2026-12-30",
     "hora": "19:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "dica",
     "voz": "Muse (Helio)",
     "versao": "20261223220236",
@@ -2057,7 +2057,10 @@
       "horario_original": "2026-12-30 19:00",
       "agendado_para": "2026-12-30 19:00",
       "remanejado": false
-    }
+    },
+    "media_id": "17902159965413527",
+    "link": "https://www.instagram.com/reel/DhlrgvvvfEV/",
+    "publicado_em": "2026-12-30 19:03"
   },
   {
     "id": "story-2026-12-26-dia-5",
