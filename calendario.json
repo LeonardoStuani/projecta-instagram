@@ -4019,7 +4019,7 @@
     "legenda": "media/70-reel-site-trenchtown/legenda.txt",
     "data": "2026-12-31",
     "hora": "16:05",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "prova",
     "voz": "Helio (Muse)",
     "colaboradores": [
@@ -4034,6 +4034,9 @@
         "acao": "agendou",
         "texto": "Leo pediu na conversa de 31/12/2026 para publicar agora, em colab com a loja."
       }
-    ]
+    ],
+    "media_id": "18120529123849917",
+    "link": "https://www.instagram.com/reel/Dhn8qq6vtj7/",
+    "publicado_em": "2026-12-31 16:11"
   }
 ]
