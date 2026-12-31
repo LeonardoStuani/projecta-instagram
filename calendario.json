@@ -4009,5 +4009,31 @@
       "agendado_para": "2027-01-31 12:00",
       "remanejado": false
     }
+  },
+  {
+    "id": "70-reel-site-trenchtown",
+    "tipo": "reel",
+    "arquivos": [
+      "70-reel-site-trenchtown/reel-site-trenchtown.mp4"
+    ],
+    "legenda": "media/70-reel-site-trenchtown/legenda.txt",
+    "data": "2026-12-31",
+    "hora": "16:05",
+    "status": "aprovado",
+    "pilar": "prova",
+    "voz": "Helio (Muse)",
+    "colaboradores": [
+      "trenchtownsurfshop"
+    ],
+    "observacao": "Colab com @trenchtownsurfshop: a loja aceita o convite no app.",
+    "capa_s": 1.5,
+    "historico": [
+      {
+        "quando": "2026-12-31 16:05",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Leo pediu na conversa de 31/12/2026 para publicar agora, em colab com a loja."
+      }
+    ]
   }
 ]
