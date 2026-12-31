@@ -2122,7 +2122,7 @@
     "legenda": "media/48-especial-reveillon/legenda.txt",
     "data": "2026-12-31",
     "hora": "18:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "bastidores",
     "voz": "sem voz (só trilha)",
     "observacao": "Story do último dia do ano: Até já, 2026.",
@@ -2145,7 +2145,10 @@
         "acao": "agendou",
         "texto": "Agendado para 2026-12-31 18:00."
       }
-    ]
+    ],
+    "media_id": "18035565608914772",
+    "link": "",
+    "publicado_em": "2026-12-31 18:03"
   },
   {
     "id": "story-especiais-fim-de-ano-dia-6",
