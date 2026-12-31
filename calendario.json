@@ -2072,7 +2072,7 @@
     ],
     "data": "2026-12-31",
     "hora": "10:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "",
     "observacao": "Stories automáticos: Último dia de 2026.",
     "story": {
@@ -2108,7 +2108,10 @@
       "horario_original": "2026-12-31 10:00",
       "agendado_para": "2026-12-31 10:00",
       "remanejado": false
-    }
+    },
+    "media_id": "17975649798207873",
+    "link": "",
+    "publicado_em": "2026-12-31 10:05"
   },
   {
     "id": "48-especial-reveillon",
