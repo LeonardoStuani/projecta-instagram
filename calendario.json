@@ -2114,6 +2114,35 @@
     "publicado_em": "2026-12-31 10:05"
   },
   {
+    "id": "70-reel-site-trenchtown",
+    "tipo": "reel",
+    "arquivos": [
+      "70-reel-site-trenchtown/reel-site-trenchtown.mp4"
+    ],
+    "legenda": "media/70-reel-site-trenchtown/legenda.txt",
+    "data": "2026-12-31",
+    "hora": "16:05",
+    "status": "publicado",
+    "pilar": "prova",
+    "voz": "Helio (Muse)",
+    "colaboradores": [
+      "trenchtownsurfshop"
+    ],
+    "observacao": "Colab com @trenchtownsurfshop: a loja aceita o convite no app.",
+    "capa_s": 1.5,
+    "historico": [
+      {
+        "quando": "2026-12-31 16:05",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Leo pediu na conversa de 31/12/2026 para publicar agora, em colab com a loja."
+      }
+    ],
+    "media_id": "18120529123849917",
+    "link": "https://www.instagram.com/reel/Dhn8qq6vtj7/",
+    "publicado_em": "2026-12-31 16:11"
+  },
+  {
     "id": "48-especial-reveillon",
     "tipo": "story",
     "arquivos": [
@@ -2215,7 +2244,7 @@
     ],
     "legenda": "media/49-especial-feliz-2027/legenda.txt",
     "data": "2027-01-01",
-    "hora": "19:00",
+    "hora": "16:30",
     "status": "aprovado",
     "pilar": "bastidores",
     "voz": "sem voz (só trilha)",
@@ -2243,16 +2272,28 @@
         "quem": "agência",
         "acao": "agendou",
         "texto": "Agendado automaticamente para 2027-01-01 19:00."
+      },
+      {
+        "quando": "2027-01-01 16:26",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Post alterado depois de enviado: voltou para pendente."
+      },
+      {
+        "quando": "2027-01-01 16:26",
+        "quem": "agência",
+        "acao": "agendou",
+        "texto": "Agendado automaticamente para 2027-01-01 16:30."
       }
     ],
     "versao": "20261223220236",
     "capa_s": 5,
     "agendamento_auto": {
-      "aprovado_em": "2026-12-23 22:02",
+      "aprovado_em": "2027-01-01 16:26",
       "aprovado_por": "agência",
-      "agendado_em": "2026-12-23 22:02",
-      "horario_original": "2027-01-01 19:00",
-      "agendado_para": "2027-01-01 19:00",
+      "agendado_em": "2027-01-01 16:26",
+      "horario_original": "2027-01-01 16:30",
+      "agendado_para": "2027-01-01 16:30",
       "remanejado": false
     }
   },
@@ -4015,34 +4056,5 @@
       "agendado_para": "2027-01-31 12:00",
       "remanejado": false
     }
-  },
-  {
-    "id": "70-reel-site-trenchtown",
-    "tipo": "reel",
-    "arquivos": [
-      "70-reel-site-trenchtown/reel-site-trenchtown.mp4"
-    ],
-    "legenda": "media/70-reel-site-trenchtown/legenda.txt",
-    "data": "2026-12-31",
-    "hora": "16:05",
-    "status": "publicado",
-    "pilar": "prova",
-    "voz": "Helio (Muse)",
-    "colaboradores": [
-      "trenchtownsurfshop"
-    ],
-    "observacao": "Colab com @trenchtownsurfshop: a loja aceita o convite no app.",
-    "capa_s": 1.5,
-    "historico": [
-      {
-        "quando": "2026-12-31 16:05",
-        "quem": "agência",
-        "acao": "agendou",
-        "texto": "Leo pediu na conversa de 31/12/2026 para publicar agora, em colab com a loja."
-      }
-    ],
-    "media_id": "18120529123849917",
-    "link": "https://www.instagram.com/reel/Dhn8qq6vtj7/",
-    "publicado_em": "2026-12-31 16:11"
   }
 ]
