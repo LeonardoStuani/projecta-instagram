@@ -2766,7 +2766,7 @@
     ],
     "legenda": "media/36-reel-teste-whatsapp/legenda.txt",
     "data": "2027-01-07",
-    "hora": "19:00",
+    "hora": "12:30",
     "status": "aprovado",
     "pilar": "dica",
     "voz": "Muse (Helio)",
@@ -2789,16 +2789,22 @@
         "quem": "agência",
         "acao": "agendou",
         "texto": "Agendado automaticamente para 2027-01-07 19:00."
+      },
+      {
+        "quando": "2027-01-01 17:56",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Teste de horário de janeiro (OK do Leo em 01/01/2027): de 19:00 para 12:30."
       }
     ],
     "capa_s": 0.2,
     "agendamento_auto": {
       "aprovado_em": "2026-12-23 22:02",
       "aprovado_por": "agência",
-      "agendado_em": "2026-12-23 22:02",
+      "agendado_em": "2027-01-01 17:56",
       "horario_original": "2027-01-07 19:00",
-      "agendado_para": "2027-01-07 19:00",
-      "remanejado": false
+      "agendado_para": "2027-01-07 12:30",
+      "remanejado": true
     }
   },
   {
@@ -3041,7 +3047,7 @@
     ],
     "legenda": "media/68-reel-sistema-ninguem-usava/legenda.txt",
     "data": "2027-01-13",
-    "hora": "19:00",
+    "hora": "12:30",
     "status": "aprovado",
     "pilar": "bastidores",
     "voz": "Muse (Helio)",
@@ -3058,15 +3064,21 @@
         "quem": "agência",
         "acao": "agendou",
         "texto": "Agendado automaticamente para 2027-01-13 19:00."
+      },
+      {
+        "quando": "2027-01-01 17:56",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Teste de horário de janeiro (OK do Leo em 01/01/2027): de 19:00 para 12:30."
       }
     ],
     "agendamento_auto": {
       "aprovado_em": "2026-12-27 21:35",
       "aprovado_por": "agência",
-      "agendado_em": "2026-12-27 21:35",
+      "agendado_em": "2027-01-01 17:56",
       "horario_original": "2027-01-13 19:00",
-      "agendado_para": "2027-01-13 19:00",
-      "remanejado": false
+      "agendado_para": "2027-01-13 12:30",
+      "remanejado": true
     }
   },
   {
@@ -3078,7 +3090,7 @@
       "stories/stories-2027-01-10/d13/03.png"
     ],
     "data": "2027-01-13",
-    "hora": "20:00",
+    "hora": "13:30",
     "status": "aprovado",
     "pilar": "",
     "observacao": "Story: sistema que ninguém usa. Sai 1 h depois do post do dia.",
@@ -3104,15 +3116,21 @@
         "quem": "agência",
         "acao": "agendou",
         "texto": "Agendado automaticamente para 2027-01-13 20:00."
+      },
+      {
+        "quando": "2027-01-01 17:56",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Teste de horário de janeiro (OK do Leo em 01/01/2027): de 20:00 para 13:30."
       }
     ],
     "agendamento_auto": {
       "aprovado_em": "2026-12-28 08:45",
       "aprovado_por": "agência",
-      "agendado_em": "2026-12-28 08:45",
+      "agendado_em": "2027-01-01 17:56",
       "horario_original": "2027-01-13 20:00",
-      "agendado_para": "2027-01-13 20:00",
-      "remanejado": false
+      "agendado_para": "2027-01-13 13:30",
+      "remanejado": true
     }
   },
   {
@@ -3316,7 +3334,7 @@
     ],
     "legenda": "media/52-reel-sair-da-planilha/legenda.txt",
     "data": "2027-01-18",
-    "hora": "19:00",
+    "hora": "12:30",
     "status": "aprovado",
     "pilar": "oferta",
     "voz": "Muse (Helio)",
@@ -3351,16 +3369,22 @@
         "quem": "agência",
         "acao": "agendou",
         "texto": "Agendado automaticamente para 2027-01-18 19:00."
+      },
+      {
+        "quando": "2027-01-01 17:56",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Teste de horário de janeiro (OK do Leo em 01/01/2027): de 19:00 para 12:30."
       }
     ],
     "capa_s": 2.6,
     "agendamento_auto": {
       "aprovado_em": "2026-12-28 08:45",
       "aprovado_por": "agência",
-      "agendado_em": "2026-12-28 08:45",
+      "agendado_em": "2027-01-01 17:56",
       "horario_original": "2027-01-18 19:00",
-      "agendado_para": "2027-01-18 19:00",
-      "remanejado": false
+      "agendado_para": "2027-01-18 12:30",
+      "remanejado": true
     }
   },
   {
@@ -3372,7 +3396,7 @@
       "stories/stories-2027-01-10/d18/03.png"
     ],
     "data": "2027-01-18",
-    "hora": "20:00",
+    "hora": "13:30",
     "status": "aprovado",
     "pilar": "",
     "observacao": "Story: planilha. Sai 1 h depois do post do dia.",
@@ -3398,15 +3422,21 @@
         "quem": "agência",
         "acao": "agendou",
         "texto": "Agendado automaticamente para 2027-01-18 20:00."
+      },
+      {
+        "quando": "2027-01-01 17:56",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Teste de horário de janeiro (OK do Leo em 01/01/2027): de 20:00 para 13:30."
       }
     ],
     "agendamento_auto": {
       "aprovado_em": "2026-12-28 08:45",
       "aprovado_por": "agência",
-      "agendado_em": "2026-12-28 08:45",
+      "agendado_em": "2027-01-01 17:56",
       "horario_original": "2027-01-18 20:00",
-      "agendado_para": "2027-01-18 20:00",
-      "remanejado": false
+      "agendado_para": "2027-01-18 13:30",
+      "remanejado": true
     }
   },
   {
@@ -3724,7 +3754,7 @@
     ],
     "legenda": "media/54-reel-copiar-dados/legenda.txt",
     "data": "2027-01-25",
-    "hora": "19:00",
+    "hora": "12:30",
     "status": "aprovado",
     "pilar": "dica",
     "voz": "Muse (Helio)",
@@ -3759,16 +3789,22 @@
         "quem": "agência",
         "acao": "agendou",
         "texto": "Agendado automaticamente para 2027-01-25 19:00."
+      },
+      {
+        "quando": "2027-01-01 17:56",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Teste de horário de janeiro (OK do Leo em 01/01/2027): de 19:00 para 12:30."
       }
     ],
     "capa_s": 2.4,
     "agendamento_auto": {
       "aprovado_em": "2026-12-28 08:45",
       "aprovado_por": "agência",
-      "agendado_em": "2026-12-28 08:45",
+      "agendado_em": "2027-01-01 17:56",
       "horario_original": "2027-01-25 19:00",
-      "agendado_para": "2027-01-25 19:00",
-      "remanejado": false
+      "agendado_para": "2027-01-25 12:30",
+      "remanejado": true
     }
   },
   {
@@ -3780,7 +3816,7 @@
       "stories/stories-2027-01-10/d25/03.png"
     ],
     "data": "2027-01-25",
-    "hora": "20:00",
+    "hora": "13:30",
     "status": "aprovado",
     "pilar": "",
     "observacao": "Story: copiar e colar. Sai 1 h depois do post do dia.",
@@ -3806,15 +3842,21 @@
         "quem": "agência",
         "acao": "agendou",
         "texto": "Agendado automaticamente para 2027-01-25 20:00."
+      },
+      {
+        "quando": "2027-01-01 17:56",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Teste de horário de janeiro (OK do Leo em 01/01/2027): de 20:00 para 13:30."
       }
     ],
     "agendamento_auto": {
       "aprovado_em": "2026-12-28 08:45",
       "aprovado_por": "agência",
-      "agendado_em": "2026-12-28 08:45",
+      "agendado_em": "2027-01-01 17:56",
       "horario_original": "2027-01-25 20:00",
-      "agendado_para": "2027-01-25 20:00",
-      "remanejado": false
+      "agendado_para": "2027-01-25 13:30",
+      "remanejado": true
     }
   },
   {
