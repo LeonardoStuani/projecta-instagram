@@ -2442,9 +2442,15 @@
         "quem": "agência",
         "acao": "agendou",
         "texto": "Agendado automaticamente para 2027-01-03 19:00."
+      },
+      {
+        "quando": "2027-01-01 18:12",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Final e legenda sem \"Comenta PALAVRA\": agora fecha com um teste ou pergunta (OK do Leo em 01/01/2027)."
       }
     ],
-    "versao": "20261223220236",
+    "versao": "20270101181252",
     "agendamento_auto": {
       "aprovado_em": "2026-12-23 22:02",
       "aprovado_por": "agência",
@@ -2534,10 +2540,16 @@
         "quem": "agência",
         "acao": "agendou",
         "texto": "Agendado automaticamente para 2027-01-04 19:00."
+      },
+      {
+        "quando": "2027-01-01 18:12",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Final e legenda sem \"Comenta PALAVRA\": agora fecha com um teste ou pergunta (OK do Leo em 01/01/2027)."
       }
     ],
     "capa_s": 0.2,
-    "versao": "20261223220236",
+    "versao": "20270101181252",
     "agendamento_auto": {
       "aprovado_em": "2026-12-23 22:02",
       "aprovado_por": "agência",
@@ -2770,7 +2782,7 @@
     "status": "aprovado",
     "pilar": "dica",
     "voz": "Muse (Helio)",
-    "versao": "20261223220236",
+    "versao": "20270101181252",
     "historico": [
       {
         "quando": "2026-12-19 16:00",
@@ -2795,6 +2807,12 @@
         "quem": "agência",
         "acao": "editou",
         "texto": "Teste de horário de janeiro (OK do Leo em 01/01/2027): de 19:00 para 12:30."
+      },
+      {
+        "quando": "2027-01-01 18:12",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Final e legenda sem \"Comenta PALAVRA\": agora fecha com um teste ou pergunta (OK do Leo em 01/01/2027)."
       }
     ],
     "capa_s": 0.2,
@@ -2875,7 +2893,7 @@
     ],
     "observacao": "Colab com @doceriadamajusc: a Maju aceita o convite no app.",
     "capa_s": 1.5,
-    "versao": "20261223224451",
+    "versao": "20270101181252",
     "historico": [
       {
         "quando": "2026-12-23 22:44",
@@ -2888,6 +2906,12 @@
         "quem": "agência",
         "acao": "agendou",
         "texto": "Agendado automaticamente para 2027-01-09 19:00."
+      },
+      {
+        "quando": "2027-01-01 18:12",
+        "quem": "agência",
+        "acao": "editou",
+        "texto": "Final e legenda sem \"Comenta PALAVRA\": agora fecha com um teste ou pergunta (OK do Leo em 01/01/2027)."
       }
     ],
     "agendamento_auto": {

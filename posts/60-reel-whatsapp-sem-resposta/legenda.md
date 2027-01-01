@@ -7,7 +7,9 @@ Três horas depois, ele já tinha fechado com outra empresa. Acontece todo dia, 
 
 Uma resposta automática com horário e endereço segura o cliente até você poder atender.
 
-Quer o modelo de resposta? Comenta RESPOSTA que eu te mando no direct.
+Manda um oi para a sua empresa agora, de outro celular. Quanto tempo demora a resposta?
+
+Projecta Tech · sites e sistemas em Lages e região: link na bio.
 
 (Cena ilustrativa: conversa de exemplo.)
 

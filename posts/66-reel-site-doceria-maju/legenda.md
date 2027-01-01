@@ -9,7 +9,7 @@ O cliente escolhe os itens, ajusta a quantidade e o pedido chega escrito no What
 
 E o seu cliente consegue montar o pedido pelo celular hoje?
 
-Comenta SITE que eu te chamo no direct.
+Projecta Tech · sites em Lages e região: link na bio.
 
 #Lages #LagesSC #SerraCatarinense #CriacaoDeSites #DoceriaEmLages
 ```
