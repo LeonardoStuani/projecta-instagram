@@ -2158,7 +2158,7 @@
     ],
     "data": "2027-01-01",
     "hora": "11:00",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "",
     "observacao": "Stories especiais de fim de ano: Feliz 2027. Depois, no celular: quadro 3 (Caixinha de perguntas: Sua ideia para 2027).",
     "story": {
@@ -2202,7 +2202,10 @@
       "horario_original": "2027-01-01 11:00",
       "agendado_para": "2027-01-01 11:00",
       "remanejado": false
-    }
+    },
+    "media_id": "18202325611397272",
+    "link": "",
+    "publicado_em": "2027-01-01 11:03"
   },
   {
     "id": "49-especial-feliz-2027",
