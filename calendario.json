@@ -2245,7 +2245,7 @@
     "legenda": "media/49-especial-feliz-2027/legenda.txt",
     "data": "2027-01-01",
     "hora": "16:30",
-    "status": "aprovado",
+    "status": "publicado",
     "pilar": "bastidores",
     "voz": "sem voz (só trilha)",
     "historico": [
@@ -2295,7 +2295,10 @@
       "horario_original": "2027-01-01 16:30",
       "agendado_para": "2027-01-01 16:30",
       "remanejado": false
-    }
+    },
+    "media_id": "17920184898668710",
+    "link": "https://www.instagram.com/reel/DhqkIl0PkrQ/",
+    "publicado_em": "2027-01-01 16:35"
   },
   {
     "id": "story-2027-01-02-dia-1",
